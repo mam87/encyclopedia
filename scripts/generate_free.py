@@ -57,7 +57,11 @@ def http_json(url: str, data: dict | None = None, headers: dict | None = None, t
         req.add_header("Content-Type", "application/json")
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read().decode("utf-8"))
+            raw = r.read().decode("utf-8", "ignore")
+            try:
+                return json.loads(raw)
+            except json.JSONDecodeError:
+                raise RuntimeError(f"non-JSON reply (HTTP {r.status}, {r.headers.get('Content-Type')}): {raw[:300]!r}") from None
     except urllib.error.HTTPError as e:
         if e.code == 429:
             raise RateLimited(e.read().decode("utf-8", "ignore")[:300]) from None
@@ -69,7 +73,7 @@ def pick_model(token: str, wanted: str | None) -> str:
     if wanted:
         return wanted
     try:
-        cat = http_json(CATALOG, headers={"Authorization": f"Bearer {token}", "Accept": "application/json"})
+        cat = http_json(CATALOG, headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
         ids = {m.get("id") for m in cat} if isinstance(cat, list) else set()
         for p in PREFERRED:
             if p in ids:
@@ -85,11 +89,12 @@ def chat(token: str, model: str, system: str, user: str, max_tokens: int = 4000)
             res = http_json(API, {"model": model, "temperature": 0.4, "max_tokens": max_tokens,
                                   "messages": [{"role": "system", "content": system},
                                                {"role": "user", "content": user}]},
-                            headers={"Authorization": f"Bearer {token}", "Accept": "application/json"})
+                            headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
             return res["choices"][0]["message"]["content"]
         except RateLimited:
             raise
         except RuntimeError as e:
+            log(f"   model call error: {str(e)[:300]}")
             if "HTTP 4" in str(e) and "HTTP 408" not in str(e):
                 raise
             time.sleep(15 * (attempt + 1))
