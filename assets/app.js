@@ -58,7 +58,7 @@
     $("#kicker").textContent = `الجرعة رقم ${dose.number}`;
     $("#doseTitle").textContent = dose.title;
     $("#doseIntro").textContent = dose.intro || "";
-    $("#doseDate").textContent = fmtDate(dose.date);
+    $("#doseDate").textContent = fmtDate(dose.date) + (dose.edition ? " · " + dose.edition : "");
     document.title = `${dose.title} — الموسوعة الحية`;
 
     $("#toc").innerHTML = dose.sections.map((s, i) =>
@@ -67,7 +67,7 @@
 
     $("#prevBtn").disabled = current >= index.length - 1;
     $("#nextBtn").disabled = current <= 0;
-    document.querySelectorAll(".archive-list button").forEach((b) => b.classList.toggle("on", b.dataset.date === dose.date));
+    document.querySelectorAll(".archive-list button").forEach((b) => b.classList.toggle("on", b.dataset.date === (index[current].id || index[current].date)));
     reveal();
   }
 
@@ -85,9 +85,9 @@
     current = i;
     const entry = index[i];
     try {
-      const dose = await getJSON(`data/doses/${entry.date}.json`);
+      const dose = await getJSON(`data/doses/${entry.file || entry.date + ".json"}`);
       render(dose);
-      if (push) history.replaceState(null, "", i === 0 ? "./" : `?d=${entry.date}`);
+      if (push) history.replaceState(null, "", i === 0 ? "./" : `?d=${entry.id || entry.date}`);
       window.scrollTo({ top: 0 });
     } catch (e) {
       $("#sections").innerHTML = `<p class="empty">تعذّر تحميل هذه الجرعة.</p>`;
@@ -101,7 +101,7 @@
       $("#archiveList").innerHTML = index
         .map((d, i) => ({ d, i }))
         .filter(({ d }) => !term || (d.title + " " + (d.topics || []).join(" ")).includes(term))
-        .map(({ d, i }) => `<li><button data-i="${i}" data-date="${d.date}"><span class="n">#${d.number}</span>${esc(d.title)}<small>${fmtDate(d.date)}</small></button></li>`)
+        .map(({ d, i }) => `<li><button data-i="${i}" data-date="${d.id || d.date}"><span class="n">#${d.number}</span>${esc(d.title)}<small>${fmtDate(d.date)}</small></button></li>`)
         .join("") || `<li class="muted">لا نتائج</li>`;
     };
     draw();
@@ -145,11 +145,11 @@
   (async () => {
     try {
       index = (await getJSON("data/index.json")).doses || [];
-      index.sort((a, b) => b.date.localeCompare(a.date));
+      index.sort((a, b) => (b.number || 0) - (a.number || 0));
       if (!index.length) { $("#doseTitle").textContent = "لا توجد جرعات بعد"; return; }
       buildArchive();
       const want = new URLSearchParams(location.search).get("d");
-      const i = want ? Math.max(0, index.findIndex((d) => d.date === want)) : 0;
+      const i = want ? Math.max(0, index.findIndex((d) => (d.id || d.date) === want)) : 0;
       open(i, false);
     } catch (e) {
       $("#doseTitle").textContent = "تعذّر تحميل الموسوعة";
