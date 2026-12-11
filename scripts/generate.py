@@ -72,9 +72,14 @@ def call(client, **kw):
             try:
                 r = client.messages.create(messages=msgs, **kw)
                 break
-            except Exception as e:  # noqa: BLE001 — rate limits / overload: back off
-                wait = 10 * (attempt + 1)
-                log(f"   API error ({type(e).__name__}); retrying in {wait}s")
+            except Exception as e:  # noqa: BLE001
+                status = getattr(e, "status_code", None)
+                msg = getattr(e, "message", "") or str(e)
+                if status in (400, 401, 403, 404):   # bad request / auth / billing / model: retrying won't help
+                    log(f"   API error {status}: {msg[:400]}")
+                    raise SystemExit(f"Stopping: the API refused the request ({status}). See the message above.")
+                wait = 10 * (attempt + 1)          # rate limits / overload: back off
+                log(f"   API error ({type(e).__name__} {status or ''}); retrying in {wait}s")
                 time.sleep(wait)
         else:
             raise RuntimeError("API failed repeatedly")
