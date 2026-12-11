@@ -132,3 +132,7 @@ details.sources li{margin:3px 0}
   .brand-text small{display:none}
 }
 @media (prefers-reduced-motion:reduce){.card{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.read-more{display:inline-block;margin-top:14px;font-weight:700;text-decoration:none;color:var(--gold2);border-bottom:1px dashed var(--gold)}
+.read-more:hover{color:var(--ink)}
+a.archive-btn{text-decoration:none}

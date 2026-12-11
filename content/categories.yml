@@ -1,0 +1,149 @@
+# أقسام المكتبة. يمكن إضافة أقسام وفروع جديدة بلا حدّ:
+# أضف عنصراً جديداً بمعرّف (id) فريد بالإنجليزية، ثم استعمله في حقل category للمقالات.
+# ترتيب الأقسام هنا هو ترتيب ظهورها في الموقع.
+
+- id: history
+  name: التاريخ والحضارات
+  en: History & Civilizations
+  icon: "🏛"
+  subcategories:
+    - { id: ancient, name: الحضارات القديمة }
+    - { id: islamic, name: التاريخ الإسلامي }
+    - { id: medieval, name: العصور الوسطى }
+    - { id: modern, name: التاريخ الحديث }
+    - { id: andalus, name: الأندلس }
+    - { id: ottoman, name: الدولة العثمانية }
+
+- id: religion
+  name: الدين وتاريخ الأديان
+  en: Religion & Religious History
+  icon: "☪"
+  subcategories:
+    - { id: hadith, name: الحديث وعلومه }
+    - { id: quran, name: القرآن وعلومه }
+    - { id: seerah, name: السيرة النبوية }
+    - { id: prophets, name: قصص الأنبياء }
+    - { id: world-religions, name: أديان العالم }
+
+- id: science
+  name: العلوم والتكنولوجيا
+  en: Science & Technology
+  icon: "⚛"
+  subcategories:
+    - { id: space, name: الفضاء والفلك }
+    - { id: biology, name: الأحياء }
+    - { id: physics, name: الفيزياء }
+    - { id: technology, name: التكنولوجيا }
+
+- id: medicine
+  name: الطب وجسم الإنسان
+  en: Medicine & Human Biology
+  icon: "🩺"
+  subcategories:
+    - { id: history-of-medicine, name: تاريخ الطب }
+    - { id: brain, name: الدماغ والأعصاب }
+    - { id: body, name: جسم الإنسان }
+
+- id: geography
+  name: الجغرافيا والدول
+  en: Geography & Countries
+  icon: "🧭"
+  subcategories:
+    - { id: borders, name: الحدود والنزاعات }
+    - { id: wonders, name: عجائب طبيعية }
+    - { id: countries, name: دول ومدن }
+
+- id: literature
+  name: الأدب والفلسفة
+  en: Literature & Philosophy
+  icon: "✒"
+  subcategories:
+    - { id: arabic-poetry, name: الشعر العربي }
+    - { id: world-literature, name: الأدب العالمي }
+    - { id: philosophy, name: الفلسفة والفكر }
+
+- id: cultures
+  name: ثقافات الشعوب وتقاليدها
+  en: World Cultures & Traditions
+  icon: "🎭"
+  subcategories:
+    - { id: festivals, name: الأعياد والمهرجانات }
+    - { id: calendars, name: التقاويم وحساب الزمن }
+    - { id: customs, name: العادات والتقاليد }
+    - { id: food, name: الأطعمة }
+
+- id: folklore
+  name: الحكايات الشعبية والأساطير
+  en: Folklore & Mythology
+  icon: "📜"
+  subcategories:
+    - { id: folk-tales, name: الحكايات الشعبية }
+    - { id: mythology, name: الأساطير }
+
+- id: personalities
+  name: شخصيات تاريخية
+  en: Historical Personalities
+  icon: "👤"
+  subcategories:
+    - { id: rulers, name: الحكام والقادة }
+    - { id: scholars, name: العلماء والمفكرون }
+    - { id: forgotten, name: شخصيات منسية }
+
+- id: arts
+  name: الفنون والعمارة
+  en: Arts & Architecture
+  icon: "🕌"
+  subcategories:
+    - { id: architecture, name: العمارة }
+    - { id: visual-arts, name: الفنون البصرية }
+    - { id: music, name: الموسيقى }
+
+- id: arab-heritage
+  name: التراث العربي والأردني
+  en: Arab & Jordanian Heritage
+  icon: "🐪"
+  subcategories:
+    - { id: jordan, name: الأردن }
+    - { id: arab-folk, name: التراث الشعبي العربي }
+    - { id: arabic-language, name: اللغة العربية }
+
+- id: discoveries
+  name: الاكتشافات والاختراعات
+  en: Discoveries & Inventions
+  icon: "💡"
+  subcategories:
+    - { id: archaeology, name: الآثار والمخطوطات }
+    - { id: inventions, name: الاختراعات }
+
+- id: psychology
+  name: علم النفس والسلوك البشري
+  en: Psychology & Human Behavior
+  icon: "🧠"
+  subcategories:
+    - { id: mass-behavior, name: السلوك الجماعي }
+    - { id: cognition, name: الإدراك والتفكير }
+
+- id: society
+  name: الاقتصاد والمجتمع
+  en: Economics & Society
+  icon: "⚖"
+  subcategories:
+    - { id: economy, name: الاقتصاد والتجارة }
+    - { id: social, name: المجتمع }
+
+- id: mysteries
+  name: الألغاز والحقائق الغريبة
+  en: Mysteries & Unusual Facts
+  icon: "🔍"
+  subcategories:
+    - { id: unusual, name: حقائق غريبة }
+    - { id: unsolved, name: ألغاز لم تُحل }
+    - { id: time-scales, name: مقاييس الزمن }
+
+- id: biographies
+  name: سير وقصص موثقة
+  en: Biographies & Documented Stories
+  icon: "📖"
+  subcategories:
+    - { id: lives, name: سير }
+    - { id: true-stories, name: قصص حقيقية }

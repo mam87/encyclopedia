@@ -19,9 +19,16 @@
       "why": "تكشف لك هذه المعلومة أن التقويم الذي نعدّه «طبيعياً» هو في الأصل اختيار بشري قائم على حسابات دينية وفلكية، وأن الشعوب حسبت الزمن بطرق مختلفة.",
       "takeaway": "في إثيوبيا تتكون السنة من 13 شهراً، ويبدأ العام في سبتمبر، والسنة هناك الآن 2019.",
       "sources": [
-        { "title": "Time and Date — Ethiopian Calendar", "url": "https://www.timeanddate.com/calendar/ethiopia-calendar.html" },
-        { "title": "Wikipedia — Ethiopian calendar", "url": "https://en.wikipedia.org/wiki/Ethiopian_calendar" }
-      ]
+        {
+          "title": "Time and Date — Ethiopian Calendar",
+          "url": "https://www.timeanddate.com/calendar/ethiopia-calendar.html"
+        },
+        {
+          "title": "Wikipedia — Ethiopian calendar",
+          "url": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
+        }
+      ],
+      "article": "ethiopian-calendar"
     },
     {
       "type": "history",
@@ -37,10 +44,20 @@
       "why": "طُرحت تفسيرات كثيرة للحادثة، منها التسمم بفطر الإرغوت. لكن المؤرخ جون والر يرجّح أنها «هستيريا جماعية» نشأت من مجاعة وأوبئة متتالية، ومن اعتقاد شائع آنذاك بأن القديس فيتوس قادر على إصابة الناس بلعنة الرقص. فهي مثال واضح على أن الخوف والمعتقد يمكن أن يظهرا في صورة أعراض جسدية.",
       "takeaway": "في سنة 1518 رقص مئات من أهل ستراسبورغ أسابيع دون توقف، وما زال السبب لغزاً حتى اليوم، وأرجح التفسيرات أنها هستيريا جماعية.",
       "sources": [
-        { "title": "Britannica — Dancing plague of 1518", "url": "https://www.britannica.com/event/dancing-plague-of-1518" },
-        { "title": "The Public Domain Review — The Dancing Plague of 1518", "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/" },
-        { "title": "National Geographic — Dancing plague of 1518", "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania" }
-      ]
+        {
+          "title": "Britannica — Dancing plague of 1518",
+          "url": "https://www.britannica.com/event/dancing-plague-of-1518"
+        },
+        {
+          "title": "The Public Domain Review — The Dancing Plague of 1518",
+          "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+        },
+        {
+          "title": "National Geographic — Dancing plague of 1518",
+          "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+        }
+      ],
+      "article": "dancing-plague-1518"
     },
     {
       "type": "religion",
@@ -57,10 +74,20 @@
       "why": "يبيّن لك هذا الحديث كيف كان المحدّثون يزنون الأحاديث بالأسانيد والرجال، لا بمدى شهرتها على ألسنة الناس.",
       "takeaway": "أول حديث في صحيح البخاري هو «إنما الأعمال بالنيات»، وهو صحيح رغم أنه في أول إسناده لم يأتِ إلا من طريق واحد.",
       "sources": [
-        { "title": "الدرر السنية — الموسوعة الحديثية: إنما الأعمال بالنيات", "url": "https://dorar.net/h/XwSlTK8a?osoul=1" },
-        { "title": "ابن رجب — جامع العلوم والحكم، الحديث الأول (ويكي مصدر)", "url": "https://ar.wikisource.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85_%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB_%D8%A7%D9%84%D8%A3%D9%88%D9%84" },
-        { "title": "شرح الأربعين النووية — عبد المحسن العباد (الشاملة)", "url": "https://shamela.ws/book/36944/6" }
-      ]
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: إنما الأعمال بالنيات",
+          "url": "https://dorar.net/h/XwSlTK8a?osoul=1"
+        },
+        {
+          "title": "ابن رجب — جامع العلوم والحكم، الحديث الأول (ويكي مصدر)",
+          "url": "https://ar.wikisource.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85_%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+        },
+        {
+          "title": "شرح الأربعين النووية — عبد المحسن العباد (الشاملة)",
+          "url": "https://shamela.ws/book/36944/6"
+        }
+      ],
+      "article": "hadith-innama-al-amal"
     },
     {
       "type": "science",
@@ -76,9 +103,16 @@
       "why": "يفيد فهمُ الآليات التي تحمي بها هذه الحيوانات حمضها النووي وخلاياها في أبحاث حفظ الخلايا واللقاحات بالتجفيف، وفي الإجابة عن سؤال: هل يمكن للحياة أن تنتقل بين الكواكب؟",
       "takeaway": "بطيئات المشية هي أول حيوانات معروفة نجت من التعرض المباشر لفراغ الفضاء، وكان ذلك في تجربة أوروبية سنة 2007.",
       "sources": [
-        { "title": "ESA — Tiny animals survive exposure to space", "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space" },
-        { "title": "Space.com — Creature Survives Naked in Space", "url": "https://www.space.com/5817-creature-survives-naked-space.html" }
-      ]
+        {
+          "title": "ESA — Tiny animals survive exposure to space",
+          "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+        },
+        {
+          "title": "Space.com — Creature Survives Naked in Space",
+          "url": "https://www.space.com/5817-creature-survives-naked-space.html"
+        }
+      ],
+      "article": "tardigrades-in-space"
     },
     {
       "type": "literature",
@@ -95,9 +129,16 @@
       "why": "لأن هذا البيت يلخّص كيف كان الشاعر العربي يرى نفسه: فارساً وعالماً معاً. ولأن القصة تبيّن أن الكلمة في ذلك العصر كانت تحمّل صاحبها مسؤولية كاملة.",
       "takeaway": "قُتل المتنبي سنة 354هـ بسبب قصيدة هجاء، وتقول الرواية الأدبية إن بيته «الخيل والليل والبيداء تعرفني» هو الذي منعه من الفرار.",
       "sources": [
-        { "title": "الدرر السنية — الموسوعة التاريخية: مقتل المتنبي (354هـ)", "url": "https://dorar.net/history/event/1217" },
-        { "title": "Wikipedia — Al-Mutanabbi", "url": "https://en.wikipedia.org/wiki/Al-Mutanabbi" }
-      ]
+        {
+          "title": "الدرر السنية — الموسوعة التاريخية: مقتل المتنبي (354هـ)",
+          "url": "https://dorar.net/history/event/1217"
+        },
+        {
+          "title": "Wikipedia — Al-Mutanabbi",
+          "url": "https://en.wikipedia.org/wiki/Al-Mutanabbi"
+        }
+      ],
+      "article": "mutanabbi-death"
     },
     {
       "type": "custom",
@@ -113,10 +154,20 @@
       "why": "هذا المهرجان مثال على امتزاج عادات وثنية قديمة بالمسيحية الشعبية، وهي ظاهرة تجدها في ثقافات كثيرة حول العالم.",
       "takeaway": "في قرية إسبانية يقفز رجل متنكر في زي الشيطان فوق الرضّع كل عام منذ نحو 400 سنة، لطرد الشر عنهم.",
       "sources": [
-        { "title": "National Geographic — El Colacho baby jumping festival", "url": "https://www.nationalgeographic.com/travel/article/el-colacho-baby-jumping-festival-murcia-spain" },
-        { "title": "Wikipedia — Baby jumping (El Colacho)", "url": "https://en.wikipedia.org/wiki/Baby_jumping" },
-        { "title": "UPI — Spain's El Salto del Colacho (2022)", "url": "https://www.upi.com/Odd_News/2022/06/17/spain-El-Salto-del-Colacho/1341655474768/" }
-      ]
+        {
+          "title": "National Geographic — El Colacho baby jumping festival",
+          "url": "https://www.nationalgeographic.com/travel/article/el-colacho-baby-jumping-festival-murcia-spain"
+        },
+        {
+          "title": "Wikipedia — Baby jumping (El Colacho)",
+          "url": "https://en.wikipedia.org/wiki/Baby_jumping"
+        },
+        {
+          "title": "UPI — Spain's El Salto del Colacho (2022)",
+          "url": "https://www.upi.com/Odd_News/2022/06/17/spain-El-Salto-del-Colacho/1341655474768/"
+        }
+      ],
+      "article": "el-colacho-baby-jumping"
     },
     {
       "type": "folk",
@@ -132,10 +183,20 @@
       "why": "تبيّن لك هذه الحكاية كيف تنتقل الشخصيات الشعبية بين الشعوب فتتغير أسماؤها وتبقى روحها، وكيف تستعمل الشعوب الضحك للتعبير عن الحكمة ونقد الواقع.",
       "takeaway": "جحا العربي يعود إلى العصر الأموي ويظهر في الكتب منذ القرن التاسع، أي قبل نصر الدين خوجة التركي بقرون، ثم اندمجت الشخصيتان.",
       "sources": [
-        { "title": "Wikipedia — Nasreddin (قسم جحا)", "url": "https://en.wikipedia.org/wiki/Nasreddin" },
-        { "title": "ArtsJournal / The Economist — Juha, for 1,200 years the hero of the Arab world's favourite jokes", "url": "https://www.artsjournal.com/2017/08/juha-for-1200-years-the-hero-of-the-arab-worlds-favorite-jokes.html" },
-        { "title": "DergiPark — Juha in Arabic and Turkish Literature", "url": "https://dergipark.org.tr/en/download/article-file/2181952" }
-      ]
+        {
+          "title": "Wikipedia — Nasreddin (قسم جحا)",
+          "url": "https://en.wikipedia.org/wiki/Nasreddin"
+        },
+        {
+          "title": "ArtsJournal / The Economist — Juha, for 1,200 years the hero of the Arab world's favourite jokes",
+          "url": "https://www.artsjournal.com/2017/08/juha-for-1200-years-the-hero-of-the-arab-worlds-favorite-jokes.html"
+        },
+        {
+          "title": "DergiPark — Juha in Arabic and Turkish Literature",
+          "url": "https://dergipark.org.tr/en/download/article-file/2181952"
+        }
+      ],
+      "article": "juha-and-nasreddin"
     },
     {
       "type": "geography",
@@ -151,21 +212,40 @@
       "why": "تشرح لك هذه الحالة أن خطوط الحدود قد تُرسم على الورق بعيداً عن الواقع، وأن نزاعاً على أرض واحدة قد يجعل أرضاً أخرى بلا صاحب.",
       "takeaway": "بئر طويل أرض بين مصر والسودان لا تطالب بها أي منهما، لأن قبولها يعني التنازل عن مثلث حلايب.",
       "sources": [
-        { "title": "Wikipedia — Bir Tawil", "url": "https://en.wikipedia.org/wiki/Bir_Tawil" },
-        { "title": "Wikivoyage — Bir Tawil", "url": "https://en.wikivoyage.org/wiki/Bir_Tawil" }
-      ]
+        {
+          "title": "Wikipedia — Bir Tawil",
+          "url": "https://en.wikipedia.org/wiki/Bir_Tawil"
+        },
+        {
+          "title": "Wikivoyage — Bir Tawil",
+          "url": "https://en.wikivoyage.org/wiki/Bir_Tawil"
+        }
+      ],
+      "article": "bir-tawil"
     },
     {
       "type": "quiz",
       "label": "اختبر معرفتك",
       "title": "أي مدينة كانت عاصمة الخلافة العباسية نحو 56 عاماً بدلاً من بغداد؟",
-      "options": ["الرقة", "سامرّاء", "الكوفة", "واسط"],
+      "options": [
+        "الرقة",
+        "سامرّاء",
+        "الكوفة",
+        "واسط"
+      ],
       "answer": 1,
       "explanation": "الإجابة سامرّاء. أسسها الخليفة المعتصم سنة 836م (221هـ) ليسكن فيها جنده الأتراك بعيداً عن الاحتكاك بأهل بغداد، وسُمّيت «سُرّ من رأى». وظلت عاصمة الخلافة حتى عاد البلاط إلى بغداد سنة 892م (279هـ). ومن أشهر معالمها مئذنة الملوية الحلزونية في جامع المتوكل، وقد أُدرجت المدينة الأثرية في قائمة اليونسكو للتراث العالمي سنة 2007. وإن اخترت «الرقة» فلإجابتك أصل: فقد أقام فيها هارون الرشيد سنوات، لكنها لم تصبح عاصمة رسمية بديلة لعقود كما حدث مع سامرّاء.",
       "sources": [
-        { "title": "UNESCO — Samarra Archaeological City", "url": "https://whc.unesco.org/en/list/276/" },
-        { "title": "Britannica — Samarra", "url": "https://www.britannica.com/place/Samarra" }
-      ]
+        {
+          "title": "UNESCO — Samarra Archaeological City",
+          "url": "https://whc.unesco.org/en/list/276/"
+        },
+        {
+          "title": "Britannica — Samarra",
+          "url": "https://www.britannica.com/place/Samarra"
+        }
+      ],
+      "article": "samarra-abbasid-capital"
     },
     {
       "type": "impress",
@@ -180,9 +260,16 @@
       "why": "تصحح هذه المعلومة تصوّرنا لمصر القديمة كأنها عصر واحد، والحقيقة أنها حضارة امتدت نحو ثلاثة آلاف سنة.",
       "takeaway": "عاشت كليوباترا بعد بناء الهرم الأكبر بنحو 2500 سنة، وقبل الهبوط على القمر بنحو 2000 سنة فقط.",
       "sources": [
-        { "title": "Britannica — How Was Ancient Egypt Ancient Even to Cleopatra?", "url": "https://britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra" },
-        { "title": "WorldAtlas — Cleopatra and the first lunar landing", "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html" }
-      ]
+        {
+          "title": "Britannica — How Was Ancient Egypt Ancient Even to Cleopatra?",
+          "url": "https://britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra"
+        },
+        {
+          "title": "WorldAtlas — Cleopatra and the first lunar landing",
+          "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
+        }
+      ],
+      "article": "cleopatra-pyramid-moon"
     }
   ]
 }

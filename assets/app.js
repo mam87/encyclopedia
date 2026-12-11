@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  const ROOT = window.ENC_ROOT || "";
   const $ = (s) => document.querySelector(s);
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -36,6 +37,7 @@
     const quote = s.quote ? `<blockquote class="quote">${esc(s.quote)}</blockquote>` : "";
     const surprise = s.surprise ? `<div class="callout surprise"><b>المفاجأة</b>${esc(s.surprise)}</div>` : "";
     const why = s.why ? `<div class="callout why"><b>لماذا تستحق أن تعرفها؟</b>${esc(s.why)}</div>` : "";
+    const more = s.article ? `<a class="read-more" href="${ROOT}a/${esc(s.article)}/">اقرأ المقال الكامل في المكتبة ←</a>` : "";
     const take = s.takeaway ? `<div class="takeaway"><span class="ic">🗝</span><p>${esc(s.takeaway)}</p><button class="copy" data-copy="${esc(s.takeaway)}">نسخ</button></div>` : "";
     const status = s.status ? `<span class="status">${esc(s.status)}</span>` : "";
 
@@ -49,7 +51,7 @@
     return `<article class="card" id="${id}">
       <div class="card-top"><span class="badge">${ICONS[s.type] || "✦"} ${esc(s.label || "")}</span>${status}</div>
       <h2>${esc(s.title)}</h2>
-      ${body}${quote}${quiz}${surprise}${why}${take}
+      ${body}${quote}${quiz}${surprise}${why}${take}${more}
       ${sourcesHTML(s.sources)}
     </article>`;
   }
@@ -85,7 +87,7 @@
     current = i;
     const entry = index[i];
     try {
-      const dose = await getJSON(`data/doses/${entry.file || entry.date + ".json"}`);
+      const dose = await getJSON(`${ROOT}data/doses/${entry.file || entry.date + ".json"}`);
       render(dose);
       if (push) history.replaceState(null, "", i === 0 ? "./" : `?d=${entry.id || entry.date}`);
       window.scrollTo({ top: 0 });
@@ -144,7 +146,7 @@
 
   (async () => {
     try {
-      index = (await getJSON("data/index.json")).doses || [];
+      index = (await getJSON(ROOT + "data/index.json")).doses || [];
       index.sort((a, b) => (b.number || 0) - (a.number || 0));
       if (!index.length) { $("#doseTitle").textContent = "لا توجد جرعات بعد"; return; }
       buildArchive();
