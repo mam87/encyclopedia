@@ -7,7 +7,8 @@ Markdown in content/ is the source of truth. This script renders:
   /a/<id>/              one static page per article (indexed by Pagefind)
   /c/<category>/        static category listings
   /library/ /search/ /me/ /random/   client-side discovery pages
-  /data/library.json /data/categories.json  indexes for the front-end
+  /data/lib/meta.json + all-NNNN.json + cat/<id>-NNNN.json  sharded indexes
+  /data/articles-index.json                 central article index
   /sitemap.xml /robots.txt /404.html
 Pagefind is run afterwards (in CI) over _site to build the full-text index.
 """
@@ -168,7 +169,7 @@ def build_article(a, cats_by_id, by_id, arts) -> str:
 
     body = f"""
 <div class="progress" aria-hidden="true"><span></span></div>
-<article class="article" data-article-id="{a.id}" data-article-title="{e(a.get('title'))}">
+<article class="article" data-article-id="{a.id}" data-article-title="{e(a.get('title'))}" data-rec='{e(json.dumps({"id": a.id, "t": a.get("title"), "s": a.get("summary", ""), "c": a.get("category"), "r": a.get("reliability"), "m": reading_minutes(a.words)}, ensure_ascii=False))}'>
   <nav class="crumbs" aria-label="مسار التنقل">
     <a href="{r}">الرئيسية</a> ‹ <a href="{r}c/{c.get('id')}/">{e(c.get('name', ''))}</a>{f' ‹ <a href="{r}library/?cat={c.get("id")}&sub={a.get("subcategory")}">{e(sub_name)}</a>' if sub_name else ''}
   </nav>
@@ -255,6 +256,17 @@ def build_home(arts, cats, cats_by_id, doses) -> str:
   <p class="stats"><span>{len(arts)}</span> مقالاً في <span>{len(cats)}</span> قسماً · <a href="random/" data-random>✦ فاجئني بمقال</a></p>
 </section>
 {dose_html}
+<section class="stream" data-stream aria-live="polite">
+  <h2 class="sec-title">استكشف المكتبة <button class="btn ghost tiny" data-stream-reset title="ابدأ التصفح من جديد">↺ ابدأ من جديد</button></h2>
+  <p class="muted" data-stream-status></p>
+  <div class="chips" data-stream-counters></div>
+  <div class="grid" data-stream-grid></div>
+  <div class="stream-actions">
+    <button class="btn big" type="button" data-refresh>⟳ تحديث المكتبة وجلب المزيد</button>
+    <button class="btn ghost big" type="button" data-discover>✦ اكتشف مقالات عشوائية</button>
+  </div>
+  <p class="muted small center">في كل ضغطة يُضاف إلى ما سبق 50 مقالاً لم ترها من قبل، ولا يُحذف شيء مما عُرض عليك.</p>
+</section>
 <section id="continue" class="continue" hidden>
   <h2 class="sec-title">تابع القراءة</h2>
   <div class="grid" data-history-cards></div>
@@ -391,21 +403,47 @@ def main() -> None:
           .replace('data-root=""', 'data-root="/encyclopedia/"')
           .replace('href="assets/', 'href="/encyclopedia/assets/').replace('src="assets/', 'src="/encyclopedia/assets/'))
 
-    # indexes for the front-end
-    lib = {
+    # ── sharded indexes for the front-end (scales to many thousands of articles) ──
+    # Articles get a stable sequence number by (published, id); new articles land in the
+    # last chunk, so older chunk files never change and stay cacheable.
+    CHUNK = 50
+    ordered = sorted(arts, key=lambda a: (a.get("published"), a.id))
+    recs = []
+    for n, a in enumerate(ordered, 1):
+        recs.append({"n": n, "id": a.id, "t": a.get("title"), "s": a.get("summary", ""),
+                     "c": a.get("category"), "sc": a.get("subcategory", ""),
+                     "k": a.get("keywords", []), "p": a.get("published"), "r": a.get("reliability"),
+                     "m": reading_minutes(a.words)})
+    libdir = SITE / "data" / "lib"
+    chunks = [recs[i:i + CHUNK] for i in range(0, len(recs), CHUNK)] or [[]]
+    for i, ch in enumerate(chunks):
+        write(libdir / f"all-{i:04d}.json", json.dumps(ch, ensure_ascii=False, separators=(",", ":")))
+    cat_counts, cat_chunks, sub_counts = {}, {}, {}
+    for c in cats:
+        items = [r for r in recs if r["c"] == c["id"]]
+        cat_counts[c["id"]] = len(items)
+        parts = [items[i:i + CHUNK] for i in range(0, len(items), CHUNK)]
+        cat_chunks[c["id"]] = len(parts)
+        for i, ch in enumerate(parts):
+            write(libdir / "cat" / f"{c['id']}-{i:04d}.json", json.dumps(ch, ensure_ascii=False, separators=(",", ":")))
+        for s_ in c["subcategories"]:
+            sub_counts[f"{c['id']}/{s_['id']}"] = sum(1 for r in items if r["sc"] == s_["id"])
+    meta = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "count": len(arts),
-        "articles": [{
-            "id": a.id, "t": a.get("title"), "s": a.get("summary", ""),
-            "c": a.get("category"), "sc": a.get("subcategory", ""),
-            "k": a.get("keywords", []), "p": a.get("published"), "r": a.get("reliability"),
-            "m": reading_minutes(a.words), "rel": a.related_resolved,
-        } for a in sorted(arts, key=lambda a: (a.get("published"), a.id), reverse=True)],
-    }
-    write(SITE / "data" / "library.json", json.dumps(lib, ensure_ascii=False, separators=(",", ":")))
-    write(SITE / "data" / "categories.json", json.dumps({
+        "total": len(recs), "chunkSize": CHUNK, "chunks": len(chunks),
+        "cats": cat_counts, "catChunks": cat_chunks, "subs": sub_counts,
         "reliability": {k: v[0] for k, v in RELIABILITY.items()},
-        "categories": cats}, ensure_ascii=False, separators=(",", ":")))
+        "categories": [{"id": c["id"], "name": c["name"], "en": c.get("en", ""), "icon": c.get("icon", ""),
+                        "subcategories": c["subcategories"]} for c in cats],
+    }
+    write(libdir / "meta.json", json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+    # central article index (id, slug, category, subcategory, date, tags, related, sources count)
+    write(SITE / "data" / "articles-index.json", json.dumps([{
+        "id": a.id, "slug": a.id, "title": a.get("title"), "category": a.get("category"),
+        "subcategory": a.get("subcategory", ""), "published": a.get("published"), "reviewed": a.get("reviewed"),
+        "tags": a.get("keywords", []), "related": a.related_resolved, "reliability": a.get("reliability"),
+        "sources": len(a.get("sources") or []), "url": f"a/{a.id}/"} for a in ordered],
+        ensure_ascii=False, separators=(",", ":")))
 
     urls = [""] + ["daily/", "library/"] + [f"c/{c['id']}/" for c in cats] + [f"a/{a.id}/" for a in arts]
     lastmod = {f"a/{a.id}/": a.get("reviewed") or a.get("published") for a in arts}

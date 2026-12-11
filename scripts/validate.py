@@ -67,6 +67,8 @@ def main(check_links: bool = False) -> int:
                 err(f"{rel}: every source needs a title and an http(s) url")
         if not isinstance(a.get("keywords"), list):
             err(f"{rel}: keywords must be a list")
+        if "## مفاهيم خاطئة شائعة" not in a.body:
+            warn(f"{rel}: no '## مفاهيم خاطئة شائعة' section")
         if a.words < 250:
             warn(f"{rel}: only {a.words} words — articles should be substantial")
         if a.get("reviewed", "") < a.get("published", ""):

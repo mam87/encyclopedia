@@ -1,39 +1,71 @@
-# أقسام المكتبة. يمكن إضافة أقسام وفروع جديدة بلا حدّ:
-# أضف عنصراً جديداً بمعرّف (id) فريد بالإنجليزية، ثم استعمله في حقل category للمقالات.
-# ترتيب الأقسام هنا هو ترتيب ظهورها في الموقع.
+# أقسام المكتبة (30 قسماً). يمكن إضافة أقسام وفروع جديدة بلا حدّ:
+# أضف عنصراً جديداً بمعرّف (id) لاتيني فريد، ثم استعمله في حقل category للمقالات.
+# تنبيه: لا تغيّر معرّف قسم موجود، لأن عنوان صفحته (/c/<id>/) منشور.
 
 - id: history
-  name: التاريخ والحضارات
-  en: History & Civilizations
+  name: التاريخ العالمي
+  en: World History
+  icon: "🌍"
+  subcategories:
+    - { id: medieval, name: العصور الوسطى }
+    - { id: early-modern, name: بدايات العصر الحديث }
+    - { id: modern, name: التاريخ الحديث والمعاصر }
+    - { id: empires, name: الإمبراطوريات }
+    - { id: islamic, name: التاريخ الإسلامي (قديم) }
+
+- id: ancient-civilizations
+  name: الحضارات القديمة
+  en: Ancient Civilizations
   icon: "🏛"
   subcategories:
-    - { id: ancient, name: الحضارات القديمة }
-    - { id: islamic, name: التاريخ الإسلامي }
-    - { id: medieval, name: العصور الوسطى }
-    - { id: modern, name: التاريخ الحديث }
+    - { id: egypt, name: مصر القديمة }
+    - { id: mesopotamia, name: بلاد الرافدين }
+    - { id: levant, name: بلاد الشام القديمة }
+    - { id: greece-rome, name: اليونان وروما }
+    - { id: asia-americas, name: حضارات آسيا والأمريكتين }
+
+- id: islamic-history
+  name: التاريخ الإسلامي
+  en: Islamic History
+  icon: "🕌"
+  subcategories:
+    - { id: rashidun, name: الخلافة الراشدة }
+    - { id: umayyad, name: الدولة الأموية }
+    - { id: abbasid, name: الدولة العباسية }
     - { id: andalus, name: الأندلس }
     - { id: ottoman, name: الدولة العثمانية }
+    - { id: mamluk, name: المماليك والأيوبيون }
 
 - id: religion
-  name: الدين وتاريخ الأديان
-  en: Religion & Religious History
+  name: المعارف الدينية
+  en: Religious Knowledge
   icon: "☪"
   subcategories:
-    - { id: hadith, name: الحديث وعلومه }
     - { id: quran, name: القرآن وعلومه }
+    - { id: hadith, name: الحديث وعلومه }
     - { id: seerah, name: السيرة النبوية }
-    - { id: prophets, name: قصص الأنبياء }
+    - { id: fiqh-history, name: تاريخ العلوم الشرعية }
     - { id: world-religions, name: أديان العالم }
 
+- id: prophets
+  name: الأنبياء والشخصيات الدينية
+  en: Prophets & Religious Figures
+  icon: "✨"
+  subcategories:
+    - { id: prophets, name: الأنبياء }
+    - { id: companions, name: الصحابة }
+    - { id: scholars, name: العلماء والأئمة }
+
 - id: science
-  name: العلوم والتكنولوجيا
-  en: Science & Technology
+  name: العلوم والاكتشافات
+  en: Science & Discoveries
   icon: "⚛"
   subcategories:
-    - { id: space, name: الفضاء والفلك }
     - { id: biology, name: الأحياء }
     - { id: physics, name: الفيزياء }
-    - { id: technology, name: التكنولوجيا }
+    - { id: chemistry, name: الكيمياء }
+    - { id: earth, name: علوم الأرض }
+    - { id: space, name: علوم الفضاء }
 
 - id: medicine
   name: الطب وجسم الإنسان
@@ -43,6 +75,18 @@
     - { id: history-of-medicine, name: تاريخ الطب }
     - { id: brain, name: الدماغ والأعصاب }
     - { id: body, name: جسم الإنسان }
+    - { id: diseases, name: الأمراض والأوبئة }
+    - { id: lab, name: المختبرات والتشخيص }
+
+- id: astronomy
+  name: الفلك والفضاء
+  en: Astronomy & Space
+  icon: "🔭"
+  subcategories:
+    - { id: solar-system, name: المجموعة الشمسية }
+    - { id: stars-galaxies, name: النجوم والمجرات }
+    - { id: exploration, name: استكشاف الفضاء }
+    - { id: islamic-astronomy, name: الفلك عند المسلمين }
 
 - id: geography
   name: الجغرافيا والدول
@@ -52,68 +96,107 @@
     - { id: borders, name: الحدود والنزاعات }
     - { id: wonders, name: عجائب طبيعية }
     - { id: countries, name: دول ومدن }
-
-- id: literature
-  name: الأدب والفلسفة
-  en: Literature & Philosophy
-  icon: "✒"
-  subcategories:
-    - { id: arabic-poetry, name: الشعر العربي }
-    - { id: world-literature, name: الأدب العالمي }
-    - { id: philosophy, name: الفلسفة والفكر }
+    - { id: oceans-rivers, name: البحار والأنهار }
 
 - id: cultures
-  name: ثقافات الشعوب وتقاليدها
-  en: World Cultures & Traditions
+  name: ثقافات العالم
+  en: World Cultures
   icon: "🎭"
   subcategories:
     - { id: festivals, name: الأعياد والمهرجانات }
     - { id: calendars, name: التقاويم وحساب الزمن }
-    - { id: customs, name: العادات والتقاليد }
     - { id: food, name: الأطعمة }
+    - { id: peoples, name: شعوب وقبائل }
 
-- id: folklore
-  name: الحكايات الشعبية والأساطير
-  en: Folklore & Mythology
-  icon: "📜"
+- id: arab-heritage
+  name: التراث العربي
+  en: Arab Heritage
+  icon: "🐪"
   subcategories:
-    - { id: folk-tales, name: الحكايات الشعبية }
-    - { id: mythology, name: الأساطير }
+    - { id: arab-folk, name: التراث الشعبي العربي }
+    - { id: arab-cities, name: مدن عربية تاريخية }
+    - { id: bedouin, name: البادية والحياة البدوية }
+
+- id: jordan-heritage
+  name: التراث الأردني
+  en: Jordanian Heritage
+  icon: "🇯🇴"
+  subcategories:
+    - { id: jordan-sites, name: مواقع أثرية أردنية }
+    - { id: jordan-history, name: تاريخ الأردن }
+    - { id: jordan-folk, name: العادات والتراث الأردني }
+    - { id: jordan-nature, name: طبيعة الأردن }
+
+- id: literature
+  name: الأدب والشعر
+  en: Literature & Poetry
+  icon: "✒"
+  subcategories:
+    - { id: arabic-poetry, name: الشعر العربي }
+    - { id: arabic-prose, name: النثر العربي }
+    - { id: world-literature, name: الأدب العالمي }
+
+- id: philosophy
+  name: الفلسفة والمفكرون
+  en: Philosophy & Thinkers
+  icon: "🧩"
+  subcategories:
+    - { id: greek, name: الفلسفة اليونانية }
+    - { id: islamic-philosophy, name: الفلسفة الإسلامية }
+    - { id: modern-thought, name: الفكر الحديث }
 
 - id: personalities
   name: شخصيات تاريخية
   en: Historical Personalities
   icon: "👤"
   subcategories:
-    - { id: rulers, name: الحكام والقادة }
     - { id: scholars, name: العلماء والمفكرون }
+    - { id: travelers, name: الرحالة والمستكشفون }
     - { id: forgotten, name: شخصيات منسية }
 
-- id: arts
-  name: الفنون والعمارة
-  en: Arts & Architecture
-  icon: "🕌"
+- id: world-leaders
+  name: قادة العالم
+  en: World Leaders
+  icon: "👑"
   subcategories:
-    - { id: architecture, name: العمارة }
-    - { id: visual-arts, name: الفنون البصرية }
-    - { id: music, name: الموسيقى }
+    - { id: kings, name: ملوك وسلاطين }
+    - { id: conquerors, name: الفاتحون }
+    - { id: modern-leaders, name: قادة العصر الحديث }
 
-- id: arab-heritage
-  name: التراث العربي والأردني
-  en: Arab & Jordanian Heritage
-  icon: "🐪"
+- id: wars-events
+  name: حروب وأحداث تاريخية
+  en: Wars & Historical Events
+  icon: "⚔"
   subcategories:
-    - { id: jordan, name: الأردن }
-    - { id: arab-folk, name: التراث الشعبي العربي }
-    - { id: arabic-language, name: اللغة العربية }
+    - { id: battles, name: معارك فاصلة }
+    - { id: revolutions, name: ثورات وتحولات }
+    - { id: disasters, name: كوارث تاريخية }
+
+- id: folklore
+  name: الأساطير والحكايات الشعبية
+  en: Myths & Folklore
+  icon: "📜"
+  subcategories:
+    - { id: folk-tales, name: الحكايات الشعبية }
+    - { id: mythology, name: الأساطير }
+
+- id: mysteries
+  name: حقائق غريبة وألغاز
+  en: Strange Facts & Mysteries
+  icon: "🔍"
+  subcategories:
+    - { id: unusual, name: حقائق غريبة }
+    - { id: unsolved, name: ألغاز لم تُحل }
+    - { id: time-scales, name: مقاييس الزمن }
 
 - id: discoveries
-  name: الاكتشافات والاختراعات
-  en: Discoveries & Inventions
+  name: الاختراعات والابتكارات
+  en: Inventions & Innovations
   icon: "💡"
   subcategories:
-    - { id: archaeology, name: الآثار والمخطوطات }
     - { id: inventions, name: الاختراعات }
+    - { id: muslim-inventors, name: إسهامات المسلمين }
+    - { id: archaeology, name: اكتشافات ومخطوطات (قديم) }
 
 - id: psychology
   name: علم النفس والسلوك البشري
@@ -122,6 +205,7 @@
   subcategories:
     - { id: mass-behavior, name: السلوك الجماعي }
     - { id: cognition, name: الإدراك والتفكير }
+    - { id: biases, name: الانحيازات المعرفية }
 
 - id: society
   name: الاقتصاد والمجتمع
@@ -129,21 +213,78 @@
   icon: "⚖"
   subcategories:
     - { id: economy, name: الاقتصاد والتجارة }
+    - { id: money, name: تاريخ المال والعملات }
     - { id: social, name: المجتمع }
 
-- id: mysteries
-  name: الألغاز والحقائق الغريبة
-  en: Mysteries & Unusual Facts
-  icon: "🔍"
+- id: arts
+  name: الفن والعمارة
+  en: Art & Architecture
+  icon: "🏰"
   subcategories:
-    - { id: unusual, name: حقائق غريبة }
-    - { id: unsolved, name: ألغاز لم تُحل }
-    - { id: time-scales, name: مقاييس الزمن }
+    - { id: architecture, name: العمارة }
+    - { id: visual-arts, name: الفنون البصرية }
+    - { id: music, name: الموسيقى }
+    - { id: calligraphy, name: الخط العربي }
+
+- id: famous-books
+  name: كتب شهيرة
+  en: Famous Books
+  icon: "📚"
+  subcategories:
+    - { id: arabic-classics, name: أمهات الكتب العربية }
+    - { id: world-classics, name: كلاسيكيات عالمية }
+    - { id: science-books, name: كتب غيّرت العلم }
 
 - id: biographies
-  name: سير وقصص موثقة
-  en: Biographies & Documented Stories
+  name: قصص حقيقية موثقة
+  en: Documented True Stories
   icon: "📖"
   subcategories:
     - { id: lives, name: سير }
     - { id: true-stories, name: قصص حقيقية }
+
+- id: traditions
+  name: العادات والتقاليد
+  en: Traditions & Customs
+  icon: "🎎"
+  subcategories:
+    - { id: customs, name: العادات }
+    - { id: ceremonies, name: الطقوس والمناسبات }
+    - { id: clothing, name: الأزياء التقليدية }
+
+- id: languages
+  name: الأمثال واللغات
+  en: Proverbs & Languages
+  icon: "🗣"
+  subcategories:
+    - { id: proverbs, name: الأمثال وقصصها }
+    - { id: arabic-language, name: اللغة العربية }
+    - { id: world-languages, name: لغات العالم }
+    - { id: scripts, name: الكتابة والأبجديات }
+
+- id: nature
+  name: الحيوان والطبيعة
+  en: Animals & Nature
+  icon: "🦁"
+  subcategories:
+    - { id: animals, name: الحيوانات }
+    - { id: plants, name: النباتات }
+    - { id: ecosystems, name: البيئات الطبيعية }
+
+- id: archaeology
+  name: علم الآثار
+  en: Archaeology
+  icon: "🏺"
+  subcategories:
+    - { id: sites, name: مواقع أثرية }
+    - { id: manuscripts, name: المخطوطات والنقوش }
+    - { id: lost-cities, name: مدن مفقودة }
+
+- id: general
+  name: معارف عامة
+  en: General Knowledge
+  icon: "🎓"
+  subcategories:
+    - { id: firsts, name: أوائل وأرقام قياسية }
+    - { id: everyday, name: أصل الأشياء اليومية }
+    - { id: misconceptions, name: مفاهيم خاطئة شائعة }

@@ -1,0 +1,86 @@
+name: Generate articles (AI batch)
+
+# Adds new researched articles to the permanent library, then rebuilds and deploys the site.
+# Requires the repository secret ANTHROPIC_API_KEY (Settings → Secrets and variables → Actions).
+# The key is only ever passed as an environment variable to scripts/generate.py on GitHub's runner;
+# it is never written into the repository or the website.
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "How many articles to try to generate (1–100)"
+        default: "20"
+        required: true
+      category:
+        description: "Limit to one category id (optional, e.g. jordan-heritage)"
+        default: ""
+        required: false
+      model:
+        description: "Claude model"
+        default: "claude-sonnet-5-5"
+        required: true
+  schedule:
+    - cron: "40 1 * * *"   # daily at 04:40 Amman time; disabled automatically until the secret exists
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      created: ${{ steps.gen.outputs.created }}
+    steps:
+      - name: Skip when no API key is configured
+        id: key
+        env:
+          HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+        run: echo "ok=$HAS_KEY" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ok == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        if: steps.key.outputs.ok == 'true'
+        run: pip install -r requirements.txt anthropic
+
+      - name: Generate batch
+        id: gen
+        if: steps.key.outputs.ok == 'true'
+        working-directory: scripts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || vars.DAILY_BATCH_SIZE || '10' }}
+          CATEGORY: ${{ github.event.inputs.category }}
+          MODEL: ${{ github.event.inputs.model || vars.MODEL || 'claude-sonnet-5-5' }}
+        run: python generate.py
+
+      - name: Commit new articles
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          git config user.name "encyclopedia-bot"
+          git config user.email "encyclopedia-bot@users.noreply.github.com"
+          git add content/articles data/generation-log.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "مقالات جديدة: +${{ steps.gen.outputs.created }} (توليد آلي)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+
+  deploy:
+    needs: generate
+    if: needs.generate.outputs.created != '' && needs.generate.outputs.created != '0'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
