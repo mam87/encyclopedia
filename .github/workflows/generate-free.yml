@@ -1,0 +1,69 @@
+name: Generate articles (FREE — GitHub Models + Wikipedia)
+
+# Free: uses the workflow's own GITHUB_TOKEN with GitHub Models (rate-limited free tier).
+# No API key and no payment. Sources are the Wikipedia pages the script itself fetched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Articles to try in this run (1–30)"
+        default: "8"
+        required: true
+      category:
+        description: "Limit to one category id (optional)"
+        default: ""
+        required: false
+      model:
+        description: "GitHub Models id (leave empty = best available)"
+        default: ""
+        required: false
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours, small batches to stay inside the free rate limit
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      created: ${{ steps.gen.outputs.created }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Generate batch (free)
+        id: gen
+        working-directory: scripts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || vars.FREE_BATCH_SIZE || '6' }}
+          CATEGORY: ${{ github.event.inputs.category }}
+          MODEL: ${{ github.event.inputs.model || vars.FREE_MODEL }}
+        run: python generate_free.py
+      - name: Commit new articles
+        run: |
+          git config user.name "encyclopedia-bot"
+          git config user.email "encyclopedia-bot@users.noreply.github.com"
+          git add content/articles data/generation-log.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "مقالات جديدة مجانية: +${{ steps.gen.outputs.created }} (GitHub Models + ويكيبيديا)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+
+  deploy:
+    needs: generate
+    if: needs.generate.outputs.created != '' && needs.generate.outputs.created != '0'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

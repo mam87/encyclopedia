@@ -20,8 +20,6 @@ on:
         description: "Claude model"
         default: "claude-sonnet-5-5"
         required: true
-  schedule:
-    - cron: "40 1 * * *"   # daily at 04:40 Amman time; disabled automatically until the secret exists
 
 permissions:
   contents: write
