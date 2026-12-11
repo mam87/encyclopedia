@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الموسوعة الحية — جرعة معرفة كل يوم</title>
+<meta name="description" content="جرعة يومية موثّقة من التاريخ والدين والعلوم والأدب وثقافات الشعوب، تتجدد كل مساء.">
+<meta name="theme-color" content="#0f0d0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="./" aria-label="الموسوعة الحية — الرئيسية">
+      <span class="brand-mark">م</span>
+      <span class="brand-text">
+        <strong>الموسوعة الحية</strong>
+        <small>جرعة معرفة كل مساء</small>
+      </span>
+    </a>
+    <button class="archive-btn" id="archiveBtn" aria-expanded="false" aria-controls="archive">
+      <span>الأرشيف</span>
+      <span class="count" id="archiveCount">0</span>
+    </button>
+  </div>
+</header>
+
+<aside class="archive" id="archive" hidden>
+  <div class="archive-panel">
+    <div class="archive-head">
+      <h2>كل الجرعات</h2>
+      <button class="close" id="archiveClose" aria-label="إغلاق">✕</button>
+    </div>
+    <input class="archive-search" id="archiveSearch" type="search" placeholder="ابحث في العناوين والموضوعات…">
+    <ol class="archive-list" id="archiveList"></ol>
+  </div>
+</aside>
+
+<main class="wrap" id="main">
+  <section class="hero" id="hero">
+    <p class="kicker" id="kicker">…</p>
+    <h1 id="doseTitle">جارٍ تحميل جرعة اليوم</h1>
+    <p class="lede" id="doseIntro"></p>
+    <nav class="pager" aria-label="التنقل بين الجرعات">
+      <button id="prevBtn" class="pager-btn">→ الأقدم</button>
+      <span class="pager-date" id="doseDate"></span>
+      <button id="nextBtn" class="pager-btn">الأحدث ←</button>
+    </nav>
+    <ol class="toc" id="toc"></ol>
+  </section>
+
+  <div id="sections"></div>
+
+  <footer class="colophon">
+    <p>كل معلومة هنا مرفقة بمصادرها، مع بيان ما إذا كانت حقيقة موثقة أم رواية أم أسطورة.</p>
+    <p class="muted">تُنشر جرعة جديدة كل يوم الساعة 9 مساءً بتوقيت عمّان.</p>
+  </footer>
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
