@@ -4,7 +4,7 @@ title: إل كولاتشو — مهرجان القفز فوق الرضّع في 
 category: cultures
 subcategory: festivals
 keywords: [إل كولاتشو, El Colacho, القفز فوق الرضع, كاستريو دي مورثيا, بورغوس, عيد جسد المسيح, Corpus Christi]
-related: [dancing-plague-1518, juha-and-nasreddin, dia-de-muertos]
+related: [dancing-plague-1518, juha-and-nasreddin, dia-de-muertos, gerewol-wodaabe]
 published: 2026-12-11
 reviewed: 2026-12-12
 reliability: established

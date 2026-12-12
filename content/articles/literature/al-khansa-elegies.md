@@ -4,7 +4,7 @@ title: الخنساء — شاعرة الرثاء التي بكت أخويها
 category: literature
 subcategory: arabic-poetry
 keywords: [الخنساء, تماضر بنت عمرو, صخر, معاوية, الرثاء, بنو سليم, القادسية, Al-Khansa]
-related: [mutanabbi-death]
+related: [mutanabbi-death, antarah-ibn-shaddad]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

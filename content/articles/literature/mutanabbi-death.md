@@ -4,7 +4,7 @@ title: المتنبي ومقتله — الشاعر الذي قيل إن بيت�
 category: literature
 subcategory: arabic-poetry
 keywords: [المتنبي, أبو الطيب, فاتك الأسدي, الخيل والليل والبيداء تعرفني, سيف الدولة, كافور, الشعر العباسي]
-related: [juha-and-nasreddin, samarra-abbasid-capital, hadith-innama-al-amal, al-khansa-elegies]
+related: [juha-and-nasreddin, samarra-abbasid-capital, hadith-innama-al-amal, al-khansa-elegies, antarah-ibn-shaddad]
 published: 2026-12-11
 reviewed: 2026-12-12
 reliability: mixed

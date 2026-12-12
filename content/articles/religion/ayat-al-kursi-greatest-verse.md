@@ -4,7 +4,7 @@ title: آية الكرسي — أعظم آية في القرآن
 category: religion
 subcategory: quran
 keywords: [آية الكرسي, سورة البقرة, أبي بن كعب, صحيح مسلم, تفسير ابن كثير, الكرسي, فضائل القرآن]
-related: [hadith-innama-al-amal]
+related: [hadith-innama-al-amal, bilal-ibn-rabah]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

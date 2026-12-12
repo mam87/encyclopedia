@@ -4,7 +4,7 @@ title: طريق الحرير — اسم حديث لشبكة تجارية عمر�
 category: society
 subcategory: economy
 keywords: [طريق الحرير, ريشتهوفن, تشانغ تشيان, سلالة هان, اليونسكو 2014, ممر تشانغآن تيانشان, Silk Road]
-related: [ibn-battuta, mansa-musa]
+related: [ibn-battuta, mansa-musa, zheng-he-treasure-voyages]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

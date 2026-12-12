@@ -4,7 +4,7 @@ title: البنسلين — من عفن في طبق مختبر إلى أول م�
 category: medicine
 subcategory: history-of-medicine
 keywords: [البنسلين, ألكسندر فليمنغ, هوارد فلوري, إرنست تشين, المضادات الحيوية, جائزة نوبل 1945, Penicillin]
-related: [ibn-al-nafis-pulmonary-circulation, tardigrades-in-space]
+related: [ibn-al-nafis-pulmonary-circulation, tardigrades-in-space, john-snow-broad-street-cholera]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

@@ -4,7 +4,7 @@ title: وادي رم — صحراء القمر ونقوش اثني عشر ألف
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [وادي رم, وادي القمر, النقوش الصخرية, لورنس, اليونسكو, Wadi Rum, محمية]
-related: [petra-nabataean-capital, dead-sea]
+related: [petra-nabataean-capital, dead-sea, al-sadu-weaving]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

@@ -4,9 +4,9 @@ title: كليوباترا أقرب زمنياً إلى الهبوط على ال�
 category: mysteries
 subcategory: time-scales
 keywords: [كليوباترا, الهرم الأكبر, خوفو, أبولو 11, مقاييس الزمن, مصر القديمة]
-related: [ethiopian-calendar, tardigrades-in-space]
+related: [ethiopian-calendar, tardigrades-in-space, oxford-older-than-aztecs]
 published: 2026-12-11
-reviewed: 2026-12-11
+reviewed: 2026-12-12
 reliability: established
 language: ar
 summary: عاشت كليوباترا السابعة بعد بناء الهرم الأكبر بنحو 2500 سنة، وقبل هبوط أبولو 11 على القمر بنحو 2000 سنة فقط، فكان الهرم في زمنها أثراً قديماً جداً.

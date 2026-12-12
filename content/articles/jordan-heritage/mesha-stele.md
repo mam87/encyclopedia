@@ -4,7 +4,7 @@ title: مسلّة ميشع — حجر مؤابي من ذيبان في متحف �
 category: jordan-heritage
 subcategory: jordan-history
 keywords: [مسلة ميشع, الحجر المؤابي, مؤاب, ذيبان, اللوفر, Mesha Stele, Moabite Stone, كموش]
-related: [petra-nabataean-capital, rosetta-stone]
+related: [petra-nabataean-capital, rosetta-stone, ain-ghazal-statues]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

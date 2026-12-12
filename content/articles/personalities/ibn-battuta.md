@@ -4,7 +4,7 @@ title: ابن بطوطة — الرحالة الذي خرج حاجاً وعاد 
 category: personalities
 subcategory: travelers
 keywords: [ابن بطوطة, الرحلة, تحفة النظار, طنجة, ابن جزي, أبو عنان المريني, Ibn Battuta]
-related: [mansa-musa, muqaddimah-ibn-khaldun]
+related: [mansa-musa, muqaddimah-ibn-khaldun, zheng-he-treasure-voyages]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

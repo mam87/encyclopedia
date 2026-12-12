@@ -4,7 +4,7 @@ title: يوم الموتى في المكسيك — عيد يستقبل فيه ا
 category: traditions
 subcategory: ceremonies
 keywords: [يوم الموتى, ديا دي مويرتوس, المكسيك, الأوفريندا, زهرة القطيفة, كاترينا, الأزتيك, Día de Muertos, Day of the Dead]
-related: [el-colacho-baby-jumping, ethiopian-calendar]
+related: [el-colacho-baby-jumping, ethiopian-calendar, gerewol-wodaabe, oxford-older-than-aztecs]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

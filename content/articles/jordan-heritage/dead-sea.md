@@ -4,7 +4,7 @@ title: البحر الميت — أخفض نقطة على اليابسة في ا
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [البحر الميت, أخفض نقطة, الملوحة, نهر الأردن, الحفر الانهدامية, Dead Sea]
-related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster]
+related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster, salar-de-uyuni]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

@@ -4,7 +4,7 @@ title: البتراء — عاصمة الأنباط المنحوتة في الص
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [البتراء, الأنباط, الخزنة, السيق, بوركهارت, الرقيم, Petra, Nabataeans, عجائب الدنيا السبع الجديدة]
-related: [jerash-gerasa, wadi-rum, mesha-stele]
+related: [jerash-gerasa, wadi-rum, mesha-stele, ain-ghazal-statues]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

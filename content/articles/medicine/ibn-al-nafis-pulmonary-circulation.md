@@ -4,7 +4,7 @@ title: ابن النفيس — الطبيب الدمشقي الذي وصف ال�
 category: medicine
 subcategory: history-of-medicine
 keywords: [ابن النفيس, الدورة الدموية الصغرى, شرح تشريح القانون, ابن سينا, جالينوس, هارفي, البيمارستان المنصوري]
-related: [al-sufi-fixed-stars, penicillin-discovery]
+related: [al-sufi-fixed-stars, penicillin-discovery, john-snow-broad-street-cholera]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

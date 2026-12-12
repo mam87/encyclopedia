@@ -4,7 +4,7 @@ title: المنسف — الطبق الأردني الذي دخل قائمة ا�
 category: jordan-heritage
 subcategory: jordan-folk
 keywords: [المنسف, الجميد, الشراك, التراث غير المادي, اليونسكو 2022, الكرك, الضيافة الأردنية, Mansaf]
-related: [petra-nabataean-capital, arabian-oryx]
+related: [petra-nabataean-capital, arabian-oryx, al-sadu-weaving]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

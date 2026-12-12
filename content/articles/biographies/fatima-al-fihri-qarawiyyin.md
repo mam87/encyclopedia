@@ -4,7 +4,7 @@ title: فاطمة الفهرية وجامع القرويين — امرأة يُ
 category: biographies
 subcategory: lives
 keywords: [فاطمة الفهرية, أم البنين, جامع القرويين, جامعة القرويين, فاس, القيروان, أقدم جامعة]
-related: [muqaddimah-ibn-khaldun, ibn-battuta]
+related: [muqaddimah-ibn-khaldun, ibn-battuta, oxford-older-than-aztecs]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: disputed

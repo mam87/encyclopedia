@@ -4,7 +4,7 @@ title: غوبكلي تبه — أعمدة نحتها صيادون قبل الز�
 category: archaeology
 subcategory: sites
 keywords: [غوبكلي تبه, Göbekli Tepe, العصر الحجري الحديث, كلاوس شميت, أعمدة T, أورفة, أقدم معبد]
-related: [code-of-hammurabi, rosetta-stone]
+related: [code-of-hammurabi, rosetta-stone, ain-ghazal-statues]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

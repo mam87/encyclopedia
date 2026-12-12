@@ -4,7 +4,7 @@ title: بحيرة نيوس — البحيرة التي خنقت قرى بأكم�
 category: science
 subcategory: earth
 keywords: [بحيرة نيوس, الكاميرون, ثاني أكسيد الكربون, كارثة 1986, بحيرة مونون, بحيرة كيفو, Lake Nyos, CO2]
-related: [tambora-year-without-summer, dead-sea]
+related: [tambora-year-without-summer, dead-sea, salar-de-uyuni]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

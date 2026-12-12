@@ -4,7 +4,7 @@ title: جحا ونصر الدين خوجة — شخصيتان اندمجتا ع�
 category: folklore
 subcategory: folk-tales
 keywords: [جحا, نصر الدين خوجة, أبو الغصن دجين الفزاري, الجاحظ, جوفا, Giufà, Nasreddin, Juha, الحكايات الشعبية]
-related: [mutanabbi-death, el-colacho-baby-jumping, anansi-spider-tales]
+related: [mutanabbi-death, el-colacho-baby-jumping, anansi-spider-tales, pied-piper-hamelin]
 published: 2026-12-11
 reviewed: 2026-12-12
 reliability: mixed
