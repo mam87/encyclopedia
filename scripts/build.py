@@ -99,6 +99,7 @@ def layout(*, title: str, body: str, depth: int, description: str = "",
       <a href="{r}search/" data-nav="search" class="nav-search" aria-label="بحث">🔍</a>
       <a href="{r}library/" data-nav="library">المكتبة</a>
       <a href="{r}daily/" data-nav="daily">جرعة اليوم</a>
+      <a href="{r}lab/" data-nav="lab"><span class="hide-sm">أخبار </span>المختبرات</a>
       <a href="{r}random/" data-random>مقال عشوائي</a>
       <a href="{r}me/" data-nav="me">مكتبتي</a>
       <button class="theme-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي والنهاري">◐</button>
@@ -215,7 +216,7 @@ def build_article(a, cats_by_id, by_id, arts) -> str:
                   page="article", canonical=f"a/{a.id}/")
 
 
-def build_home(arts, cats, cats_by_id, doses) -> str:
+def build_home(arts, cats, cats_by_id, doses, lab_teaser: str = "") -> str:
     r = ""
     counts = {c["id"]: 0 for c in cats}
     for a in arts:
@@ -256,6 +257,7 @@ def build_home(arts, cats, cats_by_id, doses) -> str:
   <p class="stats"><span>{len(arts)}</span> مقالاً في <span>{len(cats)}</span> قسماً · <a href="random/" data-random>✦ فاجئني بمقال</a></p>
 </section>
 {dose_html}
+{lab_teaser}
 <section class="stream" data-stream aria-live="polite">
   <h2 class="sec-title">استكشف المكتبة <button class="btn ghost tiny" data-stream-reset title="ابدأ التصفح من جديد">↺ ابدأ من جديد</button></h2>
   <p class="muted" data-stream-status></p>
@@ -393,7 +395,10 @@ def main() -> None:
     for c in cats:
         write(SITE / "c" / c["id"] / "index.html", build_category(c, arts, cats_by_id))
 
-    write(SITE / "index.html", build_home(arts, cats, cats_by_id, doses))
+    import build_lab
+    labs = build_lab.build(SITE, layout, write, fmt_date)
+    write(SITE / "index.html", build_home(arts, cats, cats_by_id, doses,
+                                          build_lab.home_teaser(labs, build_lab.load_specialties(), fmt_date)))
     write(SITE / "daily" / "index.html", build_daily())
     write(SITE / "library" / "index.html", shell_page("المكتبة", "library", LIBRARY, "library"))
     write(SITE / "search" / "index.html", shell_page("البحث", "search", SEARCH, "search"))
@@ -445,13 +450,15 @@ def main() -> None:
         "sources": len(a.get("sources") or []), "url": f"a/{a.id}/"} for a in ordered],
         ensure_ascii=False, separators=(",", ":")))
 
-    urls = [""] + ["daily/", "library/"] + [f"c/{c['id']}/" for c in cats] + [f"a/{a.id}/" for a in arts]
+    urls = [""] + ["daily/", "library/", "lab/"] + [f"c/{c['id']}/" for c in cats] + [f"a/{a.id}/" for a in arts] \
+        + [f"lab/n/{a.id}/" for a in labs] + [f"lab/s/{s['id']}/" for s in build_lab.load_specialties()]
     lastmod = {f"a/{a.id}/": a.get("reviewed") or a.get("published") for a in arts}
+    lastmod.update({f"lab/n/{a.id}/": a.get("verified") for a in labs})
     sm = "".join(f"<url><loc>{BASE_URL}{u}</loc>{f'<lastmod>{lastmod[u]}</lastmod>' if u in lastmod else ''}</url>" for u in urls)
     write(SITE / "sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     write(SITE / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")
 
-    print(f"built {len(arts)} articles, {len(cats)} categories, {len(doses)} doses → {SITE}")
+    print(f"built {len(arts)} articles, {len(cats)} categories, {len(doses)} doses, {len(labs)} lab news → {SITE}")
 
 
 if __name__ == "__main__":

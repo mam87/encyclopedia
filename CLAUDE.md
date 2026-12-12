@@ -78,3 +78,51 @@ culture معلومة ثقافية مدهشة · history قصة تاريخية ح
 
 ولكل قسم الحقول التالية: `label` و `title` و `status` و `body` (وهي مصفوفة فقرات)، و `quote` اختيارية، و `surprise` و `why` و `takeaway` و `sources` و `article`.
 أما قسم quiz فحقوله: `title` ويحمل نص السؤال، و `options` وهي أربعة خيارات، و `answer` وهو رقم الإجابة الصحيحة بدءاً من 0، و `explanation` و `sources`.
+
+## قسم «أخبار المختبرات الطبية العالمية» (/lab/)
+
+قسم دائم داخل المكتبة نفسها: أخبار وأبحاث وإرشادات وتشريعات طب المختبرات من مصادر دولية، منقولة إلى العربية ومشروحة لأخصائيي المختبرات ومديريها.
+
+- السجلات في `content/labnews/<سنة النشر الأصلي>/<id>.md`. **لا يُحذف سجل ولا يُكتب فوقه.**
+- التخصصات العشرون في `content/labnews/specialties.yml`، ومصادر الجمع الآلي في `content/labnews/sources.yml`.
+- `scripts/labnews_update.py` و `.github/workflows/labnews.yml`: الجمع المجاني (PubMed و RSS) إلى `data/lab/queue.json`، ثم الترجمة إذا وُجد السر `ANTHROPIC_API_KEY`. ويُكتب تقرير كل تشغيل في `data/lab/runs.json`، ويقرؤه زر «تحديث أخبار المختبرات العالمية».
+- `scripts/build_lab.py` يبني `/lab/` و `/lab/n/<id>/` و `/lab/s/<specialty>/` و `data/lab/index.json`. و `validate.py` يرفض الحقول الناقصة والمعرّفات المكررة.
+
+### قالب السجل
+
+```markdown
+---
+id: short-english-slug-with-dashes            # فريد، ويطابق اسم الملف
+title_ar: "عنوان عربي دقيق لا يبالغ في النتيجة"
+title_en: "Original English headline, copied exactly"
+published: YYYY-MM-DD                          # تاريخ النشر الأصلي كما في المصدر
+source: "FDA"                                  # اسم الجهة أو المجلة
+source_url: https://...                        # الرابط الذي فُتح فعلاً
+source_type: regulator                         # regulator | public-health-agency | professional-body | standards-body | journal | news-outlet | manufacturer | institution
+specialty: molecular-diagnostics               # معرّف من specialties.yml
+specialties: [ai-lab-medicine]                 # 0-2 تخصصات إضافية
+classification: regulatory-approval            # peer-reviewed-study | review | preprint | conference | guideline | opinion | standard | regulatory-approval | regulatory-action | public-health | professional-news | press-release | news-report | company-announcement
+evidence: not-applicable                       # high | moderate | low | preliminary | not-applicable
+journal: "Clinical Chemistry"                  # للدراسات فقط
+doi: "10.xxxx/xxxx"                            # فقط إذا ظهر في المصدر نفسه
+pmid: "12345678"                               # فقط إذا ظهر في المصدر نفسه
+keywords: [كلمة, English term]
+summary: "جملتان بالعربية."
+added: YYYY-MM-DD
+verified: YYYY-MM-DD                           # يوم فتح المصدر والتحقق منه
+---
+
+## الخلاصة
+## الشرح العلمي
+## لماذا يهم المختبرات الطبية؟
+## الانعكاسات العملية        ← لمديري المختبرات والأخصائيين
+## حدود الدليل وجودته
+```
+
+### قواعد القسم
+
+- لا خبر بلا مصدر فُتح فعلاً، ولا DOI أو PMID أو تاريخ إلا كما ظهر في المصدر. والدراسات المحكّمة تحتاج إلى DOI أو PMID.
+- فرّق بوضوح بين: الدراسة المحكّمة، والبحث الأولي (preprint)، والبيان الصحفي، والإعلان التجاري (من الشركة نفسها)، والموافقة التنظيمية (من الجهة التنظيمية نفسها). وإعلان شركة عن موافقة FDA يُصنَّف `company-announcement` إلا إذا كان المصدر هو FDA.
+- العنوان العربي لا يبالغ: «دراسة تشير» لا «ثبت أن».
+- ترجمة مهنية بتصرف، مع المصطلح الإنجليزي بين قوسين عند أول ذكر (مثل: اختبارات الكفاءة (Proficiency Testing)).
+- طول السجل بين 300 و600 كلمة تقريباً.

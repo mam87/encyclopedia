@@ -1,0 +1,80 @@
+name: Lab news update (أخبار المختبرات)
+
+# Collects new candidate items for the «أخبار المختبرات الطبية العالمية» archive (free: PubMed + RSS),
+# then translates and saves up to `batch_size` of them if the ANTHROPIC_API_KEY secret is configured.
+# Started by the site's «تحديث أخبار المختبرات العالمية» button (workflow_dispatch), weekly, or by hand.
+# Every run commits an honest report to data/lab/runs.json; the site is redeployed when items were added.
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "How many items to translate and save (1–100)"
+        default: "20"
+        required: true
+      mode:
+        description: "latest = last 60 days · backfill = one more month of the past 5 years"
+        default: "latest"
+        required: true
+      model:
+        description: "Claude model (used only when ANTHROPIC_API_KEY is set)"
+        default: "claude-sonnet-5-5"
+        required: false
+  schedule:
+    - cron: "41 5 * * 3"    # weekly, Wednesdays 05:41 UTC
+    - cron: "11 6 * * 6"    # weekly historical backfill, Saturdays 06:11 UTC
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: labnews
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      added: ${{ steps.run.outputs.added }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt anthropic
+
+      - name: Collect, translate, save
+        id: run
+        working-directory: scripts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '20' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '11 6 * * 6' && 'backfill') || 'latest' }}
+          MODEL: ${{ github.event.inputs.model || 'claude-sonnet-5-5' }}
+        run: python labnews_update.py
+
+      - name: Validate everything
+        working-directory: scripts
+        run: python validate.py
+
+      - name: Commit archive and run report
+        run: |
+          git config user.name "encyclopedia-bot"
+          git config user.email "encyclopedia-bot@users.noreply.github.com"
+          git add content/labnews data/lab
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "أخبار المختبرات: +${{ steps.run.outputs.added }} (تحديث آلي، مرشحات جديدة: ${{ steps.run.outputs.collected }})"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.added != '' && needs.update.outputs.added != '0'
+    uses: ./.github/workflows/deploy.yml

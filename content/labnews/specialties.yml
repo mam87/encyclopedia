@@ -1,0 +1,24 @@
+# تخصصات قسم «أخبار المختبرات الطبية العالمية».
+# لا تغيّر معرّف تخصص موجود، لأن عنوان صفحته (/lab/s/<id>/) منشور. أضف تخصصاً جديداً بعنصر جديد.
+# group: يُستعمل في مرشّحَي «التقنية» و«الجودة والاعتماد» في صفحة الأرشيف.
+
+- { id: histopathology,        ar: علم الأمراض النسيجي,              en: Histopathology,                                   icon: "🔬", group: specialty }
+- { id: cytopathology,         ar: علم الأمراض الخلوي,               en: Cytopathology,                                    icon: "🧫", group: specialty }
+- { id: immunohistochemistry,  ar: الكيمياء النسيجية المناعية,        en: Immunohistochemistry (IHC),                       icon: "🎯", group: specialty }
+- { id: molecular-diagnostics, ar: التشخيص الجزيئي,                  en: Molecular Diagnostics,                            icon: "🧬", group: specialty }
+- { id: hematology,            ar: أمراض الدم,                       en: Hematology,                                       icon: "🩸", group: specialty }
+- { id: clinical-chemistry,    ar: الكيمياء السريرية,                en: Clinical Chemistry,                               icon: "⚗", group: specialty }
+- { id: microbiology,          ar: الأحياء الدقيقة,                  en: Microbiology,                                     icon: "🦠", group: specialty }
+- { id: immunology,            ar: علم المناعة,                      en: Immunology,                                       icon: "🛡", group: specialty }
+- { id: transfusion-medicine,  ar: طب نقل الدم,                      en: Transfusion Medicine,                             icon: "💉", group: specialty }
+- { id: digital-pathology,     ar: علم الأمراض الرقمي,               en: Digital Pathology,                                icon: "🖥", group: technology }
+- { id: ai-lab-medicine,       ar: الذكاء الاصطناعي في طب المختبرات, en: Artificial Intelligence in Laboratory Medicine,   icon: "🤖", group: technology }
+- { id: lab-automation,        ar: أتمتة المختبرات,                  en: Laboratory Automation,                            icon: "⚙", group: technology }
+- { id: quality-management,    ar: إدارة الجودة في المختبر,           en: Laboratory Quality Management,                    icon: "✅", group: quality }
+- { id: iso-15189,             ar: ISO 15189 والاعتماد,              en: ISO 15189 and Accreditation,                      icon: "🏅", group: quality }
+- { id: cap-pt,                ar: CAP واختبارات الكفاءة,             en: CAP and Proficiency Testing,                      icon: "📋", group: quality }
+- { id: lab-equipment,         ar: أجهزة المختبر وتقنياته,            en: Laboratory Equipment and Technology,              icon: "🧪", group: technology }
+- { id: lab-management,        ar: إدارة المختبرات,                  en: Laboratory Management,                            icon: "📊", group: management }
+- { id: conferences-research,  ar: المؤتمرات العلمية والأبحاث,        en: Scientific Conferences and Research,              icon: "🎓", group: research }
+- { id: regulatory-guidelines, ar: التشريعات والإرشادات المهنية,      en: Regulatory and Professional Guidelines,           icon: "⚖", group: quality }
+- { id: emerging-diagnostics,  ar: تقنيات التشخيص الناشئة,            en: Emerging Diagnostic Technologies,                 icon: "🚀", group: technology }

@@ -11,8 +11,9 @@ import sys
 import urllib.request
 from difflib import SequenceMatcher
 
-from common import (ARTICLES, DATA, ID_RE, RELIABILITY, REQUIRED, load_articles,
-                    load_categories, load_dose, load_doses, norm)
+from common import (ARTICLES, DATA, DOI_RE, ID_RE, LAB_CLASS, LAB_DATA, LAB_EVIDENCE, LAB_REQUIRED,
+                    LAB_SECTIONS, LAB_SOURCE_TYPES, LABNEWS, PMID_RE, RELIABILITY, REQUIRED, load_articles,
+                    load_categories, load_dose, load_doses, load_labnews, load_specialties, norm)
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -113,6 +114,8 @@ def main(check_links: bool = False) -> int:
                     err(f"dose #{dose.get('number')}: quiz answer index out of range")
     json.loads((DATA / "topics.json").read_text(encoding="utf-8"))
 
+    labs = validate_labnews()
+
     if check_links:
         seen = set()
         for a in arts:
@@ -136,9 +139,86 @@ def main(check_links: bool = False) -> int:
         print("WARN ", w)
     for e in errors:
         print("ERROR", e)
-    print(f"\n{len(arts)} articles · {len(cats)} categories · {len(doses)} doses · "
+    print(f"\n{len(arts)} articles · {len(cats)} categories · {len(doses)} doses · {len(labs)} lab news · "
           f"{len(errors)} errors · {len(warnings)} warnings")
     return 1 if errors else 0
+
+
+def validate_labnews() -> list:
+    """Checks for content/labnews/: required fields, enums, identifiers, sections, duplicates."""
+    import re as _re
+    specs = load_specialties()
+    spec_ids = {s["id"] for s in specs}
+    if len(spec_ids) != len(specs):
+        err("labnews/specialties.yml: duplicate specialty id")
+    labs = load_labnews()
+    seen_id, seen_url, seen_doi, seen_pmid, titles = {}, {}, {}, {}, []
+    date_re = _re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    for a in labs:
+        rel = a.path.relative_to(LABNEWS.parent.parent)
+        for k in LAB_REQUIRED:
+            if a.get(k) in (None, "", []):
+                err(f"{rel}: missing required field '{k}'")
+        aid = a.id
+        if aid and not ID_RE.match(aid):
+            err(f"{rel}: id '{aid}' must be lowercase-latin-with-dashes")
+        if aid and a.path.stem != aid:
+            err(f"{rel}: file name must equal id ('{aid}.md')")
+        if aid in seen_id:
+            err(f"{rel}: duplicate id '{aid}' (also in {seen_id[aid]})")
+        seen_id[aid] = str(rel)
+        for k in ("published", "added", "verified"):
+            if a.get(k) and not date_re.match(str(a.get(k))):
+                err(f"{rel}: {k} must be YYYY-MM-DD")
+        if str(a.get("published", "")) > str(a.get("verified", "")):
+            err(f"{rel}: verified date is before the publication date")
+        if a.get("published") and a.path.parent.name != str(a.get("published"))[:4]:
+            err(f"{rel}: lab news must live in content/labnews/<publication year>/")
+        if a.get("specialty") not in spec_ids:
+            err(f"{rel}: unknown specialty '{a.get('specialty')}'")
+        for s in a.get("specialties") or []:
+            if s not in spec_ids:
+                err(f"{rel}: unknown extra specialty '{s}'")
+        if a.get("classification") not in LAB_CLASS:
+            err(f"{rel}: classification must be one of {sorted(LAB_CLASS)}")
+        if a.get("evidence") not in LAB_EVIDENCE:
+            err(f"{rel}: evidence must be one of {sorted(LAB_EVIDENCE)}")
+        if a.get("source_type") not in LAB_SOURCE_TYPES:
+            err(f"{rel}: source_type must be one of {sorted(LAB_SOURCE_TYPES)}")
+        cls = a.get("classification")
+        if cls == "company-announcement" and a.get("source_type") not in ("manufacturer", "news-outlet"):
+            warn(f"{rel}: company-announcement whose source is neither the manufacturer nor a news outlet republishing it")
+        if cls in ("peer-reviewed-study", "review") and not (a.get("doi") or a.get("pmid")):
+            err(f"{rel}: peer-reviewed items need a DOI or PMID taken from the source")
+        url = str(a.get("source_url", ""))
+        if not url.startswith("https://"):
+            err(f"{rel}: source_url must be https")
+        doi, pmid = a.get("doi"), a.get("pmid")
+        if doi and not DOI_RE.match(doi):
+            err(f"{rel}: malformed DOI '{doi}'")
+        if pmid and not PMID_RE.match(pmid):
+            err(f"{rel}: malformed PMID '{pmid}'")
+        for key, val, bucket in (("source_url", url.rstrip("/").lower(), seen_url),
+                                 ("DOI", (doi or "").lower(), seen_doi), ("PMID", pmid or "", seen_pmid)):
+            if val:
+                if val in bucket:
+                    err(f"{rel}: duplicate {key} (also in {bucket[val]})")
+                bucket[val] = str(rel)
+        for h in LAB_SECTIONS:
+            if f"## {h}" not in a.body:
+                err(f"{rel}: missing section '## {h}'")
+        if a.words < 220:
+            warn(f"{rel}: only {a.words} words")
+        titles.append((norm(str(a.get("title_en", ""))), str(rel)))
+    for i in range(len(titles)):
+        for j in range(i + 1, len(titles)):
+            if titles[i][0] and SequenceMatcher(None, titles[i][0], titles[j][0]).ratio() > 0.9:
+                err(f"possible duplicate lab news: {titles[i][1]} <-> {titles[j][1]}")
+    for f in ("queue.json", "runs.json", "state.json"):
+        p = LAB_DATA / f
+        if p.exists():
+            json.loads(p.read_text(encoding="utf-8"))
+    return labs
 
 
 if __name__ == "__main__":

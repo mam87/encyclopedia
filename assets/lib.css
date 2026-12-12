@@ -157,3 +157,35 @@ a{color:var(--gold2)}
 [data-stream-counters]{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 [data-stream-counters] .chip{flex:0 0 auto;white-space:nowrap}
 .toast{bottom:96px;width:max-content;max-width:min(92vw,520px);text-align:center;border-radius:16px;line-height:1.7;padding:10px 18px}
+
+/* أخبار المختبرات الطبية العالمية */
+.lcard .en{font-family:system-ui,sans-serif;font-size:13.5px;color:var(--muted);-webkit-line-clamp:2;text-align:left;line-height:1.5}
+.lcard .acard-meta{flex-wrap:wrap}
+.lmeta{font-size:13px;color:var(--muted)}
+.lbadge{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:1px 10px;background:var(--gold-soft);color:var(--gold2)}
+.lbadge.k-research{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.lbadge.k-industry{background:color-mix(in srgb,var(--bad) 15%,transparent);color:var(--bad)}
+.lbadge.k-regulatory,.lbadge.k-guidance{background:color-mix(in srgb,var(--legend) 16%,transparent);color:var(--legend)}
+.en-title{font-family:system-ui,sans-serif;color:var(--muted);font-size:16px;max-width:760px;margin:-4px auto 12px;line-height:1.5}
+.lnotice{max-width:900px;margin:0 auto 18px;padding:12px 16px;border-radius:14px;border:1px solid;font-size:15.5px}
+.lnotice.warn{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent)}
+.lnotice.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.lab-info{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:6px 16px;margin:0}
+.lab-info dt{color:var(--muted);font-weight:700}.lab-info dd{margin:0;word-break:break-word}
+@media (max-width:560px){.lab-info{grid-template-columns:1fr}.lab-info dd{margin-bottom:6px}}
+.lab-update{background:var(--card);border:1px solid var(--gold);border-radius:18px;padding:16px;margin:8px 0 18px}
+.lab-update-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
+.lab-update-row label{font-size:14px;color:var(--ink2);display:flex;gap:6px;align-items:center}
+.lab-update-row select{font:inherit;font-size:14px;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:4px 8px}
+.lab-status{margin-top:10px;font-size:15px;text-align:center}.lab-status:empty{display:none}
+.lab-status ul{text-align:right;display:inline-block;margin:6px 0 0}
+.lab-status.ok{color:var(--ok)}.lab-status.bad{color:var(--bad)}
+.lab-howto{margin-top:10px;font-size:14px;color:var(--ink2)}.lab-howto summary{cursor:pointer;color:var(--gold2)}
+.lab-filter-row{grid-template-columns:repeat(3,1fr)}
+.lab-filter-row input{grid-column:1/-1}
+@media (max-width:760px){.lab-filter-row{grid-template-columns:1fr 1fr}}
+.cat-tile small[dir=ltr]{font-size:11.5px}
+@media (max-width:760px){.hide-sm{display:none}}
+@media (max-width:420px){.topnav a{padding:4px 5px;font-size:13.5px}.theme-btn{width:32px;height:32px}}
+@media (max-width:760px){.topnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.topnav::-webkit-scrollbar{display:none}.topnav a,.theme-btn{flex:0 0 auto;white-space:nowrap}}
+@media (max-width:420px){.topnav{gap:0;margin-inline-start:0}.topnav a{padding:4px 4px;font-size:13px}.nav-search{padding:4px 2px!important}}

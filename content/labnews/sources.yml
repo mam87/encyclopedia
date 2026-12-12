@@ -1,0 +1,30 @@
+# مصادر جمع المرشحات لقسم «أخبار المختبرات الطبية العالمية» (يقرؤها scripts/labnews_update.py).
+# المرحلة الأولى (الجمع) مجانية ولا تحتاج إلى مفتاح: PubMed E-utilities وخلاصات RSS الرسمية.
+# كل مصدر يفشل يُسجَّل في data/lab/runs.json ولا يوقف التشغيل. أضف مصدراً بعنصر جديد.
+
+pubmed:
+  # استعلامات PubMed (المجلات المحكّمة). source_type و specialty افتراضيان يمكن للمترجم تعديل التخصص ضمن القائمة.
+  - { query: '"Clin Chem"[ta]',               journal: Clinical Chemistry,                           specialty: clinical-chemistry }
+  - { query: '"Clin Chem Lab Med"[ta]',       journal: Clinical Chemistry and Laboratory Medicine,   specialty: clinical-chemistry }
+  - { query: '"J Appl Lab Med"[ta]',          journal: The Journal of Applied Laboratory Medicine,   specialty: clinical-chemistry }
+  - { query: '"Am J Clin Pathol"[ta]',        journal: American Journal of Clinical Pathology,       specialty: histopathology }
+  - { query: '"Arch Pathol Lab Med"[ta]',     journal: Archives of Pathology & Laboratory Medicine,  specialty: histopathology }
+  - { query: '"Mod Pathol"[ta]',              journal: Modern Pathology,                             specialty: histopathology }
+  - { query: '"J Clin Pathol"[ta]',           journal: Journal of Clinical Pathology,                specialty: histopathology }
+  - { query: '"Lab Med"[ta]',                 journal: Laboratory Medicine,                          specialty: lab-management }
+  - { query: '"Cancer Cytopathol"[ta]',       journal: Cancer Cytopathology,                         specialty: cytopathology }
+  - { query: '"J Pathol Inform"[ta]',         journal: Journal of Pathology Informatics,             specialty: digital-pathology }
+  - { query: '"Int J Lab Hematol"[ta]',       journal: International Journal of Laboratory Hematology, specialty: hematology }
+  - { query: '"Transfusion"[ta]',             journal: Transfusion,                                  specialty: transfusion-medicine }
+  - { query: '"J Clin Microbiol"[ta]',        journal: Journal of Clinical Microbiology,             specialty: microbiology }
+  - { query: '"J Mol Diagn"[ta]',             journal: The Journal of Molecular Diagnostics,         specialty: molecular-diagnostics }
+  - { query: '("artificial intelligence"[tiab] OR "machine learning"[tiab]) AND ("laboratory medicine"[tiab] OR "clinical laboratory"[tiab] OR pathology[tiab])', journal: "", specialty: ai-lab-medicine }
+  - { query: '"ISO 15189"[tiab] OR ("accreditation"[tiab] AND "medical laboratory"[tiab])', journal: "", specialty: iso-15189 }
+
+rss:
+  # خلاصات رسمية؛ يُقبل منها ما يطابق كلمات المختبر فقط. التحقق من صلاحية الروابط يتم في كل تشغيل (يظهر في السجل).
+  - { name: FDA,  source_type: regulator,            url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml" }
+  - { name: WHO,  source_type: public-health-agency, url: "https://www.who.int/rss-feeds/news-english.xml" }
+  - { name: CDC,  source_type: public-health-agency, url: "https://tools.cdc.gov/api/v2/resources/media/132608.rss" }
+
+lab_keywords: [laborator, diagnos, assay, " test", testing, pathology, specimen, biomarker, sequencing, PCR, screening, blood, transfusion, antimicrobial resistance, in vitro, IVD, CLIA, LDT, accreditation]
