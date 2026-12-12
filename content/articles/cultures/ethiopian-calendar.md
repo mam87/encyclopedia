@@ -4,9 +4,9 @@ title: التقويم الإثيوبي — سنة من ثلاثة عشر شهر�
 category: cultures
 subcategory: calendars
 keywords: [التقويم الإثيوبي, إنكوتاتاش, باغومي, إثيوبيا, Ethiopian calendar, Enkutatash, Pagume]
-related: [cleopatra-pyramid-moon, bir-tawil]
+related: [cleopatra-pyramid-moon, bir-tawil, dia-de-muertos]
 published: 2026-12-11
-reviewed: 2026-12-11
+reviewed: 2026-12-12
 reliability: established
 language: ar
 summary: تتكون السنة في التقويم الإثيوبي من 13 شهراً، وتبدأ في سبتمبر، ويتأخر هذا التقويم عن الغريغوري سبع سنوات أو ثماني بحسب وقت السنة، لأنه يحسب ميلاد المسيح بطريقة مختلفة.

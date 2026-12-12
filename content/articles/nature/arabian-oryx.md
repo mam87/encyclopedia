@@ -4,7 +4,7 @@ title: المها العربي — حيوان عاد من الانقراض في 
 category: nature
 subcategory: animals
 keywords: [المها العربي, الوضيحي, Oryx leucoryx, الانقراض, الاتحاد الدولي لصون الطبيعة, القائمة الحمراء, إعادة التوطين]
-related: [wadi-rum, dead-sea]
+related: [wadi-rum, dead-sea, azraq-oasis-wetland]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established

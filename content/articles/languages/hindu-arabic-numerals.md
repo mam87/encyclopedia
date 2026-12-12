@@ -4,7 +4,7 @@ title: الأرقام التي نكتبها — رحلة من الهند إلى 
 category: languages
 subcategory: scripts
 keywords: [الأرقام الهندية العربية, الخوارزمي, الكندي, فيبوناتشي, كتاب الحساب, الصفر, الأرقام البراهمية]
-related: [al-jazari-mechanical-devices, al-sufi-fixed-stars]
+related: [al-jazari-mechanical-devices, al-sufi-fixed-stars, hangul-king-sejong, gutenberg-bible]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: mixed

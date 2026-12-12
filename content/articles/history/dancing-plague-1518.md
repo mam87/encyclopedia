@@ -4,9 +4,9 @@ title: وباء الرقص في ستراسبورغ سنة 1518
 category: history
 subcategory: medieval
 keywords: [وباء الرقص, ستراسبورغ, فراو تروفيا, هستيريا جماعية, القديس فيتوس, choreomania, Dancing plague]
-related: [el-colacho-baby-jumping, juha-and-nasreddin]
+related: [el-colacho-baby-jumping, juha-and-nasreddin, tambora-year-without-summer]
 published: 2026-12-11
-reviewed: 2026-12-11
+reviewed: 2026-12-12
 reliability: disputed
 language: ar
 summary: في صيف 1518 رقص مئات من سكان ستراسبورغ أسابيع دون توقف. الحادثة موثقة في وثائق ذلك العصر، أما أسبابها وعدد ضحاياها فما زالا موضع خلاف.

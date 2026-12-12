@@ -4,9 +4,9 @@ title: إل كولاتشو — مهرجان القفز فوق الرضّع في 
 category: cultures
 subcategory: festivals
 keywords: [إل كولاتشو, El Colacho, القفز فوق الرضع, كاستريو دي مورثيا, بورغوس, عيد جسد المسيح, Corpus Christi]
-related: [dancing-plague-1518, juha-and-nasreddin]
+related: [dancing-plague-1518, juha-and-nasreddin, dia-de-muertos]
 published: 2026-12-11
-reviewed: 2026-12-11
+reviewed: 2026-12-12
 reliability: established
 language: ar
 summary: منذ سنة 1620 تقريباً يقفز رجل يرتدي زي الشيطان فوق الأطفال المولودين حديثاً في قرية إسبانية صغيرة، ويعتقد الأهالي أن ذلك يطرد الشر عنهم.

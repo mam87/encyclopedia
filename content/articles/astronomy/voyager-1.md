@@ -4,7 +4,7 @@ title: فوياجر 1 — أبعد ما صنعه الإنسان في الكون
 category: astronomy
 subcategory: exploration
 keywords: [فوياجر 1, Voyager 1, ناسا, الفضاء بين النجوم, الأسطوانة الذهبية, كارل ساغان, هيليوبوز]
-related: [al-sufi-fixed-stars, tardigrades-in-space]
+related: [al-sufi-fixed-stars, tardigrades-in-space, venus-day-longer-than-year]
 published: 2026-12-12
 reviewed: 2026-12-12
 reliability: established
