@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-13",
+  "time": "15:41",
+  "edition": "طبعة العصر",
+  "number": 5,
+  "title": "نقودٌ من حجر، وماموثٌ عاصر الأهرام",
+  "intro": "في هذه الجرعة نشتري ونبيع بحجارة لا تتحرك في جزيرة ياب، ونشهد هدنة عيد الميلاد في خنادق 1914، ونقف عند حديث «الدين النصيحة»، ونتتبع لحاء الكينا من الأنديز، ونلتقي طاغور شاعر النشيدين، ونرفع أبصارنا إلى توابيت ساغادا المعلقة، ونستمع إلى السيرة الهلالية، ثم ننظر إلى عين الصحراء، ونقرأ خريطة مادبا، ونكتشف أن الماموث عاش بعد بناء الهرم.",
+  "accessed": "2026-12-13",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "أموال لا تتحرك من مكانها",
+      "status": "حقيقة موثقة مع رواية",
+      "body": [
+        "في جزيرة ياب بالمحيط الهادئ استُعملت أقراص حجرية ضخمة تسمى «الراي» نقوداً، ويبلغ قطر أكبرها الباقي نحو 3.6 متر.",
+        "كان الحجر يُقطع في جزر بالاو على بعد نحو 280 ميلاً ويُنقل بالقوارب. وعند البيع لا يتحرك الحجر، بل تنتقل ملكيته فقط، والجميع يعرف صاحبه.",
+        "ولا تتحدد قيمة الحجر بحجمه وحده، بل بتاريخه والجهد الذي بُذل في جلبه."
+      ],
+      "surprise": "كتب الاقتصادي ميلتون فريدمان عام 1991 ورقة بعنوان «جزيرة النقود الحجرية» قارن فيها حجارة ياب بذهب بقي في خزائن نيويورك وانتقلت ملكيته إلى فرنسا.",
+      "why": "لأنها تكشف أن المال في جوهره ثقة مشتركة وسجلّ يتفق عليه الناس.",
+      "takeaway": "قصة الحجر الغارق في البحر الذي ما زال يُعدّ ملكاً لصاحبه رواية شفهية، أما الحجارة ونظامها فموثقان.",
+      "sources": [
+        {
+          "title": "Smithsonian Anthropology — Yap Island's stone-cold cash",
+          "url": "https://apa.si.edu/recollections/rai/"
+        },
+        {
+          "title": "Houston Museum of Natural Science — Hard currency: Stone money of the Yap Islands",
+          "url": "https://blog.hmns.org/2015/05/hard-currency-stone-money-of-the-yap-islands"
+        }
+      ],
+      "article": "rai-stones-yap"
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "يوم خرج الأعداء من الخنادق",
+      "status": "حقيقة موثقة مع مبالغات شائعة",
+      "body": [
+        "في ليلة عيد الميلاد عام 1914 غنّى جنود ألمان في خنادقهم في بلجيكا، ووضعوا أشجاراً صغيرة وفوانيس على حوافها، فردّ البريطانيون بترانيمهم.",
+        "وفي الصباح خرج الطرفان إلى «الأرض الحرام» يتصافحون ويتبادلون السجائر والشوكولاتة، واستغلوا الهدوء لدفن قتلاهم.",
+        "لم تأتِ الهدنة بأمر من القادة، بل بدأها الجنود، ولم تشمل الجبهة كلها، بل تركزت في القطاع البريطاني جنوب بلجيكا وشمال فرنسا."
+      ],
+      "surprise": "في عيد الميلاد التالي وصفت القيادة الألمانية التآخي مع العدو بأنه «يقترب من الخيانة العظمى».",
+      "why": "لأنها تذكّرنا بإنسانية الجنود على طرفي الحرب.",
+      "takeaway": "«مباراة كرة القدم الكبرى» مبالغة، والثابت لعب عفوي صغير في بعض المواقع.",
+      "sources": [
+        {
+          "title": "Imperial War Museums — The Real Story Of The Christmas Truce Of 1914",
+          "url": "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce"
+        },
+        {
+          "title": "The Long, Long Trail — Legends, myths and realities: the Christmas Truce, 1914",
+          "url": "https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/winter-operations-1914-15-western-front/legends-myths-and-realities-the-christmas-truce-1914"
+        }
+      ],
+      "article": "christmas-truce-1914"
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "الدين في كلمتين",
+      "status": "حديث صحيح",
+      "body": [
+        "عن تميم الداري رضي الله عنه أن النبي ﷺ قال: «الدين النصيحة»، قلنا: لمن؟ قال: «لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم». رواه مسلم (55)، وهو صحيح.",
+        "النصيحة في اللغة من «الخلوص»، ومعناها كما نقل ابن رجب عن الخطابي: إرادة الخير للمنصوح له.",
+        "ونقل ابن رجب عن أبي داود أن هذا الحديث أحد الأحاديث التي يدور عليها الفقه، وقال النووي: «عليه مدار الإسلام»."
+      ],
+      "surprise": "عبارة «الدين المعاملة» المشهورة ليست حديثاً، وقد قال ابن باز: «هذا ما له أصل، ليس بحديث».",
+      "why": "لأنه يجعل الإخلاص وإرادة الخير أساس علاقة الإنسان بربه ومجتمعه.",
+      "takeaway": "النص حديث صحيح، أما وصفه بأنه «مدار الإسلام» فمن اجتهادات العلماء.",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: الدين النصيحة (صحيح مسلم 55)",
+          "url": "https://dorar.net/hadith/sharh/23574"
+        },
+        {
+          "title": "موسوعة الأحاديث النبوية — شرح وترجمة حديث: الدين النصيحة",
+          "url": "https://hadeethenc.com/ar/browse/hadith/66516"
+        },
+        {
+          "title": "الدرر السنية — رواية أبي هريرة (صحيح النسائي 4210)",
+          "url": "https://dorar.net/hadith/sharh/34413"
+        }
+      ],
+      "article": "hadith-al-din-al-nasiha"
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "title": "لحاء من الأنديز هزم الحمى",
+      "status": "حقيقة موثقة وأسطورة مشهورة",
+      "body": [
+        "في ثلاثينيات القرن السابع عشر عرف اليسوعيون في البيرو لحاء شجرة الكينا من سكان الأنديز، واستعملوه ضد الحمى المتقطعة، فعُرف في أوروبا باسم «مسحوق اليسوعيين».",
+        "وفي عام 1820 عزل الكيميائيان الفرنسيان بيليتييه وكافنتو مادة الكينين من اللحاء، فصار علاج الملاريا جرعة محددة.",
+        "ثم صار الكينين سلعة استعمارية، حتى سيطر الهولنديون على تجارته بمزارعهم في جاوة."
+      ],
+      "surprise": "لتحصل على جرعة علاجية من ماء التونيك الحديث تحتاج إلى نحو 20 لتراً في اليوم.",
+      "why": "لأن كثيراً من أدويتنا الحديثة بدأت من معرفة الشعوب بالنباتات.",
+      "takeaway": "قصة شفاء كونتيسة تشينتشون التي سُميت الشجرة باسمها أسطورة، والوثائق تشير إلى زوجها نائب الملك.",
+      "sources": [
+        {
+          "title": "American Journal of Tropical Medicine and Hygiene — What Historical Records Teach Us about the Discovery of Quinine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9833075"
+        },
+        {
+          "title": "Emerging Infectious Diseases (CDC) — Discovery of Cinchona as Antimalarial, Viceroyalty of Peru, Circa 1630",
+          "url": "https://wwwnc.cdc.gov/eid/article/32/7/26-0042_article"
+        }
+      ],
+      "article": "cinchona-quinine"
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية أو اقتباس موثق",
+      "title": "شاعر كتب نشيدَي أمتين",
+      "status": "حقيقة موثقة",
+      "body": [
+        "في 13 نوفمبر 1913 أُعلن فوز الشاعر البنغالي رابندرانات طاغور بجائزة نوبل للآداب، فكان أول فائز بها من خارج أوروبا.",
+        "جاء الفوز بعد مجموعته «جيتانجالي: قرابين الأغاني» التي ترجمها بنفسه إلى الإنجليزية وقدّم لها الشاعر ييتس عام 1912.",
+        "كتب طاغور النشيد الوطني للهند «جانا غانا مانا»، ونشيد بنغلاديش «آمار شونار بانغلا»."
+      ],
+      "surprise": "طلب طاغور التخلي عن لقب الفروسية البريطاني بعد مذبحة أمريتسار عام 1919، لكن اللقب لم يُسحب رسمياً.",
+      "why": "لأنه نقل أدباً غير أوروبي إلى قلب الثقافة العالمية.",
+      "takeaway": "نسبة نشيد سريلانكا إلى طاغور رأي قليل، والسائد أن مؤلفه تلميذه أناندا ساماراكون.",
+      "sources": [
+        {
+          "title": "NobelPrize.org — Rabindranath Tagore: Facts",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/"
+        },
+        {
+          "title": "The Caravan — Rabindranath Tagore and the Nobel Prize in Literature",
+          "url": "https://www.caravanmagazine.in/editors-pick/rabindranath-tagore-nobel-prize-literature"
+        }
+      ],
+      "article": "rabindranath-tagore"
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة لشعب",
+      "title": "موتى على حافة الجرف",
+      "status": "عادة موثقة ومعتقدات محلية",
+      "body": [
+        "في ساغادا شمال الفلبين يضع شعب الإيغوروت بعض موتاهم في توابيت خشبية مثبتة على جروف صخرية شاهقة، اعتقاداً بأن الارتفاع يقرّبهم من أرواح الأجداد.",
+        "قبل الدفن يُجلس الميت على كرسي خشبي يسمى «سانغاديل»، ويُعرَّض للدخان، ثم تُثنى ساقاه في وضعية الجنين ليغادر الدنيا كما دخلها.",
+        "ولا يُدفن هكذا إلا كبار السن المحترمون غالباً، وقد صارت العادة نادرة اليوم."
+      ],
+      "surprise": "كانت التوابيت القديمة لا يتجاوز طولها متراً واحداً، وكانت العظام تُكسر أحياناً ليتسع لها التابوت.",
+      "why": "لأنها تكشف تنوع طرق الشعوب في تكريم موتاها.",
+      "takeaway": "القول بأن عمر التوابيت ألفا عام تقدير لم تثبته الآثار، وأغلب الباقي عمره بضعة قرون.",
+      "sources": [
+        {
+          "title": "Rough Guides — The hanging coffins of Sagada, Philippines",
+          "url": "https://www.roughguides.com/article/hanging-coffins/"
+        },
+        {
+          "title": "Funeral Director Monthly (NAFD) — Buried in a hanging coffin: the tradition of the Igorot tribe",
+          "url": "https://www.nafd.org.uk/wp-content/uploads/2022/10/Buried-in-a-hanging-coffin-Sept-2022.pdf"
+        }
+      ],
+      "article": "sagada-hanging-coffins"
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "title": "ملحمة ما زالت تُغنّى",
+      "status": "هجرة تاريخية وبطولات ملحمية",
+      "body": [
+        "السيرة الهلالية ملحمة شعبية تروي هجرة بني هلال من جزيرة العرب إلى شمال أفريقيا، وبطولات أبي زيد الهلالي ودياب وخصمهما الزناتي خليفة.",
+        "تقول اليونسكو إنها الملحمة العربية الكبرى الوحيدة التي ما زالت تُؤدى بصيغتها الموسيقية الكاملة، على الربابة، وقد أدرجتها عام 2008 في قائمة التراث غير المادي.",
+        "وراءها حدث حقيقي: أرسل الفاطميون بني هلال إلى إفريقية بعد أن انفصل عنهم الزيريون عام 1048."
+      ],
+      "surprise": "قد يحتاج الشاعر المتمكن إلى ما بين 60 و140 ساعة لإنشاد نسخته كاملة من السيرة.",
+      "why": "لأنها ذاكرة عربية جماعية مهددة بقلة من يحفظها.",
+      "takeaway": "الهجرة تاريخية، أما مغامرات الأبطال فمن صنع الخيال الشعبي.",
+      "sources": [
+        {
+          "title": "UNESCO Intangible Cultural Heritage — Al-Sirah Al-Hilaliyyah epic",
+          "url": "https://ich.unesco.org/en/RL/al-sirah-al-hilaliyyah-epic-00075"
+        },
+        {
+          "title": "Columbia University World Epics — Sirat Bani Hilal (Dwight F. Reynolds)",
+          "url": "https://edblogs.columbia.edu/worldepics/project/sirat-bani-hilal"
+        }
+      ],
+      "article": "sirat-bani-hilal"
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "title": "عين تحدّق من الصحراء",
+      "status": "حقيقة علمية وادعاء غير مثبت",
+      "body": [
+        "في شمال موريتانيا تشكيل دائري ضخم قطره نحو 40 كيلومتراً يسمى «بنية الريشات» أو «عين الصحراء»، يظهر من الفضاء كعين كبيرة.",
+        "ظُن أولاً أنه فوهة نيزك، لكنه قبة صخرية رفعتها الصهارة، ثم نحتت التعرية طبقاتها فبقيت الصخور الصلبة حلقات.",
+        "تقول وكالة الفضاء الأوروبية إنه معلم مألوف لرواد الفضاء منذ أولى الرحلات المأهولة."
+      ],
+      "surprise": "رؤية عين الصحراء من الفضاء أسهل من رؤيتها لمن يقف على الأرض داخلها.",
+      "why": "لأنها درس في قراءة تاريخ الأرض من الصخور.",
+      "takeaway": "ربطها بمدينة أطلانطس ادعاء بلا دليل.",
+      "sources": [
+        {
+          "title": "NASA Science — Eyeing the Richat Structure",
+          "url": "https://science.nasa.gov/earth/earth-observatory/eyeing-the-richat-structure/"
+        },
+        {
+          "title": "ESA — Earth from Space: Eye of the Sahara",
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2025/11/Earth_from_Space_Eye_of_the_Sahara"
+        }
+      ],
+      "article": "richat-structure"
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "خريطة مادبا الفسيفسائية في كنيسة القديس جورجيوس بالأردن هي أقدم خريطة معروفة للأرض المقدسة. أي مدينة تتوسطها وتظهر بأكبر حجم فيها؟",
+      "options": [
+        "القدس",
+        "دمشق",
+        "الإسكندرية",
+        "عمّان"
+      ],
+      "answer": 0,
+      "explanation": "الإجابة القدس. صُنعت الخريطة في النصف الثاني من القرن السادس الميلادي، وتظهر القدس فيها بمقياس أكبر من بقية الخريطة بنحو عشر مرات، مع شارعها ذي الأعمدة (الكاردو) وكنيسة القيامة. عُثر على الفسيفساء عام 1884 ولم تُدرك أهميتها إلا عام 1896.",
+      "sources": [
+        {
+          "title": "Biblical Archaeology Society — Madaba: The World's Oldest Holy Land Map",
+          "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/madaba-the-worlds-oldest-holy-land-map/"
+        },
+        {
+          "title": "BAS Library — Understanding the Madaba Map",
+          "url": "https://library.biblicalarchaeology.org/sidebar/understanding-the-madaba-map/"
+        }
+      ],
+      "article": "madaba-mosaic-map"
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "الماموث عاش بعد بناء الهرم",
+      "status": "حقيقة علمية",
+      "body": [
+        "بُني الهرم الأكبر في الجيزة نحو عام 2560 قبل الميلاد.",
+        "أما آخر مجموعة من الماموث الصوفي فعاشت في جزيرة رانغل حتى نحو 4000 عام مضت، أي بعد بناء الهرم بنحو خمسة قرون.",
+        "وبحسب دراسة نُشرت في مجلة Cell عام 2024، نشأت هذه المجموعة من عدد صغير جداً من الحيوانات وعاشت قرابة 6000 سنة."
+      ],
+      "surprise": "سبب انقراضها النهائي ما زال لغزاً، ووصفه الباحث لوف دالين بأنه يشبه «قصة جريمة غامضة».",
+      "why": "لأنها تغيّر تصورنا لتسلسل الزمن.",
+      "takeaway": "الدراسة الحديثة تشكك في أن زواج الأقارب هو سبب انقراضها.",
+      "sources": [
+        {
+          "title": "Stockholm University — New genetic study reveals the woolly mammoths' journey towards extinction",
+          "url": "https://www.su.se/english/news/articles/2024-06-27-new-genetic-study-reveals-the-woolly-mammoths-journey-towards-extinction"
+        },
+        {
+          "title": "Science News — The last woolly mammoths offer new clues to why the species went extinct",
+          "url": "https://sciencenews.org/article/last-woolly-mammoths-species-extinct"
+        }
+      ],
+      "article": "woolly-mammoths-wrangel-pyramids"
+    }
+  ]
+}

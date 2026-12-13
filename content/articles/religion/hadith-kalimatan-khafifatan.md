@@ -4,7 +4,7 @@ title: «كلمتان خفيفتان على اللسان» — الحديث ال
 category: religion
 subcategory: hadith
 keywords: [كلمتان خفيفتان على اللسان, سبحان الله وبحمده, سبحان الله العظيم, صحيح البخاري, آخر حديث في البخاري, الميزان, أبو هريرة, فتح الباري, Sahih al-Bukhari 7563]
-related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse]
+related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, hadith-al-din-al-nasiha]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: established

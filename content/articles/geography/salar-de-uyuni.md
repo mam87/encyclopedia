@@ -4,7 +4,7 @@ title: سالار دي أويوني — أكبر ملّاحة في العالم 
 category: geography
 subcategory: wonders
 keywords: [سالار دي أويوني, بوليفيا, الألتيبلانو, الملح, الليثيوم, أكبر مرآة, معايرة الأقمار الصناعية, بحيرة منشين, Salar de Uyuni, salt flat, Bolivia]
-related: [dead-sea, lake-nyos-disaster, socotra-archipelago]
+related: [dead-sea, lake-nyos-disaster, socotra-archipelago, richat-structure]
 published: 2026-12-12
 reviewed: 2026-12-13
 reliability: established

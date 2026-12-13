@@ -4,7 +4,7 @@ title: حديث «إنما الأعمال بالنيات» — مكانته وإ
 category: religion
 subcategory: hadith
 keywords: [إنما الأعمال بالنيات, النية, صحيح البخاري, عمر بن الخطاب, الحديث الغريب, يحيى بن سعيد الأنصاري, الأربعين النووية]
-related: [samarra-abbasid-capital, mutanabbi-death, ayat-al-kursi-greatest-verse, bilal-ibn-rabah, hadith-kalimatan-khafifatan]
+related: [samarra-abbasid-capital, mutanabbi-death, ayat-al-kursi-greatest-verse, bilal-ibn-rabah, hadith-kalimatan-khafifatan, hadith-al-din-al-nasiha]
 published: 2026-12-11
 reviewed: 2026-12-13
 reliability: established

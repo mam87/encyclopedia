@@ -4,7 +4,7 @@ title: جامعة أكسفورد أقدم من إمبراطورية الأزتك
 category: general
 subcategory: misconceptions
 keywords: [أكسفورد, الأزتك, تينوتشتيتلان, المكسيك, "1096", "1325", التحالف الثلاثي, كورتيس, القرويين, Oxford, Aztec Empire, Tenochtitlan]
-related: [cleopatra-pyramid-moon, fatima-al-fihri-qarawiyyin, dia-de-muertos, sharks-older-than-trees]
+related: [cleopatra-pyramid-moon, fatima-al-fihri-qarawiyyin, dia-de-muertos, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids]
 published: 2026-12-12
 reviewed: 2026-12-13
 reliability: established

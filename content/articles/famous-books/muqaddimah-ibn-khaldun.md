@@ -4,9 +4,9 @@ title: مقدمة ابن خلدون — كتاب كُتب في قلعة جزائ
 category: famous-books
 subcategory: arabic-classics
 keywords: [ابن خلدون, المقدمة, العصبية, علم العمران, كتاب العبر, قلعة ابن سلامة, Muqaddimah]
-related: [mutanabbi-death, juha-and-nasreddin]
+related: [mutanabbi-death, juha-and-nasreddin, sirat-bani-hilal]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-13
 reliability: established
 language: ar
 summary: كتب ابن خلدون مقدمته سنة 1377 وهو معتزل في قلعة ابن سلامة بالجزائر. وقدّم فيها تفسيراً عقلانياً لكيفية نشوء الدول وسقوطها، فيعدّه كثيرون من مؤسسي علم الاجتماع وفلسفة التاريخ.
