@@ -4,7 +4,7 @@ title: حديث «الدين النصيحة» — كلمة جامعة رواها
 category: religion
 subcategory: hadith
 keywords: [الدين النصيحة, تميم الداري, صحيح مسلم 55, النصيحة لله ولكتابه ولرسوله, أئمة المسلمين وعامتهم, جامع العلوم والحكم, الدين المعاملة, hadith, nasiha, sincere advice]
-related: [hadith-innama-al-amal, hadith-kalimatan-khafifatan]
+related: [hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-al-muslim-man-salima]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: established

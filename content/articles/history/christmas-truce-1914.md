@@ -4,7 +4,7 @@ title: هدنة عيد الميلاد 1914 — حين خرج الأعداء من
 category: history
 subcategory: modern
 keywords: [هدنة عيد الميلاد, الحرب العالمية الأولى, الجبهة الغربية, بلوغستيرت, الأرض الحرام, كرة القدم, Christmas Truce 1914, Western Front, No Man's Land]
-related: []
+related: [krampus]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: mixed

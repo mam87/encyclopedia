@@ -4,7 +4,7 @@ title: السيرة الهلالية — ملحمة بني هلال التي م�
 category: arab-heritage
 subcategory: arab-folk
 keywords: [السيرة الهلالية, بنو هلال, أبو زيد الهلالي, الزناتي خليفة, دياب بن غانم, التغريبة, الربابة, جابر أبو حسين, الأبنودي, اليونسكو, Sirat Bani Hilal, Hilali epic, Banu Hilal]
-related: [juha-and-nasreddin, antarah-ibn-shaddad, muqaddimah-ibn-khaldun]
+related: [juha-and-nasreddin, antarah-ibn-shaddad, muqaddimah-ibn-khaldun, sundiata-epic]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: mixed

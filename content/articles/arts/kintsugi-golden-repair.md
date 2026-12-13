@@ -4,7 +4,7 @@ title: الكينتسوغي — فن ترميم الخزف المكسور بال
 category: arts
 subcategory: visual-arts
 keywords: [كينتسوغي, الترميم بالذهب, الورنيش الياباني, حفل الشاي, وابي سابي, أشيكاغا يوشيماسا, Kintsugi, kintsukuroi, urushi lacquer, wabi-sabi]
-related: [al-sadu-weaving]
+related: [al-sadu-weaving, tale-of-genji]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: mixed

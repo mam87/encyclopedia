@@ -4,7 +4,7 @@ title: قنديل البحر «الخالد» — الكائن الذي يعيد
 category: nature
 subcategory: animals
 keywords: [قنديل البحر الخالد, توريتوبسيس دورني, التمايز التحولي, البوليب, الشيخوخة, Turritopsis dohrnii, immortal jellyfish, transdifferentiation]
-related: [tardigrades-in-space]
+related: [tardigrades-in-space, axolotl-xochimilco]
 published: 2026-12-13
 reviewed: 2026-12-13
 reliability: established
