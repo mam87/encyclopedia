@@ -4,9 +4,9 @@ title: بطيئات المشية — أول حيوانات نجت من فراغ 
 category: science
 subcategory: biology
 keywords: [بطيئات المشية, دب الماء, Tardigrades, FOTON-M3, TARDIS, الفضاء, الجفاف, tun]
-related: [cleopatra-pyramid-moon]
+related: [cleopatra-pyramid-moon, immortal-jellyfish]
 published: 2026-12-11
-reviewed: 2026-12-11
+reviewed: 2026-12-13
 reliability: established
 language: ar
 summary: في سبتمبر 2007 أُطلقت حيوانات مجهرية تسمى بطيئات المشية إلى المدار وعُرّضت مباشرة لفراغ الفضاء، فنجا كثير منها، وكانت بذلك أول حيوانات معروفة تنجو من هذه الظروف.
