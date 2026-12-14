@@ -4,7 +4,7 @@ title: حجر رشيد — المفتاح الذي فتح أسرار الهير�
 category: archaeology
 subcategory: manuscripts
 keywords: [حجر رشيد, الهيروغليفية, شامبليون, بطليموس الخامس, الديموطيقية, المتحف البريطاني, Rosetta Stone]
-related: [mesha-stele, code-of-hammurabi, cleopatra-pyramid-moon, library-of-ashurbanipal]
+related: [mesha-stele, code-of-hammurabi, cleopatra-pyramid-moon, library-of-ashurbanipal, napoleon-height-myth]
 published: 2026-12-12
 reviewed: 2026-12-14
 reliability: established

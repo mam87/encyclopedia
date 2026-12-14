@@ -4,7 +4,7 @@ title: معركة حطين — اليوم الذي فتح الطريق إلى ا
 category: wars-events
 subcategory: battles
 keywords: [حطين, صلاح الدين الأيوبي, غي دي لوزينيان, أرناط, الحروب الصليبية, فتح القدس 1187, Hattin]
-related: [samarra-abbasid-capital, qusayr-amra, battle-of-yarmouk, ajloun-castle, battle-of-ain-jalut]
+related: [samarra-abbasid-capital, qusayr-amra, battle-of-yarmouk, ajloun-castle, battle-of-ain-jalut, shobak-castle-montreal]
 published: 2026-12-12
 reviewed: 2026-12-14
 reliability: established

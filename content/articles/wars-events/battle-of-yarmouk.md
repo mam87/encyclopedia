@@ -4,7 +4,7 @@ title: معركة اليرموك — المعركة التي حسمت مصير �
 category: wars-events
 subcategory: battles
 keywords: [معركة اليرموك, خالد بن الوليد, أبو عبيدة بن الجراح, هرقل, باهان, نهر اليرموك, فتح الشام, وادي الرقاد, Battle of Yarmouk, Yarmuk 636]
-related: [battle-of-hattin, jerash-gerasa, anglo-zanzibar-war]
+related: [battle-of-hattin, jerash-gerasa, anglo-zanzibar-war, abu-ubayda-amin-al-umma]
 published: 2026-12-13
 reviewed: 2026-12-14
 reliability: mixed

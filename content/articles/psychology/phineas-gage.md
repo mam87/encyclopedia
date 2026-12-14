@@ -4,7 +4,7 @@ title: فينياس غيج — القضيب الحديدي الذي غيّر ع�
 category: psychology
 subcategory: cognition
 keywords: [فينياس غيج, الفص الجبهي, إصابات الدماغ, الشخصية, جون هارلو, Phineas Gage, frontal lobe, Warren Anatomical Museum]
-related: [bystander-effect-kitty-genovese, ibn-al-nafis-pulmonary-circulation, john-snow-broad-street-cholera]
+related: [bystander-effect-kitty-genovese, ibn-al-nafis-pulmonary-circulation, john-snow-broad-street-cholera, miller-magical-number-seven]
 published: 2026-12-14
 reviewed: 2026-12-14
 reliability: mixed

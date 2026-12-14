@@ -4,9 +4,9 @@ title: المنسف — الطبق الأردني الذي دخل قائمة ا�
 category: jordan-heritage
 subcategory: jordan-folk
 keywords: [المنسف, الجميد, الشراك, التراث غير المادي, اليونسكو 2022, الكرك, الضيافة الأردنية, Mansaf]
-related: [petra-nabataean-capital, arabian-oryx, al-sadu-weaving]
+related: [petra-nabataean-capital, arabian-oryx, al-sadu-weaving, arabic-coffee-gahwa]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-14
 reliability: mixed
 language: ar
 summary: المنسف طبق من لحم الضأن المطبوخ في لبن الجميد، يُقدَّم على الأرز وخبز الشراك. وهو الطبق الوطني الأردني، وأدرجته اليونسكو سنة 2022 في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية.
