@@ -4,7 +4,7 @@ title: جرش — «جراسا» مدينة الألف عمود
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [جرش, جراسا, الديكابوليس, قوس هادريان, الساحة البيضاوية, المدن العشر, Jerash, Gerasa, Decapolis]
-related: [petra-nabataean-capital, qusayr-amra, madaba-mosaic-map, umm-al-jimal]
+related: [petra-nabataean-capital, qusayr-amra, madaba-mosaic-map, umm-al-jimal, umm-qais-gadara]
 published: 2026-12-12
 reviewed: 2026-12-14
 reliability: established

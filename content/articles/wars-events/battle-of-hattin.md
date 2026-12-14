@@ -4,9 +4,9 @@ title: معركة حطين — اليوم الذي فتح الطريق إلى ا
 category: wars-events
 subcategory: battles
 keywords: [حطين, صلاح الدين الأيوبي, غي دي لوزينيان, أرناط, الحروب الصليبية, فتح القدس 1187, Hattin]
-related: [samarra-abbasid-capital, qusayr-amra, battle-of-yarmouk, ajloun-castle]
+related: [samarra-abbasid-capital, qusayr-amra, battle-of-yarmouk, ajloun-castle, battle-of-ain-jalut]
 published: 2026-12-12
-reviewed: 2026-12-13
+reviewed: 2026-12-14
 reliability: established
 language: ar
 summary: معركة وقعت في 4 يوليو 1187 قرب طبرية، هزم فيها صلاح الدين الأيوبي جيش مملكة بيت المقدس الصليبية هزيمة ساحقة، فتمكن بعدها من فتح القدس في أكتوبر من السنة نفسها.

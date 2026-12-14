@@ -4,9 +4,9 @@ title: الكينتسوغي — فن ترميم الخزف المكسور بال
 category: arts
 subcategory: visual-arts
 keywords: [كينتسوغي, الترميم بالذهب, الورنيش الياباني, حفل الشاي, وابي سابي, أشيكاغا يوشيماسا, Kintsugi, kintsukuroi, urushi lacquer, wabi-sabi]
-related: [al-sadu-weaving, tale-of-genji]
+related: [al-sadu-weaving, tale-of-genji, gamelan-indonesia]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-14
 reliability: mixed
 language: ar
 summary: الكينتسوغي فن ياباني يُرمَّم فيه الخزف المكسور بالورنيش النباتي ثم يُغطّى خط الكسر بمسحوق الذهب، فيصير الشرخ زينة لا عيباً. أما قصة نشأته على يد الشوغون أشيكاغا يوشيماسا فرواية متداولة لا يثبتها الدليل.

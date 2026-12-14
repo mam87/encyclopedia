@@ -4,9 +4,9 @@ title: سامرّاء — «سُرّ من رأى» عاصمة العباسيين
 category: islamic-history
 subcategory: abbasid
 keywords: [سامراء, سر من رأى, المعتصم, المتوكل, الملوية, الخلافة العباسية, اليونسكو, Samarra]
-related: [mutanabbi-death, hadith-innama-al-amal, madinat-al-zahra]
+related: [mutanabbi-death, hadith-innama-al-amal, madinat-al-zahra, al-jahiz]
 published: 2026-12-11
-reviewed: 2026-12-13
+reviewed: 2026-12-14
 reliability: established
 language: ar
 summary: كانت سامرّاء عاصمة الخلافة العباسية من سنة 836م إلى سنة 892م، وهي اليوم الأثر الوحيد الباقي الذي يدل على صورة عاصمة عباسية في أوج قوة الخلافة.
