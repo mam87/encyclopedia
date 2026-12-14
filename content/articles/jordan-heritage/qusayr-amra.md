@@ -4,9 +4,9 @@ title: قصير عمرة — حمّام أموي في الصحراء تحت قب
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصير عمرة, قصر عمرة, القصور الصحراوية, الأمويون, الوليد, رسوم جدارية, قبة الأبراج, Qusayr Amra]
-related: [jerash-gerasa, samarra-abbasid-capital, azraq-oasis-wetland]
+related: [jerash-gerasa, samarra-abbasid-capital, azraq-oasis-wetland, umm-al-jimal]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-14
 reliability: mixed
 language: ar
 summary: مبنى أموي صغير في بادية الأردن الشرقية بُني في أوائل القرن الثامن الميلادي، وفيه رسوم جدارية نادرة، منها قبة تحمل أبراج السماء. أدرجته اليونسكو في قائمة التراث العالمي سنة 1985.

@@ -4,9 +4,9 @@ title: بحيرة نيوس — البحيرة التي خنقت قرى بأكم�
 category: science
 subcategory: earth
 keywords: [بحيرة نيوس, الكاميرون, ثاني أكسيد الكربون, كارثة 1986, بحيرة مونون, بحيرة كيفو, Lake Nyos, CO2]
-related: [tambora-year-without-summer, dead-sea, salar-de-uyuni]
+related: [tambora-year-without-summer, dead-sea, salar-de-uyuni, dallol-danakil]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-14
 reliability: established
 language: ar
 summary: في ليلة 21 أغسطس 1986 أطلقت بحيرة نيوس في الكاميرون سحابة هائلة من ثاني أكسيد الكربون انحدرت إلى الوديان المجاورة، فمات أكثر من 1700 شخص في صمت، في واحدة من أغرب الكوارث الطبيعية المعروفة.

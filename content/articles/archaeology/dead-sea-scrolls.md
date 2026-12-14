@@ -4,9 +4,9 @@ title: مخطوطات البحر الميت — مكتبة قديمة في كه�
 category: archaeology
 subcategory: manuscripts
 keywords: [مخطوطات البحر الميت, قمران, محمد الذيب, الأسينيون, التعامرة, Dead Sea Scrolls, Qumran]
-related: [dead-sea, mesha-stele, rosetta-stone]
+related: [dead-sea, mesha-stele, rosetta-stone, library-of-ashurbanipal]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-14
 reliability: mixed
 language: ar
 summary: بقايا نحو 800 إلى 900 مخطوطة قديمة، معظمها بالعبرية. عثر عليها رعاة بدو سنة 1947 في كهوف قرب خربة قمران على الشاطئ الشمالي الغربي للبحر الميت، ويعود معظمها إلى ما بين القرن الثالث والقرن الأول قبل الميلاد.

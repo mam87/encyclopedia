@@ -4,9 +4,9 @@ title: بنية الريشات «عين الصحراء» — دوائر عملا
 category: geography
 subcategory: wonders
 keywords: [بنية الريشات, عين الصحراء, موريتانيا, هضبة آدرار, قبة جيولوجية, أطلانطس, Richat Structure, Eye of the Sahara, Mauritania, Adrar]
-related: [bir-tawil, salar-de-uyuni]
+related: [bir-tawil, salar-de-uyuni, dallol-danakil]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-14
 reliability: established
 language: ar
 summary: بنية الريشات في موريتانيا تشكيل دائري ضخم قطره نحو 40 كيلومتراً، يظهر من الفضاء كعين تحدّق في السماء. كان يُظن أنها فوهة نيزك، لكنها قبة صخرية رفعتها الصهارة ثم نحتتها عوامل التعرية، ولا علاقة لها بأطلانطس.
