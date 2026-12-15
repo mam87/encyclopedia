@@ -4,7 +4,7 @@ title: الموز «توت» والفراولة ليست كذلك — حين ي�
 category: general
 subcategory: misconceptions
 keywords: [الموز, الفراولة, التوت, علم النبات, الثمار, الثمرة الكاذبة, Berry, botany, accessory fruit]
-related: [trees-outnumber-stars, napoleon-height-myth, mpemba-effect]
+related: [trees-outnumber-stars, napoleon-height-myth, mpemba-effect, goldfish-memory-myth]
 published: 2026-12-15
 reviewed: 2026-12-15
 reliability: established

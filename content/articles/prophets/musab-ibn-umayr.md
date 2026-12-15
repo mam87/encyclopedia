@@ -4,9 +4,9 @@ title: مصعب بن عمير — فتى مكة المترف الذي كُفّن
 category: prophets
 subcategory: companions
 keywords: [مصعب بن عمير, أول من هاجر إلى المدينة, المقرئ, غزوة أحد, خباب بن الأرت, البراء بن عازب, صحيح البخاري, Mus'ab ibn Umayr]
-related: [bilal-ibn-rabah, hadith-innama-al-amal]
+related: [bilal-ibn-rabah, hadith-innama-al-amal, abdullah-ibn-masud]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: mixed
 language: ar
 summary: مصعب بن عمير صحابي قرشي ترك حياة الترف في مكة، وكان مع ابن أم مكتوم أول من قدم المدينة من المهاجرين يعلّم أهلها القرآن (البخاري 4941). واستشهد يوم أحد، فلم يجد أصحابه ما يكفّنونه به إلا بردة إذا غطّت رأسه بدت رجلاه (البخاري، ومسلم 940).

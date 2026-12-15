@@ -4,7 +4,7 @@ title: يوم القديسة لوسيا في السويد — تاج من الش
 category: cultures
 subcategory: festivals
 keywords: [لوسيا, السويد, 13 ديسمبر, تاج الشموع, لوسيكاتر, خبز الزعفران, سكانسن, Lucia, Luciadagen]
-related: [krampus, up-helly-aa, songkran-thai-new-year, joya-no-kane]
+related: [krampus, up-helly-aa, songkran-thai-new-year, joya-no-kane, tio-de-nadal]
 published: 2026-12-15
 reviewed: 2026-12-15
 reliability: mixed

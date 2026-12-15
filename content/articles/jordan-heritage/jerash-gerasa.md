@@ -4,9 +4,9 @@ title: جرش — «جراسا» مدينة الألف عمود
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [جرش, جراسا, الديكابوليس, قوس هادريان, الساحة البيضاوية, المدن العشر, Jerash, Gerasa, Decapolis]
-related: [petra-nabataean-capital, qusayr-amra, madaba-mosaic-map, umm-al-jimal, umm-qais-gadara]
+related: [petra-nabataean-capital, qusayr-amra, madaba-mosaic-map, umm-al-jimal, umm-qais-gadara, qasr-al-abd-iraq-al-amir]
 published: 2026-12-12
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: جرش من أفضل المدن الرومانية المحفوظة في العالم، وكانت إحدى مدن الحلف المعروف بالمدن العشر (الديكابوليس). وبلغت أوج ازدهارها في القرن الثاني الميلادي.

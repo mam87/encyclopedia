@@ -4,7 +4,7 @@ title: جويا نو كانه — 108 دقات جرس تودّع بها اليا
 category: cultures
 subcategory: festivals
 keywords: [جويا نو كانه, أوميسوكا, رأس السنة اليابانية, البوذية, "108", توشيكوشي سوبا, Joya no Kane, Omisoka]
-related: [saint-lucia-day-sweden, songkran-thai-new-year, krampus]
+related: [saint-lucia-day-sweden, songkran-thai-new-year, krampus, cowherd-weaver-girl-qixi]
 published: 2026-12-15
 reviewed: 2026-12-15
 reliability: established

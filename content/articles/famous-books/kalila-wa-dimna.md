@@ -4,9 +4,9 @@ title: كليلة ودمنة — كتاب عبر ثلاث حضارات على أ
 category: famous-books
 subcategory: arabic-classics
 keywords: [كليلة ودمنة, ابن المقفع, بنجاتانترا, برزويه, كسرى أنوشروان, حكايات الحيوان, لافونتين, Kalila wa Dimna, Panchatantra]
-related: [muqaddimah-ibn-khaldun, aladdin-hanna-diyab, juha-and-nasreddin, anansi-spider-tales]
+related: [muqaddimah-ibn-khaldun, aladdin-hanna-diyab, juha-and-nasreddin, anansi-spider-tales, maqamat-al-hamadhani]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: mixed
 language: ar
 summary: بدأ «كليلة ودمنة» كتاباً سنسكريتياً هندياً هو «البنجاتانترا»، ثم ترجمه الطبيب برزويه إلى الفارسية الوسطى في القرن السادس، ونقله ابن المقفع إلى العربية في القرن الثامن، ومن العربية انتقل إلى لغات أوروبا وآسيا حتى بلغ لافونتين.

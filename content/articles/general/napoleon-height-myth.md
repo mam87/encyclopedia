@@ -4,9 +4,9 @@ title: هل كان نابليون قصيراً؟ — أسطورة صنعتها �
 category: general
 subcategory: misconceptions
 keywords: [نابليون بونابرت, طول نابليون, عقدة نابليون, جيمس غيلراي, البوصة الفرنسية, الكاريكاتير, Napoleon, Napoleon complex, Gillray, Little Boney]
-related: [rosetta-stone, great-wall-space-myth]
+related: [rosetta-stone, great-wall-space-myth, goldfish-memory-myth]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: يُشاع أن نابليون بونابرت كان قصيراً جداً، لكن طوله المسجل «5 أقدام و2 بوصة» كان بالوحدات الفرنسية القديمة، ويعادل نحو 1.67 متر، وهو فوق متوسط الفرنسيين في عصره قليلاً. وقد رسّخت رسوم الكاريكاتير البريطانية صورة «بوني الصغير».

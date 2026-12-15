@@ -4,7 +4,7 @@ title: أبو العلاء المعري — رهين المحبسين وشاعر
 category: literature
 subcategory: arabic-poetry
 keywords: [أبو العلاء المعري, رهين المحبسين, معرة النعمان, اللزوميات, لزوم ما لا يلزم, رسالة الغفران, سقط الزند, غير مجد في ملتي واعتقادي, هذا جناه أبي علي, Abu al-Ala al-Maarri, Risalat al-Ghufran]
-related: [mutanabbi-death, al-khansa-elegies, al-jahiz, omar-khayyam-rubaiyat]
+related: [mutanabbi-death, al-khansa-elegies, al-jahiz, omar-khayyam-rubaiyat, maqamat-al-hamadhani]
 published: 2026-12-13
 reviewed: 2026-12-15
 reliability: mixed

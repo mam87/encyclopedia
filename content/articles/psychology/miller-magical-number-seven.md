@@ -4,9 +4,9 @@ title: «الرقم السحري سبعة» — هل تتسع ذاكرتنا ل�
 category: psychology
 subcategory: cognition
 keywords: [جورج ميلر, الرقم السحري سبعة, الذاكرة قصيرة المدى, الذاكرة العاملة, التجزئة, نيلسون كوان, Miller, magical number seven, chunking, working memory]
-related: [phineas-gage, bystander-effect-kitty-genovese]
+related: [phineas-gage, bystander-effect-kitty-genovese, stroop-effect]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: mixed
 language: ar
 summary: نشر عالم النفس جورج ميلر عام 1956 مقالاً شهيراً عن «الرقم السحري سبعة، زائد أو ناقص اثنين»، فصار رمزاً لسعة الذاكرة قصيرة المدى. لكن أبحاثاً لاحقة، أبرزها مراجعة نيلسون كوان عام 2001، ترجّح أن الحد الحقيقي أقرب إلى أربع وحدات.

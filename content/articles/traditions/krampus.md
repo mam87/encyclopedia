@@ -4,7 +4,7 @@ title: الكرامبوس — الشيطان المرافق للقديس نيك�
 category: traditions
 subcategory: customs
 keywords: [كرامبوس, ليلة الكرامبوس, القديس نيكولاس, النمسا, بافاريا, جري الكرامبوس, Krampus, Krampusnacht, Krampuslauf, St. Nicholas, Nikolaustag]
-related: [dia-de-muertos, christmas-truce-1914, el-colacho-baby-jumping, up-helly-aa, saint-lucia-day-sweden]
+related: [dia-de-muertos, christmas-truce-1914, el-colacho-baby-jumping, up-helly-aa, saint-lucia-day-sweden, tio-de-nadal]
 published: 2026-12-13
 reviewed: 2026-12-15
 reliability: mixed

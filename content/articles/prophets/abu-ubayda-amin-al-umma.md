@@ -4,9 +4,9 @@ title: أبو عبيدة بن الجراح — «أمين هذه الأمة» ا
 category: prophets
 subcategory: companions
 keywords: [أبو عبيدة بن الجراح, أمين الأمة, وفد نجران, طاعون عمواس, دير علا, الشام, صحيح البخاري, Abu Ubayda ibn al-Jarrah, Plague of Amwas]
-related: [battle-of-yarmouk, bilal-ibn-rabah, musab-ibn-umayr]
+related: [battle-of-yarmouk, bilal-ibn-rabah, musab-ibn-umayr, abdullah-ibn-masud]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: أبو عبيدة عامر بن عبد الله بن الجراح صحابي قرشي لقّبه النبي ﷺ بأمين هذه الأمة في حديث صحيح رواه البخاري ومسلم، وقاد جيوش المسلمين في الشام، ومات في طاعون عمواس سنة 18هـ تقريباً، ويُنسب إليه ضريح في دير علا بالأردن.

@@ -4,9 +4,9 @@ title: فينياس غيج — القضيب الحديدي الذي غيّر ع�
 category: psychology
 subcategory: cognition
 keywords: [فينياس غيج, الفص الجبهي, إصابات الدماغ, الشخصية, جون هارلو, Phineas Gage, frontal lobe, Warren Anatomical Museum]
-related: [bystander-effect-kitty-genovese, ibn-al-nafis-pulmonary-circulation, john-snow-broad-street-cholera, miller-magical-number-seven]
+related: [bystander-effect-kitty-genovese, ibn-al-nafis-pulmonary-circulation, john-snow-broad-street-cholera, miller-magical-number-seven, stroop-effect]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: mixed
 language: ar
 summary: في سبتمبر 1848 اخترق قضيب حديدي جمجمة عامل السكك الحديدية الأمريكي فينياس غيج فنجا، لكن أصدقاءه قالوا إنه «لم يعد غيج». صارت حالته أشهر حالة في علم الأعصاب، ثم كشف الباحثون أن كثيراً مما يُروى عنها مبالغ فيه.

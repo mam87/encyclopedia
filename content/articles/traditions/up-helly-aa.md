@@ -4,9 +4,9 @@ title: أب هيلي آ — مدينة تبني سفينة فايكنغ لتحر
 category: traditions
 subcategory: ceremonies
 keywords: [أب هيلي آ, شتلاند, ليرويك, الفايكنغ, مهرجان النار, الغايزر يارل, اسكتلندا, Up Helly Aa, Lerwick, Shetland, Guizer Jarl]
-related: [krampus, songkran-thai-new-year]
+related: [krampus, songkran-thai-new-year, tio-de-nadal]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: في آخر ثلاثاء من يناير يسير مئات حاملي المشاعل في ليرويك بجزر شتلاند الاسكتلندية، ثم يحرقون سفينة فايكنغ خشبية. يبدو المهرجان طقساً إسكندنافياً قديماً، لكنه في الحقيقة تقليد فيكتوري نشأ في القرن التاسع عشر، وأُضيفت إليه صورة الفايكنغ تدريجياً.

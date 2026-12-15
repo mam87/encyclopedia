@@ -4,9 +4,9 @@ title: أم قيس (جدارا) — مدينة الفلاسفة والشعراء
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [أم قيس, جدارا, الديكابوليس, المدن العشر, ميلياغروس, فيلوديموس, مينيبوس, البازلت, إربد, Umm Qais, Gadara, Decapolis, Meleager]
-related: [jerash-gerasa, madaba-mosaic-map, battle-of-yarmouk]
+related: [jerash-gerasa, madaba-mosaic-map, battle-of-yarmouk, qasr-al-abd-iraq-al-amir]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: أم قيس في شمال غرب الأردن هي موقع مدينة جدارا الهلنستية والرومانية، إحدى مدن الحلف العشري (الديكابوليس)، المطلة على بحيرة طبريا والجولان ووادي اليرموك. وقد خرج منها شعراء وفلاسفة عرفهم العالم اليوناني، منهم ميلياغروس صاحب «الإكليل» والفيلسوف الأبيقوري فيلوديموس.

@@ -4,9 +4,9 @@ title: طريق الحرير — اسم حديث لشبكة تجارية عمر�
 category: society
 subcategory: economy
 keywords: [طريق الحرير, ريشتهوفن, تشانغ تشيان, سلالة هان, اليونسكو 2014, ممر تشانغآن تيانشان, Silk Road]
-related: [ibn-battuta, mansa-musa, zheng-he-treasure-voyages]
+related: [ibn-battuta, mansa-musa, zheng-he-treasure-voyages, hejaz-railway]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-15
 reliability: mixed
 language: ar
 summary: طريق الحرير شبكة من طرق التجارة البرية ربطت الصين بآسيا الوسطى والشرق الأوسط وأوروبا، منذ القرن الثاني قبل الميلاد. أما اسمه فوضعه جغرافي ألماني سنة 1877.
