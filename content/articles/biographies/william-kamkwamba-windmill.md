@@ -4,9 +4,9 @@ title: ويليام كامكوامبا — فتى من ملاوي صنع الك�
 category: biographies
 subcategory: true-stories
 keywords: [ويليام كامكوامبا, ملاوي, طاحونة هواء, توربين رياح, مجاعة 2001, الفتى الذي سخّر الريح, William Kamkwamba, The Boy Who Harnessed the Wind, Malawi]
-related: [penicillin-discovery]
+related: [penicillin-discovery, mpemba-effect]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: اضطر الفتى الملاوي ويليام كامكوامبا إلى ترك المدرسة خلال مجاعة 2001 لعجز أسرته عن دفع الرسوم، فتعلّم من كتاب في مكتبة المدرسة كيف تُولَّد الكهرباء من الريح، وبنى توربيناً من أشجار الكينا وقطع الدراجات والخردة، حتى صارت قصته كتاباً وفيلماً.

@@ -4,9 +4,9 @@ title: «المسلم من سلم المسلمون من لسانه ويده» �
 category: religion
 subcategory: hadith
 keywords: [المسلم من سلم المسلمون من لسانه ويده, المهاجر من هجر ما نهى الله عنه, عبد الله بن عمرو بن العاص, صحيح البخاري 10, صحيح مسلم 40, كف الأذى, آفات اللسان]
-related: [hadith-al-din-al-nasiha, hadith-innama-al-amal, hadith-kalimatan-khafifatan]
+related: [hadith-al-din-al-nasiha, hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-la-yuminu-ahadukum]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: حديث صحيح رواه عبد الله بن عمرو بن العاص، أخرجه البخاري (10) ومسلم (40) مختصراً، يجعل كف الأذى باللسان واليد علامة على كمال الإسلام، ويجعل الهجرة الكاملة هجرَ ما نهى الله عنه.
