@@ -4,7 +4,7 @@ title: منسا موسى — ملك مالي الذي هزّ سوق الذهب �
 category: world-leaders
 subcategory: kings
 keywords: [منسا موسى, إمبراطورية مالي, تمبكتو, حج 1324, الأطلس الكتالوني, الذهب, Mansa Musa]
-related: [battle-of-hattin, muqaddimah-ibn-khaldun, sundiata-epic, queen-nzinga-ndongo]
+related: [battle-of-hattin, muqaddimah-ibn-khaldun, sundiata-epic, queen-nzinga-ndongo, great-zimbabwe]
 published: 2026-12-12
 reviewed: 2026-12-15
 reliability: mixed

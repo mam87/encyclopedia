@@ -4,9 +4,9 @@ title: حديث جبريل — الدين في مجلس واحد
 category: religion
 subcategory: hadith
 keywords: [حديث جبريل, الإسلام, الإيمان, الإحسان, صحيح مسلم 8, عمر بن الخطاب, أم السنة, أشراط الساعة, Hadith Jibril]
-related: [hadith-innama-al-amal, hadith-al-din-al-nasiha, hadith-kalimatan-khafifatan]
+related: [hadith-innama-al-amal, hadith-al-din-al-nasiha, hadith-kalimatan-khafifatan, hadith-kataba-al-ihsan]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 reliability: established
 language: ar
 summary: حديث يرويه عمر بن الخطاب عن رجل غريب جاء إلى مجلس النبي ﷺ فسأله عن الإسلام والإيمان والإحسان والساعة، ثم تبيّن أنه جبريل. أخرجه مسلم (رقم 8)، وعدّه العلماء من أجمع أحاديث الدين حتى وُصف بأنه «أم السنة».
