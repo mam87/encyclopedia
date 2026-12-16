@@ -4,7 +4,7 @@ title: لاس بوساداس — تسع ليالٍ يطرق فيها المكس�
 category: traditions
 subcategory: ceremonies
 keywords: [لاس بوساداس, المكسيك, عيد الميلاد, 16 ديسمبر, أكولمان, البينياتا, البونتشي, أمريكا اللاتينية, Las Posadas, Mexico, piñata, Acolman]
-related: [dia-de-muertos, tio-de-nadal, saint-lucia-day-sweden]
+related: [dia-de-muertos, tio-de-nadal, saint-lucia-day-sweden, noche-de-rabanos-oaxaca]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: mixed

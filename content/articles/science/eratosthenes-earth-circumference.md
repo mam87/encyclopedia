@@ -4,7 +4,7 @@ title: إراتوستينس — الرجل الذي قاس محيط الأرض �
 category: science
 subcategory: earth
 keywords: [إراتوستينس, محيط الأرض, أسوان, سيين, الإسكندرية, مكتبة الإسكندرية, الانقلاب الصيفي, الستاديون, Eratosthenes, Earth circumference, Syene]
-related: [chimborazo-farthest-summit, al-idrisi-tabula-rogeriana, al-sufi-fixed-stars]
+related: [chimborazo-farthest-summit, al-idrisi-tabula-rogeriana, al-sufi-fixed-stars, antikythera-mechanism]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established

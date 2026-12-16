@@ -4,9 +4,9 @@ title: حديث «إنما الأعمال بالنيات» — مكانته وإ
 category: religion
 subcategory: hadith
 keywords: [إنما الأعمال بالنيات, النية, صحيح البخاري, عمر بن الخطاب, الحديث الغريب, يحيى بن سعيد الأنصاري, الأربعين النووية]
-related: [samarra-abbasid-capital, mutanabbi-death, ayat-al-kursi-greatest-verse, bilal-ibn-rabah, hadith-kalimatan-khafifatan, hadith-al-din-al-nasiha, hadith-jibril]
+related: [samarra-abbasid-capital, mutanabbi-death, ayat-al-kursi-greatest-verse, bilal-ibn-rabah, hadith-kalimatan-khafifatan, hadith-al-din-al-nasiha, hadith-jibril, hadith-la-yanzuru-ila-suwarikum]
 published: 2026-12-11
-reviewed: 2026-12-14
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: هذا الحديث هو أول حديث في صحيح البخاري، وعدّه العلماء من الأحاديث التي تقوم عليها أصول الإسلام. وهو صحيح متفق عليه، مع أنه في أول إسناده لم يُروَ إلا من طريق واحد.

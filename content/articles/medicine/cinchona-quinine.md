@@ -4,9 +4,9 @@ title: لحاء الكينا والكينين — دواء من الأنديز �
 category: medicine
 subcategory: history-of-medicine
 keywords: [الكينا, الكينين, الملاريا, البيرو, مسحوق اليسوعيين, كونتيسة تشينتشون, بيليتييه وكافنتو, جاوة, ماء التونيك, Cinchona, quinine, malaria, Jesuits' bark]
-related: [john-snow-broad-street-cholera, penicillin-discovery]
+related: [john-snow-broad-street-cholera, penicillin-discovery, tu-youyou-artemisinin]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-16
 reliability: mixed
 language: ar
 summary: لحاء شجرة الكينا من جبال الأنديز كان أول علاج فعّال للملاريا عرفته أوروبا في القرن السابع عشر، ثم استُخرج منه الكينين عام 1820. أما قصة شفاء كونتيسة تشينتشون التي سُميت الشجرة باسمها فيعدّها المؤرخون أسطورة.

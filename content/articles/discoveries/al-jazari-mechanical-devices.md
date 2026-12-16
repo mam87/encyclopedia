@@ -4,9 +4,9 @@ title: الجزري — مهندس آلات الماء وساعة الفيل
 category: discoveries
 subcategory: muslim-inventors
 keywords: [الجزري, الجامع بين العلم والعمل النافع في صناعة الحيل, ساعة الفيل, الأرتقيون, آمد, ديار بكر, Al-Jazari]
-related: [al-sufi-fixed-stars, ibn-al-nafis-pulmonary-circulation]
+related: [al-sufi-fixed-stars, ibn-al-nafis-pulmonary-circulation, antikythera-mechanism]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: مهندس من الجزيرة الفراتية (1136–1206)، عمل في بلاط الأرتقيين. وألّف سنة 1206 كتاباً يشرح فيه بالرسوم طريقة صنع الآلات التي صنعها بنفسه، ومنها ساعة الفيل الشهيرة.

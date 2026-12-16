@@ -4,9 +4,9 @@ title: قنديل البحر «الخالد» — الكائن الذي يعيد
 category: nature
 subcategory: animals
 keywords: [قنديل البحر الخالد, توريتوبسيس دورني, التمايز التحولي, البوليب, الشيخوخة, Turritopsis dohrnii, immortal jellyfish, transdifferentiation]
-related: [tardigrades-in-space, axolotl-xochimilco]
+related: [tardigrades-in-space, axolotl-xochimilco, octopus-three-hearts]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: قنديل بحر صغير لا يتجاوز عرضه 4.5 ملم، يستطيع حين يُجهد أو يجوع أن يعود من طوره البالغ إلى طور البوليب ويبدأ حياته من جديد. ولقب «الخالد» لا يعني أنه لا يموت، فهو يُؤكل ويهلك كغيره.
