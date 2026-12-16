@@ -1,1 +1,2675 @@
-[]
+[
+ {
+  "kind": "pubmed",
+  "pmid": "43168067",
+  "doi": "10.1093/clinchem/hvag184",
+  "title_en": "Assessing Apolipoprotein E in the Clinic: Current Evidence, Challenges, and Emerging Methods in Alzheimer Disease Detection.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168067/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43168064",
+  "doi": "10.1093/clinchem/hvag180",
+  "title_en": "Diagnosing and Monitoring the Health Consequences of Nitrous Oxide Abuse: A Review of Physiopathology and Clinico-Biological Relevance.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168064/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43146391",
+  "doi": "10.1093/clinchem/hvag181",
+  "title_en": "Incremental Clinical Value of Single-Molecule Nanopore Sequencing in Thalassemia Testing: A Prospective, Multicenter Study.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-07",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146391/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43133928",
+  "doi": "10.1093/clinchem/hvag172",
+  "title_en": "A New Certified Reference Material GBW09336 for Cardiac Troponin: Comprehensive Characterization and Value Assignment of All Subunits from the Recombinant Ternary Complex.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43133928/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42808234",
+  "doi": "10.1093/clinchem/hvag128",
+  "title_en": "How to Establish a Reference Interval: A Practical Approach.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42808234/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42678053",
+  "doi": "10.1093/clinchem/hvag097",
+  "title_en": "Optimal Positive Control Assays for Methylation-Specific PCR.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42678053/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42648313",
+  "doi": "10.1093/clinchem/hvag108",
+  "title_en": "Clinical Utility and Diagnostic Performance of (1→3)-β-D-Glucan in Invasive Mycoses.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42648313/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42621672",
+  "doi": "10.1093/clinchem/hvag098",
+  "title_en": "Distinguishing Acute Myocardial Infarction from Other Forms of Cardiac Injury with the Cardiac Troponin Long-T ITC Complex and High-Sensitivity Troponin I and T in Patients with Suspected Acute Coronary Syndrome: MERITnI Substudy.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42621672/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42551913",
+  "doi": "10.1093/clinchem/hvag089",
+  "title_en": "Enriching Microbial Cell-Free DNA in Clinical Metagenomics Using Epigenetic Filters.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42551913/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42545673",
+  "doi": "10.1093/clinchem/hvag094",
+  "title_en": "APOB to Estimated APOB Ratio for Screening for the APOE2 Genotype.",
+  "journal": "Clinical chemistry",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42545673/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42937532",
+  "doi": "10.1515/cclm-2026-1787",
+  "title_en": "Unlike most biomarkers, Lp(a) is far less forgiving on selectivity and metrological shortcomings.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-10-28",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42937532/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43191130",
+  "doi": "10.1515/cclm-2026-2017",
+  "title_en": "State of the art and the future of hemostasis testing.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-16",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191130/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43180969",
+  "doi": "10.1515/cclm-2026-1500",
+  "title_en": "Artificial intelligence-ready risk-based release-from-the-back regression-adjusted patient and internal dual quality control: the AirRapid quality control system.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180969/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179610",
+  "doi": "10.1515/cclm-2026-1093",
+  "title_en": "Development of a practical SYBR Green-based SuperSelective PCR assay for CYP2C19*2 genotyping.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179610/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179506",
+  "doi": "10.1515/cclm-2026-1186",
+  "title_en": "Defining \"normal\": establishing a reference cut-off value for serum 7α-hydroxy-4-cholesten-3-one quantified by liquid chromatography-mass spectrometry.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179506/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179504",
+  "doi": "10.1515/cclm-2026-1729",
+  "title_en": "Barriers and proposed solutions to effective internal quality control in resource-limited settings: an IFCC VOICE-IQC exploratory international qualitative survey.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179504/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179230",
+  "doi": "10.1515/cclm-2026-1643",
+  "title_en": "Checklist for laboratory error assessment reporting (CLEAR), on behalf of the EFLM Committee on Laboratory Error Database (C:LED).",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179230/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179115",
+  "doi": "10.1515/cclm-2026-1906",
+  "title_en": "Lipid droplets as a possible cause of false erythrocyturia on urine flow cytometry: a tertiary center experience.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179115/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43170512",
+  "doi": "10.1515/cclm-2026-1598",
+  "title_en": "Effects of 45 rare and four common hemoglobin variants on HbA(1c) measurements by five methods.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170512/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43170505",
+  "doi": "10.1515/cclm-2026-1154",
+  "title_en": "Can we improve antimicrobial therapy in patients with positive blood cultures using biomarkers? a focus on contamination.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170505/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43194341",
+  "doi": "10.1093/jalm/jfag203",
+  "title_en": "Evaluation of a Point-of-Care Instrument for Infliximab and Adalimumab Therapeutic Drug Monitoring in a Pediatric Setting.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-16",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194341/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43191668",
+  "doi": "10.1093/jalm/jfag199",
+  "title_en": "The Assessment of Interlaboratory Variation in the Clinical Performance of Prediction Models.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191668/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43191546",
+  "doi": "10.1093/jalm/jfag202",
+  "title_en": "Impact of Storage Time, Temperature, and Anticoagulant Choice on Whole-Blood Flow Cytometric Immunophenotyping.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191546/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43170552",
+  "doi": "10.1093/jalm/jfag185",
+  "title_en": "The Clinical Utility of Elevated Immunoglobulin-A to Deamidated Gliadin Peptide in the Diagnosis of Celiac Disease.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170552/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159333",
+  "doi": "10.1093/jalm/jfag190",
+  "title_en": "Circulating Secretoneurin Concentrations in the General Population: Data from the Akershus Cardiac Examination 1950 Study.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159333/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159231",
+  "doi": "10.1093/jalm/jfag193",
+  "title_en": "The Effect of a Freeze-Thaw Cycle and Remedial Mixing on Common Analytes in Primary Plasma and Serum Gel Tubes.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159231/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159222",
+  "doi": "10.1093/jalm/jfag191",
+  "title_en": "Analytical Evaluation of a Novel Point-of-Care Testing Device Designed for Assessment of N-Terminal pro-B-Type Natriuretic Peptide in Prehospital Settings.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159222/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159218",
+  "doi": "10.1093/jalm/jfag182",
+  "title_en": "Comparison of Immunoassays for sFlt-1 and PlGF in Preeclampsia Diagnosis: A Retrospective Multicenter UK Study across 6 NHS Laboratories.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159218/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43133822",
+  "doi": "10.1093/jalm/jfag192",
+  "title_en": "A Feasibility Study Evaluating Agentic Artificial Intelligence for Clinical Laboratory Analytics Tasks.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43133822/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43133805",
+  "doi": "10.1093/jalm/jfag194",
+  "title_en": "Practical Verification Framework for Self-Collected Vaginal Specimens for Primary Human Papilloma Virus Testing.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2026-12-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43133805/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43180170",
+  "doi": "10.1093/ajcp/aqag150",
+  "title_en": "Blood culture bottle fill volume as a quality indicator is dependent on method of measurement: a retrospective analysis.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180170/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43179164",
+  "doi": "10.1093/ajcp/aqag154",
+  "title_en": "Incidental neoplasms identified during medical kidney biopsies: a 7-year retrospective review from a single institution.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179164/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43171465",
+  "doi": "10.1093/ajcp/aqag138",
+  "title_en": "Use of procalcitonin on the reduction of antibiotic duration in sepsis and septic shock following a health system initiative: a pre/post evaluation.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43171465/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43170787",
+  "doi": "10.1093/ajcp/aqag144",
+  "title_en": "Resolving morphology-molecular discordance in cancer diagnosis: an integrated pathology-laboratory framework for verification, reclassification, and clinical action.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170787/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43164595",
+  "doi": "10.1093/ajcp/aqag147",
+  "title_en": "The value of clinical laboratory testing: a survey of patient advocacy organizations.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164595/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43160688",
+  "doi": "10.1093/ajcp/aqag146",
+  "title_en": "Integrated molecular-pathologic risk reclassification in endometrial cancer: prognostic value of The Cancer Genome Atlas-based surrogate subgroups and their adjuvant-therapy implications in a large single-center cohort.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160688/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159568",
+  "doi": "10.1093/ajcp/aqag143",
+  "title_en": "Are there histopathologic correlates of small intestinal bacterial overgrowth per se?",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159568/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43153273",
+  "doi": "10.1093/ajcp/aqag142",
+  "title_en": "Clinical impact of broad-range molecular assays of bronchoalveolar lavage samples in pediatric patients: a retrospective study.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153273/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43137999",
+  "doi": "10.1093/ajcp/aqag141",
+  "title_en": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast carcinomas.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137999/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43137998",
+  "doi": "10.1093/ajcp/aqag136",
+  "title_en": "A graded-autonomy framework for human oversight in the artificial intelligence-driven clinical laboratory.",
+  "journal": "American journal of clinical pathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137998/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042964",
+  "doi": "10.5858/arpa.2025-0479-OA",
+  "title_en": "Length of Ischemic Time Is Critical for Accurate Determination of Homologous Recombination Capacity by Immunofluorescence Staining in Ovarian Cancer Formalin-Fixed Paraffin-Embedded Samples.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-17",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042964/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042967",
+  "doi": "10.5858/arpa.2026-0090-RA",
+  "title_en": "Virtual Staining in Digital Pathology: Image Co-registration, Generative Modeling, and Emerging Workflows-A Concept Paper From the Digital Pathology Association.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-16",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042967/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042993",
+  "doi": "10.5858/arpa.2026-0099-OA",
+  "title_en": "A No-Code Tool for De-identification of Digital Imaging and Communications in Medicine Whole-Slide Images: DICOM-WSI-De-Identifier.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042993/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042958",
+  "doi": "10.5858/arpa.2025-0573-OA",
+  "title_en": "A Molecular Study of Epithelioid Angiosarcoma: Malignant Transformation of Epithelioid Hemangioma Is a Rare Event.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-12",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042958/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042953",
+  "doi": "10.5858/arpa.2026-0116-RA",
+  "title_en": "Mimickers of Prostate Cancer: From Adenosis to Xanthoma.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-11",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042953/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042946",
+  "doi": "10.5858/arpa.2025-0301-OA",
+  "title_en": "Following the Paper Trail: Identification of Gaps in Reporting of Tissue-Based Genetic and Molecular Results in the Electronic Health Record.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042946/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042927",
+  "doi": "10.5858/arpa.2025-0416-CP",
+  "title_en": "Laboratory Capacity and Consideration for Use of Cervical Cancer Screening and Triage Tests: Cross-Sectional Survey Results of Laboratories Participating in the College of American Pathologists 2023 Gynecologic Cytopathology (PAP Education) Program.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-11-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042927/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042934",
+  "doi": "10.5858/arpa.2026-0024-OA",
+  "title_en": "Interference of Direct Bilirubin on Lymphocyte Subset Determination in Human Peripheral Blood by Flow Cytometry and Mitigation Strategies.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-10-30",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042934/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042963",
+  "doi": "10.5858/arpa.2025-0569-OA",
+  "title_en": "Correction of Platelet Count Bias in EDTA-PTCP by Reconstructing the Spatial Distribution of Platelets.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-10-29",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042963/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43042959",
+  "doi": "10.5858/arpa.2026-0182-OA",
+  "title_en": "Residual Pure Intralymphatic Breast Carcinoma After Neoadjuvant Therapy: Clinicopathologic Analysis and Comparative Outcomes Across Published Studies.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2026-10-29",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43042959/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43186727",
+  "doi": "10.1016/j.modpat.2026.101132",
+  "title_en": "DNA Methylation Profiling and Copy Number Analysis of Spindle Cell Lipomas and Atypical Spindle Cell/Pleomorphic Lipomatous Tumors.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186727/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43186726",
+  "doi": "10.1016/j.modpat.2026.101130",
+  "title_en": "A Shift to a Permissive, Hypomethylated State Underlies Loss of Epithelial Identity in SWI/SNF-deficient Dedifferentiated Endometrial Carcinoma.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186726/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43186725",
+  "doi": "10.1016/j.modpat.2026.101133",
+  "title_en": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186725/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43119208",
+  "doi": "10.1016/j.modpat.2026.101128",
+  "title_en": "From Complement to Triage: A qPCR-Detectable Methylation Panel to Augment WHO CNS5 Workflows in Adult-type Diffuse Gliomas.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119208/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43109982",
+  "doi": "10.1016/j.modpat.2026.101127",
+  "title_en": "Myoepithelial Type of Carcinoma Ex Pleomorphic Adenoma: Histogenetic Analysis of 50 Cases Proves Manifold Statistically Significant Discrepancies to Classical Salivary Duct Type.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-30",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109982/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43085664",
+  "doi": "10.1016/j.modpat.2026.101125",
+  "title_en": "Para-/Intra-Articular Chondrohamartomatous Tumor With Recurrent HMGA2 Rearrangements and Characteristic Methylation Profile.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-25",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085664/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43085663",
+  "doi": "10.1016/j.modpat.2026.101124",
+  "title_en": "PRAME in Primary Cardiac Angiosarcoma: Anatomic Site-specific Expression in 50 Angiosarcomas and Relevance to Antigen-directed Therapy.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-25",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085663/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43085662",
+  "doi": "10.1016/j.modpat.2026.101126",
+  "title_en": "TUBULAR INFILTRATIVE ACINAR CELL CARCINOMA: CLINICOPATHOLOGIC AND MOLECULAR ANALYSIS OF A DISTINCTIVE MIMIC OF DUCTAL ADENOCARCINOMA.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-25",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085662/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43078429",
+  "doi": "10.1016/j.modpat.2026.101123",
+  "title_en": "Diagnostic Utility of i(12p) for Distinguishing Somatic-Type Malignancies and Trophoblastic Tumors of Germ Cell Origin from True Somatic Neoplasms.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-24",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43078429/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43072554",
+  "doi": "10.1016/j.modpat.2026.101122",
+  "title_en": "TP53 Sequencing and High-Risk Human Papilloma Virus (HPV) Status in 30 Vulvar Squamous Cell Carcinomas With Rare Combinations of p16 and p53 Expression Patterns.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-11-23",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43072554/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43193131",
+  "doi": "10.1136/jcp-2026-211103",
+  "title_en": "MTAP for the practising pathologist: a primer.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193131/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43126659",
+  "doi": "10.1136/jcp-2026-210869",
+  "title_en": "Thyroglobulin washout testing in thyroid bed and cervical lymph node fine-needle aspirates: practical interpretative considerations.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126659/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43126658",
+  "doi": "10.1136/jcp-2026-210839",
+  "title_en": "Gene of the month: the PAX gene family.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126658/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43113173",
+  "doi": "10.1136/jcp-2026-210939",
+  "title_en": "RET immunohistochemistry for RET fusion triage in non-small cell lung carcinoma: manual scoring and artificial intelligence quantification.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113173/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43073036",
+  "doi": "10.1136/jcp-2026-210997",
+  "title_en": "Gross-directed margin sampling in treatment-naïve colorectal carcinoma: histologic yield and opportunities for resource reduction.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43073036/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43045489",
+  "doi": "10.1136/jcp-2026-210930",
+  "title_en": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43045489/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43039690",
+  "doi": "10.1136/jcp-2026-210990",
+  "title_en": "Improving robustness of foundation model classification of rhabdoid features in clear cell renal cell carcinoma through mimicker-aware training.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43039690/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43039689",
+  "doi": "10.1136/jcp-2026-210994",
+  "title_en": "Stability of thyrotropin receptor antibodies in centrifuged serum without aliquoting.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43039689/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43003682",
+  "doi": "10.1136/jcp-2026-210886",
+  "title_en": "Who helped read the slide? Patient disclosure in AI-assisted pathology.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43003682/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43003680",
+  "doi": "10.1136/jcp-2026-210795",
+  "title_en": "Optimising risk stratification for atypical glandular cells: insights from a large Chinese gynaecologic cohort.",
+  "journal": "Journal of clinical pathology",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43003680/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43081896",
+  "doi": "10.1002/cncy.70169",
+  "title_en": "Under-recognition of high-grade differentiated thyroid carcinoma on FNA: A multi-institutional cytomorphologic, histopathologic, and molecular correlation study.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43081896/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43049280",
+  "doi": "10.1002/cncy.70171",
+  "title_en": "Repeat FNA for risk stratification of atypia of undetermined significance in thyroid nodules: A population-based cohort without molecular testing.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43049280/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43049269",
+  "doi": "10.1002/cncy.70170",
+  "title_en": "Update on the impact of volume and cellularity on serous fluids: Nondiagnostic definitions and criteria for the upcoming International System v2.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43049269/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43031268",
+  "doi": "10.1002/cncy.70168",
+  "title_en": "Utilizing Afirma GRID scores to further stratify genomic sequencing classifier-suspicious thyroid nodules.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43031268/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43006245",
+  "doi": "10.1002/cncy.70165",
+  "title_en": "Implementation of a rapid onsite molecular adequacy protocol for endoscopic ultrasound-guided sampling of pancreatic ductal adenocarcinoma.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43006245/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42973121",
+  "doi": "10.1002/cncy.70164",
+  "title_en": "Beyond morphology: Toward integrated risk assessment in urinary cytology.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42973121/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42965303",
+  "doi": "10.1002/cncy.70167",
+  "title_en": "Diagnostic utility of cytologic sampling for main pancreatic duct abnormalities: A decade of institutional experience.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42965303/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42902931",
+  "doi": "10.1002/cncy.70150",
+  "title_en": "Non-small cell lung carcinoma and its mimics on cytology and small biopsy samples: a practical approach aligned with the WHO Reporting System.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42902931/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42865068",
+  "doi": "10.1002/cncy.70159",
+  "title_en": "Evaluating immunocytochemistry performance in lung cancer cytology: An IASLC Cytology Working Group study.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Evaluation Study"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42865068/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42851084",
+  "doi": "10.1002/cncy.70160",
+  "title_en": "Preanalytical variables affect predictive immunohistochemical biomarker testing in non-small cell lung carcinoma cytology specimens.",
+  "journal": "Cancer cytopathology",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42851084/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43182383",
+  "doi": "10.1016/j.jpi.2026.100768",
+  "title_en": "Benefits of whole-slide imaging for medicolegal pathology review.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182383/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43169540",
+  "doi": "10.1016/j.jpi.2026.100766",
+  "title_en": "Robust whole-slide image representations for cross-institution generalization.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-27",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169540/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43168932",
+  "doi": "10.1016/j.jpi.2026.100764",
+  "title_en": "Multicenter evaluation of deep learning architectures for nuclear instance segmentation and cytological categorization in oral brush cytology.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-26",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168932/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43182404",
+  "doi": "10.1016/j.jpi.2026.100765",
+  "title_en": "SAFE-mitosis: A risk-aware uncertainty-guided reinforcement learning framework for mitotic figure classification.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-24",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182404/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43146359",
+  "doi": "10.1016/j.jpi.2026.100763",
+  "title_en": "From whole-slide prediction to compact visual evidence: Spatial and functional assessment of attention-selected patches.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-23",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146359/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43169524",
+  "doi": "10.1016/j.jpi.2026.100760",
+  "title_en": "Diagnostic accuracy and clinical recommendation capabilities of a generative pre-trained transformer model in cases of suspected hemoglobinopathies.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-22",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169524/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43146344",
+  "doi": "10.1016/j.jpi.2026.100759",
+  "title_en": "Deep learning-assisted detection of interlobular bile duct loss in liver whole-slide images from a primary biliary cholangitis mouse model.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-22",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146344/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43146248",
+  "doi": "10.1016/j.jpi.2026.100762",
+  "title_en": "Machine learning models to predict biochemical relapse based on hematoxylin-eosin staining in patients with prostate cancer. A scoping review.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-22",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146248/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43140943",
+  "doi": "10.1016/j.jpi.2026.100761",
+  "title_en": "Impact of artificial intelligence on diagnostic accuracy, interpretation time, and diagnostic uncertainty in prostate biopsy evaluation.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-22",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140943/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43150949",
+  "doi": "10.1016/j.jpi.2026.100755",
+  "title_en": "Empirical evaluation of deep learning-based feature extractors for object retrieval in digital pathology.",
+  "journal": "Journal of pathology informatics",
+  "published": "2026-11-17",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150949/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43188692",
+  "doi": "10.1111/ijlh.70307",
+  "title_en": "Metabolomic, Inflammatory, and Oxidative Effects of Iron Overload in Beta-Thalassemia Major Patients.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188692/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43145768",
+  "doi": "10.1111/ijlh.70308",
+  "title_en": "Comprehensive Molecular Analysis in Children With Hemophagocytic Lymphohistiocytosis Using Whole-Exome Sequencing.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145768/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43145728",
+  "doi": "10.1111/ijlh.70303",
+  "title_en": "How I Validated and Implemented the Quantra Viscoelastic Device for Use in Pediatric Surgical Patients.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-06",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145728/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43140331",
+  "doi": "10.1111/ijlh.70298",
+  "title_en": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-05",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43122681",
+  "doi": "10.1111/ijlh.70304",
+  "title_en": "Stability of Complete Blood Count Parameters Under Different Storage Conditions: A Whole-Blood Pool Model.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122681/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43119041",
+  "doi": "10.1111/ijlh.70302",
+  "title_en": "Ethnicity-Specific Neutrophil Count Reference Intervals in the United Kingdom: Reducing Disproportionate Classification While Moving Towards Duffy-Informed Interpretation.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119041/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42604788",
+  "doi": "10.1111/ijlh.70224",
+  "title_en": "mi-RNA-mRNA Alterations in Sorted T-Cells of Acquired Aplastic Anemia: Validating the Observations of a Pilot Study.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42604788/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42604760",
+  "doi": "10.1111/ijlh.70223",
+  "title_en": "Assessment of Thrombin Generation in Pediatric Patients on Extracorporeal Life Support: Impact of Bivalirudin and Other Anticoagulants.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42604760/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42599131",
+  "doi": "10.1111/ijlh.70225",
+  "title_en": "CEBPA and DNMT3A Methylation and Expression Profiles Predict Survival in Acute Myeloid Leukemia.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42599131/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42591029",
+  "doi": "10.1111/ijlh.70219",
+  "title_en": "Diagnostic Utility of Complete Blood Count Indices in Ferritin-Defined Microcytosis Among United States Women Aged 18-49 Years.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42591029/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43188990",
+  "doi": "10.1111/trf.70501",
+  "title_en": "Massive transfusion in trauma patients with and without massive transfusion protocol activation at an urban level I trauma center.",
+  "journal": "Transfusion",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188990/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43188746",
+  "doi": "10.1111/trf.70499",
+  "title_en": "Frequency of moderate and low risk red blood cell alloantibodies associated with fetal anemia in pregnancy in the United States.",
+  "journal": "Transfusion",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188746/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43188713",
+  "doi": "10.1111/trf.70503",
+  "title_en": "Establishment and preliminary results of a German registry for prehospital transfusions.",
+  "journal": "Transfusion",
+  "published": "2026-12-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188713/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43168075",
+  "doi": "10.1111/trf.70493",
+  "title_en": "Hemoglobin A retention in patients with sickle cell anemia on chronic exchange therapy is associated with modifiable procedural and component variables.",
+  "journal": "Transfusion",
+  "published": "2026-12-10",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168075/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43145711",
+  "doi": "10.1111/trf.70497",
+  "title_en": "Evaluating the clinical significance of alloantibodies against GP.Mur using flow cytometry phagocytosis assay.",
+  "journal": "Transfusion",
+  "published": "2026-12-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145711/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43145673",
+  "doi": "10.1111/trf.70492",
+  "title_en": "Let the good veins roll: A retrospective outcome analysis of replacement and memorial blood drives across the Gulf Coast of the United States.",
+  "journal": "Transfusion",
+  "published": "2026-12-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145673/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43127891",
+  "doi": "10.1111/trf.70490",
+  "title_en": "Febrile non-hemolytic transfusion reactions as a clinical signal of HLA-mediated platelet refractoriness.",
+  "journal": "Transfusion",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127891/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43127853",
+  "doi": "10.1111/trf.70494",
+  "title_en": "Use of unrelated donors from the Canadian Blood Services Stem Cell Registry for international patients: Comparison to donor usage in Canada.",
+  "journal": "Transfusion",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127853/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43122336",
+  "doi": "10.1111/trf.70491",
+  "title_en": "Group O RhD-negative red blood cell stewardship: Inventory-related drivers of use in non-O RhD-negative recipients.",
+  "journal": "Transfusion",
+  "published": "2026-12-02",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122336/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43121018",
+  "doi": "10.1111/trf.70488",
+  "title_en": "Massive transfusion and subsequent live birth rates in females of reproductive age: A nationwide Swedish cohort study.",
+  "journal": "Transfusion",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121018/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43170563",
+  "doi": "10.1128/jcm.00665-26",
+  "title_en": "Suboptimal field performance of Truenat MTB drug-resistance assays for detection of isoniazid-, fluoroquinolone-, and bedaquiline-resistant tuberculosis in sub-Saharan Africa.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170563/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43164869",
+  "doi": "10.1128/jcm.00808-26",
+  "title_en": "Sensitive, specific, and practical: multiplexed amplicon sequencing for efficacy assessment in antimalarial clinical trials.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-10",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164869/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43164859",
+  "doi": "10.1128/jcm.00777-26",
+  "title_en": "Clinical validation of the IBMP Biomol HPV high-risk assay for use in primary cervical cancer screening.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-10",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164859/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43164825",
+  "doi": "10.1128/jcm.00716-26",
+  "title_en": "Rapid and sensitive real-time RT-PCR point-of-care system for detection and differentiation of influenza A and B, RSV, and SARS-CoV-2.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-10",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164825/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43159355",
+  "doi": "10.1128/jcm.01245-26",
+  "title_en": "Nationwide surveillance of sexually transmitted infection agents and Mycoplasma genitalium macrolide resistance mutations in men who have sex with men using at-home urine and rectal swab self-collection.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159355/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43012555",
+  "doi": "10.1128/jcm.00360-26",
+  "title_en": "Analytical performance and workflow impact of the FASTinov QUICKprep kit for direct bacterial identification and antimicrobial susceptibility testing from positive blood cultures.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article",
+   "Evaluation Study"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43012555/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43012548",
+  "doi": "10.1128/jcm.01056-26",
+  "title_en": "A dual-target qPCR coupled with high-resolution melting analysis for direct strain discrimination within the Leishmania donovani complex.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43012548/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43012543",
+  "doi": "10.1128/jcm.01436-26",
+  "title_en": "A core genome multilocus sequence typing scheme for Bacteroides fragilis: insights into population structure and genomic epidemiology.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43012543/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43012540",
+  "doi": "10.1128/jcm.01249-26",
+  "title_en": "Assessment of BioFire Gastrointestinal Panel unconfirmed positive results for enteropathogenic bacteria and Norovirus and accuracy of a post-analytical algorithm to mitigate unconfirmed results.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-12-09",
+  "pubtypes": [
+   "Journal Article",
+   "Evaluation Study"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43012540/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43098352",
+  "doi": "10.1016/j.jmoldx.2026.10.009",
+  "title_en": "An Automated Microfluidic Next-Generation Sequencing System for Sensitive and Standardized Detection: A Comprehensive Analytical and Clinical Validation.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-07",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43098352/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43098351",
+  "doi": "10.1016/j.jmoldx.2026.11.002",
+  "title_en": "A Novel Scoring System for Systematic Assessment of Functional Studies of KCNQ1 Variants.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43098351/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42874913",
+  "doi": "10.1016/j.jmoldx.2026.09.002",
+  "title_en": "Presubmission Pathologic Quality Control for FoundationOne CDx Comprehensive Genomic Profiling.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42874913/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42790700",
+  "doi": "10.1016/j.jmoldx.2026.09.001",
+  "title_en": "Clonal Relatedness Index: Practical and Reliable Tool for Establishing Clonal Relatedness in Gastrointestinal, Hepatopancreaticobiliary, and Peritoneal Carcinomas.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42790700/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42772410",
+  "doi": "10.1016/j.jmoldx.2026.08.005",
+  "title_en": "The 10-Year Evolution of Sherloc, a Points-Based Framework for Genetic Variant Classification.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42772410/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42727690",
+  "doi": "10.1016/j.jmoldx.2026.08.002",
+  "title_en": "The Effect of Unique Molecular Identifier Family Size Using Tumor-Informed Circulating Tumor DNA Analysis in Childhood Cancers.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42727690/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42727689",
+  "doi": "10.1016/j.jmoldx.2026.08.004",
+  "title_en": "Long-Read Sequencing Resolves Complex CYP21A2 Variants and Identifies 2+0 Carriers in 21-Hydroxylase Deficiency.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42727689/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42727688",
+  "doi": "10.1016/j.jmoldx.2026.08.003",
+  "title_en": "Toward a Robust Cell-Free DNA Isolation Protocol for Next-Generation Sequencing Applications in a Clinical Molecular Diagnostics Setting.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42727688/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43103467",
+  "doi": "10.1016/j.jmoldx.2026.10.010",
+  "title_en": "Multisite Evaluation of an Amplification-Based Nanopore Sequencing Solution to Analyze Challenging Clinically Relevant Variants in Genes Associated with Hereditary Diseases.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-11-27",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103467/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43051586",
+  "doi": "10.1016/j.jmoldx.2026.10.008",
+  "title_en": "Gaps in the Diagnostic Pathway Lead to Missed Opportunities for Cancer Prevention and Early Detection of Lynch Syndrome.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-11-19",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43051586/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43061281",
+  "doi": "10.1007/s44164-026-00162-6",
+  "title_en": "Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.",
+  "journal": "In vitro models",
+  "published": "2026-11-18",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "In Vitro Model",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43061281/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43057534",
+  "doi": "10.1016/j.jad.2026.122759",
+  "title_en": "Demoralization syndrome in hemodialysis patients: Development and validation of an interpretable machine learning prediction model.",
+  "journal": "Journal of affective disorders",
+  "published": "2027-02-15",
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "source": "J Affect Disord",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43057534/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43051089",
+  "doi": "10.1016/j.compbiolchem.2026.109575",
+  "title_en": "Deciphering mitochondrial dysfunction and circadian rhythm-related pathogenic patterns for the pathogenesis of Kawasaki Disease and corresponding nursing therapeutic enrichment: Evidence from machine learning-driven multi-omics and clinical validation.",
+  "journal": "Computational biology and chemistry",
+  "published": "2027-02-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Comput Biol Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43051089/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42982359",
+  "doi": "10.1016/j.cellsig.2026.112990",
+  "title_en": "An anti-invasion endogenous tRNA-derived small RNA (3'-tRF(AlaAGC)) alleviates endometriosis by suppressing MCCC1 mediated EMT.",
+  "journal": "Cellular signalling",
+  "published": "2027-02-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cell Signal",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42982359/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42976572",
+  "doi": "10.1016/j.compbiolchem.2026.109530",
+  "title_en": "Monotonic additive modeling reveals candidate biomarkers of cardio-renal-metabolic disorder susceptibility.",
+  "journal": "Computational biology and chemistry",
+  "published": "2027-02-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Comput Biol Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42976572/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43146368",
+  "doi": "10.1016/j.ekir.2026.107176",
+  "title_en": "Machine Learning Applications in IgA Nephropathy.",
+  "journal": "Kidney international reports",
+  "published": "2026-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Kidney Int Rep",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146368/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43078309",
+  "doi": "10.1016/j.trsl.2026.11.006",
+  "title_en": "Beyond amyloid in Alzheimer's disease: a multiscale evidence-based review of pathogenesis, biomarkers, and emerging therapeutics.",
+  "journal": "Translational research : the journal of laboratory and clinical medicine",
+  "published": "2027-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Transl Res",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43078309/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43051025",
+  "doi": "10.1016/j.ejrad.2026.113274",
+  "title_en": "An accessible efficient intervertebral disc vision-language model training strategy with LLM-based retrieval method for spine MRI report generation.",
+  "journal": "European journal of radiology",
+  "published": "2027-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Eur J Radiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43051025/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43002897",
+  "doi": "10.1016/j.clinimag.2026.110982",
+  "title_en": "Toward a unified computational representation of lung cancer: from radiomics and pathomics to multimodal AI.",
+  "journal": "Clinical imaging",
+  "published": "2027-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Imaging",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43002897/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43002824",
+  "doi": "10.1016/j.ajem.2026.11.001",
+  "title_en": "Integration of multimodal large language models into point-of-care ultrasound documentation: A pilot study.",
+  "journal": "The American journal of emergency medicine",
+  "published": "2027-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Am J Emerg Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43002824/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42520628",
+  "doi": "10.1016/j.jpba.2026.117669",
+  "title_en": "Validation of a rapid semi-automated method for monitoring alcohol abuse by phosphatidylethanol (16:0/18:1) LC-MS/MS determination in dried blood spots.",
+  "journal": "Journal of pharmaceutical and biomedical analysis",
+  "published": "2026-12-15",
+  "pubtypes": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "source": "J Pharm Biomed Anal",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42520628/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42234863",
+  "doi": "10.1080/10408363.2026.2678823",
+  "title_en": "Advancing patient safety through laboratory quality indicators in clinical pathology.",
+  "journal": "Critical reviews in clinical laboratory sciences",
+  "published": "2026-12-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Crit Rev Clin Lab Sci",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42234863/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43103759",
+  "doi": "10.1136/bmjopen-2026-122787",
+  "title_en": "Diagnostic capacity for haematological malignancies in Lagos State public hospitals: a descriptive cross-sectional gap analysis against WHO and ISO 15189 standards.",
+  "journal": "BMJ open",
+  "published": "2026-11-27",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "BMJ Open",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103759/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42396997",
+  "doi": "10.1515/cclm-2026-0661",
+  "title_en": "Ethical evaluation of reflex and reflective testing in conformity with ISO 15189:2022 at the value-based laboratory medicine era.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-07-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42396997/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42319994",
+  "doi": "10.1515/cclm-2026-0193",
+  "title_en": "A realistic and sustainable clinical laboratory waste management: challenges and opportunities in resource - limited settings.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2026-06-22",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42319994/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43051395",
+  "doi": "10.1016/j.cca.2026.122983",
+  "title_en": "LabRI: A data-source-agnostic, multi-method statistical consensus framework for laboratory reference interval estimation.",
+  "journal": "Clinica chimica acta; international journal of clinical chemistry",
+  "published": "2026-11-19",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chim Acta",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43051395/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43116039",
+  "doi": "",
+  "title_en": "Evaluation of Infectious Disease Immunoassays for HIV 1/2 Ab-Ag Combo and Syphilis Ab on Alinity i, Maglumi X3 and CL-1200i CLIA Systems.",
+  "journal": "EJIFCC",
+  "published": "2026-11-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "EJIFCC",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116039/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "43116004",
+  "doi": "",
+  "title_en": "Medical Laboratory Accreditation Programs: A Comparative Review of International and National Frameworks.",
+  "journal": "EJIFCC",
+  "published": "2026-11-06",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "EJIFCC",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116004/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-16",
+  "mode": "latest",
+  "failures": 1
+ }
+]

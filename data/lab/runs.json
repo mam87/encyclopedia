@@ -1,1 +1,706 @@
-[]
+[
+ {
+  "run_id": "49844243032",
+  "started": "2026-12-16T16:18:43+00:00",
+  "mode": "latest",
+  "batch": 20,
+  "sources": [
+   {
+    "source": "\"Clin Chem\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Clin Chem Lab Med\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"J Appl Lab Med\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Am J Clin Pathol\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Arch Pathol Lab Med\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Mod Pathol\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"J Clin Pathol\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Lab Med\"[ta]",
+    "ok": true,
+    "found": 0
+   },
+   {
+    "source": "\"Cancer Cytopathol\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"J Pathol Inform\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Int J Lab Hematol\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"Transfusion\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"J Clin Microbiol\"[ta]",
+    "ok": true,
+    "found": 9
+   },
+   {
+    "source": "\"J Mol Diagn\"[ta]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "(\"artificial intelligence\"[tiab] OR \"machine learning\"[tiab]",
+    "ok": true,
+    "found": 10
+   },
+   {
+    "source": "\"ISO 15189\"[tiab] OR (\"accreditation\"[tiab] AND \"medical lab",
+    "ok": true,
+    "found": 9
+   },
+   {
+    "source": "FDA",
+    "ok": true,
+    "found": 0
+   },
+   {
+    "source": "WHO",
+    "ok": true,
+    "found": 0
+   },
+   {
+    "source": "CDC",
+    "ok": true,
+    "found": 0
+   }
+  ],
+  "collected": 147,
+  "duplicates": 1,
+  "added": 0,
+  "added_ids": [],
+  "rejected": [
+   {
+    "title": "Demoralization syndrome in hemodialysis patients: Development and validation of an interpretable machine learning predic",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i2kVzYCDsir5azGD37, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Deciphering mitochondrial dysfunction and circadian rhythm-related pathogenic patterns for the pathogenesis of Kawasaki ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i2rk383qnPTNhhPMuC, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "An anti-invasion endogenous tRNA-derived small RNA (3'-tRF(AlaAGC)) alleviates endometriosis by suppressing MCCC1 mediat",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i2xjTJMnysCebQtdCG, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Monotonic additive modeling reveals candidate biomarkers of cardio-renal-metabolic disorder susceptibility.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i35CPGhFZHu3eW95nc, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Beyond amyloid in Alzheimer's disease: a multiscale evidence-based review of pathogenesis, biomarkers, and emerging ther",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3B95E7RkoiYKEHSLU, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "An accessible efficient intervertebral disc vision-language model training strategy with LLM-based retrieval method for ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3H51x2frFRdt8dhXt, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Toward a unified computational representation of lung cancer: from radiomics and pathomics to multimodal AI.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3P5B7CXHDhVP78sJz, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Integration of multimodal large language models into point-of-care ultrasound documentation: A pilot study.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3V2MRmukmpZJqhjXA, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "State of the art and the future of hemostasis testing.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3azH7WqvVxnkSm3oF, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Evaluation of a Point-of-Care Instrument for Infliximab and Adalimumab Therapeutic Drug Monitoring in a Pediatric Settin",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3gsz88GZqvLRTDtNe, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The Assessment of Interlaboratory Variation in the Clinical Performance of Prediction Models.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3nquyzB6AUZSNrNYg, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Impact of Storage Time, Temperature, and Anticoagulant Choice on Whole-Blood Flow Cytometric Immunophenotyping.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3tn6xkEAj6tgyFjgk, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "MTAP for the practising pathologist: a primer.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i3zk2YEYBFeu7AUv9i, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Thyroglobulin washout testing in thyroid bed and cervical lymph node fine-needle aspirates: practical interpretative con",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i46fioghLzdstyr2AG, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Gene of the month: the PAX gene family.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4CdQ2WA7ThY5g5YDM, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "RET immunohistochemistry for RET fusion triage in non-small cell lung carcinoma: manual scoring and artificial intellige",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4JeYa92TzPXb2q7ka, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Gross-directed margin sampling in treatment-naïve colorectal carcinoma: histologic yield and opportunities for resource ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4Qcy1cpgHABvudBvd, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4WZQKCmSkcDKsyBaW, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Improving robustness of foundation model classification of rhabdoid features in clear cell renal cell carcinoma through ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4cX5nzWgsBwv4pnqT, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Stability of thyrotropin receptor antibodies in centrifuged serum without aliquoting.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4j3ywwcXweXMPAQn4, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Who helped read the slide? Patient disclosure in AI-assisted pathology.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4pwhNeWPHkjkFBCZ7, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Optimising risk stratification for atypical glandular cells: insights from a large Chinese gynaecologic cohort.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i4wQszEDXsHwJJXjoT, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Massive transfusion in trauma patients with and without massive transfusion protocol activation at an urban level I trau",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i53WVhTThdpHwgyavy, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Validation of a rapid semi-automated method for monitoring alcohol abuse by phosphatidylethanol (16:0/18:1) LC-MS/MS det",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i59QCtkw5oYQviFCEy, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Artificial intelligence-ready risk-based release-from-the-back regression-adjusted patient and internal dual quality con",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5Fb29siEyusBjR5gg, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Development of a practical SYBR Green-based SuperSelective PCR assay for CYP2C19*2 genotyping.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5MUyvEUHMNBRFfQzz, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Defining \"normal\": establishing a reference cut-off value for serum 7α-hydroxy-4-cholesten-3-one quantified by liquid ch",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5TpyJXzZjihR1Qbxt, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Barriers and proposed solutions to effective internal quality control in resource-limited settings: an IFCC VOICE-IQC ex",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5ZmQrkvkxkP2gwtay, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Checklist for laboratory error assessment reporting (CLEAR), on behalf of the EFLM Committee on Laboratory Error Databas",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5fhMdkfiKGV7kRB9o, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Lipid droplets as a possible cause of false erythrocyturia on urine flow cytometry: a tertiary center experience.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5mkjK9Q5XY7oEbuBP, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Effects of 45 rare and four common hemoglobin variants on HbA(1c) measurements by five methods.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5sdSxuVp3cPdpBqpq, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Can we improve antimicrobial therapy in patients with positive blood cultures using biomarkers? a focus on contamination",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i5ycckeSoVrFLTvVDL, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "DNA Methylation Profiling and Copy Number Analysis of Spindle Cell Lipomas and Atypical Spindle Cell/Pleomorphic Lipomat",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i65mhSHnGmQBB6tbN3, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A Shift to a Permissive, Hypomethylated State Underlies Loss of Epithelial Identity in SWI/SNF-deficient Dedifferentiate",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6CDeH3PStSLPBWrvd, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentat",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6JmYYKermPW6wz8WQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Metabolomic, Inflammatory, and Oxidative Effects of Iron Overload in Beta-Thalassemia Major Patients.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6QjihfsCWtxasU3NM, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Frequency of moderate and low risk red blood cell alloantibodies associated with fetal anemia in pregnancy in the United",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6WvHXdk5KL6ge3CSx, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Establishment and preliminary results of a German registry for prehospital transfusions.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6eCqLEfAQEYaNc9Va, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Assessing Apolipoprotein E in the Clinic: Current Evidence, Challenges, and Emerging Methods in Alzheimer Disease Detect",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6mriFz1j3bC6xvGZE, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnosing and Monitoring the Health Consequences of Nitrous Oxide Abuse: A Review of Physiopathology and Clinico-Biolog",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6tLPe6HFTRV1BbD3K, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The Clinical Utility of Elevated Immunoglobulin-A to Deamidated Gliadin Peptide in the Diagnosis of Celiac Disease.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i6zGpz2s4xCC3wWJgj, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Suboptimal field performance of Truenat MTB drug-resistance assays for detection of isoniazid-, fluoroquinolone-, and be",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i76VPKw7CbATV5M6vw, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Hemoglobin A retention in patients with sickle cell anemia on chronic exchange therapy is associated with modifiable pro",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7CQLKmhLa86CYpjKL, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Sensitive, specific, and practical: multiplexed amplicon sequencing for efficacy assessment in antimalarial clinical tri",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7JbA8MMvjbjE9B8mS, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Clinical validation of the IBMP Biomol HPV high-risk assay for use in primary cervical cancer screening.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7R6KkDz5APtcv6BGp, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Rapid and sensitive real-time RT-PCR point-of-care system for detection and differentiation of influenza A and B, RSV, a",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7Wz3CY1WN2X19qNVp, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Circulating Secretoneurin Concentrations in the General Population: Data from the Akershus Cardiac Examination 1950 Stud",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7cwTjegXACNXsLoqx, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The Effect of a Freeze-Thaw Cycle and Remedial Mixing on Common Analytes in Primary Plasma and Serum Gel Tubes.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7iqv84WBQCyikfyQz, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Analytical Evaluation of a Novel Point-of-Care Testing Device Designed for Assessment of N-Terminal pro-B-Type Natriuret",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7r2WjiVJ8rkouM2TQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Comparison of Immunoassays for sFlt-1 and PlGF in Preeclampsia Diagnosis: A Retrospective Multicenter UK Study across 6 ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i7x69TB3Ja4u6f72Be, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Nationwide surveillance of sexually transmitted infection agents and Mycoplasma genitalium macrolide resistance mutation",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8492nnyPGmgHJL7zL, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Analytical performance and workflow impact of the FASTinov QUICKprep kit for direct bacterial identification and antimic",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8ADejQ3jaXB1c3eiu, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A dual-target qPCR coupled with high-resolution melting analysis for direct strain discrimination within the Leishmania ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8GD4RgJN3VucMtC66, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A core genome multilocus sequence typing scheme for Bacteroides fragilis: insights into population structure and genomic",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8NBEniL6wDcCKtcqK, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Assessment of BioFire Gastrointestinal Panel unconfirmed positive results for enteropathogenic bacteria and Norovirus an",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8UbCdT2xW6v9B5Bmd, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Incremental Clinical Value of Single-Molecule Nanopore Sequencing in Thalassemia Testing: A Prospective, Multicenter Stu",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8aZcz4pmA6fACFGJ7, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "An Automated Microfluidic Next-Generation Sequencing System for Sensitive and Standardized Detection: A Comprehensive An",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8gRbMjGsmyopzWLyK, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Comprehensive Molecular Analysis in Children With Hemophagocytic Lymphohistiocytosis Using Whole-Exome Sequencing.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8nUDzRh3YUFpS3uVW, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "How I Validated and Implemented the Quantra Viscoelastic Device for Use in Pediatric Surgical Patients.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8tRf82N22N7gktWr4, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Evaluating the clinical significance of alloantibodies against GP.Mur using flow cytometry phagocytosis assay.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i8zPas4UVSZDpEVxk7, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Let the good veins roll: A retrospective outcome analysis of replacement and memorial blood drives across the Gulf Coast",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i96CpvgwqdovuZMGH1, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analys",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9C929yLy6KBZP9MEk, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A New Certified Reference Material GBW09336 for Cardiac Troponin: Comprehensive Characterization and Value Assignment of",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9J6CHWjbxPf6VvUM5, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A Feasibility Study Evaluating Agentic Artificial Intelligence for Clinical Laboratory Analytics Tasks.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9QVR8ZRcfbuz3hV5t, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Practical Verification Framework for Self-Collected Vaginal Specimens for Primary Human Papilloma Virus Testing.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9WaHVWq38VCza1CVy, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "How to Establish a Reference Interval: A Practical Approach.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9dCQEfKn8FHUkwfyh, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Optimal Positive Control Assays for Methylation-Specific PCR.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9jDnvVmyE3DDSZtLm, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Clinical Utility and Diagnostic Performance of (1→3)-β-D-Glucan in Invasive Mycoses.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9q9zF4WndvgKNkG6W, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Distinguishing Acute Myocardial Infarction from Other Forms of Cardiac Injury with the Cardiac Troponin Long-T ITC Compl",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5i9weQkSwbJgR3fHzBb, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Enriching Microbial Cell-Free DNA in Clinical Metagenomics Using Epigenetic Filters.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iA3dpWWSuQ6XjGk3be, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "APOB to Estimated APOB Ratio for Screening for the APOE2 Genotype.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iA9ZWhrBJ1xwYkDZud, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Stability of Complete Blood Count Parameters Under Different Storage Conditions: A Whole-Blood Pool Model.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAFesr7CSv2TtkfKuV, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Febrile non-hemolytic transfusion reactions as a clinical signal of HLA-mediated platelet refractoriness.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAMYLmgGsWsxwzRJyC, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Use of unrelated donors from the Canadian Blood Services Stem Cell Registry for international patients: Comparison to do",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iATZF9F1PH4ZwX1HKe, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Group O RhD-negative red blood cell stewardship: Inventory-related drivers of use in non-O RhD-negative recipients.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAZyCqK8q7ywhdVbuV, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Blood culture bottle fill volume as a quality indicator is dependent on method of measurement: a retrospective analysis.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAgTPPGaVrBQQxuS93, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Incidental neoplasms identified during medical kidney biopsies: a 7-year retrospective review from a single institution.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAncUDtNM5CVx11k3d, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Use of procalcitonin on the reduction of antibiotic duration in sepsis and septic shock following a health system initia",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iAtYQVQPSYNr9XMcom, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Resolving morphology-molecular discordance in cancer diagnosis: an integrated pathology-laboratory framework for verific",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iB19XgDgQ4eBAFdokR, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The value of clinical laboratory testing: a survey of patient advocacy organizations.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iB7aymHLBRAed9gCHM, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Integrated molecular-pathologic risk reclassification in endometrial cancer: prognostic value of The Cancer Genome Atlas",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBH21a2UbN9AyypD62, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Are there histopathologic correlates of small intestinal bacterial overgrowth per se?",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBPPk8VjXRsFYsvn2R, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Clinical impact of broad-range molecular assays of bronchoalveolar lavage samples in pediatric patients: a retrospective",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBVqw8u2f3CwAqZZRK, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBcHdwj1uzTJonDegN, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A graded-autonomy framework for human oversight in the artificial intelligence-driven clinical laboratory.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBjCrxREZBMwmXuHPR, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "From Complement to Triage: A qPCR-Detectable Methylation Panel to Augment WHO CNS5 Workflows in Adult-type Diffuse Gliom",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBqQvMMRArBthP2J4m, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Under-recognition of high-grade differentiated thyroid carcinoma on FNA: A multi-institutional cytomorphologic, histopat",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iBwPaqtZEG7NMPx7qY, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Repeat FNA for risk stratification of atypia of undetermined significance in thyroid nodules: A population-based cohort ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iC3yUCSN5bN9qeB4bY, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Update on the impact of volume and cellularity on serous fluids: Nondiagnostic definitions and criteria for the upcoming",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCA1c9kQJzEpdrcCEd, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Utilizing Afirma GRID scores to further stratify genomic sequencing classifier-suspicious thyroid nodules.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCG3FckAWS75JWk9vn, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Implementation of a rapid onsite molecular adequacy protocol for endoscopic ultrasound-guided sampling of pancreatic duc",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCMxwu6BT83eo8Pf4J, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Benefits of whole-slide imaging for medicolegal pathology review.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCU7HjPhbUfL6RR2TN, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Ethnicity-Specific Neutrophil Count Reference Intervals in the United Kingdom: Reducing Disproportionate Classification ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCa3Ubdiwc6w3A4e24, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "mi-RNA-mRNA Alterations in Sorted T-Cells of Acquired Aplastic Anemia: Validating the Observations of a Pilot Study.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCg8bTDfkt4xDp2yjh, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Assessment of Thrombin Generation in Pediatric Patients on Extracorporeal Life Support: Impact of Bivalirudin and Other ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCniiiNhHzwRgPySXP, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "CEBPA and DNMT3A Methylation and Expression Profiles Predict Survival in Acute Myeloid Leukemia.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCtgQFwSL1cdcL6hog, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnostic Utility of Complete Blood Count Indices in Ferritin-Defined Microcytosis Among United States Women Aged 18-49",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iCzYs6jWywk1BQB5iy, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Massive transfusion and subsequent live birth rates in females of reproductive age: A nationwide Swedish cohort study.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iD6WYiPz8S42chxuKf, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A Novel Scoring System for Systematic Assessment of Functional Studies of KCNQ1 Variants.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDCuGN3aosCnfXBqum, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Presubmission Pathologic Quality Control for FoundationOne CDx Comprehensive Genomic Profiling.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDJrSsEa5TpHQGtc2p, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Clonal Relatedness Index: Practical and Reliable Tool for Establishing Clonal Relatedness in Gastrointestinal, Hepatopan",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDQsbPgEgLjbejmu6s, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The 10-Year Evolution of Sherloc, a Points-Based Framework for Genetic Variant Classification.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDWrGcWRMc5fGXzgiB, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "The Effect of Unique Molecular Identifier Family Size Using Tumor-Informed Circulating Tumor DNA Analysis in Childhood C",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDdJxJPFGureXtwSsA, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Long-Read Sequencing Resolves Complex CYP21A2 Variants and Identifies 2+0 Carriers in 21-Hydroxylase Deficiency.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDjJ889YXv1UPYhTWA, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Toward a Robust Cell-Free DNA Isolation Protocol for Next-Generation Sequencing Applications in a Clinical Molecular Dia",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDqiKz8eHSgW2Sgf3p, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Advancing patient safety through laboratory quality indicators in clinical pathology.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iDwnhfQnbAGfy5diFK, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Myoepithelial Type of Carcinoma Ex Pleomorphic Adenoma: Histogenetic Analysis of 50 Cases Proves Manifold Statistically ",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iE4CfnRruS6Dm2ofr8, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Robust whole-slide image representations for cross-institution generalization.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEABLDokh9bn4qpgR6, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Multisite Evaluation of an Amplification-Based Nanopore Sequencing Solution to Analyze Challenging Clinically Relevant V",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEGZZS55RJpAGM4Lq1, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnostic capacity for haematological malignancies in Lagos State public hospitals: a descriptive cross-sectional gap a",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iENfB3rNshAc5HZ8U1, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Multicenter evaluation of deep learning architectures for nuclear instance segmentation and cytological categorization i",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEUhZgxFe5DRRwScqu, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Para-/Intra-Articular Chondrohamartomatous Tumor With Recurrent HMGA2 Rearrangements and Characteristic Methylation Prof",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEaWZdnbHkBKSJxWEc, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "PRAME in Primary Cardiac Angiosarcoma: Anatomic Site-specific Expression in 50 Angiosarcomas and Relevance to Antigen-di",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEgZSfF1ELuamJ6VQz, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "TUBULAR INFILTRATIVE ACINAR CELL CARCINOMA: CLINICOPATHOLOGIC AND MOLECULAR ANALYSIS OF A DISTINCTIVE MIMIC OF DUCTAL AD",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEnT9ubai6DzA3VpJ6, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnostic Utility of i(12p) for Distinguishing Somatic-Type Malignancies and Trophoblastic Tumors of Germ Cell Origin f",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEtM7aKUvoiSauF1wu, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "SAFE-mitosis: A risk-aware uncertainty-guided reinforcement learning framework for mitotic figure classification.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iEzFZro8tJaQZwhTEr, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "TP53 Sequencing and High-Risk Human Papilloma Virus (HPV) Status in 30 Vulvar Squamous Cell Carcinomas With Rare Combina",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iF6EEXsZJA412rvctQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "From whole-slide prediction to compact visual evidence: Spatial and functional assessment of attention-selected patches.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFCKMRFXon8sRTPYeM, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnostic accuracy and clinical recommendation capabilities of a generative pre-trained transformer model in cases of s",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFJEoDvwdHLiEWEpDQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Deep learning-assisted detection of interlobular bile duct loss in liver whole-slide images from a primary biliary chola",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFQHgJWMDsbpzdCG3Y, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Machine learning models to predict biochemical relapse based on hematoxylin-eosin staining in patients with prostate can",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFWGqrgDwxxxbox4Zu, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Impact of artificial intelligence on diagnostic accuracy, interpretation time, and diagnostic uncertainty in prostate bi",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFcGFh98ezWqdD6m5n, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Gaps in the Diagnostic Pathway Lead to Missed Opportunities for Cancer Prevention and Early Detection of Lynch Syndrome.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFi8UbRyLj5efB6VKH, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "LabRI: A data-source-agnostic, multi-method statistical consensus framework for laboratory reference interval estimation",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFpDbWWy6z1doSD3pQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iFvLStvUs6iezJJLkb, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Length of Ischemic Time Is Critical for Accurate Determination of Homologous Recombination Capacity by Immunofluorescenc",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iG2KcK3poUY8sfM3K3, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Empirical evaluation of deep learning-based feature extractors for object retrieval in digital pathology.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iG8EJxiDhskYp6f3yi, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Virtual Staining in Digital Pathology: Image Co-registration, Generative Modeling, and Emerging Workflows-A Concept Pape",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGEsfYvYe6pDVM4o5Z, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A No-Code Tool for De-identification of Digital Imaging and Communications in Medicine Whole-Slide Images: DICOM-WSI-De-",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGLuJvtx1B5xqmDLys, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A Molecular Study of Epithelioid Angiosarcoma: Malignant Transformation of Epithelioid Hemangioma Is a Rare Event.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGSnGqb6kWwgNiUCpx, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Mimickers of Prostate Cancer: From Adenosis to Xanthoma.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGZKgLychE12METRq5, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Following the Paper Trail: Identification of Gaps in Reporting of Tissue-Based Genetic and Molecular Results in the Elec",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGfCeN93VT2XJVshV3, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Laboratory Capacity and Consideration for Use of Cervical Cancer Screening and Triage Tests: Cross-Sectional Survey Resu",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGm67H3Sp1RwctaZ9H, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Evaluation of Infectious Disease Immunoassays for HIV 1/2 Ab-Ag Combo and Syphilis Ab on Alinity i, Maglumi X3 and CL-12",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGs2nyXmaY38W3hTXF, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Medical Laboratory Accreditation Programs: A Comparative Review of International and National Frameworks.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iGy2TMqrJf276t8MzE, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Machine Learning Applications in IgA Nephropathy.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iH4vA7bmztfyuRMmQm, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Beyond morphology: Toward integrated risk assessment in urinary cytology.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHAqMXAXB1QBVbAgmo, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Diagnostic utility of cytologic sampling for main pancreatic duct abnormalities: A decade of institutional experience.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHGnnSFUhVqL9REwcL, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Non-small cell lung carcinoma and its mimics on cytology and small biopsy samples: a practical approach aligned with the",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHPB1mCv4SQb9x7pNo, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Evaluating immunocytochemistry performance in lung cancer cytology: An IASLC Cytology Working Group study.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHZswU3wXFsCTbW3EX, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Preanalytical variables affect predictive immunohistochemical biomarker testing in non-small cell lung carcinoma cytolog",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHftMCV7vssFL7pgGG, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Interference of Direct Bilirubin on Lymphocyte Subset Determination in Human Peripheral Blood by Flow Cytometry and Miti",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHnWDRGphVfcvD31xm, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Correction of Platelet Count Bias in EDTA-PTCP by Reconstructing the Spatial Distribution of Platelets.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHtNBriaeQqrtp5P7B, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Residual Pure Intralymphatic Breast Carcinoma After Neoadjuvant Therapy: Clinicopathologic Analysis and Comparative Outc",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iHzaFQHwHKagtRm1vQ, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Unlike most biomarkers, Lp(a) is far less forgiving on selectivity and metrological shortcomings.",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iJ6YRM1wKsQEYdXG8R, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "Ethical evaluation of reflex and reflective testing in conformity with ISO 15189:2022 at the value-based laboratory medi",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iJCUrU9vCxKsp4j1DF, path: /v1/messages, type: invalid_request_error)"
+   },
+   {
+    "title": "A realistic and sustainable clinical laboratory waste management: challenges and opportunities in resource - limited set",
+    "reason": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5iJKBgXyFALmj11ToLQ, path: /v1/messages, type: invalid_request_error)"
+   }
+  ],
+  "translation": "ok: model claude-sonnet-5-5",
+  "window": [
+   "2026-10-17",
+   "2026-12-16"
+  ],
+  "queue_size": 147,
+  "finished": "2026-12-16T16:22:46+00:00"
+ }
+]
