@@ -4,7 +4,7 @@ title: حديث «إن الله لا ينظر إلى صوركم وأموالكم
 category: religion
 subcategory: hadith
 keywords: [إن الله لا ينظر إلى صوركم, التقوى ها هنا, لا تحاسدوا, أبو هريرة, صحيح مسلم 2564, أعمال القلوب, hadith, Sahih Muslim]
-related: [hadith-innama-al-amal, hadith-la-yuminu-ahadukum, hadith-al-tuhur-shatr-al-iman]
+related: [hadith-innama-al-amal, hadith-la-yuminu-ahadukum, hadith-al-tuhur-shatr-al-iman, hadith-al-halal-bayyin]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established

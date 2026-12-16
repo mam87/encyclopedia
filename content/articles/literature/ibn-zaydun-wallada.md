@@ -4,7 +4,7 @@ title: ابن زيدون وولّادة بنت المستكفي — قصة حب 
 category: literature
 subcategory: arabic-poetry
 keywords: [ابن زيدون, ولادة بنت المستكفي, قرطبة, إشبيلية, ابن عبدوس, الرسالة الهزلية, الشعر الأندلسي, مجلس أدبي, Ibn Zaydun, Wallada, Cordoba]
-related: [madinat-al-zahra, al-khansa-elegies, mutanabbi-death]
+related: [madinat-al-zahra, al-khansa-elegies, mutanabbi-death, tawq-al-hamama-ibn-hazm]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: mixed

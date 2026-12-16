@@ -4,7 +4,7 @@ title: مدينة الزهراء — قصر الخلافة الأموية في �
 category: islamic-history
 subcategory: andalus
 keywords: [مدينة الزهراء, عبد الرحمن الناصر, قرطبة, الخلافة الأموية في الأندلس, المجلس الشرقي, الفتنة القرطبية, Madinat al-Zahra, Medina Azahara, Abd al-Rahman III]
-related: [samarra-abbasid-capital, ibn-rushd-averroes, ibn-zaydun-wallada]
+related: [samarra-abbasid-capital, ibn-rushd-averroes, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm]
 published: 2026-12-13
 reviewed: 2026-12-16
 reliability: established

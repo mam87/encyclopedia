@@ -4,9 +4,9 @@ title: منسا موسى — ملك مالي الذي هزّ سوق الذهب �
 category: world-leaders
 subcategory: kings
 keywords: [منسا موسى, إمبراطورية مالي, تمبكتو, حج 1324, الأطلس الكتالوني, الذهب, Mansa Musa]
-related: [battle-of-hattin, muqaddimah-ibn-khaldun, sundiata-epic, queen-nzinga-ndongo, great-zimbabwe]
+related: [battle-of-hattin, muqaddimah-ibn-khaldun, sundiata-epic, queen-nzinga-ndongo, great-zimbabwe, great-mosque-djenne]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-16
 reliability: mixed
 language: ar
 summary: حكم منسا موسى إمبراطورية مالي في غرب أفريقيا بين 1312 و1337. ومرّ بالقاهرة سنة 1324 في طريقه إلى الحج، وأنفق فيها من الذهب ما يقال إنه خفض سعره سنوات.

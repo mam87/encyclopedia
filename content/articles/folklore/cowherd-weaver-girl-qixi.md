@@ -4,9 +4,9 @@ title: راعي البقر والفتاة النسّاجة — عاشقان يف
 category: folklore
 subcategory: mythology
 keywords: [راعي البقر والنساجة, نيولانغ, جينو, تشيشي, تاناباتا, النسر الواقع, النسر الطائر, The Cowherd and the Weaver Girl, Qixi, Tanabata, Vega, Altair]
-related: [joya-no-kane, tale-of-genji, al-sufi-fixed-stars]
+related: [joya-no-kane, tale-of-genji, al-sufi-fixed-stars, dongzhi-winter-solstice]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-16
 reliability: legend
 language: ar
 summary: "حكاية صينية قديمة عن الفتاة النسّاجة جينو (نجم النسر الواقع) وراعي البقر نيولانغ (نجم النسر الطائر)، فرّق بينهما نهر السماء أي درب التبانة، ولا يلتقيان إلا ليلة السابع من الشهر القمري السابع على جسر من طيور العقعق. وهي أصل عيد تشيشي في الصين وتاناباتا في اليابان."

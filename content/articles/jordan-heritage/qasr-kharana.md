@@ -4,7 +4,7 @@ title: قصر الخرانة — الحصن الأموي الغامض في ال�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصر الخرانة, القصور الصحراوية, الأمويون, البادية الأردنية, نقش 92 هـ, الوليد بن عبد الملك, Qasr Kharana, Umayyad, desert castles, Jordan]
-related: [qusayr-amra, umm-al-jimal, azraq-oasis-wetland]
+related: [qusayr-amra, umm-al-jimal, azraq-oasis-wetland, qasr-mshatta-facade]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: mixed

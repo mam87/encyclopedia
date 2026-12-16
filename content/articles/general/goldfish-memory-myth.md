@@ -4,9 +4,9 @@ title: ذاكرة السمكة الذهبية ليست ثلاث ثوانٍ
 category: general
 subcategory: misconceptions
 keywords: [السمكة الذهبية, ذاكرة السمك, ثلاث ثوان, تعلم الحيوان, كولوم براون, goldfish memory, fish cognition, myth]
-related: [napoleon-height-myth, great-wall-space-myth, banana-berry-strawberry]
+related: [napoleon-height-myth, great-wall-space-myth, banana-berry-strawberry, wombat-cube-feces]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: "الشائع أن ذاكرة السمكة الذهبية لا تتجاوز ثلاث ثوانٍ، لكن عقوداً من التجارب أظهرت أنها تتعلم الضغط على رافعة للحصول على الطعام في ساعة محددة، وتميز الألوان والروائح، وتحتفظ بما تعلمته شهوراً. ولا يُعرف أصل الخرافة على وجه اليقين."

@@ -4,7 +4,7 @@ title: الأخطبوط — ثلاثة قلوب ودم أزرق
 category: nature
 subcategory: animals
 keywords: [الأخطبوط, ثلاثة قلوب, الدم الأزرق, الهيموسيانين, الهيموغلوبين, النحاس, رأسيات الأرجل, octopus, three hearts, hemocyanin]
-related: [immortal-jellyfish, goldfish-memory-myth, tardigrades-in-space]
+related: [immortal-jellyfish, goldfish-memory-myth, tardigrades-in-space, wombat-cube-feces]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established

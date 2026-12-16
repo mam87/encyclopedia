@@ -4,7 +4,7 @@ title: ليلة يلدا — سهرة أطول ليالي السنة في إير
 category: cultures
 subcategory: festivals
 keywords: [يلدا, شب چله, ليلة الأربعين, الانقلاب الشتوي, الرمان, البطيخ, إيران, أفغانستان, Yalda, Chella, UNESCO]
-related: [joya-no-kane, saint-lucia-day-sweden, omar-khayyam-rubaiyat]
+related: [joya-no-kane, saint-lucia-day-sweden, omar-khayyam-rubaiyat, dongzhi-winter-solstice]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established

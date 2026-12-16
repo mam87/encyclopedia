@@ -4,7 +4,7 @@ title: شبام حضرموت — ناطحات سحاب من الطين عمره�
 category: arab-heritage
 subcategory: arab-cities
 keywords: [شبام, حضرموت, اليمن, منهاتن الصحراء, الطوب اللبن, العمارة الطينية, اليونسكو, فريا ستارك, Shibam, Hadramawt, mudbrick, Manhattan of the desert]
-related: [socotra-archipelago, umm-al-jimal, silk-road]
+related: [socotra-archipelago, umm-al-jimal, silk-road, great-mosque-djenne, rub-al-khali-empty-quarter]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established

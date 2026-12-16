@@ -4,7 +4,7 @@ title: قصير عمرة — حمّام أموي في الصحراء تحت قب
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصير عمرة, قصر عمرة, القصور الصحراوية, الأمويون, الوليد, رسوم جدارية, قبة الأبراج, Qusayr Amra]
-related: [jerash-gerasa, samarra-abbasid-capital, azraq-oasis-wetland, umm-al-jimal, qasr-kharana]
+related: [jerash-gerasa, samarra-abbasid-capital, azraq-oasis-wetland, umm-al-jimal, qasr-kharana, qasr-mshatta-facade]
 published: 2026-12-12
 reviewed: 2026-12-16
 reliability: mixed

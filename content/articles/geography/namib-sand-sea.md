@@ -4,7 +4,7 @@ title: بحر رمال ناميب — صحراء يسقيها الضباب
 category: geography
 subcategory: wonders
 keywords: [صحراء ناميب, بحر رمال ناميب, ناميبيا, الضباب, الكثبان النجمية, سوسوسفلي, نهر أورانج, Namib Sand Sea, Namib Desert, UNESCO]
-related: [dallol-danakil, okavango-delta, richat-structure]
+related: [dallol-danakil, okavango-delta, richat-structure, rub-al-khali-empty-quarter]
 published: 2026-12-16
 reviewed: 2026-12-16
 reliability: established
