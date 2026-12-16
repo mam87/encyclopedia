@@ -4,9 +4,9 @@ title: سقطرى — «غالاباغوس المحيط الهندي» وشجر�
 category: geography
 subcategory: wonders
 keywords: [سقطرى, اليمن, دم الأخوين, شجرة دم التنين, التراث العالمي, الأنواع المستوطنة, إعصار تشابالا, Socotra, Dracaena cinnabari, dragon's blood tree, UNESCO]
-related: [salar-de-uyuni, arabian-oryx]
+related: [salar-de-uyuni, arabian-oryx, shibam-hadramawt]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: أرخبيل سقطرى اليمني في شمال غرب المحيط الهندي من أغنى بقاع الأرض بالأنواع المستوطنة، وأُدرج على قائمة التراث العالمي سنة 2008. ورمزه شجرة دم الأخوين ذات التاج المظلي، المهددة اليوم بالرعي الجائر والأعاصير.

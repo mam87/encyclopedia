@@ -4,9 +4,9 @@ title: «كلمتان خفيفتان على اللسان» — الحديث ال
 category: religion
 subcategory: hadith
 keywords: [كلمتان خفيفتان على اللسان, سبحان الله وبحمده, سبحان الله العظيم, صحيح البخاري, آخر حديث في البخاري, الميزان, أبو هريرة, فتح الباري, Sahih al-Bukhari 7563]
-related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, hadith-al-din-al-nasiha, hadith-jibril]
+related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, hadith-al-din-al-nasiha, hadith-jibril, hadith-al-tuhur-shatr-al-iman]
 published: 2026-12-13
-reviewed: 2026-12-14
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: حديث متفق عليه رواه أبو هريرة، يصف كلمتي التسبيح بأنهما خفيفتان على اللسان ثقيلتان في الميزان. وهو آخر حديث في صحيح البخاري، ورأى العلماء في ذلك مقابلة مقصودة مع أول حديث فيه.

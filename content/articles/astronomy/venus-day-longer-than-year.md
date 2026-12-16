@@ -4,9 +4,9 @@ title: الزهرة — كوكب يومه أطول من سنته
 category: astronomy
 subcategory: solar-system
 keywords: [الزهرة, كوكب الزهرة, الدوران العكسي, يوم الزهرة, أسخن كوكب, Venus, retrograde rotation]
-related: [voyager-1, al-sufi-fixed-stars]
+related: [voyager-1, al-sufi-fixed-stars, saturn-floats-on-water]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: يدور كوكب الزهرة حول نفسه ببطء شديد وفي الاتجاه المعاكس لمعظم الكواكب، فتستغرق دورته الواحدة 243 يوماً أرضياً، بينما يكمل دورته حول الشمس في 225 يوماً فقط، وتشرق الشمس فيه من الغرب.

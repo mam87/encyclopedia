@@ -4,9 +4,9 @@ title: تشيمبورازو — القمة الأبعد عن مركز الأرض
 category: science
 subcategory: earth
 keywords: [تشيمبورازو, إيفرست, انتفاخ خط الاستواء, شكل الأرض, الإكوادور, هومبولت, ويمبر, Chimborazo, Everest, equatorial bulge, oblate spheroid]
-related: [great-wall-space-myth, salar-de-uyuni]
+related: [great-wall-space-myth, salar-de-uyuni, eratosthenes-earth-circumference]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-16
 reliability: established
 language: ar
 summary: قمة بركان تشيمبورازو في الإكوادور أبعد نقطة على سطح الأرض عن مركزها، بنحو 6384 كيلومتراً، أي أبعد من قمة إيفرست بأكثر من كيلومترين، لأن الأرض منتفخة عند خط الاستواء.
