@@ -4,9 +4,9 @@ title: القهوة العربية — فنجان يُصبّ باليمين وي
 category: arab-heritage
 subcategory: bedouin
 keywords: [القهوة العربية, الدلة, الفنجان, الهيل, الضيافة, المجلس, اليونسكو, Arabic coffee, Gahwa, dallah]
-related: [al-sadu-weaving, mansaf]
+related: [al-sadu-weaving, mansaf, hatim-al-tai-generosity]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: القهوة العربية ليست مشروباً فحسب، بل طقس ضيافة له آدابه الدقيقة في الإعداد والصب والتقديم. أدرجتها اليونسكو رمزاً للكرم، وانضم الأردن عام 2024 إلى الملف الذي يضم السعودية والإمارات وعُمان وقطر.

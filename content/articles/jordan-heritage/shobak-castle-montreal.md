@@ -4,9 +4,9 @@ title: قلعة الشوبك — «الجبل الملكي» الذي صمد ق�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قلعة الشوبك, مونتريال, بلدوين الأول, صلاح الدين, الصليبيون, المماليك, بيبرس, الكرك, Shobak, Montreal castle, Mons Regalis, Baldwin I]
-related: [ajloun-castle, battle-of-hattin, petra-nabataean-capital]
+related: [ajloun-castle, battle-of-hattin, petra-nabataean-capital, karak-castle]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: بنى الملك الصليبي بلدوين الأول قلعة الشوبك عام 1115 جنوب الأردن وسماها «مونتريال» أي الجبل الملكي، فصارت أول حصن صليبي كبير شرق الأردن. حاصرها جيش صلاح الدين حتى سقطت عام 1189، ثم رممها المماليك وتركوا على جدرانها نقوشهم.

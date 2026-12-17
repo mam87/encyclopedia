@@ -4,9 +4,9 @@ title: المسجد الكبير في جنّي — أكبر بناء من الط
 category: arts
 subcategory: architecture
 keywords: [جني, مسجد جني الكبير, مالي, عمارة الطين, البانكو, الكريبيساج, نهر النيجر, Djenné, Great Mosque, Crépissage, UNESCO]
-related: [mansa-musa, sundiata-epic, shibam-hadramawt]
+related: [mansa-musa, sundiata-epic, shibam-hadramawt, ahmad-baba-timbukti]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-17
 reliability: mixed
 language: ar
 summary: "المسجد الكبير في جنّي بمالي يوصف بأنه أكبر مبنى من الطين في العالم، وقد أعيد بناؤه بصورته الحالية عام 1906–1907، ويجتمع أهل المدينة كل عام في مهرجان «الكريبيساج» ليكسوه بطبقة جديدة من الطين قبل موسم الأمطار."

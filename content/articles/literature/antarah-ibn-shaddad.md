@@ -4,9 +4,9 @@ title: عنترة بن شداد — العبد الذي حرّره سيفه وخ
 category: literature
 subcategory: arabic-poetry
 keywords: [عنترة بن شداد, العبسي, عبلة, المعلقات, هل غادر الشعراء من متردم, داحس والغبراء, سيرة عنترة, أغربة العرب, Antarah ibn Shaddad, Muallaqat]
-related: [al-khansa-elegies, mutanabbi-death, zarqa-al-yamama, imru-al-qais-muallaqa]
+related: [al-khansa-elegies, mutanabbi-death, zarqa-al-yamama, imru-al-qais-muallaqa, hatim-al-tai-generosity]
 published: 2026-12-12
-reviewed: 2026-12-16
+reviewed: 2026-12-17
 reliability: mixed
 language: ar
 summary: عنترة بن شداد العبسي شاعر جاهلي وفارس، وُلد لأب عربي وأم حبشية مستعبدة، فعاش عبداً حتى اعترف به أبوه بعد أن أثبت شجاعته. معلقته من أشهر المعلقات، لكن الملحمة الشعبية التي نُسجت حوله بعد قرون خلطت سيرته بالأسطورة.

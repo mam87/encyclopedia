@@ -4,9 +4,9 @@ title: تو يويو والأرتيميسينين — دواء للملاريا 
 category: medicine
 subcategory: history-of-medicine
 keywords: [تو يويو, الأرتيميسينين, الشيح الحلو, المشروع 523, قه هونغ, الملاريا, نوبل 2015, Tu Youyou, artemisinin, Artemisia annua]
-related: [cinchona-quinine, penicillin-discovery]
+related: [cinchona-quinine, penicillin-discovery, carlos-chagas-disease]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: "صيدلانية صينية بلا دكتوراه ولا تدريب في الخارج قادت فريقاً اكتشف الأرتيميسينين من نبات الشيح الحلو، مستلهمة نصاً طبياً قديماً للطبيب قه هونغ، ونالت نصف جائزة نوبل في الطب عام 2015."

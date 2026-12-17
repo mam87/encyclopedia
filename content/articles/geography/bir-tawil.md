@@ -4,9 +4,9 @@ title: بئر طويل — أرض ترفض مصر والسودان أن تكون
 category: geography
 subcategory: borders
 keywords: [بئر طويل, Bir Tawil, مثلث حلايب, حدود مصر والسودان, أرض بلا مالك, terra nullius, خط العرض 22]
-related: [ethiopian-calendar, baarle-enclaves]
+related: [ethiopian-calendar, baarle-enclaves, darien-gap]
 published: 2026-12-11
-reviewed: 2026-12-15
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: بئر طويل رقعة صحراوية مساحتها نحو 2,060 كم² على الحدود المصرية السودانية، ولا تطالب بها أي من الدولتين، لأن قبولها يعني التنازل عن مثلث حلايب.

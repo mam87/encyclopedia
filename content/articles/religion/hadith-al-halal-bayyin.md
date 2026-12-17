@@ -4,9 +4,9 @@ title: حديث «إن الحلال بيّن وإن الحرام بيّن» — 
 category: religion
 subcategory: hadith
 keywords: [الحلال بين, الحرام بين, المشتبهات, الورع, القلب, المضغة, النعمان بن بشير, صحيح البخاري 52, صحيح مسلم 1599, hadith]
-related: [hadith-la-yanzuru-ila-suwarikum, hadith-innama-al-amal]
+related: [hadith-la-yanzuru-ila-suwarikum, hadith-innama-al-amal, hadith-inna-allah-tayyib]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: "حديث صحيح رواه البخاري (52) ومسلم (1599) عن النعمان بن بشير، يقسم الأمور إلى حلال بيّن وحرام بيّن ومشتبهات بينهما، ويختم بأن صلاح الجسد كله بصلاح القلب. ويعدّه العلماء من الأحاديث التي عليها مدار الإسلام."
