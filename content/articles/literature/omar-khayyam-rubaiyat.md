@@ -4,7 +4,7 @@ title: عمر الخيام — عالم الرياضيات الذي عرفه ا�
 category: literature
 subcategory: world-literature
 keywords: [عمر الخيام, الرباعيات, التقويم الجلالي, المعادلات التكعيبية, فيتزجيرالد, نيسابور, Omar Khayyam, Rubaiyat]
-related: [al-sufi-fixed-stars, abu-al-ala-al-maarri, ethiopian-calendar, mevlevi-sema-sheb-i-arus]
+related: [al-sufi-fixed-stars, abu-al-ala-al-maarri, ethiopian-calendar, mevlevi-sema-sheb-i-arus, ferdowsi-shahnameh]
 published: 2026-12-15
 reviewed: 2026-12-17
 reliability: mixed

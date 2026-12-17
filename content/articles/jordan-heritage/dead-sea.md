@@ -4,9 +4,9 @@ title: البحر الميت — أخفض نقطة على اليابسة في ا
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [البحر الميت, أخفض نقطة, الملوحة, نهر الأردن, الحفر الانهدامية, Dead Sea]
-related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster, salar-de-uyuni, madaba-mosaic-map, dallol-danakil, wadi-mujib-reserve, al-maghtas-baptism-site]
+related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster, salar-de-uyuni, madaba-mosaic-map, dallol-danakil, wadi-mujib-reserve, al-maghtas-baptism-site, lake-assal-djibouti]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: بحيرة شديدة الملوحة على الحدود بين الأردن وفلسطين، وسطحها أخفض بقعة يابسة على الأرض بنحو 430 متراً تحت سطح البحر. ويتراجع منسوبها نحو متر كل عام.

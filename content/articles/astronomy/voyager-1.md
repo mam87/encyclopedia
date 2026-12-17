@@ -4,9 +4,9 @@ title: فوياجر 1 — أبعد ما صنعه الإنسان في الكون
 category: astronomy
 subcategory: exploration
 keywords: [فوياجر 1, Voyager 1, ناسا, الفضاء بين النجوم, الأسطوانة الذهبية, كارل ساغان, هيليوبوز]
-related: [al-sufi-fixed-stars, tardigrades-in-space, venus-day-longer-than-year]
+related: [al-sufi-fixed-stars, tardigrades-in-space, venus-day-longer-than-year, halley-comet-bayeux-tapestry]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: مسبار أطلقته ناسا سنة 1977 لاستكشاف المشتري وزحل. وأصبح سنة 2012 أول جسم صنعه الإنسان يدخل الفضاء بين النجوم، وما زال يرسل البيانات حتى اليوم.

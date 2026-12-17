@@ -4,7 +4,7 @@ title: قلعة الكرك — حصن الصليبيين الذي حاصره ص�
 category: islamic-history
 subcategory: mamluk
 keywords: [قلعة الكرك, الكرك, الأردن, صلاح الدين, أرناط, رينالد دي شاتيون, حصار الكرك 1183, الأيوبيون, الظاهر بيبرس, مملكة ما وراء الأردن, Kerak Castle, Karak, Reynald of Châtillon, Saladin, Oultrejordain]
-related: [shobak-castle-montreal, battle-of-hattin, ajloun-castle, battle-of-ain-jalut]
+related: [shobak-castle-montreal, battle-of-hattin, ajloun-castle, battle-of-ain-jalut, battle-of-mutah]
 published: 2026-12-17
 reviewed: 2026-12-17
 reliability: mixed

@@ -4,9 +4,9 @@ title: ثلاثة تريليونات شجرة — أشجار الأرض أكثر
 category: nature
 subcategory: plants
 keywords: [عدد الأشجار, ثلاثة تريليونات شجرة, توماس كراوذر, جامعة ييل, مجلة نيتشر, درب التبانة, عدد النجوم, Crowther, 3 trillion trees, Milky Way stars]
-related: [sharks-older-than-trees, immortal-jellyfish, banana-berry-strawberry]
+related: [sharks-older-than-trees, immortal-jellyfish, banana-berry-strawberry, shannon-number-chess]
 published: 2026-12-14
-reviewed: 2026-12-15
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: قدّرت دراسة نُشرت في مجلة Nature عام 2015 بقيادة توماس كراوذر من جامعة ييل عدد الأشجار على الأرض بنحو 3.04 تريليون شجرة، أي نحو 422 شجرة لكل إنسان. وهذا الرقم يفوق تقديرات عدد نجوم مجرة درب التبانة، التي تتراوح بين 100 و400 مليار نجم.
