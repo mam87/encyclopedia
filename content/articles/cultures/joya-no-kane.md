@@ -4,9 +4,9 @@ title: جويا نو كانه — 108 دقات جرس تودّع بها اليا
 category: cultures
 subcategory: festivals
 keywords: [جويا نو كانه, أوميسوكا, رأس السنة اليابانية, البوذية, "108", توشيكوشي سوبا, Joya no Kane, Omisoka]
-related: [saint-lucia-day-sweden, songkran-thai-new-year, krampus, cowherd-weaver-girl-qixi, yalda-night-iran, dongzhi-winter-solstice]
+related: [saint-lucia-day-sweden, songkran-thai-new-year, krampus, cowherd-weaver-girl-qixi, yalda-night-iran, dongzhi-winter-solstice, kfc-christmas-japan]
 published: 2026-12-15
-reviewed: 2026-12-16
+reviewed: 2026-12-17
 reliability: established
 language: ar
 summary: جويا نو كانه عادة بوذية يابانية تُقرع فيها أجراس المعابد 108 مرات ليلة 31 ديسمبر، رمزاً للتخلص من الشهوات الدنيوية. جاءت من معابد الزن في الصين، واشتهرت في العصر الحديث عبر الإذاعة منذ 1927.

@@ -4,9 +4,9 @@ title: بلال بن رباح — المؤذن الأول الذي سُمع وق
 category: prophets
 subcategory: companions
 keywords: [بلال بن رباح, مؤذن الرسول, الأذان, أمية بن خلف, أبو بكر, صحيح البخاري 1149, دف النعلين, Bilal ibn Rabah, first muezzin]
-related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, musab-ibn-umayr, abdullah-ibn-masud]
+related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, musab-ibn-umayr, abdullah-ibn-masud, salman-al-farisi]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-17
 reliability: mixed
 language: ar
 summary: بلال بن رباح صحابي حبشي الأصل عُذّب في مكة لإسلامه، ثم صار أول مؤذن في الإسلام. وفي صحيح البخاري (1149) حديث صحيح يخبر فيه النبي ﷺ أنه سمع وقع نعلَي بلال أمامه في الجنة، بسبب عمل يسير داوم عليه.
