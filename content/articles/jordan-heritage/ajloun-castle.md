@@ -4,9 +4,9 @@ title: قلعة عجلون (قلعة الربض) — حصن أيوبي في مو
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قلعة عجلون, قلعة الربض, عز الدين أسامة, صلاح الدين الأيوبي, أيبك, المعظم عيسى, الأيوبيون, عجلون, Ajloun Castle, Qal'at ar-Rabad, Ayyubid]
-related: [battle-of-hattin, jerash-gerasa, shobak-castle-montreal, karak-castle]
+related: [battle-of-hattin, jerash-gerasa, shobak-castle-montreal, karak-castle, pella-tabaqat-fahl]
 published: 2026-12-13
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: قلعة عجلون أو قلعة الربض حصن أيوبي في شمال الأردن، بناه عز الدين أسامة أحد قادة صلاح الدين في أواخر القرن الثاني عشر، لمراقبة وادي الأردن ومواجهة حصون الصليبيين، ووُسّع عام 1214–1215م، وصمد أمام زلزالي 1837 و1927.

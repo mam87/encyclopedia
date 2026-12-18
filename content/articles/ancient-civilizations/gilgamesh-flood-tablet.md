@@ -4,9 +4,9 @@ title: ملحمة جلجامش ولوح الطوفان — حين قرأ جور�
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [جلجامش, ملحمة جلجامش, لوح الطوفان, أوتنابشتم, أوروك, نينوى, جورج سميث, آشوربانيبال, Gilgamesh, Flood Tablet, K.3375]
-related: [library-of-ashurbanipal, code-of-hammurabi]
+related: [library-of-ashurbanipal, code-of-hammurabi, hurrian-hymn-ugarit]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: "ملحمة جلجامش ملك أوروك من أقدم الملاحم المكتوبة، وفي لوحها الحادي عشر قصة طوفان يرويها أوتنابشتم. اكتشف جورج سميث هذا اللوح عام 1872 بين ألواح مكتبة آشوربانيبال في المتحف البريطاني."

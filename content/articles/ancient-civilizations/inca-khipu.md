@@ -4,7 +4,7 @@ title: الكيبو — إمبراطورية الإنكا التي كتبت سج
 category: ancient-civilizations
 subcategory: asia-americas
 keywords: [كيبو, كويبو, الإنكا, العقد, النظام العشري, البيرو, كيبوكاماايوك, Khipu, Quipu, Inca, Leland Locke, Gary Urton]
-related: [hindu-arabic-numerals, hangul-king-sejong, el-dorado-muisca, popol-vuh, rongorongo-easter-island, potosi-cerro-rico, linear-b-decipherment]
+related: [hindu-arabic-numerals, hangul-king-sejong, el-dorado-muisca, popol-vuh, rongorongo-easter-island, potosi-cerro-rico, linear-b-decipherment, nazca-lines]
 published: 2026-12-13
 reviewed: 2026-12-18
 reliability: mixed

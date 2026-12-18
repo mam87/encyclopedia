@@ -4,7 +4,7 @@ title: صحراء أتاكاما — أجفّ صحراء غير قطبية عل�
 category: geography
 subcategory: wonders
 keywords: [صحراء أتاكاما, تشيلي, أريكا, كيلاغوا, تيار همبولت, الأنديز, الكامانتشاكا, شباك الضباب, الصحراء المزهرة, بارانال, ألما, المريخ, Atacama Desert, Arica, Humboldt Current, camanchaca, desierto florido, Paranal, ALMA, ARADS]
-related: [namib-sand-sea, salar-de-uyuni, lut-desert-hottest-surface, rub-al-khali-empty-quarter]
+related: [namib-sand-sea, salar-de-uyuni, lut-desert-hottest-surface, rub-al-khali-empty-quarter, nazca-lines]
 published: 2026-12-18
 reviewed: 2026-12-18
 reliability: established

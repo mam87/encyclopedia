@@ -4,9 +4,9 @@ title: إغناتس زيملفايس — الطبيب الذي طلب غسل ا�
 category: medicine
 subcategory: history-of-medicine
 keywords: [زيملفايس, غسل اليدين, حمى النفاس, فيينا, الكلور, التعقيم, Semmelweis, childbed fever, puerperal fever, chlorinated lime]
-related: [john-snow-broad-street-cholera, penicillin-discovery, carlos-chagas-disease]
+related: [john-snow-broad-street-cholera, penicillin-discovery, carlos-chagas-disease, smallpox-eradication-ali-maow-maalin]
 published: 2026-12-16
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: "في مستشفى فيينا العام عام 1847 فرض الطبيب المجري إغناتس زيملفايس غسل الأيدي بمحلول الكلور قبل فحص الوالدات، فانخفضت الوفيات بحمى النفاس انخفاضاً كبيراً، لكن الوسط الطبي رفض فكرته، ولم يُنصف إلا بعد موته."

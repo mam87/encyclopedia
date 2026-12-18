@@ -4,9 +4,9 @@ title: حبوب الكاكاو — حين كانت النقود تنمو على 
 category: society
 subcategory: money
 keywords: [الكاكاو, حبوب الكاكاو, الأزتيك, المايا, النقود السلعية, تلاكسكالا, مخطوطة مندوزا, نقود الفأس, cacao beans, Aztec currency, Codex Mendoza, commodity money]
-related: [lydian-first-coins, rai-stones-yap, potosi-cerro-rico]
+related: [lydian-first-coins, rai-stones-yap, potosi-cerro-rico, treaty-of-tordesillas]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: في أسواق المكسيك القديمة كانت حبوب الكاكاو تُستعمل نقوداً صغيرة، فتشتري ثمرة أفوكادو أو ديكاً رومياً، وقد عاشت هذه «العملة» بعد الغزو الإسباني قروناً، حتى إن الرحالة هومبولت رآها متداولة في أوائل القرن التاسع عشر.

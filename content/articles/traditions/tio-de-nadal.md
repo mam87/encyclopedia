@@ -4,9 +4,9 @@ title: تيو دي نادال — جذع الميلاد الذي يضربه ال
 category: traditions
 subcategory: customs
 keywords: [تيو دي نادال, كاغا تيو, كتالونيا, عيد الميلاد, التورون, كاغانير, Tió de Nadal, Caga tió, Catalonia, Christmas log]
-related: [krampus, saint-lucia-day-sweden, up-helly-aa]
+related: [krampus, saint-lucia-day-sweden, up-helly-aa, mari-lwyd-wales]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: "في كتالونيا وأجزاء من أراغون وأندورا وأوكسيتانيا، يُحضر الأطفال جذعاً خشبياً صغيراً يسمى «تيو» في 8 ديسمبر، ويطعمونه ويغطونه ببطانية، ثم يضربونه بالعصي ليلة الميلاد أو يومه وهم يغنون، فـ«يُخرج» لهم الحلوى والتورون. وأصل العادة غير محسوم."

@@ -4,7 +4,7 @@ title: رونغورونغو — الكتابة التي لم يقرأها أحد
 category: mysteries
 subcategory: unsolved
 keywords: [رونغورونغو, جزيرة الفصح, رابا نوي, كتابة غير مفكوكة, سيلفيا فيرارا, Rongorongo, Rapa Nui, undeciphered script]
-related: [inca-khipu, hangul-king-sejong, rosetta-stone, linear-b-decipherment]
+related: [inca-khipu, hangul-king-sejong, rosetta-stone, linear-b-decipherment, mohenjo-daro]
 published: 2026-12-15
 reviewed: 2026-12-18
 reliability: mixed

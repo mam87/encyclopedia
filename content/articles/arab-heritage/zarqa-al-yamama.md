@@ -4,9 +4,9 @@ title: زرقاء اليمامة — العين التي رأت الشجر يم�
 category: arab-heritage
 subcategory: arab-folk
 keywords: [زرقاء اليمامة, جديس, طسم, اليمامة, جو, أبصر من زرقاء اليمامة, الأمثال العربية, Zarqa al-Yamama]
-related: [antarah-ibn-shaddad, sirat-bani-hilal, juha-and-nasreddin]
+related: [antarah-ibn-shaddad, sirat-bani-hilal, juha-and-nasreddin, proverb-khuffay-hunayn]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: legend
 language: ar
 summary: زرقاء اليمامة شخصية من أساطير العرب قبل الإسلام، تُروى عنها حدة بصر خارقة، وأنها حذّرت قومها جديس من جيش يتخفى وراء الأشجار فلم يصدقوها فهلكوا. خلّدها المثل «أبصر من زرقاء اليمامة»، وما زالت تلهم الأدب والفن.

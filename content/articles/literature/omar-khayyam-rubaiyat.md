@@ -4,9 +4,9 @@ title: عمر الخيام — عالم الرياضيات الذي عرفه ا�
 category: literature
 subcategory: world-literature
 keywords: [عمر الخيام, الرباعيات, التقويم الجلالي, المعادلات التكعيبية, فيتزجيرالد, نيسابور, Omar Khayyam, Rubaiyat]
-related: [al-sufi-fixed-stars, abu-al-ala-al-maarri, ethiopian-calendar, mevlevi-sema-sheb-i-arus, ferdowsi-shahnameh]
+related: [al-sufi-fixed-stars, abu-al-ala-al-maarri, ethiopian-calendar, mevlevi-sema-sheb-i-arus, ferdowsi-shahnameh, basho-oku-no-hosomichi]
 published: 2026-12-15
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: عمر الخيام (1048–1131) عالم رياضيات وفلك من نيسابور، حلّ المعادلات التكعيبية هندسياً وشارك في إصلاح التقويم. لكن شهرته العالمية جاءت من رباعيات ترجمها إدوارد فيتزجيرالد سنة 1859، ولا يُنسب إليه منها بيقين إلا نحو 120 رباعية.

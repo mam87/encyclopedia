@@ -4,9 +4,9 @@ title: غوبكلي تبه — أعمدة نحتها صيادون قبل الز�
 category: archaeology
 subcategory: sites
 keywords: [غوبكلي تبه, Göbekli Tepe, العصر الحجري الحديث, كلاوس شميت, أعمدة T, أورفة, أقدم معبد]
-related: [code-of-hammurabi, rosetta-stone, ain-ghazal-statues]
+related: [code-of-hammurabi, rosetta-stone, ain-ghazal-statues, mohenjo-daro]
 published: 2026-12-12
-reviewed: 2026-12-12
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: موقع أثري في جنوب شرق تركيا، فيه مبانٍ دائرية تحيط بها أعمدة ضخمة على شكل حرف T، بناها صيادون وجامعو ثمار قبل نحو 11,500 سنة، أي قبل ستونهنج بنحو ستة آلاف سنة.

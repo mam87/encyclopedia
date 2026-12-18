@@ -4,9 +4,9 @@ title: بوبول فوه — «كتاب الحصيرة» الذي حفظ أسط�
 category: famous-books
 subcategory: world-classics
 keywords: [بوبول فوه, الكيتشي, المايا, غواتيمالا, التوأمان البطلان, شيبالبا, فرانسيسكو خيمينيث, Popol Vuh, K'iche' Maya]
-related: [inca-khipu, el-dorado-muisca, kalila-wa-dimna, kebra-nagast]
+related: [inca-khipu, el-dorado-muisca, kalila-wa-dimna, kebra-nagast, nazca-lines]
 published: 2026-12-15
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: بوبول فوه النص المقدس لشعب الكيتشي من المايا في غواتيمالا، دُوّن بالحروف اللاتينية نحو 1554–1558، ونجا عبر نسخة الراهب فرانسيسكو خيمينيث في أوائل القرن الثامن عشر. ويروي خلق البشر من الذرة ومغامرات التوأمين البطلين في العالم السفلي.

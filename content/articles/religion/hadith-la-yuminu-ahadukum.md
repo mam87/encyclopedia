@@ -4,7 +4,7 @@ title: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفس�
 category: religion
 subcategory: hadith
 keywords: [حديث, أنس بن مالك, صحيح البخاري 13, صحيح مسلم 45, النسائي, الأخوة, كمال الإيمان, الحسد]
-related: [hadith-al-din-al-nasiha, hadith-al-muslim-man-salima, hadith-innama-al-amal, hadith-kataba-al-ihsan, hadith-la-yanzuru-ila-suwarikum, hadith-ittaqi-allah-haythuma-kunt]
+related: [hadith-al-din-al-nasiha, hadith-al-muslim-man-salima, hadith-innama-al-amal, hadith-kataba-al-ihsan, hadith-la-yanzuru-ila-suwarikum, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab]
 published: 2026-12-15
 reviewed: 2026-12-18
 reliability: established

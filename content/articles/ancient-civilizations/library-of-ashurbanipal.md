@@ -4,7 +4,7 @@ title: مكتبة آشوربانيبال — الحريق الذي حفظ الك
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [آشوربانيبال, نينوى, الموصل, الألواح المسمارية, ملحمة جلجامش, المتحف البريطاني, Ashurbanipal, Nineveh, cuneiform]
-related: [code-of-hammurabi, rosetta-stone, dead-sea-scrolls, gilgamesh-flood-tablet, linear-b-decipherment]
+related: [code-of-hammurabi, rosetta-stone, dead-sea-scrolls, gilgamesh-flood-tablet, linear-b-decipherment, hurrian-hymn-ugarit]
 published: 2026-12-14
 reviewed: 2026-12-18
 reliability: established

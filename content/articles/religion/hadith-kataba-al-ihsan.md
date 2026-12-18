@@ -4,7 +4,7 @@ title: «إن الله كتب الإحسان على كل شيء» — حديث �
 category: religion
 subcategory: hadith
 keywords: [حديث, شداد بن أوس, صحيح مسلم 1955, الإحسان, الذبح, الرفق بالحيوان, Ihsan, animal welfare]
-related: [hadith-la-yuminu-ahadukum, hadith-jibril, hadith-al-din-al-nasiha, hadith-ittaqi-allah-haythuma-kunt]
+related: [hadith-la-yuminu-ahadukum, hadith-jibril, hadith-al-din-al-nasiha, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab]
 published: 2026-12-15
 reviewed: 2026-12-18
 reliability: established

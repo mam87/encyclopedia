@@ -4,7 +4,7 @@ title: تشنغ خه — الأميرال المسلم الذي قاد أكبر 
 category: history
 subcategory: medieval
 keywords: [تشنغ خه, ما خه, أسطول الكنوز, سلالة مينغ, يونغلي, كاليكوت, ماليندي, الزرافة, Zheng He, Treasure voyages]
-related: [ibn-battuta, silk-road, mongol-invasions-of-japan-kamikaze]
+related: [ibn-battuta, silk-road, mongol-invasions-of-japan-kamikaze, treaty-of-tordesillas]
 published: 2026-12-12
 reviewed: 2026-12-18
 reliability: mixed

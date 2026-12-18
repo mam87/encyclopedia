@@ -4,7 +4,7 @@ title: "الخطي ب — كيف كشف مهندس معماري أقدم كتا�
 category: archaeology
 subcategory: manuscripts
 keywords: [الخطي ب, مايكل فنتريس, أليس كوبر, جون تشادويك, كنوسوس, بيلوس, اليونانية الميسينية, آرثر إيفانز, كارل بليغن, فك الرموز, Linear B, Michael Ventris, Alice Kober, John Chadwick, Mycenaean Greek, Knossos, Pylos]
-related: [rosetta-stone, rongorongo-easter-island, library-of-ashurbanipal, inca-khipu]
+related: [rosetta-stone, rongorongo-easter-island, library-of-ashurbanipal, inca-khipu, mohenjo-daro]
 published: 2026-12-18
 reviewed: 2026-12-18
 reliability: established

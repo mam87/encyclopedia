@@ -4,9 +4,9 @@ title: البنسلين — من عفن في طبق مختبر إلى أول م�
 category: medicine
 subcategory: history-of-medicine
 keywords: [البنسلين, ألكسندر فليمنغ, هوارد فلوري, إرنست تشين, المضادات الحيوية, جائزة نوبل 1945, Penicillin]
-related: [ibn-al-nafis-pulmonary-circulation, tardigrades-in-space, john-snow-broad-street-cholera, cinchona-quinine, rontgen-x-rays, semmelweis-handwashing]
+related: [ibn-al-nafis-pulmonary-circulation, tardigrades-in-space, john-snow-broad-street-cholera, cinchona-quinine, rontgen-x-rays, semmelweis-handwashing, smallpox-eradication-ali-maow-maalin]
 published: 2026-12-12
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: لاحظ ألكسندر فليمنغ سنة 1928 أن عفناً يقتل البكتيريا، لكن تحويل اكتشافه إلى دواء احتاج إلى فريق أكسفورد بقيادة فلوري وتشين في أربعينيات القرن العشرين. ونال الثلاثة جائزة نوبل سنة 1945.

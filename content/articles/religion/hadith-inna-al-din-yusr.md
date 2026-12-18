@@ -4,7 +4,7 @@ title: حديث «إن الدين يسر» — منهج الاعتدال في ا
 category: religion
 subcategory: hadith
 keywords: [إن الدين يسر, لن يشاد الدين أحد إلا غلبه, سددوا وقاربوا, الغدوة والروحة, الدلجة, أبو هريرة, صحيح البخاري 39, كتاب الإيمان, ابن حجر, ابن رجب, ابن المنير, السعدي, الاعتدال, hadith, religion is ease, moderation]
-related: [hadith-innama-al-amal, hadith-al-din-al-nasiha, hadith-jibril, hadith-kalimatan-khafifatan, hadith-ihfaz-allah-yahfazk]
+related: [hadith-innama-al-amal, hadith-al-din-al-nasiha, hadith-jibril, hadith-kalimatan-khafifatan, hadith-ihfaz-allah-yahfazk, hadith-la-taghdab]
 published: 2026-12-18
 reviewed: 2026-12-18
 reliability: established
