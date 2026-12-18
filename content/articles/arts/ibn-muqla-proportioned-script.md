@@ -4,9 +4,9 @@ title: ابن مقلة — الوزير الذي قيّد الحرف العرب�
 category: arts
 subcategory: calligraphy
 keywords: [ابن مقلة, الخط المنسوب, الخط العربي, الثلث, النسخ, ابن البواب, الدولة العباسية, Ibn Muqla, proportioned script]
-related: [samarra-abbasid-capital, dome-of-the-rock, al-jahiz]
+related: [samarra-abbasid-capital, dome-of-the-rock, al-jahiz, world-arabic-language-day]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: ابن مقلة خطاط ووزير عباسي عاش بين 885/886 و940م، تُنسب إليه أو إلى أخيه قواعد «الخط المنسوب» التي ربطت أشكال الحروف بالنقطة والألف والدائرة. تولى الوزارة ثلاث مرات، وانتهى سجيناً مقطوع اليد اليمنى، ولم يصلنا من خطه شيء موثق.

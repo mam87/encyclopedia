@@ -4,9 +4,9 @@ title: ثربانتس أسيراً في الجزائر — خمس سنوات ص�
 category: biographies
 subcategory: true-stories
 keywords: [ثربانتس, سرفانتس, الجزائر, الأسر, دون كيخوته, ليبانتو, الرهبان الثالوثيون, Cervantes, Algiers, Don Quixote]
-related: [aladdin-hanna-diyab, ibn-battuta]
+related: [aladdin-hanna-diyab, ibn-battuta, sor-juana-ines-de-la-cruz]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: قبل أن يكتب «دون كيخوته» قضى ميغيل دي ثربانتس خمس سنوات أسيراً في الجزائر (1575–1580)، حاول خلالها الهرب أربع مرات، حتى افتداه رهبان ثالوثيون في سبتمبر 1580. وتركت هذه التجربة أثراً واضحاً في أدبه.

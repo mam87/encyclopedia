@@ -4,9 +4,9 @@ title: "«فيغيليا» البولندية — مقعد فارغ ينتظر �
 category: traditions
 subcategory: customs
 keywords: [فيغيليا, بولندا, عشية عيد الميلاد, المقعد الفارغ, الضيف الغريب, أوبواتيك, النجمة الأولى, القش تحت المفرش, اثنا عشر طبقاً, الشبوط, Wigilia, opłatek, Gwiazdka, zbłąkany wędrowiec]
-related: [las-posadas-mexico, tio-de-nadal, saint-lucia-day-sweden]
+related: [las-posadas-mexico, tio-de-nadal, saint-lucia-day-sweden, jolabokaflod-iceland]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: في عشية عيد الميلاد يضع كثير من البولنديين على مائدتهم طبقاً زائداً وكرسياً فارغاً لعابر سبيل قد يطرق الباب، ولا يجلسون إلى الطعام قبل ظهور النجمة الأولى، ثم يتقاسمون رقاقة رقيقة ويتبادلون التمنيات فوق مفرش خُبّئ تحته القش.

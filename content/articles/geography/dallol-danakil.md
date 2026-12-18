@@ -4,9 +4,9 @@ title: دالول — ألوان الجحيم في منخفض داناكيل
 category: geography
 subcategory: wonders
 keywords: [دالول, منخفض داناكيل, إثيوبيا, عفار, الصدع الأفريقي, البرك الحمضية, Dallol, Danakil Depression, Afar]
-related: [richat-structure, lake-nyos-disaster, dead-sea, lake-natron, namib-sand-sea, lake-assal-djibouti]
+related: [richat-structure, lake-nyos-disaster, dead-sea, lake-natron, namib-sand-sea, lake-assal-djibouti, lut-desert-hottest-surface, lucy-australopithecus-afarensis]
 published: 2026-12-14
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: في منخفض داناكيل بشمال شرق إثيوبيا تقع منطقة دالول، تحت مستوى البحر، حيث تصنع الينابيع الحارة والحمضية لوحات صفراء وخضراء وبرتقالية. وهي من أحر الأماكن على الأرض، وبعض بركها بلا حياة مجهرية بحسب دراسة نُشرت عام 2019.

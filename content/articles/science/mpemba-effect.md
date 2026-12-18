@@ -4,9 +4,9 @@ title: تأثير مبيمبا — هل يتجمد الماء الساخن أس�
 category: science
 subcategory: physics
 keywords: [تأثير مبيمبا, إراستو مبيمبا, تجمد الماء, الماء الساخن, فيزياء, تنزانيا, Mpemba effect]
-related: [william-kamkwamba-windmill, tardigrades-in-space, lake-nyos-disaster]
+related: [william-kamkwamba-windmill, tardigrades-in-space, lake-nyos-disaster, eiffel-tower-thermal-expansion]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: disputed
 language: ar
 summary: لاحظ تلميذ تنزاني في ستينيات القرن العشرين أن مزيج المثلجات الساخن تجمد قبل البارد، فنُشرت ملاحظته عام 1969. وما زال العلماء مختلفين في حقيقة هذه الظاهرة في الماء، مع أن نظائرها ثبتت في أنظمة فيزيائية أخرى.
