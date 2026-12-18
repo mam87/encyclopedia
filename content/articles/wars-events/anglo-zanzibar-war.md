@@ -4,9 +4,9 @@ title: الحرب الإنجليزية الزنجبارية — أقصر حرب 
 category: wars-events
 subcategory: battles
 keywords: [حرب زنجبار, "1896", خالد بن برغش, حمد بن ثويني, أقصر حرب, الاستعمار البريطاني, Anglo-Zanzibar War, shortest war]
-related: [christmas-truce-1914, oxford-older-than-aztecs, battle-of-yarmouk]
+related: [christmas-truce-1914, oxford-older-than-aztecs, battle-of-yarmouk, battle-of-adwa]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: صباح 27 أغسطس 1896 قصفت السفن البريطانية قصر سلطان زنجبار بعد أن تولى خالد بن برغش الحكم دون موافقة بريطانيا، فانتهت الحرب في نحو 38 دقيقة، وتُعد عادة أقصر حرب مسجلة في التاريخ.

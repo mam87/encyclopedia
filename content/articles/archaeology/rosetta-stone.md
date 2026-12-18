@@ -4,9 +4,9 @@ title: حجر رشيد — المفتاح الذي فتح أسرار الهير�
 category: archaeology
 subcategory: manuscripts
 keywords: [حجر رشيد, الهيروغليفية, شامبليون, بطليموس الخامس, الديموطيقية, المتحف البريطاني, Rosetta Stone]
-related: [mesha-stele, code-of-hammurabi, cleopatra-pyramid-moon, library-of-ashurbanipal, napoleon-height-myth, rongorongo-easter-island]
+related: [mesha-stele, code-of-hammurabi, cleopatra-pyramid-moon, library-of-ashurbanipal, napoleon-height-myth, rongorongo-easter-island, linear-b-decipherment]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: لوح حجري نُقش سنة 196 ق.م بمرسوم واحد في ثلاث كتابات. عُثر عليه قرب رشيد سنة 1799، وبفضله فكّ شامبليون رموز الهيروغليفية سنة 1822.

@@ -4,9 +4,9 @@ title: التوابيت المعلقة في ساغادا — موتى على ح�
 category: traditions
 subcategory: ceremonies
 keywords: [التوابيت المعلقة, ساغادا, الفلبين, الإيغوروت, الكانكاناي, وادي الصدى, كرسي الموت, سانغاديل, Hanging coffins, Sagada, Igorot, Kankanaey, Echo Valley]
-related: [famadihana-madagascar, dia-de-muertos]
+related: [famadihana-madagascar, dia-de-muertos, simbang-gabi-philippines]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: في ساغادا شمال الفلبين، يدفن شعب الإيغوروت بعض موتاهم في توابيت خشبية مثبتة على الجروف الصخرية، اعتقاداً بأن الارتفاع يقرّب الميت من أرواح الأجداد. الطقوس موثقة، أما القول بأن عمرها ألفا عام فتقدير لم تثبته الآثار.

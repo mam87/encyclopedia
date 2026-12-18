@@ -4,9 +4,9 @@ title: «حي بن يقظان» — طفل وحيد على جزيرة يكتشف
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [ابن طفيل, حي بن يقظان, الأندلس, الموحدون, أبو يعقوب يوسف, ابن رشد, بوكوك, الفيلسوف المعلّم نفسه, Ibn Tufayl, Hayy ibn Yaqzan, Philosophus Autodidactus]
-related: [ibn-rushd-averroes, madinat-al-zahra, al-farabi-second-teacher, tawq-al-hamama-ibn-hazm]
+related: [ibn-rushd-averroes, madinat-al-zahra, al-farabi-second-teacher, tawq-al-hamama-ibn-hazm, ibn-sina-floating-man]
 published: 2026-12-14
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: «حي بن يقظان» قصة فلسفية كتبها الطبيب الأندلسي ابن طفيل في القرن الثاني عشر، عن طفل ينشأ وحيداً على جزيرة فترضعه ظبية، فيصل بالتأمل والعقل إلى معرفة الكون وخالقه. تُرجمت إلى اللاتينية عام 1671 وانتشرت في أوروبا.

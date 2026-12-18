@@ -4,9 +4,9 @@ title: السيرة الهلالية — ملحمة بني هلال التي م�
 category: arab-heritage
 subcategory: arab-folk
 keywords: [السيرة الهلالية, بنو هلال, أبو زيد الهلالي, الزناتي خليفة, دياب بن غانم, التغريبة, الربابة, جابر أبو حسين, الأبنودي, اليونسكو, Sirat Bani Hilal, Hilali epic, Banu Hilal]
-related: [juha-and-nasreddin, antarah-ibn-shaddad, muqaddimah-ibn-khaldun, sundiata-epic]
+related: [juha-and-nasreddin, antarah-ibn-shaddad, muqaddimah-ibn-khaldun, sundiata-epic, sirat-sayf-ibn-dhi-yazan]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: السيرة الهلالية ملحمة شعبية عربية تروي هجرة قبيلة بني هلال من جزيرة العرب إلى شمال أفريقيا، وهي آخر ملحمة عربية كبرى ما زالت تُؤدى غناءً كاملاً، وقد أدرجتها اليونسكو في قائمة التراث غير المادي. وراءها هجرة تاريخية حقيقية، لكن بطولاتها من صنع الخيال الشعبي.

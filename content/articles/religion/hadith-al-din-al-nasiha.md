@@ -4,9 +4,9 @@ title: حديث «الدين النصيحة» — كلمة جامعة رواها
 category: religion
 subcategory: hadith
 keywords: [الدين النصيحة, تميم الداري, صحيح مسلم 55, النصيحة لله ولكتابه ولرسوله, أئمة المسلمين وعامتهم, جامع العلوم والحكم, الدين المعاملة, hadith, nasiha, sincere advice]
-related: [hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-al-muslim-man-salima, hadith-jibril, hadith-la-yuminu-ahadukum]
+related: [hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-al-muslim-man-salima, hadith-jibril, hadith-la-yuminu-ahadukum, hadith-ittaqi-allah-haythuma-kunt]
 published: 2026-12-13
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: «الدين النصيحة» حديث صحيح رواه مسلم (55) عن تميم الداري، وعدّه العلماء من الأحاديث التي يدور عليها الدين. وأما عبارة «الدين المعاملة» المشهورة فليست حديثاً.

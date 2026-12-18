@@ -4,9 +4,9 @@ title: رونغورونغو — الكتابة التي لم يقرأها أحد
 category: mysteries
 subcategory: unsolved
 keywords: [رونغورونغو, جزيرة الفصح, رابا نوي, كتابة غير مفكوكة, سيلفيا فيرارا, Rongorongo, Rapa Nui, undeciphered script]
-related: [inca-khipu, hangul-king-sejong, rosetta-stone]
+related: [inca-khipu, hangul-king-sejong, rosetta-stone, linear-b-decipherment]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: "رونغورونغو نظام علامات محفور على نحو عشرين إلى ثلاثين قطعة خشبية من جزيرة الفصح، لم يُفك حتى اليوم. وأظهر تأريخ بالكربون المشع نُشر عام 2024 أن خشب لوح منها يعود إلى القرن الخامس عشر، أي قبل وصول الأوروبيين، مما يقوّي فرضية أن سكان الجزيرة ابتكروا الكتابة بأنفسهم."

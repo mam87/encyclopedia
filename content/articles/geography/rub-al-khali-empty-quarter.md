@@ -4,9 +4,9 @@ title: الربع الخالي — أكبر بحر رملي متصل على وج
 category: geography
 subcategory: wonders
 keywords: [الربع الخالي, صحراء, الكثبان, السعودية, عمان, الإمارات, اليمن, عروق بني معارض, المها العربي, Rub' al Khali, Empty Quarter, erg]
-related: [arabian-oryx, namib-sand-sea, shibam-hadramawt]
+related: [arabian-oryx, namib-sand-sea, shibam-hadramawt, atacama-desert]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: "الربع الخالي في جنوب شبه الجزيرة العربية أكبر صحراء رملية متصلة في العالم، تمتد نحو 1000 كم طولاً و500 كم عرضاً بين السعودية وعُمان والإمارات واليمن، وترتفع كثبانها إلى 250 متراً، وكانت فيها بحيرات في عصور رطبة قديمة."

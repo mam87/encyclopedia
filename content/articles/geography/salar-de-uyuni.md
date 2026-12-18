@@ -4,9 +4,9 @@ title: سالار دي أويوني — أكبر ملّاحة في العالم 
 category: geography
 subcategory: wonders
 keywords: [سالار دي أويوني, بوليفيا, الألتيبلانو, الملح, الليثيوم, أكبر مرآة, معايرة الأقمار الصناعية, بحيرة منشين, Salar de Uyuni, salt flat, Bolivia]
-related: [dead-sea, lake-nyos-disaster, socotra-archipelago, richat-structure, lake-baikal, alasita-la-paz-miniatures, angel-falls]
+related: [dead-sea, lake-nyos-disaster, socotra-archipelago, richat-structure, lake-baikal, alasita-la-paz-miniatures, angel-falls, atacama-desert]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: في جنوب غرب بوليفيا، على ارتفاع نحو 3,650 متراً، تمتد أكبر ملّاحة في العالم على أكثر من 10 آلاف كيلومتر مربع. سطحها مستوٍ إلى حد أن الفرق في ارتفاعه أقل من متر، فصار ميداناً لمعايرة أجهزة الأقمار الصناعية، ويتحول في موسم المطر إلى مرآة عملاقة.

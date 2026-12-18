@@ -4,9 +4,9 @@ title: الملكة نزينغا — دبلوماسية أنغولا التي ق
 category: world-leaders
 subcategory: kings
 keywords: [نزينغا, نجينغا مباندي, ندونغو, ماتامبا, أنغولا, لواندا, البرتغال, Nzinga, Njinga Mbande]
-related: [mansa-musa, sundiata-epic]
+related: [mansa-musa, sundiata-epic, battle-of-adwa]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: حكمت نزينغا مباندي (نحو 1583–1663) مملكتي ندونغو وماتامبا في أنغولا الحالية، وفاوضت البرتغاليين وحاربتهم وتحالفت مع الهولنديين. وكثير مما يروى عنها حكايات صاغها خصومها الأوروبيون.

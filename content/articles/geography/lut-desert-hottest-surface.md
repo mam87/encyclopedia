@@ -4,7 +4,7 @@ title: صحراء لوت — أسخن سطح على وجه الأرض كما ت�
 category: geography
 subcategory: wonders
 keywords: [صحراء لوت, دشت لوت, إيران, كرمان, الكلوت, الياردانغ, گندم بريان, حرارة سطح الأرض, مودس, التراث العالمي, Dasht-e Lut, Lut Desert, kalut, yardang, Gandom Beryan, MODIS, land surface temperature]
-related: [dallol-danakil, rub-al-khali-empty-quarter, namib-sand-sea, richat-structure, yalda-night-iran]
+related: [dallol-danakil, rub-al-khali-empty-quarter, namib-sand-sea, richat-structure, yalda-night-iran, atacama-desert]
 published: 2026-12-18
 reviewed: 2026-12-18
 reliability: established

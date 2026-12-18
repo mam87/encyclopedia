@@ -4,9 +4,9 @@ title: يوم القديسة لوسيا في السويد — تاج من الش
 category: cultures
 subcategory: festivals
 keywords: [لوسيا, السويد, 13 ديسمبر, تاج الشموع, لوسيكاتر, خبز الزعفران, سكانسن, Lucia, Luciadagen]
-related: [krampus, up-helly-aa, songkran-thai-new-year, joya-no-kane, tio-de-nadal, yalda-night-iran]
+related: [krampus, up-helly-aa, songkran-thai-new-year, joya-no-kane, tio-de-nadal, yalda-night-iran, simbang-gabi-philippines]
 published: 2026-12-15
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: في 13 ديسمبر من كل عام تسير في مدارس السويد وكنائسها فتاة بثوب أبيض وعلى رأسها إكليل من الشموع. يجمع هذا الاحتفال بين ذكرى قديسة من صقلية وليلة كانت تُعدّ أطول ليالي السنة في التقويم اليولياني.

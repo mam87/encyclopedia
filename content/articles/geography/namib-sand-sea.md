@@ -4,9 +4,9 @@ title: بحر رمال ناميب — صحراء يسقيها الضباب
 category: geography
 subcategory: wonders
 keywords: [صحراء ناميب, بحر رمال ناميب, ناميبيا, الضباب, الكثبان النجمية, سوسوسفلي, نهر أورانج, Namib Sand Sea, Namib Desert, UNESCO]
-related: [dallol-danakil, okavango-delta, richat-structure, rub-al-khali-empty-quarter]
+related: [dallol-danakil, okavango-delta, richat-structure, rub-al-khali-empty-quarter, atacama-desert]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-18
 reliability: established
 language: ar
 summary: "على ساحل ناميبيا الأطلسي يمتد بحر رمال ناميب، الصحراء الساحلية الوحيدة في العالم التي تضم حقول كثبان كبيرة يؤثر فيها الضباب، وفيها بعض أعلى الكثبان على الأرض، وقد أدرجته اليونسكو في التراث العالمي عام 2013."

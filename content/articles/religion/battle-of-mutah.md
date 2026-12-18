@@ -4,9 +4,9 @@ title: غزوة مؤتة — ثلاثة أمراء استشهدوا على أر�
 category: religion
 subcategory: seerah
 keywords: [مؤتة, غزوة مؤتة, زيد بن حارثة, جعفر بن أبي طالب, عبد الله بن رواحة, خالد بن الوليد, المزار الجنوبي, الكرك, Battle of Mu'tah]
-related: [karak-castle, battle-of-yarmouk]
+related: [karak-castle, battle-of-yarmouk, ayla-early-islamic-aqaba]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 reliability: mixed
 language: ar
 summary: في جمادى الأولى سنة 8هـ (629م) التقى جيش من نحو ثلاثة آلاف مسلم بجموع الروم وحلفائهم العرب عند مؤتة قرب الكرك. استشهد الأمراء الثلاثة الذين عيّنهم النبي ﷺ بالترتيب، ثم أخذ الراية خالد بن الوليد. أصل القصة ثابت في صحيح البخاري، أما أعداد الجيش المعادي ونتيجة المعركة فمحل اختلاف بين المصادر.
