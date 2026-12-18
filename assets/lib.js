@@ -28,10 +28,15 @@
   const relCls = { established: "ok", mixed: "mixed", disputed: "warn", tradition: "warn", legend: "legend", unsupported: "bad" };
   const cardHTML = (a, M, extra = "") => {
     const c = M.categories.find((x) => x.id === a.c) || {};
-    return `<a class="acard${extra}" href="${ROOT}a/${a.id}/" data-id="${esc(a.id)}"><span class="acard-cat">${esc(c.icon || "")} ${esc(c.name || "")}</span>
+    const ink = [...String(a.c || "")].reduce((n, ch) => n + ch.charCodeAt(0), 0) % 6;
+    return `<a class="acard${extra}" data-ink="${ink}" href="${ROOT}a/${a.id}/" data-id="${esc(a.id)}"><span class="acard-cat">${esc(c.icon || "")} ${esc(c.name || "")}</span>
       <h3>${esc(a.t)}</h3><p>${esc(a.s || "")}</p>
       <span class="acard-meta"><span class="rel rel-${relCls[a.r] || "warn"}">${esc(M.reliability[a.r] || "")}</span><span>${a.m || 1} د قراءة</span></span></a>`;
   };
+
+  // ── on phones the article contents start folded so the text comes first ──
+  if (matchMedia("(max-width: 900px)").matches) $$("details.toc-box").forEach((d) => { d.open = false; });
+  $$("details.toc-box a").forEach((a) => a.addEventListener("click", () => { const d = a.closest("details"); if (matchMedia("(max-width: 900px)").matches) d.open = false; }));
 
   // ── theme ──
   $$("[data-theme-toggle]").forEach((b) => b.addEventListener("click", () => {

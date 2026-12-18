@@ -80,7 +80,7 @@ def layout(*, title: str, body: str, depth: int, description: str = "",
 <script>try{{var t=localStorage.getItem('enc-theme');if(t)document.documentElement.dataset.theme=t;}}catch(_){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{r}assets/lib.css">
 {head}
 </head>
@@ -126,9 +126,14 @@ def rel_badge(key: str) -> str:
     return f'<span class="rel rel-{cls}" title="درجة الموثوقية">{e(label)}</span>'
 
 
+def ink(cat_id) -> int:
+    """Stable 0..5 «ink» colour for a category (same formula as lib.js)."""
+    return sum(ord(ch) for ch in str(cat_id or "")) % 6
+
+
 def card(a, cats_by_id, r: str) -> str:
     c = cats_by_id.get(a.get("category"), {})
-    return f"""<a class="acard" href="{r}a/{a.id}/">
+    return f"""<a class="acard" data-ink="{ink(a.get('category'))}" href="{r}a/{a.id}/">
   <span class="acard-cat">{e(c.get('icon', ''))} {e(c.get('name', ''))}</span>
   <h3>{e(a.get('title'))}</h3>
   <p>{e(a.get('summary', ''))}</p>
@@ -189,10 +194,10 @@ def build_article(a, cats_by_id, by_id, arts) -> str:
     </div>
   </header>
   <div class="article-grid">
-    <aside class="toc-box" aria-label="محتويات المقال">
-      <p class="toc-title">في هذا المقال</p>
+    <details class="toc-box" open aria-label="محتويات المقال">
+      <summary class="toc-title">في هذا المقال</summary>
       <ol>{toc_html}<li><a href="#refs">المراجع</a></li></ol>
-    </aside>
+    </details>
     <div class="prose" data-pagefind-body>
       <span hidden data-pagefind-filter="category">{e(c.get('name', ''))}</span>
       <span hidden data-pagefind-filter="reliability">{e(RELIABILITY.get(a.get('reliability'), ('',))[0])}</span>
@@ -222,7 +227,7 @@ def build_home(arts, cats, cats_by_id, doses, lab_teaser: str = "") -> str:
     for a in arts:
         counts[a.get("category")] = counts.get(a.get("category"), 0) + 1
     cat_tiles = "".join(
-        f'<a class="cat-tile" href="c/{c["id"]}/"><span class="ci">{e(c.get("icon", ""))}</span>'
+        f'<a class="cat-tile" data-ink="{ink(c["id"])}" href="c/{c["id"]}/"><span class="ci">{e(c.get("icon", ""))}</span>'
         f'<strong>{e(c["name"])}</strong><small>{counts.get(c["id"], 0)} مقال</small></a>'
         for c in cats)
     recent = sorted(arts, key=lambda a: (a.get("published"), a.id), reverse=True)[:8]
@@ -246,7 +251,8 @@ def build_home(arts, cats, cats_by_id, doses, lab_teaser: str = "") -> str:
 </section>"""
 
     body = f"""
-<section class="hero">
+<section class="hero hero-home">
+  <svg class="khatam" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="44" y="44" width="112" height="112"/><rect x="44" y="44" width="112" height="112" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="40"/><rect x="66" y="66" width="68" height="68" transform="rotate(22.5 100 100)"/><rect x="66" y="66" width="68" height="68" transform="rotate(67.5 100 100)"/><circle cx="100" cy="100" r="92"/></g></svg>
   <p class="kicker">مكتبة معرفة عربية دائمة</p>
   <h1>اقرأ عن العالم بمصادر موثقة</h1>
   <p class="lead">مقالات في التاريخ والدين والعلوم والأدب وثقافات الشعوب. كل مقال مكتوب بجانبه ما إذا كانت معلومته حقيقة موثقة أم رواية أم أسطورة.</p>
@@ -257,6 +263,18 @@ def build_home(arts, cats, cats_by_id, doses, lab_teaser: str = "") -> str:
   <p class="stats"><span>{len(arts)}</span> مقالاً في <span>{len(cats)}</span> قسماً · <a href="random/" data-random>✦ فاجئني بمقال</a></p>
 </section>
 {dose_html}
+<section id="continue" class="continue" hidden>
+  <h2 class="sec-title">تابع القراءة</h2>
+  <div class="grid" data-history-cards></div>
+</section>
+<section class="shelves">
+  <h2 class="sec-title">رفوف المكتبة <a class="more" href="library/">تصفّح الكل ←</a></h2>
+  <div class="cats">{cat_tiles}</div>
+</section>
+<section>
+  <h2 class="sec-title">أُضيف حديثاً <a class="more" href="library/">كل المقالات ←</a></h2>
+  <div class="grid">{recent_html}</div>
+</section>
 {lab_teaser}
 <section class="stream" data-stream aria-live="polite">
   <h2 class="sec-title">استكشف المكتبة <button class="btn ghost tiny" data-stream-reset title="ابدأ التصفح من جديد">↺ ابدأ من جديد</button></h2>
@@ -268,18 +286,6 @@ def build_home(arts, cats, cats_by_id, doses, lab_teaser: str = "") -> str:
     <button class="btn ghost big" type="button" data-discover>✦ اكتشف مقالات عشوائية</button>
   </div>
   <p class="muted small center">في كل ضغطة يُضاف إلى ما سبق 50 مقالاً لم ترها من قبل، ولا يُحذف شيء مما عُرض عليك.</p>
-</section>
-<section id="continue" class="continue" hidden>
-  <h2 class="sec-title">تابع القراءة</h2>
-  <div class="grid" data-history-cards></div>
-</section>
-<section>
-  <h2 class="sec-title">الأقسام</h2>
-  <div class="cats">{cat_tiles}</div>
-</section>
-<section>
-  <h2 class="sec-title">أُضيف حديثاً <a class="more" href="library/">كل المقالات ←</a></h2>
-  <div class="grid">{recent_html}</div>
 </section>
 """
     return layout(title=SITE_NAME, body=body, depth=0, page="home", canonical="")

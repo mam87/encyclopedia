@@ -189,3 +189,111 @@ a{color:var(--gold2)}
 @media (max-width:420px){.topnav a{padding:4px 5px;font-size:13.5px}.theme-btn{width:32px;height:32px}}
 @media (max-width:760px){.topnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.topnav::-webkit-scrollbar{display:none}.topnav a,.theme-btn{flex:0 0 auto;white-space:nowrap}}
 @media (max-width:420px){.topnav{gap:0;margin-inline-start:0}.topnav a{padding:4px 4px;font-size:13px}.nav-search{padding:4px 2px!important}}
+
+/* ════════════════════════════════════════════════════════════════════
+   v3 «المخطوطة» (2026-12): book typography for reading, manuscript inks
+   per shelf, and the eight-pointed star (خاتم) as the one ornament.
+   ════════════════════════════════════════════════════════════════════ */
+:root,[data-theme="dark"]{
+  --bg:#13100b;--bg2:#1a1610;--card:#1d1913;--card2:#231e16;--line:#332b20;
+  --ink-0:#7f9fe0;--ink-1:#62b8a2;--ink-2:#e07a7f;--ink-3:#e0b04f;--ink-4:#a891e3;--ink-5:#b4be6a;
+  --naskh:"Noto Naskh Arabic","Amiri",serif;
+}
+[data-theme="light"]{
+  --bg:#f6f0e3;--bg2:#ede4d2;--card:#fffcf5;--card2:#f9f2e4;--line:#e0d3bb;
+  --ink-0:#2f58a8;--ink-1:#1f7a66;--ink-2:#b03a42;--ink-3:#9a6a12;--ink-4:#5d45a8;--ink-5:#5f6b1f;
+}
+[data-ink="0"]{--cat:var(--ink-0)}[data-ink="1"]{--cat:var(--ink-1)}[data-ink="2"]{--cat:var(--ink-2)}
+[data-ink="3"]{--cat:var(--ink-3)}[data-ink="4"]{--cat:var(--ink-4)}[data-ink="5"]{--cat:var(--ink-5)}
+
+/* topbar: one calm row; on phones the nav scrolls sideways under the brand */
+.topbar{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.brand-mark{border-radius:50%;font-size:23px;box-shadow:inset 0 0 0 2px rgba(15,13,10,.18)}
+@media (max-width:760px){
+  .topbar-in{flex-wrap:nowrap;padding:8px 0}
+  .brand-text strong{font-size:16px}
+  .topnav{flex:1;justify-content:flex-end}
+}
+
+/* home hero: the star behind the title */
+.hero-home{position:relative;padding:64px 0 34px;isolation:isolate}
+.khatam{position:absolute;inset-inline:0;margin:auto;top:6px;width:min(340px,80vw);color:var(--gold);opacity:.16;z-index:-1;pointer-events:none}
+.hero-home h1{font-size:clamp(34px,6.4vw,60px);letter-spacing:0}
+.hero-home .lead{font-family:var(--naskh);font-size:19px;line-height:2}
+.bigsearch input{border-color:color-mix(in srgb,var(--gold) 35%,var(--line))}
+.stats a{text-decoration:none;border-bottom:1px dashed currentColor}
+
+/* section titles: a small star instead of an emoji or a bar */
+.sec-title{font-size:30px;font-weight:700}
+.sec-title::before{content:"";flex:0 0 14px;height:14px;background:var(--gold);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0l2.9 4.1L18 2.9l-1.2 5.1L21 10l-4.2 2 1.2 5.1-5.1-1.2L10 20l-2.9-4.1L2 17.1l1.2-5.1L-1 10l4.2-2L2 2.9l5.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0l2.9 4.1L18 2.9l-1.2 5.1L21 10l-4.2 2 1.2 5.1-5.1-1.2L10 20l-2.9-4.1L2 17.1l1.2-5.1L-1 10l4.2-2L2 2.9l5.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* dose card: reads like a frontispiece */
+.dose-card{border-color:color-mix(in srgb,var(--gold) 30%,var(--line));background:var(--card);position:relative}
+.dose-card::after{content:"";position:absolute;inset:7px;border:1px solid var(--line);border-radius:16px;pointer-events:none}
+.dose-card > *{position:relative;z-index:1}
+.dose-card .muted{font-family:var(--naskh);font-size:16.5px;line-height:2}
+.dose-list{list-style:none;padding:0;counter-reset:d}
+.dose-list li{counter-increment:d;display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.dose-list li:last-child{border-bottom:0}
+.dose-list li::before{content:counter(d,arabic-indic);color:var(--gold);font-family:"Amiri",serif;font-weight:700;min-width:1.2em}
+
+/* shelves (categories) */
+.cats{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cat-tile{border-radius:12px;border-inline-start:4px solid var(--cat,var(--gold));padding:12px 14px;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:10px}
+.cat-tile .ci{font-size:22px}
+.cat-tile strong{flex:1;font-size:15.5px}
+.cat-tile small{flex-basis:100%;padding-inline-start:32px;font-size:13px}
+.cat-tile:hover{transform:none;border-color:var(--line);border-inline-start-color:var(--cat,var(--gold));background:var(--card2)}
+
+/* article cards: a coloured spine per shelf; the title in Amiri */
+.acard{border-radius:12px;padding:16px 18px 14px}
+.acard::before{inset:0 0 0 auto;width:3px;height:auto;background:var(--cat,var(--gold));opacity:.9}
+.acard:hover{transform:none;border-color:color-mix(in srgb,var(--cat,var(--gold)) 55%,var(--line));box-shadow:none;background:var(--card2)}
+.acard-cat{color:var(--cat,var(--gold2))}
+.acard h3{font-size:23px;line-height:1.45}
+.acard p{font-family:var(--naskh);font-size:15.5px;line-height:1.85}
+.lcard::before{background:var(--gold)}
+.lcard .acard-cat{color:var(--gold2)}
+
+/* article page: a book page */
+.article-head{border-bottom:0;padding-bottom:10px;position:relative}
+.article-head::after{content:"";display:block;width:160px;height:14px;margin:26px auto 0;background:var(--gold);opacity:.55;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14'%3E%3Cpath d='M0 7h62' stroke='black'/%3E%3Cpath d='M98 7h62' stroke='black'/%3E%3Cpath d='M80 0l2.6 3.6 4.4-1-1 4.4L90 7l-4 2.4 1 4.4-4.4-1L80 14l-2.6-3.6-4.4 1 1-4.4L70 7l4-2.4-1-4.4 4.4 1z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14'%3E%3Cpath d='M0 7h62' stroke='black'/%3E%3Cpath d='M98 7h62' stroke='black'/%3E%3Cpath d='M80 0l2.6 3.6 4.4-1-1 4.4L90 7l-4 2.4 1 4.4-4.4-1L80 14l-2.6-3.6-4.4 1 1-4.4L70 7l4-2.4-1-4.4 4.4 1z'/%3E%3C/svg%3E") center/contain no-repeat}
+.article-head h1{font-size:clamp(30px,5.4vw,50px);max-width:900px;margin-inline:auto}
+.article-head .lead{font-family:var(--naskh);font-size:clamp(17px,2.2vw,20px);line-height:2}
+.prose{font-family:var(--naskh);font-size:19px;line-height:2.15;max-width:700px;color:color-mix(in srgb,var(--ink) 92%,var(--ink2))}
+.prose h2{font-size:31px;margin:44px 0 12px}
+.prose h2::after{width:38px;height:1px;opacity:1}
+.prose h3{font-family:"Amiri",serif;font-size:23px}
+.prose li::marker{color:var(--gold)}
+.prose strong{font-weight:700}
+.prose a{text-underline-offset:4px;text-decoration-thickness:1px}
+.toc-box{border-radius:12px;padding:12px 14px}
+.toc-box summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.toc-box summary::-webkit-details-marker{display:none}
+.toc-box summary::after{content:"▾";color:var(--muted);transition:transform .2s}
+.toc-box:not([open]) summary::after{transform:rotate(90deg)}
+.toc-box[open] summary{margin-bottom:6px}
+.toc-box li::marker{color:var(--muted)}
+@media (min-width:901px){.toc-box summary{pointer-events:none}.toc-box summary::after{display:none}}
+@media (max-width:900px){.article-grid{gap:18px}.toc-box{position:static}}
+.refs{border-radius:12px;font-family:"Tajawal",sans-serif}
+.refs ol,.refs ul{padding-inline-start:22px}
+.refs li{margin:6px 0}
+.chips .chip{border-radius:8px}
+
+@media (max-width:760px){
+  .hero{padding:34px 0 18px}
+  .hero-home{padding:44px 0 22px}
+  .sec-title{font-size:25px;margin-top:28px}
+  .prose{font-size:18px;line-height:2.05}
+  .article-actions .btn{font-size:14px}
+}
+@media print{
+  .topbar,.foot,.article-actions,.toc-box,.related,.progress,.stream-actions{display:none!important}
+  body{background:#fff;color:#000}.prose{max-width:none;color:#000}
+}
+@media (max-width:760px){.cats{grid-template-columns:1fr 1fr;gap:8px}.cat-tile{padding:10px 12px}.cat-tile small{padding-inline-start:0}.cat-tile .ci{font-size:18px}.cat-tile strong{font-size:14.5px}}

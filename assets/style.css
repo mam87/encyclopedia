@@ -136,3 +136,8 @@ details.sources li{margin:3px 0}
 .read-more{display:inline-block;margin-top:14px;font-weight:700;text-decoration:none;color:var(--gold2);border-bottom:1px dashed var(--gold)}
 .read-more:hover{color:var(--ink)}
 a.archive-btn{text-decoration:none}
+
+/* v3 «المخطوطة»: the same book typography as the library pages */
+:root{--naskh:"Noto Naskh Arabic","Amiri",serif;--bg:#13100b}
+.card p,.lede{font-family:var(--naskh);font-size:18.5px;line-height:2.1}
+.card{border-radius:14px}
