@@ -4,7 +4,7 @@ title: الملكة نزينغا — دبلوماسية أنغولا التي ق
 category: world-leaders
 subcategory: kings
 keywords: [نزينغا, نجينغا مباندي, ندونغو, ماتامبا, أنغولا, لواندا, البرتغال, Nzinga, Njinga Mbande]
-related: [mansa-musa, sundiata-epic, battle-of-adwa, hatshepsut]
+related: [mansa-musa, sundiata-epic, battle-of-adwa, hatshepsut, rani-lakshmibai-jhansi]
 published: 2026-12-15
 reviewed: 2026-12-19
 reliability: mixed

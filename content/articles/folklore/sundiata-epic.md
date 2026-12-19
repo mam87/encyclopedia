@@ -4,9 +4,9 @@ title: ملحمة سوندياتا — الأمير الذي لم يمشِ ثم 
 category: folklore
 subcategory: folk-tales
 keywords: [سوندياتا كيتا, ملحمة سوندياتا, إمبراطورية مالي, الجالي, الغريو, سوماورو كانتي, معركة كيرينا, ميثاق ماندن, Sundiata, Sunjata, griot, jeli, Kirina, Manden Charter]
-related: [mansa-musa, sirat-bani-hilal, anansi-spider-tales, great-zimbabwe, mansa-musa-hajj, great-mosque-djenne]
+related: [mansa-musa, sirat-bani-hilal, anansi-spider-tales, great-zimbabwe, mansa-musa-hajj, great-mosque-djenne, achebe-things-fall-apart]
 published: 2026-12-13
-reviewed: 2026-12-16
+reviewed: 2026-12-19
 reliability: tradition
 language: ar
 summary: ملحمة سوندياتا قصيدة شفهية يرويها شعراء غرب أفريقيا (الجالي) عن مؤسس إمبراطورية مالي في القرن الثالث عشر، الطفل العاجز الذي صار ملكاً وهزم سوماورو كانتي في كيرينا نحو 1235. يُعرف سوندياتا من مصادر مستقلة، لكن كثيراً من تفاصيل الملحمة أسطوري.

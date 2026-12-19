@@ -4,9 +4,9 @@ title: معاهدة تورديسياس 1494 — يوم قسمت إسبانيا �
 category: history
 subcategory: early-modern
 keywords: [معاهدة تورديسياس, خط التقسيم, البابا ألكسندر السادس, مرسوم إنتر كيتيرا, جزر الرأس الأخضر, البرازيل, معاهدة سرقسطة, جزر الملوك, عصر الاستكشاف, ذاكرة العالم, Treaty of Tordesillas, Inter caetera, Alexander VI, Cape Verde, Treaty of Zaragoza, Moluccas, Cabral, Line of Demarcation]
-related: [potosi-cerro-rico, zheng-he-treasure-voyages, al-idrisi-tabula-rogeriana, cacao-beans-aztec-currency]
+related: [potosi-cerro-rico, zheng-he-treasure-voyages, al-idrisi-tabula-rogeriana, cacao-beans-aztec-currency, run-island-nutmeg-manhattan]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: في 7 يونيو 1494 اتفقت إسبانيا والبرتغال في بلدة تورديسياس على خط وهمي يمتد من القطب إلى القطب على بُعد 370 فرسخاً غرب جزر الرأس الأخضر، فما وقع غربه لإسبانيا وما وقع شرقه للبرتغال. ومن هذا الخط وُلدت البرازيل البرتغالية، ثم أكملته معاهدة سرقسطة سنة 1529 في الجهة الأخرى من الأرض.

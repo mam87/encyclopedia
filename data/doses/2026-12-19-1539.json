@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-19",
+  "time": "15:39",
+  "edition": "طبعة العصر",
+  "number": 23,
+  "title": "جوزة الطيب مقابل مانهاتن، و«عالم مفقود» على حدود ثلاث دول",
+  "intro": "نفتح جرعة العصر بجزيرة توابل صغيرة وُضعت في كفة مقابل مانهاتن، ثم نرافق راني جانسي في دفاعها عن مدينتها، ونقف عند سيرة سعد بن معاذ وحديث اهتزاز العرش، وندخل غرفة ابن الهيثم المظلمة، ونقرأ «الأشياء تتداعى» لأتشيبي، وننتظر «القدم الأولى» في ليلة هوغماني، ونسمع حكاية بيبيتا وزهرة ليلة الميلاد، ونصعد جبل رورايما، ونسأل عن السلط، ونختم بسباق أخيل والسلحفاة.",
+  "accessed": "2026-12-19",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "جزيرة رون: حبة جوزة الطيب التي وُضعت في كفة مقابل مانهاتن",
+      "status": "حقيقة ثابتة مع تبسيط شائع: المعاهدة أقرّت الأمر الواقع ولم تكن مقايضة صريحة",
+      "body": [
+        "رون جزيرة لا يتجاوز طولها ثلاثة كيلومترات في أرخبيل باندا بإندونيسيا، وكانت جزر باندا المصدر الوحيد في العالم لجوزة الطيب، التي بيعت في أوروبا بأرباح تقارب 6,000 في المئة.",
+        "في عيد الميلاد سنة 1616 وصل الإنجليزي ناثانيال كورتهوب إلى رون، وصمد فيها أمام الحصار الهولندي 1540 يوماً حتى قُتل سنة 1620.",
+        "وفي معاهدة بريدا سنة 1667 بعد الحرب الإنجليزية الهولندية الثانية، احتفظ الإنجليز بمانهاتن التي استولوا عليها سنة 1664 وسمّوها نيويورك، وتخلّوا رسمياً عن رون للهولنديين."
+      ],
+      "surprise": "ما زالت أشجار جوزة الطيب تنمو في رون حتى اليوم، ويسكنها نحو 1,572 نسمة فقط.",
+      "why": "تكشف القصة أن خرائط العالم الحديث رسمتها التجارة بقدر ما رسمتها الجيوش، وأن قيمة الأرض تتبدل مع الزمن.",
+      "takeaway": "لم تكن صفقة «جزيرة مقابل مدينة» بل إقراراً لما في يد كل طرف، لكن رون كانت يومها أثمن في عيون التجار من مانهاتن.",
+      "sources": [
+        {
+          "title": "Wikipedia — Run (island)",
+          "url": "https://en.wikipedia.org/wiki/Run_(island)"
+        },
+        {
+          "title": "HowStuffWorks — Did the Dutch really trade Manhattan for nutmeg?",
+          "url": "https://history.howstuffworks.com/history-vs-myth/nutmeg-new-netherland.htm"
+        },
+        {
+          "title": "NBC News — Why the Banda Islands were once more valuable than Manhattan",
+          "url": "https://www.nbcnews.com/news/world/why-banda-islands-were-once-more-valuable-manhattan-n787006"
+        }
+      ],
+      "article": "run-island-nutmeg-manhattan"
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "راني جانسي: وصيّة على العرش رفضت أن تسلّم مدينتها",
+      "status": "وقائع موثقة تحيط بها روايات بطولية غير محسومة",
+      "body": [
+        "وُلدت مانيكارنيكا نحو سنة 1827 في بنارس، وتزوجت مهراجا جانسي غانغادار راو سنة 1842 فصار اسمها لاكشمي باي.",
+        "بعد وفاة زوجها سنة 1853 رفض الحاكم العام البريطاني دالهوزي الاعتراف بابنهما المتبنّى، وضمّ الإمارة بموجب «مبدأ السقوط»، فقدمت الراني عرائض متتالية حتى 1856 ورُفضت كلها.",
+        "في ثورة 1857 اتُّهمت بالمشاركة في مقتل الأوروبيين في جانسي، وهي تهمة يراها مؤرخون ضعيفة الأدلة. وحين اقتحم الجنرال هيو روز المدينة في أبريل 1858 فرّت إلى كالبي ثم غواليور، وقُتلت في القتال هناك في يونيو 1858."
+      ],
+      "quote": "كتب خصمها هيو روز أنها كانت، مع أنها امرأة، «أشجع قادة الثوار وأفضلهم».",
+      "surprise": "صورة الطفل المربوط إلى ظهرها وهي تفر على جوادها تقدّمها ناشيونال جيوغرافيك بصيغة «يُقال».",
+      "why": "تُظهر قصتها كيف استُعملت أدوات قانونية لتوسيع الاستعمار، وكيف يصير فرد واحد رمزاً لأمة.",
+      "takeaway": "سلكت الراني طريق العرائض سنوات قبل أن تحمل السلاح.",
+      "sources": [
+        {
+          "title": "National Geographic — India's warrior queen didn't back down from the British",
+          "url": "https://www.nationalgeographic.com/history/history-magazine/article/india-warrior-queen-lakshmi-bai-fought-british-rule"
+        },
+        {
+          "title": "HistoryNet — Lakshmi Bai, the Rani of Jhansi (Pamela D. Toler)",
+          "url": "https://www.historynet.com/lakshmi-bai-the-rani-of-jhansi/?ia_markup=1"
+        }
+      ],
+      "article": "rani-lakshmibai-jhansi"
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "سعد بن معاذ: «اهتز عرش الرحمن لموته»",
+      "status": "حديث صحيح متفق عليه (البخاري 3803، مسلم 2466)",
+      "body": [
+        "سعد بن معاذ سيد قبيلة الأوس في المدينة، أسلم على يد مصعب بن عمير، وتروي كتب السيرة أن قومه بني عبد الأشهل أسلموا جميعاً بعده.",
+        "في غزوة الخندق أصابه سهم في عرق الأكحل من ذراعه، فعاش نحو شهر ثم انفجر جرحه ومات منه.",
+        "روى جابر بن عبد الله أنه سمع النبي ﷺ يقول: «اهتز عرش الرحمن لموت سعد بن معاذ» (البخاري 3803)، ورواه مسلم (2466) بلفظ قريب وجنازة سعد بين أيديهم. وفسّر الشراح الاهتزاز بأنه فرح واستبشار بقدوم روحه، مع أن كيفيته مجهولة."
+      ],
+      "quote": "«اهتز عرش الرحمن لموت سعد بن معاذ» — صحيح البخاري (3803)، وصحيح مسلم (2466).",
+      "surprise": "حين قيل لجابر إن البراء يروي «اهتز السرير» ردّ بأنه كان بين الحيّين ضغائن، وتمسك باللفظ الذي سمعه.",
+      "why": "تعلّمنا سيرة سعد أن قيمة الإنسان بما يقدمه لا بطول عمره، ويعلّمنا الحديث التفريق بين النص الصحيح وروايات السيرة واجتهادات الشراح.",
+      "takeaway": "الحديث في الصحيحين، أما روايات أخرى متداولة عن جنازته فلم نجد لها حكماً صريحاً بالصحة.",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: اهتز عرش الرحمن لموت سعد بن معاذ (البخاري 3803)",
+          "url": "https://dorar.net/h/1uVuOqBw"
+        },
+        {
+          "title": "موسوعة الأحاديث النبوية — شرح حديث: اهتز العرش لموت سعد بن معاذ",
+          "url": "https://hadeethenc.com/ar/browse/hadith/65853"
+        },
+        {
+          "title": "سورة قرآن — حديث اهتز العرش لموت سعد بن معاذ (مسلم 2466)",
+          "url": "https://surahquran.com/Hadith-76338.html"
+        },
+        {
+          "title": "شبكة الألوكة — سعد بن معاذ (خطبة، د. عامر بن محمد المدري)",
+          "url": "https://www.alukah.net/sharia/0/167399/%d8%b3%d8%b9%d8%af-%d8%a8%d9%86-%d9%85%d8%b9%d8%a7%d8%b0-%d8%ae%d8%b7%d8%a8%d8%a9/"
+        }
+      ],
+      "article": "sad-ibn-muadh"
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي",
+      "title": "ابن الهيثم: الضوء يأتي من الأشياء لا من العيون",
+      "status": "حقيقة علمية ثابتة؛ وتفاصيل سيرته مختلف فيها",
+      "body": [
+        "قبل ابن الهيثم رأى إقليدس وبطليموس أن العين تطلق أشعة تلمس الأشياء. أما الحسن بن الهيثم، المولود في البصرة سنة 965م، فرأى في «كتاب المناظر» ذي المجلدات السبعة أن الضوء ينعكس من الأشياء فيدخل العين.",
+        "استعمل الغرفة المظلمة ليثبت أن الضوء يسير في خطوط مستقيمة، وطلب من قرّائه أن يعيدوا تجاربه بأنفسهم.",
+        "تُرجم الكتاب إلى اللاتينية باسم De Aspectibus أواخر القرن الثاني عشر أو أوائل الثالث عشر، ودرسه روجر بيكون وكبلر."
+      ],
+      "surprise": "تقول الرواية إنه تظاهر بالجنون خوفاً من الحاكم بأمر الله، لكن المصادر تختلف في القصة ومكانها.",
+      "why": "منهج ابن الهيثم القائم على التجربة هو ما سمح بتصحيح أخطاء الكتاب نفسه لاحقاً.",
+      "takeaway": "الرأي يُختبر بالتجربة مهما عظم صاحبه.",
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics — Abu Ali al-Hasan ibn al-Haytham",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"
+        },
+        {
+          "title": "Nature — In retrospect: Book of Optics (Jim Al-Khalili, 2015)",
+          "url": "https://www.nature.com/articles/518164a"
+        }
+      ],
+      "article": "ibn-al-haytham-optics"
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية",
+      "title": "تشينوا أتشيبي و«الأشياء تتداعى»: أفريقيا تروي نفسها",
+      "status": "وقائع موثقة؛ وأرقام المبيعات تختلف بين المصادر",
+      "body": [
+        "نشر النيجيري تشينوا أتشيبي (1930–2013) روايته الأولى «الأشياء تتداعى» سنة 1958، وأخذ عنوانها من قصيدة «المجيء الثاني» للشاعر و. ب. ييتس.",
+        "تروي الرواية حياة المصارع أوكونكوو في قرية أوموفيا من شعب الإيبو، حتى وصول المبشرين والإدارة الاستعمارية.",
+        "كادت المخطوطة الوحيدة تضيع في وكالة طباعة بلندن، ثم نشرتها دار هاينمان. وفاز أتشيبي بجائزة مان بوكر الدولية سنة 2007 عن مجمل أعماله."
+      ],
+      "surprise": "تقول مؤسسة جوائز بوكر إن الرواية بيعت منها أكثر من عشرة ملايين نسخة وتُرجمت إلى 50 لغة.",
+      "why": "تذكّرنا الرواية بأن من يروي القصة يملك صورتها.",
+      "takeaway": "لا تمجّد الرواية الماضي ولا تهاجم الغرب فقط، بل تصوّر مجتمعاً معقداً يتصدع من الداخل والخارج.",
+      "sources": [
+        {
+          "title": "EBSCO Research Starters — Things Fall Apart Depicts the Destruction of Ibo Culture",
+          "url": "https://www.ebsco.com/research-starters/history/things-fall-apart-depicts-destruction-ibo-culture"
+        },
+        {
+          "title": "Mental Floss — Facts about Chinua Achebe's Things Fall Apart",
+          "url": "https://www.mentalfloss.com/literature/books/chinua-achebe-things-fall-apart-book-facts"
+        },
+        {
+          "title": "The Booker Prizes — The Man Booker International Prize 2007",
+          "url": "https://thebookerprizes.com/man-booker-international-prize-2007"
+        },
+        {
+          "title": "Poetry Foundation — Chinua Achebe",
+          "url": "https://poetryfoundation.org/poets/chinua-achebe"
+        }
+      ],
+      "article": "achebe-things-fall-apart"
+    },
+    {
+      "type": "custom",
+      "label": "عادة طريفة",
+      "title": "«القدم الأولى»: زائر أسمر يحمل الفحم بعد منتصف ليلة رأس السنة في اسكتلندا",
+      "status": "عادة موثقة وحية؛ وتفسير أصلها تخمين",
+      "body": [
+        "في ليلة هوغماني، رأس السنة الاسكتلندي، يُرجى أن يكون أول من يدخل البيت بعد منتصف الليل رجلاً طويلاً أسمر الشعر لم يكن داخله عند دقات الساعة.",
+        "يحمل الزائر هدايا رمزية: الفحم للدفء، والملح، والكعك للطعام، وقطعة نقد للرزق، والويسكي للبهجة. ويسبق ذلك تنظيف البيت وإخراج الرماد وسداد الديون.",
+        "يعود ثقل هوغماني إلى أن اسكتلندا حظرت موسم الميلاد سنة 1640، ولم يصبح الميلاد عطلة رسمية فيها إلا سنة 1958."
+      ],
+      "surprise": "في مرتفعات نورث يورك بإنجلترا ينقلب العرف، فيُفضّل الزائر الأشقر.",
+      "why": "تحوّل العادة القلق من المجهول إلى طقس للتآلف بين الجيران.",
+      "takeaway": "تفسير تفضيل الأسمر بالخوف من الفايكنغ الشُّقر شائع، لكن أصل العادة غير مؤكد.",
+      "sources": [
+        {
+          "title": "Wikipedia — First-foot",
+          "url": "https://en.wikipedia.org/wiki/First-foot"
+        },
+        {
+          "title": "Historic UK — The History of Hogmanay",
+          "url": "https://historic-uk.com/HistoryUK/HistoryofScotland/The-History-of-Hogmanay"
+        },
+        {
+          "title": "Sky HISTORY — The history of Hogmanay and first footing",
+          "url": "https://www.history.co.uk/articles/the-history-of-hogmanay-and-first-footing-the-pagan-roots-of-scotland-s-new-year"
+        }
+      ],
+      "article": "hogmanay-first-footing"
+    },
+    {
+      "type": "folk",
+      "label": "حكاية تراثية",
+      "title": "بيبيتا وزهرة ليلة الميلاد: أعشاب الطريق التي احمرّت أمام المذبح",
+      "status": "أسطورة مكسيكية؛ وتاريخ النبتة موثق",
+      "body": [
+        "تروي الحكاية المكسيكية أن فتاة فقيرة اسمها بيبيتا لم تجد هدية لمولد المسيح، فجمعت أعشاباً من جانب الطريق، وحين وضعتها أمام المذبح تحولت إلى أوراق حمراء متوهجة.",
+        "النبتة عرفها الأزتيك باسم «كويتلاشوتشيتل» واستخرجوا منها صبغة ودواء، ثم استعملها الرهبان الفرنسيسكان في القرن السابع عشر لتزيين مشاهد الميلاد وسمّوها «زهرة ليلة الميلاد».",
+        "وحملت في أمريكا اسم «بوينسيتيا» نسبة إلى السفير الأمريكي جويل بوينسيت الذي صادفها قرب تاكسكو نحو 1828، وهو شخصية مثيرة للجدل لدوره في تهجير السكان الأصليين."
+      ],
+      "surprise": "ما نراه «زهوراً» حمراء أوراق متحورة، والزهور الحقيقية حبيبات صفراء صغيرة في الوسط.",
+      "why": "تجمع النبتة طبقات من التاريخ: الأزتيك والتبشير والدبلوماسية والتجارة العالمية.",
+      "takeaway": "قيمة الهدية بنيّتها لا بثمنها.",
+      "sources": [
+        {
+          "title": "TIME — The Complicated History of the Poinsettia (Made by History)",
+          "url": "https://time.com/7202847/poinsettia-history/"
+        },
+        {
+          "title": "Espace pour la vie Montréal — The legend of poinsettias",
+          "url": "https://espacepourlavie.ca/en/legend-poinsettias"
+        },
+        {
+          "title": "NBC New York / AP — The checkered history of the poinsettia's namesake",
+          "url": "https://www.nbcnewyork.com/holidays/the-checkered-history-of-the-poinsettias-namesake-and-the-flowers-origins-get-new-attention/4968143/"
+        },
+        {
+          "title": "The Old Farmer's Almanac — Poinsettia Christmas Story",
+          "url": "https://almanac.com/Poinsettia-Christmas-Story"
+        }
+      ],
+      "article": "poinsettia-legend-nochebuena"
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية",
+      "title": "جبل رورايما: «العالم المفقود» على حدود ثلاث دول",
+      "status": "حقيقة علمية ثابتة",
+      "body": [
+        "يرتفع جبل رورايما المسطح القمة 2,810 أمتار عند نقطة التقاء فنزويلا والبرازيل وغيانا، وتحيط به جروف شبه عمودية.",
+        "تشكّل حجره الرملي من كثبان قبل نحو 1.8 مليار سنة، ويقع جانبه الفنزويلي في منتزه كانايما الوطني المدرج في التراث العالمي سنة 1994.",
+        "في ديسمبر 1884 بلغ البريطاني إيفرارد إم ثورن ومعه هاري بيركنز القمة لأول مرة، وارتبطت أخبار هذه الهضاب برواية «العالم المفقود» لكونان دويل (1912)."
+      ],
+      "surprise": "تشير دراسة من 2012 إلى أن النظام البيئي فوق القمة معزول منذ 70 إلى 90 مليون سنة.",
+      "why": "رورايما مختبر طبيعي لفهم التطور في العزلة.",
+      "takeaway": "لا ديناصورات على القمة، بل نباتات آكلة للحشرات وضفادع صغيرة لا تعيش في مكان آخر.",
+      "sources": [
+        {
+          "title": "Live Science — Mount Roraima: The 'lost world' isolated for millions of years",
+          "url": "https://www.livescience.com/planet-earth/geology/mount-roraima-the-lost-world-isolated-for-millions-of-years-that-indigenous-people-call-the-house-of-the-gods"
+        },
+        {
+          "title": "Royal Scottish Geographical Society — Sir Everard im Thurn and an expedition to the Lost World",
+          "url": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+        },
+        {
+          "title": "Wikipedia — Everard im Thurn",
+          "url": "https://en.wikipedia.org/wiki/Everard_im_Thurn"
+        },
+        {
+          "title": "Wikipedia — Canaima National Park",
+          "url": "https://en.wikipedia.org/wiki/Canaima_National_Park"
+        }
+      ],
+      "article": "mount-roraima-tepui"
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "أي مدينة أردنية أدرجتها اليونسكو سنة 2021 في قائمة التراث العالمي بوصفها «مكان التسامح والضيافة الحضرية»؟",
+      "options": [
+        "السلط",
+        "مادبا",
+        "الكرك",
+        "إربد"
+      ],
+      "answer": 0,
+      "explanation": "الإجابة السلط، المبنية على ثلاث تلال متقاربة في مرتفعات البلقاء. ازدهرت بين ستينيات القرن التاسع عشر وعشرينيات القرن العشرين حين استقر فيها تجار من نابلس وسوريا ولبنان، وبُنيت منشآتها من الحجر الجيري الأصفر، ويضم الموقع نحو 650 مبنى تاريخياً. وتنوّه اليونسكو بتعايش المسلمين والمسيحيين فيها دون أحياء معزولة، وبتقاليد المضافات (الدواوين) ونظام التكافل الاجتماعي.",
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — As-Salt - The Place of Tolerance and Urban Hospitality",
+          "url": "https://whc.unesco.org/en/list/689"
+        },
+        {
+          "title": "The Christian Science Monitor — At newest World Heritage Site, harmony and hospitality are in the stones (2021)",
+          "url": "https://csmonitor.com/World/Middle-East/2021/0826/At-newest-World-Heritage-Site-harmony-and-hospitality-are-in-the-stones"
+        }
+      ],
+      "article": "as-salt-tolerance-hospitality"
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "أخيل والسلحفاة: لا سلحفاة في الحجة الأصلية!",
+      "status": "حقيقة ثابتة",
+      "body": [
+        "صاغ زينون الإيلي (نحو 490–430 ق.م) حجة تقول إن العدّاء الأسرع لن يلحق بالأبطأ إذا بدأ متأخراً: فكلما بلغ موضع خصمه كان الخصم قد تقدّم قليلاً، إلى ما لا نهاية.",
+        "أقدم مصادرنا عن الحجة كتاب «الطبيعة» لأرسطو، الذي يتحدث فقط عن «الأبطأ» و«الأسرع». أما السلحفاة فأضافها الشارح سمبليقيوس لاحقاً.",
+        "لم يجد الحل الذي يقبله أكثر الرياضيين طريقه إلا في القرن التاسع عشر، مع مفهوم النهاية عند كوشي وفايرشتراس: مجموع عدد لا نهائي من المسافات قد يكون محدوداً."
+      ],
+      "surprise": "يُنسب إلى زينون نحو أربعين حجة، لم يُعرف منها إلا نحو عشر.",
+      "why": "دفعت مفارقة يفهمها طفل البشرية إلى التفكير في اللانهاية بدقة.",
+      "takeaway": "السؤال الجيد قد يعيش أطول من أجوبته.",
+      "sources": [
+        {
+          "title": "Internet Encyclopedia of Philosophy — Zeno's Paradoxes",
+          "url": "https://iep.utm.edu/zenos-paradoxes/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Zeno of Elea",
+          "url": "https://plato.stanford.edu/ENTRiES/zeno-elea/"
+        }
+      ],
+      "article": "zeno-achilles-tortoise"
+    }
+  ]
+}

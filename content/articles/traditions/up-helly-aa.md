@@ -4,7 +4,7 @@ title: أب هيلي آ — مدينة تبني سفينة فايكنغ لتحر
 category: traditions
 subcategory: ceremonies
 keywords: [أب هيلي آ, شتلاند, ليرويك, الفايكنغ, مهرجان النار, الغايزر يارل, اسكتلندا, Up Helly Aa, Lerwick, Shetland, Guizer Jarl]
-related: [krampus, songkran-thai-new-year, tio-de-nadal, ano-viejo-ecuador, mari-lwyd-wales, vikings-horned-helmets-myth, junkanoo-bahamas]
+related: [krampus, songkran-thai-new-year, tio-de-nadal, ano-viejo-ecuador, mari-lwyd-wales, vikings-horned-helmets-myth, junkanoo-bahamas, hogmanay-first-footing]
 published: 2026-12-14
 reviewed: 2026-12-19
 reliability: established

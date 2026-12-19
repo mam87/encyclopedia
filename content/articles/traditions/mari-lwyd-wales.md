@@ -4,9 +4,9 @@ title: «ماري لويد» — جمجمة الحصان التي تطرق ال�
 category: traditions
 subcategory: customs
 keywords: [ماري لويد, الفرس الرمادية, ويلز, البونكو, جمجمة حصان, لانغينويد, سانت فاغانز, Mari Lwyd, pwnco, wassailing, Llangynwyd, St Fagans]
-related: [krampus, up-helly-aa, tio-de-nadal, ano-viejo-ecuador, wigilia-empty-place-poland]
+related: [krampus, up-helly-aa, tio-de-nadal, ano-viejo-ecuador, wigilia-empty-place-poland, hogmanay-first-footing]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: «ماري لويد» عادة شتوية في جنوب ويلز تُحمل فيها جمجمة حصان مكسوّة بملاءة بيضاء من بيت إلى بيت بين عيد الميلاد ورأس السنة القديمة، ولا تدخل البيت إلا بعد مبارزة شعرية بالويلزية تسمى «البونكو». تاريخها الموثق يبدأ في أواخر القرن الثامن عشر، أما أصلها الأقدم فنظريات لا دليل حاسماً عليها.
