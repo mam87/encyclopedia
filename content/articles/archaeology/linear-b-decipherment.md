@@ -4,9 +4,9 @@ title: "الخطي ب — كيف كشف مهندس معماري أقدم كتا�
 category: archaeology
 subcategory: manuscripts
 keywords: [الخطي ب, مايكل فنتريس, أليس كوبر, جون تشادويك, كنوسوس, بيلوس, اليونانية الميسينية, آرثر إيفانز, كارل بليغن, فك الرموز, Linear B, Michael Ventris, Alice Kober, John Chadwick, Mycenaean Greek, Knossos, Pylos]
-related: [rosetta-stone, rongorongo-easter-island, library-of-ashurbanipal, inca-khipu, mohenjo-daro]
+related: [rosetta-stone, rongorongo-easter-island, library-of-ashurbanipal, inca-khipu, mohenjo-daro, ugarit-cuneiform-alphabet]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: ظلت ألواح «الخطي ب» الطينية المكتشفة في كنوسوس وبيلوس لغزاً نصف قرن، حتى أعلن المعماري البريطاني مايكل فنتريس سنة 1952 أنها مكتوبة بصورة قديمة من اليونانية، معتمداً على أبحاث الأمريكية أليس كوبر، فعادت أقدم نصوص يونانية معروفة إلى أكثر من ثلاثة آلاف سنة.

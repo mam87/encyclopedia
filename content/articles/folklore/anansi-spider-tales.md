@@ -4,9 +4,9 @@ title: أنانسي — العنكبوت الذي اشترى حكايات الع
 category: folklore
 subcategory: folk-tales
 keywords: [أنانسي, العنكبوت, الأكان, غانا, نياميه, حكايات العنكبوت, الكاريبي, جامايكا, Anansi, Anansesem]
-related: [juha-and-nasreddin, kalila-wa-dimna]
+related: [juha-and-nasreddin, kalila-wa-dimna, golden-stool-asante]
 published: 2026-12-12
-reviewed: 2026-12-14
+reviewed: 2026-12-19
 reliability: legend
 language: ar
 summary: أنانسي عنكبوت محتال ذكي من حكايات شعب الأكان في غانا، تقول الأسطورة إنه حصل على كل حكايات العالم من إله السماء. وقد عبرت حكاياته المحيط مع المستعبدين إلى الكاريبي، فصارت رمزاً للمقاومة والذكاء.

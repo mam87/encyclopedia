@@ -4,9 +4,9 @@ title: الهانغول — أبجدية صمّمها ملك ليقرأ الفل
 category: languages
 subcategory: scripts
 keywords: [الهانغول, الملك سيجونغ, هونمين جونغوم, الأبجدية الكورية, كوريا, Hangul, Sejong the Great, Hunminjeongeum]
-related: [hindu-arabic-numerals, gutenberg-bible, silbo-gomero-whistled-language, rongorongo-easter-island, nushu-womens-script, dangun-founding-myth-korea]
+related: [hindu-arabic-numerals, gutenberg-bible, silbo-gomero-whistled-language, rongorongo-easter-island, nushu-womens-script, dangun-founding-myth-korea, ugarit-cuneiform-alphabet]
 published: 2026-12-12
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: في القرن الخامس عشر صمّم الملك الكوري سيجونغ أبجدية جديدة سهلة التعلّم ليستطيع عامة الناس الكتابة بلغتهم بدل الحروف الصينية المعقدة، فوُلدت الهانغول التي يكتب بها الكوريون اليوم.

@@ -4,7 +4,7 @@ title: هل لبس الفايكنغ خوذات بقرون؟ — أسطورة ص�
 category: general
 subcategory: misconceptions
 keywords: [الفايكنغ, خوذة بقرون, خوذة غيرموندبو, فاغنر, كارل إميل دوبلر, خاتم النيبلونغ, Vikings, horned helmet, Gjermundbu helmet, Carl Emil Doepler]
-related: [up-helly-aa, napoleon-height-myth, great-wall-space-myth]
+related: [up-helly-aa, napoleon-height-myth, great-wall-space-myth, einstein-failed-math-myth]
 published: 2026-12-19
 reviewed: 2026-12-19
 reliability: established

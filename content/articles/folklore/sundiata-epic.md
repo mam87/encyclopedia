@@ -4,7 +4,7 @@ title: ملحمة سوندياتا — الأمير الذي لم يمشِ ثم 
 category: folklore
 subcategory: folk-tales
 keywords: [سوندياتا كيتا, ملحمة سوندياتا, إمبراطورية مالي, الجالي, الغريو, سوماورو كانتي, معركة كيرينا, ميثاق ماندن, Sundiata, Sunjata, griot, jeli, Kirina, Manden Charter]
-related: [mansa-musa, sirat-bani-hilal, anansi-spider-tales, great-zimbabwe, mansa-musa-hajj, great-mosque-djenne, achebe-things-fall-apart]
+related: [mansa-musa, sirat-bani-hilal, anansi-spider-tales, great-zimbabwe, mansa-musa-hajj, great-mosque-djenne, achebe-things-fall-apart, golden-stool-asante, timbuktu-manuscripts-rescue]
 published: 2026-12-13
 reviewed: 2026-12-19
 reliability: tradition

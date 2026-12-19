@@ -4,9 +4,9 @@ title: حديث «إن الله طيب لا يقبل إلا طيباً» — ا�
 category: religion
 subcategory: hadith
 keywords: [إن الله طيب, لا يقبل إلا طيبا, أبو هريرة, صحيح مسلم 1015, الكسب الحلال, إجابة الدعاء, ابن رجب, جامع العلوم والحكم, الأربعون النووية, hadith, lawful earnings]
-related: [hadith-al-halal-bayyin, hadith-innama-al-amal, hadith-kataba-al-ihsan]
+related: [hadith-al-halal-bayyin, hadith-innama-al-amal, hadith-kataba-al-ihsan, hadith-kull-sulama-sadaqa]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: "حديث صحيح رواه مسلم (1015) عن أبي هريرة رضي الله عنه، يقرر أن الله طيب لا يقبل إلا طيباً، ويذكر رجلاً اجتمعت فيه أسباب إجابة الدعاء لكن مطعمه ومشربه وملبسه من حرام، فاستبعد النبي ﷺ أن يُستجاب له."

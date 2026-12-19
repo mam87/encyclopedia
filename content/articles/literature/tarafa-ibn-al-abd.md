@@ -4,7 +4,7 @@ title: طرفة بن العبد — الشاعر الشاب الذي حمل كت
 category: literature
 subcategory: arabic-poetry
 keywords: [طرفة بن العبد, المتلمس, عمرو بن هند, صحيفة المتلمس, المعلقات, الخرنق, البحرين, الحيرة, بكر بن وائل, Tarafa ibn al-Abd, al-Mutalammis, Amr ibn Hind]
-related: [imru-al-qais-muallaqa, antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, zuhayr-ibn-abi-sulma]
+related: [imru-al-qais-muallaqa, antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, zuhayr-ibn-abi-sulma, labid-ibn-rabia]
 published: 2026-12-17
 reviewed: 2026-12-19
 reliability: tradition

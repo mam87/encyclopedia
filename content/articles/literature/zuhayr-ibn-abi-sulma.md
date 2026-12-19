@@ -4,7 +4,7 @@ title: زهير بن أبي سلمى — شاعر الحكمة الذي مدح �
 category: literature
 subcategory: arabic-poetry
 keywords: [زهير بن أبي سلمى, المعلقات, الحوليات, حرب داحس والغبراء, هرم بن سنان, الحارث بن عوف, كعب بن زهير, مزينة, Zuhayr ibn Abi Sulma, Muallaqat]
-related: [imru-al-qais-muallaqa, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies]
+related: [imru-al-qais-muallaqa, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies, labid-ibn-rabia]
 published: 2026-12-19
 reviewed: 2026-12-19
 reliability: established

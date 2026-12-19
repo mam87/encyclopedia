@@ -4,7 +4,7 @@ title: «القدم الأولى» في هوغماني — زائر أسمر ي�
 category: traditions
 subcategory: customs
 keywords: [هوغماني, القدم الأولى, اسكتلندا, رأس السنة, الفحم, الكعكة السوداء, الويسكي, جزيرة مان, كوالتاغ, ستونهيفن, Hogmanay, first-foot, first-footing, Scotland, New Year]
-related: [up-helly-aa, mari-lwyd-wales, joya-no-kane, ano-viejo-ecuador]
+related: [up-helly-aa, mari-lwyd-wales, joya-no-kane, ano-viejo-ecuador, toshikoshi-soba]
 published: 2026-12-19
 reviewed: 2026-12-19
 reliability: tradition

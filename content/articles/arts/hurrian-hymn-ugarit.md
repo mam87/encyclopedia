@@ -4,9 +4,9 @@ title: النشيد الحوري من أوغاريت — أقدم لحن مدو�
 category: arts
 subcategory: music
 keywords: [النشيد الحوري, أوغاريت, رأس شمرا, نيكال, الكتابة المسمارية, القيثارة, موسيقى قديمة, آن كيلمر, Hurrian Hymn, h.6, Ugarit, Nikkal, Seikilos epitaph]
-related: [library-of-ashurbanipal, gilgamesh-flood-tablet, code-of-hammurabi, gamelan-indonesia]
+related: [library-of-ashurbanipal, gilgamesh-flood-tablet, code-of-hammurabi, gamelan-indonesia, ugarit-cuneiform-alphabet]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: لوح طيني من قصر أوغاريت الملكي في شمال سوريا يعود إلى نحو 1400 ق.م، يحمل نشيداً حورياً للإلهة نيكال مع تعليمات موسيقية بمصطلحات أكدية، فصار أقدم موسيقى مدوّنة شبه كاملة معروفة. اللوح حقيقة ثابتة، أما اللحن الذي نسمعه اليوم فإعادة بناء تختلف باختلاف الباحثين.

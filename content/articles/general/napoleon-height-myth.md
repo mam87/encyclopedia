@@ -4,7 +4,7 @@ title: هل كان نابليون قصيراً؟ — أسطورة صنعتها �
 category: general
 subcategory: misconceptions
 keywords: [نابليون بونابرت, طول نابليون, عقدة نابليون, جيمس غيلراي, البوصة الفرنسية, الكاريكاتير, Napoleon, Napoleon complex, Gillray, Little Boney]
-related: [rosetta-stone, great-wall-space-myth, goldfish-memory-myth, vikings-horned-helmets-myth]
+related: [rosetta-stone, great-wall-space-myth, goldfish-memory-myth, vikings-horned-helmets-myth, einstein-failed-math-myth]
 published: 2026-12-14
 reviewed: 2026-12-19
 reliability: established

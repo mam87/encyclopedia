@@ -4,9 +4,9 @@ title: الخنساء — شاعرة الرثاء التي بكت أخويها
 category: literature
 subcategory: arabic-poetry
 keywords: [الخنساء, تماضر بنت عمرو, صخر, معاوية, الرثاء, بنو سليم, القادسية, Al-Khansa]
-related: [mutanabbi-death, antarah-ibn-shaddad, imru-al-qais-muallaqa]
+related: [mutanabbi-death, antarah-ibn-shaddad, imru-al-qais-muallaqa, labid-ibn-rabia]
 published: 2026-12-12
-reviewed: 2026-12-16
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: الخنساء تماضر بنت عمرو السُّلَمية من أشهر شعراء العرب في الرثاء، بكت أخويها معاوية وصخراً في قصائد خلّدتها، ثم أسلمت. ويحيط بسيرتها خبر مشهور عن استشهاد أبنائها في القادسية تنقله الرواية الإسلامية.

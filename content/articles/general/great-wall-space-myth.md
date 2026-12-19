@@ -4,9 +4,9 @@ title: هل يُرى سور الصين العظيم من الفضاء؟ أسطو
 category: general
 subcategory: misconceptions
 keywords: [سور الصين العظيم, الفضاء, يانغ لي وي, ناسا, أسطورة, Great Wall, مدار أرضي منخفض]
-related: [voyager-1, cleopatra-pyramid-moon, chimborazo-farthest-summit, goldfish-memory-myth]
+related: [voyager-1, cleopatra-pyramid-moon, chimborazo-farthest-summit, goldfish-memory-myth, einstein-failed-math-myth]
 published: 2026-12-12
-reviewed: 2026-12-15
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: يُقال إن سور الصين هو البناء البشري الوحيد الذي يُرى من الفضاء. والحقيقة أنه لا يُرى عادة بالعين المجردة حتى من المدار القريب، ولا يُرى من القمر أبداً. وقد أكد ذلك أول رائد فضاء صيني سنة 2003.

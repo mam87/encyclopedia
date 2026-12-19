@@ -4,9 +4,9 @@ title: «إن الله كتب الإحسان على كل شيء» — حديث �
 category: religion
 subcategory: hadith
 keywords: [حديث, شداد بن أوس, صحيح مسلم 1955, الإحسان, الذبح, الرفق بالحيوان, Ihsan, animal welfare]
-related: [hadith-la-yuminu-ahadukum, hadith-jibril, hadith-al-din-al-nasiha, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab]
+related: [hadith-la-yuminu-ahadukum, hadith-jibril, hadith-al-din-al-nasiha, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab, hadith-kull-sulama-sadaqa]
 published: 2026-12-15
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: حديث صحيح رواه شداد بن أوس، أخرجه مسلم (1955) وأصحاب السنن، يأمر بالإحسان في كل شيء حتى في القتل والذبح، بإحداد الشفرة وإراحة الذبيحة. ويعدّه الشرّاح أصلاً في الرحمة بالحيوان.

@@ -4,9 +4,9 @@ title: معركة طلاس 751م — حين التقى العباسيون وال
 category: wars-events
 subcategory: battles
 keywords: [معركة طلاس, نهر طلاس, زياد بن صالح, قاو شيان تشي, القارلوق, أسرة تانغ, العباسيون, الورق, سمرقند, Battle of Talas, Gao Xianzhi, Ziyad ibn Salih, Karluks, Tang dynasty, papermaking]
-related: [silk-road, samarra-abbasid-capital, humayma-abbasid-cradle]
+related: [silk-road, samarra-abbasid-capital, humayma-abbasid-cradle, fall-of-constantinople-1453]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: "في يوليو 751م هزم جيش عباسي بقيادة زياد بن صالح جيش أسرة تانغ الصينية بقيادة قاو شيان تشي قرب نهر طلاس، بعد أن انحاز القارلوق الأتراك إلى العرب. واشتهرت المعركة بأنها نقلت صناعة الورق إلى العالم الإسلامي، لكن المؤرخين المعاصرين يشكّون في هذه الرواية."

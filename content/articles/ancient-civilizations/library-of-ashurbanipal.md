@@ -4,9 +4,9 @@ title: مكتبة آشوربانيبال — الحريق الذي حفظ الك
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [آشوربانيبال, نينوى, الموصل, الألواح المسمارية, ملحمة جلجامش, المتحف البريطاني, Ashurbanipal, Nineveh, cuneiform]
-related: [code-of-hammurabi, rosetta-stone, dead-sea-scrolls, gilgamesh-flood-tablet, linear-b-decipherment, hurrian-hymn-ugarit]
+related: [code-of-hammurabi, rosetta-stone, dead-sea-scrolls, gilgamesh-flood-tablet, linear-b-decipherment, hurrian-hymn-ugarit, ugarit-cuneiform-alphabet]
 published: 2026-12-14
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: جمع الملك الآشوري آشوربانيبال في نينوى (قرب الموصل اليوم) في القرن السابع قبل الميلاد آلاف الألواح الطينية في الطب والفلك والعرافة والأدب. وحين أُحرقت المدينة سنة 612 ق.م شوى الحريق الألواح فحفظها، ومنها وصلتنا ملحمة جلجامش.

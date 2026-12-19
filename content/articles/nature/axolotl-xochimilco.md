@@ -4,9 +4,9 @@ title: الأكسولوتل — سمندل المكسيك الذي يعيد بن
 category: nature
 subcategory: animals
 keywords: [أكسولوتل, سمندل مكسيكي, التجدد, الاستدامة اليرقية, سوتشيميلكو, الشينامبا, Axolotl, Ambystoma mexicanum, Xochimilco, neoteny, regeneration]
-related: [immortal-jellyfish, oxford-older-than-aztecs]
+related: [immortal-jellyfish, oxford-older-than-aztecs, monarch-butterfly-migration]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: الأكسولوتل سمندل مكسيكي يبقى طوال حياته بملامح اليرقة ويستطيع تجديد أطرافه وأجزاء من قلبه ودماغه. يعيش في البرية في قنوات سوتشيميلكو قرب مكسيكو سيتي، وتراجعت أعداده تراجعاً حاداً حتى صُنّف مهدداً بالانقراض بشدة.

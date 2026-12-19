@@ -4,7 +4,7 @@ title: امرؤ القيس — الملك الضليل ومعلقة «قفا ن�
 category: literature
 subcategory: arabic-poetry
 keywords: [امرؤ القيس, الملك الضليل, ذو القروح, قفا نبك, المعلقات, كندة, حجر بن الحارث, أنقرة, Imru' al-Qais, Mu'allaqa]
-related: [antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, tarafa-ibn-al-abd, zuhayr-ibn-abi-sulma]
+related: [antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, tarafa-ibn-al-abd, zuhayr-ibn-abi-sulma, labid-ibn-rabia]
 published: 2026-12-16
 reviewed: 2026-12-19
 reliability: mixed

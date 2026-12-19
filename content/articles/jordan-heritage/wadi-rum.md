@@ -4,9 +4,9 @@ title: وادي رم — صحراء القمر ونقوش اثني عشر ألف
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [وادي رم, وادي القمر, النقوش الصخرية, لورنس, اليونسكو, Wadi Rum, محمية]
-related: [petra-nabataean-capital, dead-sea, al-sadu-weaving, hejaz-railway, ayla-early-islamic-aqaba]
+related: [petra-nabataean-capital, dead-sea, al-sadu-weaving, hejaz-railway, ayla-early-islamic-aqaba, dana-biosphere-reserve]
 published: 2026-12-12
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: محمية صحراوية في جنوب الأردن أدرجتها اليونسكو سنة 2011 موقعاً مختلطاً طبيعياً وثقافياً، وفيها نحو 25 ألف رسم صخري و20 ألف نقش تشهد على اثني عشر ألف سنة من الوجود البشري.

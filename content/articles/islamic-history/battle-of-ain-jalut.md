@@ -4,9 +4,9 @@ title: عين جالوت 1260 — المعركة التي أوقفت زحف ال
 category: islamic-history
 subcategory: mamluk
 keywords: [عين جالوت, قطز, بيبرس, كتبغا, هولاكو, المماليك, المغول, 658 هـ, Ain Jalut, Qutuz, Baybars, Mongols]
-related: [battle-of-hattin, samarra-abbasid-capital, battle-of-yarmouk]
+related: [battle-of-hattin, samarra-abbasid-capital, battle-of-yarmouk, fall-of-constantinople-1453]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: في 3 سبتمبر 1260 هزم جيش المماليك بقيادة السلطان قطز جيشاً مغولياً بقيادة كتبغا عند عين جالوت في فلسطين، بعد عامين من سقوط بغداد. وتُعد المعركة أول وقف حاسم للتوسع المغولي نحو الشام ومصر، وإن اختلف المؤرخون في حجم الجيوش وفي بعض تفاصيلها.

@@ -4,9 +4,9 @@ title: أحمد بابا التنبكتي — عالم تنبكت الذي نُ�
 category: personalities
 subcategory: scholars
 keywords: [أحمد بابا التنبكتي, تنبكت, مالي, نيل الابتهاج, معراج الصعود, أحمد المنصور السعدي, الغزو المغربي 1591, معهد أحمد بابا, مخطوطات تنبكت, Ahmad Baba al-Timbukti, Timbuktu manuscripts, Nayl al-Ibtihaj]
-related: [mansa-musa, great-mosque-djenne, sundiata-epic, ibn-battuta]
+related: [mansa-musa, great-mosque-djenne, sundiata-epic, ibn-battuta, timbuktu-manuscripts-rescue]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: "أحمد بابا التنبكتي (1556–1627) فقيه مالكي من تنبكت، اقتيد إلى المغرب بعد الغزو السعدي لبلاده عام 1591، وصادر الغزاة مكتبته، فواصل التدريس والتأليف في منفاه، وكتب «نيل الابتهاج» في تراجم المالكية، ثم عاد إلى تنبكت عام 1608. ويحمل اسمَه اليوم معهد يحفظ آلاف المخطوطات."
