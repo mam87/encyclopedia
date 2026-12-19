@@ -4,9 +4,9 @@ title: بئر كولا العميقة — أعمق ثقب حفره الإنسا�
 category: science
 subcategory: earth
 keywords: [بئر كولا, أعمق حفرة, قشرة الأرض, الاتحاد السوفيتي, مورمانسك, انقطاع كونراد, SG-3, Kola Superdeep Borehole, Conrad discontinuity, Well to Hell]
-related: [chimborazo-farthest-summit, lake-baikal, lake-nyos-disaster]
+related: [chimborazo-farthest-summit, lake-baikal, lake-nyos-disaster, challenger-deep-mariana-trench]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: "بدأ العلماء السوفيت عام 1970 حفر بئر في شبه جزيرة كولا للوصول إلى أعماق القشرة الأرضية، فبلغوا 12,262 متراً بقطر 23 سنتيمتراً فقط. وتوقف الحفر لأن الحرارة في القاع بلغت نحو 180 درجة مئوية، أي ضعف المتوقع تقريباً."

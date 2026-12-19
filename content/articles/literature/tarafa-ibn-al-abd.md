@@ -4,9 +4,9 @@ title: طرفة بن العبد — الشاعر الشاب الذي حمل كت
 category: literature
 subcategory: arabic-poetry
 keywords: [طرفة بن العبد, المتلمس, عمرو بن هند, صحيفة المتلمس, المعلقات, الخرنق, البحرين, الحيرة, بكر بن وائل, Tarafa ibn al-Abd, al-Mutalammis, Amr ibn Hind]
-related: [imru-al-qais-muallaqa, antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death]
+related: [imru-al-qais-muallaqa, antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, zuhayr-ibn-abi-sulma]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: tradition
 language: ar
 summary: "طرفة بن العبد صاحب إحدى المعلقات، مات شاباً في منتصف القرن السادس الميلادي. تروي كتب الأدب أن عمرو بن هند ملك الحيرة أرسله مع المتلمس بكتابين إلى عامل البحرين فيهما الأمر بقتلهما، ففتح المتلمس كتابه ونجا، ومضى طرفة إلى حتفه."

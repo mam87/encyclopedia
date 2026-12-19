@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-19",
+ "time": "07:35",
+ "edition": "طبعة الصباح",
+ "number": 22,
+ "title": "خوذات الفايكنغ بلا قرون، وأعمق نقطة في محيطات الأرض",
+ "intro": "نفتح جرعة الصباح بخوذات الفايكنغ التي لم تعرف القرون، ثم نلتقي حتشبسوت التي حكمت مصر بلحية مستعارة، ونرافق زيد بن ثابت في جمع القرآن، ونضع شوكة نبات تحت مجهر مخترع الفيلكرو، ونقرأ حكمة زهير بن أبي سلمى، ونرقص فجراً مع جونكانو في البهاما، ونسمع أنشودة مولان، ونغوص إلى هوة تشالنجر، ونسأل عن قصر الحلابات، ونختم بسارق عصير الليمون وتأثير دانينغ-كروغر.",
+ "accessed": "2026-12-19",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "title": "خوذات الفايكنغ ذات القرون: أسطورة صنعتها أوبرا سنة 1876",
+   "status": "حقيقة ثابتة: لا توجد خوذة من عصر الفايكنغ عليها قرون",
+   "body": [
+    "خوذة غيرموندبو، التي عُثر عليها سنة 1943 في النرويج وتعود إلى القرن العاشر، هي الخوذة شبه الكاملة الوحيدة المنسوبة بيقين إلى الفايكنغ: قبة حديدية مستديرة من أربع صفائح بواقٍ للعينين والأنف، بلا قرون.",
+    "ظهرت القرون في رسوم القرن التاسع عشر، منها طبعة شعبية من «ملحمة فريثيوف» سنة 1825، ثم رسّخها كارل إميل دوبلر حين صمّم أزياء أوبرات فاغنر «خاتم النيبلونغ» في بايرويت سنة 1876.",
+    "أما الخوذات المقرّنة التي وُجدت في أوروبا فهي أقدم من الفايكنغ، ويُرجَّح أنها كانت للطقوس لا للقتال."
+   ],
+   "surprise": "يشبّه مؤرخون خوذة غيرموندبو بقناع «باتمان» بلا الأذنين المدببتين.",
+   "why": "تُظهر القصة كيف يمكن لعرض مسرحي أن يرسم صورة شعب كامل لقرن ونصف، وكيف يصحّح علم الآثار الخيال الشائع.",
+   "takeaway": "الفايكنغ لبسوا خوذات مستديرة بسيطة أو لم يلبسوا شيئاً؛ والقرون من صنع القرن التاسع عشر.",
+   "sources": [
+    {
+     "title": "History.com — Did Vikings Really Wear Horned Helmets? (Elizabeth Nix)",
+     "url": "https://www.history.com/articles/did-vikings-really-wear-horned-helmets"
+    },
+    {
+     "title": "Wikipedia — Carl Emil Doepler",
+     "url": "https://en.wikipedia.org/wiki/Carl_Emil_Doepler"
+    },
+    {
+     "title": "History Hit — What Types of Helmets Did Vikings Wear?",
+     "url": "https://www.historyhit.com/types-of-viking-helmets/"
+    }
+   ],
+   "article": "vikings-horned-helmets-myth"
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "title": "حتشبسوت: وصيّة على طفل صارت فرعوناً بلحية مستعارة",
+   "status": "حقيقة ثابتة — ودافع محو آثارها بعد موتها مختلف فيه",
+   "body": [
+    "كانت حتشبسوت ابنة تحتمس الأول وزوجة تحتمس الثاني في الأسرة الثامنة عشرة بمصر. ولما مات زوجها نحو 1479 ق.م صارت وصيّة على ربيبها الطفل تحتمس الثالث، ثم أعلنت نفسها فرعوناً نحو 1473 ق.م.",
+    "صُوّرت بلحية مستعارة وجسد رجل، وأرسلت بعثة إلى بلاد بونت على البحر الأحمر عادت بالذهب والعاج والأبنوس وأشجار المرّ الحية، وخلّدت الرحلة على جدران معبدها «جسر جسرو» في الدير البحري.",
+    "بعد موتها نحو 1458 ق.م مُحيت صورها في أواخر عهد تحتمس الثالث، وأُعلن سنة 2007 التعرف على موميائها بفضل سنّ طابقت تجويفاً في فكها."
+   ],
+   "surprise": "الذي حسم هوية مومياء أشهر ملكات مصر لم يكن نقشاً ولا تابوتاً، بل سنٌّ واحدة.",
+   "why": "قصتها مثال على كيف تُكتب الذاكرة الرسمية وتُمحى، وكيف يعيد علم الآثار ما حاول الحكام إسقاطه.",
+   "takeaway": "حكمت حتشبسوت نحو عشرين عاماً فرعوناً كاملاً، ولا يُعرف يقيناً لماذا مُحيت صورها.",
+   "sources": [
+    {
+     "title": "National Geographic — Hatshepsut",
+     "url": "https://www.nationalgeographic.com/culture/article/hatshepsut"
+    },
+    {
+     "title": "History.com — Hatshepsut",
+     "url": "https://www.history.com/articles/hatshepsut"
+    },
+    {
+     "title": "World History Encyclopedia — Queen Hatshepsut: Daughter of Amun, Pharaoh of Egypt",
+     "url": "https://worldhistory.org/article/118"
+    }
+   ],
+   "article": "hatshepsut"
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "title": "«لو كلّفوني نقل جبل»: زيد بن ثابت يجمع القرآن",
+   "status": "حديث صحيح رواه البخاري (4986) من رواية زيد بن ثابت نفسه",
+   "body": [
+    "روى البخاري (4986، كتاب فضائل القرآن) عن زيد بن ثابت أن أبا بكر دعاه بعد أن «استحرّ القتل يوم اليمامة بقرّاء القرآن»، وقال له: «إنك رجل شاب عاقل لا نتّهمك، وقد كنت تكتب الوحي لرسول الله ﷺ»، فأمره بجمع القرآن.",
+    "قال زيد: «فوالله لو كلّفوني نقل جبل من الجبال ما كان أثقل عليّ مما أمرني به من جمع القرآن»، فتتبّعه «من العسب واللخاف وصدور الرجال»، وبقيت الصحف عند أبي بكر ثم عمر ثم حفصة.",
+    "وفي عهد عثمان كان زيد على رأس لجنة نسخ المصاحف من تلك الصحف وإرسالها إلى الأمصار (البخاري 4987). وروى الترمذي (2715، حسن صحيح) أن النبي ﷺ أمره بتعلّم كتاب يهود فتعلّمه في نصف شهر."
+   ],
+   "surprise": "يذكر شارح الدرر السنية أن زيداً كان دون الخامسة والعشرين حين كُلّف بالجمع.",
+   "why": "يوضح الحديث منهج الصحابة في حفظ النص: تتبّع المكتوب ومقابلته بالمحفوظ، لا الاعتماد على مصدر واحد.",
+   "takeaway": "جمع أبي بكر صحفٌ خشية الضياع، وجمع عثمان نسخٌ لها في مصاحف موحّدة، وزيد حاضر في الاثنين.",
+   "sources": [
+    {
+     "title": "Sunnah.com — صحيح البخاري 4986، باب جمع القرآن",
+     "url": "https://sunnah.com/bukhari:4986"
+    },
+    {
+     "title": "Sunnah.com — صحيح البخاري 4987، جمع عثمان",
+     "url": "https://sunnah.com/bukhari:4987"
+    },
+    {
+     "title": "الدرر السنية — شرح حديث جمع القرآن في عهد أبي بكر",
+     "url": "https://dorar.net/hadith/sharh/3839"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (HadeethEnc) — حديث جمع القرآن",
+     "url": "https://hadeethenc.com/ar/browse/hadith/10574"
+    }
+   ],
+   "article": "zayd-ibn-thabit"
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "title": "الفيلكرو: ثمرة شائكة تحت المجهر صارت اختراعاً عالمياً",
+   "status": "حقيقة ثابتة — مع اختلاف يسير في بعض التواريخ",
+   "body": [
+    "عاد المهندس السويسري جورج دي ميسترال سنة 1941 من رحلة صيد وقد علقت ثمار الأرقطيون بسرواله وبفراء كلبه، فوضع إحداها تحت المجهر فرأى مئات الخطاطيف الدقيقة التي تتشبث بالحلقات.",
+    "استغرق تحويل الفكرة إلى منتج نحو عشر سنوات: فشل القطن، ونجح النايلون حين خيط تحت الأشعة تحت الحمراء. واشتق الاسم من الفرنسية velours (مخمل) وcrochet (خطاف)، وقُدّم طلب البراءة في سويسرا سنة 1951.",
+    "لم ينجح الاختراع فوراً، ثم جاءت دفعته الكبرى حين استعملته ناسا في بعثات أبولو."
+   ],
+   "surprise": "ناسا لم تخترع الفيلكرو كما يُشاع، بل تبنّته بعد اختراعه بسنوات.",
+   "why": "الفيلكرو من أوائل أمثلة «محاكاة الطبيعة»: نقل حلّ طوّرته النباتات إلى الصناعة.",
+   "takeaway": "ملاحظة فضولية لأمر مزعج قد تكون بداية اختراع يدخل كل بيت.",
+   "sources": [
+    {
+     "title": "Lemelson-MIT — George de Mestral",
+     "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    {
+     "title": "History.com — The Accidental Invention of Velcro",
+     "url": "https://www.history.com/articles/velcro-invention"
+    },
+    {
+     "title": "APS News — This Month in Physics History: Velcro",
+     "url": "https://www.aps.org/apsnews/2004/02/death-george-mestral-velcro"
+    },
+    {
+     "title": "WIPO IP Advantage — From a Mountain Walk to 2,100 Patents: The Velcro IP Story",
+     "url": "https://www.wipo.int/de/web/ip-advantage/w/stories/hooked-on-innovation"
+    }
+   ],
+   "article": "velcro-george-de-mestral"
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "title": "زهير بن أبي سلمى: معلقة كُتبت في مدح صانعَي السلام",
+   "status": "نسبة المعلقة ومناسبتها ثابتة — وسنة وفاته على الترجيح",
+   "body": [
+    "زهير بن أبي سلمى المزني شاعر جاهلي عاش نحو 520–609م، ونظم معلقته في مدح هرم بن سنان والحارث بن عوف لأنهما تحمّلا ديات حرب داحس والغبراء بين عبس وذبيان، فانطفأت حرب دامت نحو أربعين سنة.",
+    "اشتهر بتنقيح قصائده حولاً كاملاً، فسُمّيت «الحوليات»، وكان ابنه كعب صاحب البردة. وتذكر المصادر أن عمر بن الخطاب كان يفضّله لأنه لا يمدح أحداً إلا بما فيه."
+   ],
+   "quote": "ومهما تكن عند امرئٍ من خليقةٍ ... وإن خالها تخفى على الناس تُعلَمِ — زهير بن أبي سلمى، المعلقة",
+   "surprise": "قال زهير في معلقته إنه سئم تكاليف الحياة بعد أن عاش ثمانين حولاً.",
+   "why": "يبيّن زهير أن الشعر الجاهلي لم يكن صوت الثأر وحده، بل احتفى أحياناً بمن يدفع ثمن السلام.",
+   "takeaway": "شاعر الحوليات صاحب أشهر أبيات الحكمة في الشعر العربي القديم.",
+   "sources": [
+    {
+     "title": "Wikipedia — Zuhayr bin Abi Sulma",
+     "url": "https://en.wikipedia.org/wiki/Zuhayr_bin_Abi_Sulma"
+    },
+    {
+     "title": "TDV İslâm Ansiklopedisi — Züheyr b. Ebû Sülmâ",
+     "url": "https://islamansiklopedisi.org.tr/zuheyr-b-ebu-sulma"
+    },
+    {
+     "title": "OpenITI — نص معلقة زهير بن أبي سلمى",
+     "url": "https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Mucallaqa/0001ZuhayrIbnAbiSulma.Mucallaqa.ShamAY0038525-ara1"
+    },
+    {
+     "title": "المعرفة — زهير بن أبي سلمى",
+     "url": "https://www.marefa.org/%D8%B2%D9%87%D9%8A%D8%B1"
+    }
+   ],
+   "article": "zuhayr-ibn-abi-sulma"
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة",
+   "title": "«جونكانو»: كرنفال يبدأ في الثالثة فجراً في شوارع البهاما",
+   "status": "الاحتفال ومواعيده حقيقة ثابتة — وأصل اسمه مختلف فيه",
+   "body": [
+    "فجر 26 ديسمبر وفجر رأس السنة، تندفع فرق تضم كل منها بين 500 و1000 عضو في شارع باي بناساو عاصمة البهاما، على إيقاع طبول جلد الماعز وأجراس البقر والصفارات، بأزياء ضخمة من الورق المجعد على هياكل الكرتون.",
+    "جذوره في احتفالات الأفارقة المستعبدين بعطلة الميلاد، وأقدم سجلاته المكتوبة في البهاما من سنة 1801. ومنعت السلطات الاستعمارية المواكب بين 1942 و1947، ثم عاد رسمياً سنة 1948.",
+    "يُنسب الاسم إلى «جون كانو»، وتربطه مجلة سميثسونيان بملك محارب من شعب الأهانتا في غانا قاوم تجار الرقيق، وقيل إنه من الفرنسية «gens inconnus» أي «الناس المجهولون»."
+   ],
+   "surprise": "تبدأ الفرق التحضير لموكب الفجر منذ يونيو أو يوليو.",
+   "why": "جونكانو شاهد على قدرة الشعوب المستعبدة على حفظ ذاكرتها في الإيقاع والقناع.",
+   "takeaway": "احتفال أفريقي الجذور صار هوية وطنية للبهاما.",
+   "sources": [
+    {
+     "title": "TIME — What to Know About the History of Junkanoo (Sasha C. Wells, 2024)",
+     "url": "https://time.com/7202192/junkanoo-holiday-history/"
+    },
+    {
+     "title": "The Government of The Bahamas — What is Junkanoo?",
+     "url": "https://bahamas.gov.bs/wps/wcm/connect/MOF_Content/internet/The+Government/Residents/Culture/Junkanoo"
+    },
+    {
+     "title": "Wikipedia — Junkanoo",
+     "url": "https://en.wikipedia.org/wiki/Junkanoo"
+    }
+   ],
+   "article": "junkanoo-bahamas"
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "title": "مولان: فتاة حاربت اثني عشر عاماً مكان أبيها ورفضت المنصب",
+   "status": "حكاية شعبية — ولا دليل على أن مولان شخصية تاريخية",
+   "body": [
+    "تروي «أنشودة مولان»، التي يُرجَّح أنها من عصر دولة وي الشمالية (386–535م)، أن فتاة رأت اسم أبيها الشيخ في «اثنتي عشرة لفافة» من قوائم التجنيد، فاشترت فرساً وتنكّرت وذهبت إلى الحرب بدلاً منه.",
+    "عادت بعد سنوات طويلة منتصرة، فعرض عليها الخان منصباً رفيعاً فرفضته، ولم تطلب إلا مطية تحملها إلى بيتها. وحين ظهرت لرفاقها بهيئتها الأولى ذُهلوا، فقد صحبوها سنين ولم يعرفوا أنها فتاة.",
+    "أقدم نص باقٍ للقصيدة في مجموعة «يويفو شيجي» من عصر سونغ، ولقب «هوا» أضافه الكاتب المسرحي شو وي في القرن السادس عشر."
+   ],
+   "surprise": "لم يكن لمولان في القصيدة الأصلية أي لقب عائلي.",
+   "why": "صمدت الحكاية خمسة عشر قرناً لأنها تجمع البر بالوالدين والشجاعة والتواضع.",
+   "takeaway": "مولان شخصية شعرية على الأرجح، لكن قيمها حقيقية جداً.",
+   "sources": [
+    {
+     "title": "Wikipedia — Hua Mulan",
+     "url": "https://en.wikipedia.org/wiki/Hua_Mulan"
+    },
+    {
+     "title": "EBSCO Research Starters — The Ballad of Mulan",
+     "url": "https://www.ebsco.com/research-starters/literature-and-writing/ballad-mulan"
+    },
+    {
+     "title": "Georgia Tech — China Cultural Odyssey: The Ballad of Mulan",
+     "url": "https://sites.gatech.edu/china-cultural-odyssey/?p=352"
+    }
+   ],
+   "article": "ballad-of-mulan"
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "title": "هوة تشالنجر: لو أُلقي فيها إيفرست لبقي فوقه كيلومتران من الماء",
+   "status": "حقيقة ثابتة — والعمق الدقيق يختلف بين القياسات",
+   "body": [
+    "تقع هوة تشالنجر في الطرف الجنوبي من خندق ماريانا غرب المحيط الهادئ، على نحو 400 كيلومتر جنوب غرب غوام، وتعتمد NOAA لعمقها نحو 10,935 متراً، مع تقديرات أخرى بين 10,900 و11,000 متر.",
+    "في 23 يناير 1960 نزل إليها دون والش وجاك بيكار في الغواصة «تريستي»: نزول دام 4 ساعات و48 دقيقة، وتشقّق في نافذة عند نحو 9,000 متر، ثم عشرون دقيقة فقط في القاع.",
+    "الضغط هناك يزيد على ألف ضعف الضغط عند سطح البحر، ومع ذلك تعيش فيه قشريات وخيار بحر وكائنات وحيدة الخلية ضخمة."
+   ],
+   "surprise": "رُصد كيس بلاستيكي في قاع الهوة نفسها.",
+   "why": "نعرف عن سطح القمر أكثر مما نعرف عن أعماق محيطاتنا، وأثر الإنسان يسبقه إلى هناك.",
+   "takeaway": "أعمق نقطة في المحيطات تقارب 11 كيلومتراً، ولم يبلغها إلا عدد قليل من البشر.",
+   "sources": [
+    {
+     "title": "Live Science — How deep is the Mariana Trench?",
+     "url": "https://livescience.com/how-deep-is-the-mariana-trench"
+    },
+    {
+     "title": "History.com — How the Mariana Trench Was Discovered",
+     "url": "https://www.history.com/articles/mariana-trench-hms-challenger"
+    },
+    {
+     "title": "Office of Naval Research — Lucky Day: Navy Celebrates 60th Anniversary of Deepest Ocean Dive",
+     "url": "https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive"
+    },
+    {
+     "title": "EARTH Magazine — Benchmarks: January 23, 1960: Humans reach the deepest point on Earth",
+     "url": "https://www.earthmagazine.org/article/benchmarks-january-23-1960-humans-reach-deepest-point-earth/"
+    }
+   ],
+   "article": "challenger-deep-mariana-trench"
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "title": "أي موقع أردني بدأ حصناً رومانياً على الحدود الشرقية ثم أعاد الأمويون بناءه قصراً بالفسيفساء، ويتبعه «حمام الصرح»؟",
+   "options": [
+    "قصر الحلابات",
+    "قصر عمرة",
+    "قلعة الكرك",
+    "قصر المشتى"
+   ],
+   "answer": 0,
+   "explanation": "الإجابة قصر الحلابات في محافظة الزرقاء. بُني حصناً رومانياً في القرنين الثاني والثالث الميلاديين قرب الطريق الجديد لتراجان، وتحوّل في القرن السادس إلى الغساسنة أو إلى دير، ثم أعاد الأمويون بناءه قصراً مزيناً بالفسيفساء والجداريات، مع مسجد وخمسة صهاريج على الأقل وحظيرة زراعية مسورة، ويقوم حمام الصرح على بعد نحو كيلومترين شرقه.",
+   "sources": [
+    {
+     "title": "Wikipedia — Qasr al-Hallabat",
+     "url": "https://en.wikipedia.org/wiki/Qasr_al-Hallabat"
+    },
+    {
+     "title": "Saudi Aramco World — Qasr al-Hallabat (Rami G. Khouri, 1990)",
+     "url": "https://archive.aramcoworld.com/issue/199005/qasr.al-hallabat.htm"
+    },
+    {
+     "title": "Archnet — Qasr al-Hallabat",
+     "url": "https://archnet.org/sites/2851"
+    }
+   ],
+   "article": "qasr-al-hallabat"
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "title": "سارق دهن وجهه بعصير الليمون ليختفي… فولد «تأثير دانينغ-كروغر»",
+   "status": "الدراسة الأصلية ثابتة — وتفسير التأثير وحجمه محل جدل علمي",
+   "body": [
+    "في 1995 سرق ماك آرثر ويلر مصرفين في بيتسبرغ بلا قناع، معتقداً أن عصير الليمون يخفي وجهه عن الكاميرات. ذكر عالما النفس جاستن كروغر وديفيد دانينغ من جامعة كورنيل القصة في ورقتهما الشهيرة سنة 1999.",
+    "وجدا أن الربع الأضعف أداءً في اختبار للاستدلال المنطقي كان عند المئين 12، لكنه قدّر أداءه عند المئين 62، بينما قلّل الأقوياء من تقدير أنفسهم.",
+    "لكن دراسة جيناك وزاجنكوفسكي سنة 2020 على 929 مشاركاً رأت أن التأثير «في معظمه أثر إحصائي»، وأن الميل العام إلى تفضيل الذات مع الارتداد نحو المتوسط يكفيان لإنتاج النمط نفسه."
+   ],
+   "surprise": "المنحنى الشائع المسمى «جبل الغباء» لا يرد في الورقة الأصلية أصلاً.",
+   "why": "يدعونا المفهوم إلى التواضع المعرفي، ويذكّرنا الجدل حوله بأن أشهر النتائج تحتاج إلى فحص.",
+   "takeaway": "الضعفاء يبالغون في تقدير أنفسهم، لكن حجم التأثير وتفسيره أعقد مما يُشاع.",
+   "sources": [
+    {
+     "title": "Kruger & Dunning (1999), Journal of Personality and Social Psychology 77(6) — Unskilled and Unaware of It (PDF)",
+     "url": "https://www.gwern.net/doc/psychology/1999-kruger.pdf"
+    },
+    {
+     "title": "Gignac & Zajenkowski (2020), Intelligence 80 — The Dunning-Kruger effect is (mostly) a statistical artefact (PDF)",
+     "url": "https://www.gwern.net/doc/iq/2020-gignac.pdf"
+    },
+    {
+     "title": "Psychology Today — The Dunning-Kruger Effect May Be a Statistical Illusion (2020)",
+     "url": "https://psychologytoday.com/ie/blog/experimentations/202004/the-dunning-kruger-effect-may-be-a-statistical-illusion"
+    },
+    {
+     "title": "Statistical Modeling (Columbia) — Can the Dunning-Kruger effect be explained as a misunderstanding of regression to the mean?",
+     "url": "https://statmodeling.stat.columbia.edu/2021/10/12/can-the-dunning-kruger-effect-be-explained-as-a-misunderstanding-of-regression-to-the-mean/"
+    }
+   ],
+   "article": "dunning-kruger-effect"
+  }
+ ]
+}

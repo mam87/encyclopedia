@@ -4,9 +4,9 @@ title: قصر الخرانة — الحصن الأموي الغامض في ال�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصر الخرانة, القصور الصحراوية, الأمويون, البادية الأردنية, نقش 92 هـ, الوليد بن عبد الملك, Qasr Kharana, Umayyad, desert castles, Jordan]
-related: [qusayr-amra, umm-al-jimal, azraq-oasis-wetland, qasr-mshatta-facade]
+related: [qusayr-amra, umm-al-jimal, azraq-oasis-wetland, qasr-mshatta-facade, qasr-al-hallabat]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-19
 reliability: mixed
 language: ar
 summary: "قصر الخرانة مبنى أموي من طابقين في البادية الأردنية، يبدو من الخارج حصناً، لكن وظيفته ما زالت محل نقاش: هل كان خاناً أم حصناً أم مكاناً للقاء ممثلي الدولة بزعماء القبائل؟ ويحمل نقشاً عربياً مؤرخاً بشهر المحرم سنة 92هـ (710م)."

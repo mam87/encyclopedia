@@ -4,9 +4,9 @@ title: الأخوان رايت — اثنتا عشرة ثانية غيّرت ا�
 category: discoveries
 subcategory: inventions
 keywords: [الأخوان رايت, أورفيل رايت, ويلبر رايت, أول طيران, كيتي هوك, الطائرة, التحكم الثلاثي المحاور, Wright brothers, Wright Flyer, Kitty Hawk, Kill Devil Hills, first flight]
-related: [rontgen-x-rays, al-jazari-mechanical-devices, voyager-1]
+related: [rontgen-x-rays, al-jazari-mechanical-devices, voyager-1, velcro-george-de-mestral]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-19
 reliability: established
 language: ar
 summary: "صباح 17 ديسمبر 1903، قرب كيتي هوك في ولاية كارولاينا الشمالية، طار أورفيل رايت بطائرة ذات محرك 120 قدماً في 12 ثانية، ثم طار أخوه ويلبر في المحاولة الرابعة 852 قدماً في 59 ثانية. وكان سر نجاحهما نظام تحكم في الاتجاهات الثلاثة، لا المحرك وحده."
