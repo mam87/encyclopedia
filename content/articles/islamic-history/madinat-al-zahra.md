@@ -4,9 +4,9 @@ title: مدينة الزهراء — قصر الخلافة الأموية في �
 category: islamic-history
 subcategory: andalus
 keywords: [مدينة الزهراء, عبد الرحمن الناصر, قرطبة, الخلافة الأموية في الأندلس, المجلس الشرقي, الفتنة القرطبية, Madinat al-Zahra, Medina Azahara, Abd al-Rahman III]
-related: [samarra-abbasid-capital, ibn-rushd-averroes, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm]
+related: [samarra-abbasid-capital, ibn-rushd-averroes, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm, ziryab-andalus-music]
 published: 2026-12-13
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: مدينة الزهراء مدينة قصور بناها عبد الرحمن الثالث غرب قرطبة بعد إعلانه الخلافة، وبدأ بناؤها نحو 936–940م. نُهبت وخُرّبت في الفتنة بين 1010 و1013، ولم يُنقَّب إلا عُشرها تقريباً، وأدرجتها اليونسكو في التراث العالمي عام 2018.

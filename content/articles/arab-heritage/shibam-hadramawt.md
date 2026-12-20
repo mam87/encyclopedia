@@ -4,9 +4,9 @@ title: شبام حضرموت — ناطحات سحاب من الطين عمره�
 category: arab-heritage
 subcategory: arab-cities
 keywords: [شبام, حضرموت, اليمن, منهاتن الصحراء, الطوب اللبن, العمارة الطينية, اليونسكو, فريا ستارك, Shibam, Hadramawt, mudbrick, Manhattan of the desert]
-related: [socotra-archipelago, umm-al-jimal, silk-road, great-mosque-djenne, rub-al-khali-empty-quarter]
+related: [socotra-archipelago, umm-al-jimal, silk-road, great-mosque-djenne, rub-al-khali-empty-quarter, ghadames-old-town]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "مدينة مسوّرة في وادي حضرموت باليمن، تضم نحو 500 برج سكني من الطوب اللبن يرتفع بين 5 و11 طابقاً، ويرجع شكلها الحالي إلى القرن السادس عشر. أدرجتها اليونسكو في التراث العالمي عام 1982، ثم في قائمة التراث المهدد عام 2015، وتُلقَّب «منهاتن الصحراء»."

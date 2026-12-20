@@ -4,9 +4,9 @@ title: عبد القادر حيدرة ومخطوطات تمبكتو — تهري
 category: biographies
 subcategory: true-stories
 keywords: [عبد القادر حيدرة, مخطوطات تمبكتو, تمبكتو, مالي, باماكو, معهد أحمد بابا, مكتبة مما حيدرة, سافاما, Abdel Kader Haidara, Timbuktu manuscripts, Ahmed Baba Institute]
-related: [ahmad-baba-timbukti, mansa-musa, great-mosque-djenne, sundiata-epic]
+related: [ahmad-baba-timbukti, mansa-musa, great-mosque-djenne, sundiata-epic, chiune-sugihara-visas]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: حين احتل مسلحون تمبكتو سنة 2012، قاد أمين مكتبة مالي اسمه عبد القادر حيدرة عملية سرية نقلت مئات آلاف المخطوطات إلى باماكو في صناديق معدنية، براً ونهراً، فنجا معظم تراث المدينة المكتوب، وإن أُحرق نحو 4,200 مخطوط في معهد أحمد بابا.

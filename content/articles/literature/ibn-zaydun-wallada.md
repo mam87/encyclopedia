@@ -4,9 +4,9 @@ title: ابن زيدون وولّادة بنت المستكفي — قصة حب 
 category: literature
 subcategory: arabic-poetry
 keywords: [ابن زيدون, ولادة بنت المستكفي, قرطبة, إشبيلية, ابن عبدوس, الرسالة الهزلية, الشعر الأندلسي, مجلس أدبي, Ibn Zaydun, Wallada, Cordoba]
-related: [madinat-al-zahra, al-khansa-elegies, mutanabbi-death, tawq-al-hamama-ibn-hazm]
+related: [madinat-al-zahra, al-khansa-elegies, mutanabbi-death, tawq-al-hamama-ibn-hazm, ziryab-andalus-music]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: "ابن زيدون (1003–1071) من أشهر شعراء الأندلس، وارتبط اسمه بولّادة بنت الخليفة المستكفي، الشاعرة التي أقامت مجلساً أدبياً في قرطبة. انتهت علاقتهما بخصومة مع الوزير ابن عبدوس، ثم بسجن ابن زيدون وفراره إلى إشبيلية، وبقيت قصتهما من أشهر قصص الحب في الأدب العربي."

@@ -4,9 +4,9 @@ title: أم الرصاص (كاسترون ميفعة) — ست عشرة كنيس�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [أم الرصاص, ميفعة, كاسترون ميفعة, كنيسة القديس اسطفانوس, برج العمودي, فسيفساء, مادبا, اليونسكو 2004, Um er-Rasas, Kastron Mefaa, stylite tower]
-related: [madaba-mosaic-map, umm-al-jimal, mesha-stele]
+related: [madaba-mosaic-map, umm-al-jimal, mesha-stele, mount-nebo]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "موقع أثري جنوب شرق مادبا بدأ معسكراً رومانياً ثم صار بلدة منذ القرن الخامس، فيه ست عشرة كنيسة بعضها بفسيفساء رائعة، أشهرها فسيفساء كنيسة القديس اسطفانوس، وبرج مربع مرتبط بنساك العمود. أدرجته اليونسكو عام 2004."
