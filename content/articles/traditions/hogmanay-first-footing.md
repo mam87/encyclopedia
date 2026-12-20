@@ -4,9 +4,9 @@ title: «القدم الأولى» في هوغماني — زائر أسمر ي�
 category: traditions
 subcategory: customs
 keywords: [هوغماني, القدم الأولى, اسكتلندا, رأس السنة, الفحم, الكعكة السوداء, الويسكي, جزيرة مان, كوالتاغ, ستونهيفن, Hogmanay, first-foot, first-footing, Scotland, New Year]
-related: [up-helly-aa, mari-lwyd-wales, joya-no-kane, ano-viejo-ecuador, toshikoshi-soba]
+related: [up-helly-aa, mari-lwyd-wales, joya-no-kane, ano-viejo-ecuador, toshikoshi-soba, twelve-grapes-spain]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: tradition
 language: ar
 summary: في اسكتلندا يُرجى أن يكون أول من يدخل البيت بعد منتصف ليلة رأس السنة رجلاً طويلاً أسمر الشعر يحمل هدايا رمزية كالفحم والملح والكعك. العادة موثقة وما زالت حية، أما تفسيرها بالخوف من غزاة الفايكنغ الشُّقر فتخمين غير مثبت.

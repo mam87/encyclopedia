@@ -4,7 +4,7 @@ title: ماري آنينغ — صائدة الحفريات التي غيّرت �
 category: personalities
 subcategory: forgotten
 keywords: [ماري آنينغ, لايم ريجيس, الحفريات, الإكثيوصور, البليزيوصور, التيروصور, ديمورفودون, الكوبروليت, الساحل الجوراسي, الجمعية الجيولوجية, Mary Anning, Lyme Regis, Ichthyosaurus, Plesiosaurus, Dimorphodon, coprolites]
-related: [henrietta-leavitt-cepheids, lucy-australopithecus-afarensis, sharks-older-than-trees]
+related: [henrietta-leavitt-cepheids, lucy-australopithecus-afarensis, sharks-older-than-trees, trex-closer-to-us-than-stegosaurus]
 published: 2026-12-20
 reviewed: 2026-12-20
 reliability: established

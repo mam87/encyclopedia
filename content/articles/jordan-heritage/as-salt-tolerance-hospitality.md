@@ -4,9 +4,9 @@ title: السلط — مدينة التسامح والضيافة الحضرية 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [السلط, البلقاء, التراث العالمي, اليونسكو 2021, التسامح, الضيافة, المضافات, الدواوين, التكافل الاجتماعي, تجار نابلس, الحجر الأصفر, As-Salt, Place of Tolerance and Urban Hospitality, Jordan]
-related: [umm-al-jimal, hejaz-railway, amman-citadel-jabal-al-qalaa, jerash-gerasa]
+related: [umm-al-jimal, hejaz-railway, amman-citadel-jabal-al-qalaa, jerash-gerasa, hadith-falyaqul-khayran-aw-liyasmut]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: مدينة أردنية على ثلاث تلال متقاربة في مرتفعات البلقاء، ازدهرت في العقود الستين الأخيرة من الحكم العثماني، وبُنيت بيوتها من الحجر الجيري الأصفر. أدرجتها اليونسكو سنة 2021 في قائمة التراث العالمي باسم «السلط — مكان التسامح والضيافة الحضرية».

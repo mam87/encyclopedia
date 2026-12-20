@@ -4,7 +4,7 @@ title: «المسلم من سلم المسلمون من لسانه ويده» �
 category: religion
 subcategory: hadith
 keywords: [المسلم من سلم المسلمون من لسانه ويده, المهاجر من هجر ما نهى الله عنه, عبد الله بن عمرو بن العاص, صحيح البخاري 10, صحيح مسلم 40, كف الأذى, آفات اللسان]
-related: [hadith-al-din-al-nasiha, hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-la-yuminu-ahadukum, hadith-la-taghdab, hadith-kull-sulama-sadaqa, hadith-al-mumin-kal-bunyan]
+related: [hadith-al-din-al-nasiha, hadith-innama-al-amal, hadith-kalimatan-khafifatan, hadith-la-yuminu-ahadukum, hadith-la-taghdab, hadith-kull-sulama-sadaqa, hadith-al-mumin-kal-bunyan, hadith-falyaqul-khayran-aw-liyasmut]
 published: 2026-12-13
 reviewed: 2026-12-20
 reliability: established

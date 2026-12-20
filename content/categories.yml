@@ -144,6 +144,7 @@
     - { id: greek, name: الفلسفة اليونانية }
     - { id: islamic-philosophy, name: الفلسفة الإسلامية }
     - { id: modern-thought, name: الفكر الحديث }
+    - { id: eastern, name: فلسفات الشرق }
 
 - id: personalities
   name: شخصيات تاريخية

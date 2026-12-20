@@ -4,9 +4,9 @@ title: تأثير ستروب — حين يعجز الدماغ عن تجاهل ا
 category: psychology
 subcategory: cognition
 keywords: [تأثير ستروب, ستروب, الانتباه الانتقائي, التداخل, الوظائف التنفيذية, القراءة الآلية, Stroop effect, interference, cognitive control]
-related: [miller-magical-number-seven, phineas-gage, bystander-effect-kitty-genovese, frequency-illusion-baader-meinhof]
+related: [miller-magical-number-seven, phineas-gage, bystander-effect-kitty-genovese, frequency-illusion-baader-meinhof, hawthorne-effect]
 published: 2026-12-15
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "في عام 1935 نشر الأمريكي جون ريدلي ستروب تجربة بسيطة: إذا كُتبت كلمة «أحمر» بحبر أزرق، فإن تسمية لون الحبر تصبح أبطأ وأكثر أخطاءً. صار هذا «التأثير» من أكثر التجارب استشهاداً في علم النفس التجريبي، ويُستعمل اليوم في تقييم الانتباه والوظائف التنفيذية."

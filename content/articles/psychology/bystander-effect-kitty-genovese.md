@@ -4,9 +4,9 @@ title: أثر المتفرج وقصة كيتي جينوفيز — ظاهرة ح�
 category: psychology
 subcategory: mass-behavior
 keywords: [أثر المتفرج, كيتي جينوفيز, 38 شاهداً, توزع المسؤولية, دارلي ولاتانيه, Bystander effect, نيويورك تايمز]
-related: [dancing-plague-1518, phineas-gage, stroop-effect, dunning-kruger-effect]
+related: [dancing-plague-1518, phineas-gage, stroop-effect, dunning-kruger-effect, hawthorne-effect]
 published: 2026-12-12
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: قُتلت امرأة في نيويورك سنة 1964، ونشرت نيويورك تايمز أن 38 شاهداً رأوا الجريمة ولم يفعلوا شيئاً، فبدأ العلماء دراسة ظاهرة «أثر المتفرج». والظاهرة ثابتة في التجارب، لكن رواية الشهود الثمانية والثلاثين تبيّن لاحقاً أنها غير دقيقة.

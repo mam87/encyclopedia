@@ -4,9 +4,9 @@ title: جسر العمالقة — أربعون ألف عمود من الباز�
 category: geography
 subcategory: wonders
 keywords: [جسر العمالقة, أيرلندا الشمالية, أعمدة البازلت, فين ماكول, بيناندونر, ستافا, البراكين, اليونسكو 1986, Giant's Causeway, Finn McCool, Benandonner, columnar basalt]
-related: [richat-structure, salar-de-uyuni, socotra-archipelago, dallol-danakil]
+related: [richat-structure, salar-de-uyuni, socotra-archipelago, dallol-danakil, son-doong-cave]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "على الساحل الشمالي لأيرلندا الشمالية تصطف أكثر من 40 ألف عمود منتظم من البازلت، تكوّنت قبل نحو 60 مليون سنة حين بردت بحيرة من الحمم ببطء وتشققت. وتقول الأسطورة الأيرلندية إنها بقايا طريق بناه العملاق فين ماكول ليصل إلى إسكتلندا."

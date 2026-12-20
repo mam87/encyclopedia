@@ -4,9 +4,9 @@ title: الكيبو — إمبراطورية الإنكا التي كتبت سج
 category: ancient-civilizations
 subcategory: asia-americas
 keywords: [كيبو, كويبو, الإنكا, العقد, النظام العشري, البيرو, كيبوكاماايوك, Khipu, Quipu, Inca, Leland Locke, Gary Urton]
-related: [hindu-arabic-numerals, hangul-king-sejong, el-dorado-muisca, popol-vuh, rongorongo-easter-island, potosi-cerro-rico, linear-b-decipherment, nazca-lines]
+related: [hindu-arabic-numerals, hangul-king-sejong, el-dorado-muisca, popol-vuh, rongorongo-easter-island, potosi-cerro-rico, linear-b-decipherment, nazca-lines, pachacuti-machu-picchu]
 published: 2026-12-13
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: أدارت إمبراطورية الإنكا دولة واسعة بلا كتابة أبجدية، معتمدة على «الكيبو»، وهي حبال ملونة معقودة تسجل الأرقام بنظام عشري. فُكّ نظامها العددي سنة 1912، لكن السؤال عن قدرتها على تسجيل اللغة ما زال مفتوحاً.

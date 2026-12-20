@@ -4,9 +4,9 @@ title: حديث «لا تغضب» — وصية من كلمتين تجمع خير
 category: religion
 subcategory: hadith
 keywords: [لا تغضب, أوصني, فردد مرارا, أبو هريرة, صحيح البخاري 6116, كتاب الأدب, باب الحذر من الغضب, الأربعون النووية, الحديث السادس عشر, ليس الشديد بالصرعة, والكاظمين الغيظ, ابن رجب, جامع العلوم والحكم, ابن حجر, فتح الباري, الوضوء عند الغضب, hadith, anger, do not become angry]
-related: [hadith-ittaqi-allah-haythuma-kunt, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr]
+related: [hadith-ittaqi-allah-haythuma-kunt, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-falyaqul-khayran-aw-liyasmut]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: رجل طلب من النبي ﷺ وصية، فقال له «لا تغضب»، وكرر الجواب نفسه كلما أعاد السؤال. حديث صحيح رواه البخاري (6116) عن أبي هريرة، وهو السادس عشر في الأربعين النووية. أما حديث «إذا غضب أحدكم فليتوضأ» الشائع فإسناده ضعيف.

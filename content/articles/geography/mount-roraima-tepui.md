@@ -4,7 +4,7 @@ title: جبل رورايما — «العالم المفقود» على حدود
 category: geography
 subcategory: wonders
 keywords: [جبل رورايما, تيبوي, كانايما, فنزويلا, البرازيل, غيانا, البيمون, ماكونايما, إيفرارد إم ثورن, العالم المفقود, كونان دويل, Mount Roraima, tepui, Canaima National Park, The Lost World]
-related: [angel-falls, salar-de-uyuni, darien-gap, el-dorado-muisca, catatumbo-lightning]
+related: [angel-falls, salar-de-uyuni, darien-gap, el-dorado-muisca, catatumbo-lightning, son-doong-cave]
 published: 2026-12-19
 reviewed: 2026-12-20
 reliability: established

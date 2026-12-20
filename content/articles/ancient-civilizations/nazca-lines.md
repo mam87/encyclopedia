@@ -4,9 +4,9 @@ title: خطوط نازكا — رسوم عملاقة على صحراء بيرو
 category: ancient-civilizations
 subcategory: asia-americas
 keywords: [خطوط نازكا, نازكا, بيرو, باراكاس, ماريا رايشه, رسوم أرضية, الطائر الطنان, الذكاء الاصطناعي, Nazca Lines, Nasca, Palpa, geoglyphs, Maria Reiche, Paracas, Yamagata University, IBM, PNAS]
-related: [inca-khipu, atacama-desert, potosi-cerro-rico, el-dorado-muisca, popol-vuh]
+related: [inca-khipu, atacama-desert, potosi-cerro-rico, el-dorado-muisca, popol-vuh, pachacuti-machu-picchu]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: رسوم وخطوط عملاقة حفرها أهل نازكا وأسلافهم على سطح صحراء جنوب بيرو قبل نحو ألفي سنة، بإزاحة الحصى الداكن عن الأرض الفاتحة تحته. طريقة صنعها معروفة، أما الغرض منها فما زال موضع نقاش. وفي 2024 ساعد الذكاء الاصطناعي على كشف 303 رسوم جديدة.

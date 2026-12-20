@@ -4,9 +4,9 @@ title: سفينة ثيسيوس — هل يبقى الشيء هو نفسه إذا
 category: philosophy
 subcategory: greek
 keywords: [سفينة ثيسيوس, مفارقة, الهوية, بلوتارخ, هيراقليطس, هوبز, لوك, أرسطو, العلل الأربع, Ship of Theseus, Plutarch, Hobbes, identity paradox, Heraclitus]
-related: [kintsugi-golden-repair, al-farabi-second-teacher, hayy-ibn-yaqzan-ibn-tufayl, ibn-sina-floating-man, zeno-achilles-tortoise]
+related: [kintsugi-golden-repair, al-farabi-second-teacher, hayy-ibn-yaqzan-ibn-tufayl, ibn-sina-floating-man, zeno-achilles-tortoise, confucius-analects]
 published: 2026-12-17
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "روى بلوتارخ أن الأثينيين حفظوا سفينة البطل ثيسيوس قروناً، يستبدلون ألواحها المتآكلة بألواح جديدة، فاختلف الفلاسفة: هل بقيت السفينة نفسها؟ وأضاف هوبز سؤالاً أصعب: ماذا لو جُمعت الألواح القديمة في سفينة ثانية؟"

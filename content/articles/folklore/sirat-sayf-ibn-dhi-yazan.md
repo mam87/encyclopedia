@@ -4,9 +4,9 @@ title: سيرة سيف بن ذي يزن — ملك يمني حقيقي صار ب
 category: folklore
 subcategory: folk-tales
 keywords: [سيف بن ذي يزن, سيرة سيف بن ذي يزن, السير الشعبية, حمير, اليمن, كسرى أنوشروان, وهرز, الأحباش, الحبشة, قمرية, عاقصة, الخضر, سقرديس, سقرديون, تحويل النيل, العصر المملوكي, Sayf ibn Dhi Yazan, Sirat Sayf, Arabic folk epic, sira shabiyya]
-related: [sirat-bani-hilal, antarah-ibn-shaddad, kebra-nagast, aladdin-hanna-diyab]
+related: [sirat-bani-hilal, antarah-ibn-shaddad, kebra-nagast, aladdin-hanna-diyab, alf-layla-oldest-fragment]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: سيف بن ذي يزن أمير حميري حقيقي استعان بالفرس الساسانيين لإخراج الأحباش من اليمن في القرن السادس الميلادي. وبعد قرون صار بطل سيرة شعبية مصرية مليئة بالجن والسحرة، يحوّل فيها مجرى النيل إلى مصر. التاريخ والملحمة هنا حكايتان مختلفتان.

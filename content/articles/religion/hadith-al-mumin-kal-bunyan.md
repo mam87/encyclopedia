@@ -4,7 +4,7 @@ title: حديث «المؤمن للمؤمن كالبنيان يشد بعضه ب�
 category: religion
 subcategory: hadith
 keywords: [المؤمن للمؤمن كالبنيان, يشد بعضه بعضا, تشبيك الأصابع, مثل المؤمنين في توادهم, كمثل الجسد, أبو موسى الأشعري, النعمان بن بشير, صحيح البخاري, صحيح مسلم, hadith, brotherhood, solidarity]
-related: [hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-al-din-al-nasiha, hadith-kull-sulama-sadaqa]
+related: [hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-al-din-al-nasiha, hadith-kull-sulama-sadaqa, hadith-falyaqul-khayran-aw-liyasmut]
 published: 2026-12-20
 reviewed: 2026-12-20
 reliability: established

@@ -4,7 +4,7 @@ title: المغطس — موقع «بيت عنيا عبر الأردن» على 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [المغطس, بيت عنيا عبر الأردن, نهر الأردن, تل مار إلياس, يوحنا المعمدان, اليونسكو 2015, Al-Maghtas, Bethany Beyond the Jordan]
-related: [madaba-mosaic-map, dead-sea, wadi-mujib-reserve, mount-nebo]
+related: [madaba-mosaic-map, dead-sea, wadi-mujib-reserve, mount-nebo, timkat-ethiopia]
 published: 2026-12-15
 reviewed: 2026-12-20
 reliability: mixed

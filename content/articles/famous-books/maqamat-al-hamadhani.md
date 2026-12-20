@@ -4,9 +4,9 @@ title: مقامات بديع الزمان الهمذاني — حين صار ا�
 category: famous-books
 subcategory: arabic-classics
 keywords: [المقامات, بديع الزمان الهمذاني, عيسى بن هشام, أبو الفتح الإسكندري, السجع, الحريري, Maqamat, al-Hamadhani, saj']
-related: [al-jahiz, kalila-wa-dimna, abu-al-ala-al-maarri]
+related: [al-jahiz, kalila-wa-dimna, abu-al-ala-al-maarri, alf-layla-oldest-fragment]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: "بديع الزمان الهمذاني (968/969–1007/1008م) يُعدّ مبتكر فن المقامة: حكايات قصيرة بنثر مسجوع يرويها عيسى بن هشام عن محتال بليغ اسمه أبو الفتح الإسكندري. تقول المصادر إنه كتب أربعمئة مقامة، لم يصل منها إلا اثنتان وخمسون، وتابعه الحريري بعده بقرن."

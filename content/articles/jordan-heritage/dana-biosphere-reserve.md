@@ -4,9 +4,9 @@ title: محمية ضانا للمحيط الحيوي — أكبر محميات �
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [محمية ضانا, ضانا, الجمعية الملكية لحماية الطبيعة, وادي عربة, وادي فينان, الطفيلة, الوعل النوبي, النعار السوري, السرو, Dana Biosphere Reserve, RSCN, Wadi Feynan, Syrian serin]
-related: [wadi-mujib-reserve, azraq-oasis-wetland, wadi-rum, petra-nabataean-capital, arabian-oryx]
+related: [wadi-mujib-reserve, azraq-oasis-wetland, wadi-rum, petra-nabataean-capital, arabian-oryx, faynan-ancient-copper]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: محمية جنوب الأردن تأسست سنة 1989، وتمتد نحو 300 كيلومتر مربع من هضبة يقارب ارتفاعها 1,500 متر نزولاً إلى صحراء وادي عربة، فتجمع عدة مناطق جغرافية حيوية، وتضم أكبر مستعمرة تكاثر معروفة لطائر النعار السوري ومناجم نحاس قديمة في وادي فينان.
