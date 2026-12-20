@@ -4,9 +4,9 @@ title: إراتوستينس — الرجل الذي قاس محيط الأرض �
 category: science
 subcategory: earth
 keywords: [إراتوستينس, محيط الأرض, أسوان, سيين, الإسكندرية, مكتبة الإسكندرية, الانقلاب الصيفي, الستاديون, Eratosthenes, Earth circumference, Syene]
-related: [chimborazo-farthest-summit, al-idrisi-tabula-rogeriana, al-sufi-fixed-stars, antikythera-mechanism]
+related: [chimborazo-farthest-summit, al-idrisi-tabula-rogeriana, al-sufi-fixed-stars, antikythera-mechanism, december-solstice-perihelion]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "نحو عام 240 قبل الميلاد، قاس إراتوستينس، أمين مكتبة الإسكندرية، محيط الأرض بمقارنة ظل الشمس في الإسكندرية وأسوان يوم الانقلاب الصيفي، فبلغت نتيجته نحو 250 ألف ستاديون. وطريقته صحيحة، وإن اختلف الباحثون في دقة الرقم بسبب طول الستاديون."

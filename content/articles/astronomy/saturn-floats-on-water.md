@@ -4,9 +4,9 @@ title: زحل أخفّ من الماء — هل يطفو الكوكب العمل
 category: astronomy
 subcategory: solar-system
 keywords: [زحل, كثافة زحل, الكواكب الغازية, الهيدروجين, الهيليوم, حلقات زحل, أقمار زحل, Saturn, density, gas giant, float on water]
-related: [venus-day-longer-than-year, voyager-1, henrietta-leavitt-cepheids]
+related: [venus-day-longer-than-year, voyager-1, henrietta-leavitt-cepheids, sunlight-ancient-photons]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "متوسط كثافة زحل نحو 0.687 غرام لكل سنتيمتر مكعب، أي أقل من كثافة الماء، وهو الكوكب الوحيد في المجموعة الشمسية الذي يتميز بذلك. ومن هنا جاءت الصورة الشهيرة لزحل يطفو في حوض ماء، وهي تجربة ذهنية صحيحة في معناها لكنها لا تصح حرفياً."

@@ -4,7 +4,7 @@ title: البتراء — عاصمة الأنباط المنحوتة في الص
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [البتراء, الأنباط, الخزنة, السيق, بوركهارت, الرقيم, Petra, Nabataeans, عجائب الدنيا السبع الجديدة]
-related: [jerash-gerasa, wadi-rum, mesha-stele, ain-ghazal-statues, umm-al-jimal, qasr-al-abd-iraq-al-amir, humayma-abbasid-cradle, ayla-early-islamic-aqaba, dana-biosphere-reserve, faynan-ancient-copper]
+related: [jerash-gerasa, wadi-rum, mesha-stele, ain-ghazal-statues, umm-al-jimal, qasr-al-abd-iraq-al-amir, humayma-abbasid-cradle, ayla-early-islamic-aqaba, dana-biosphere-reserve, faynan-ancient-copper, beidha-neolithic-village]
 published: 2026-12-12
 reviewed: 2026-12-20
 reliability: established

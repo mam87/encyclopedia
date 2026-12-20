@@ -4,7 +4,7 @@ title: أسماك القرش أقدم من الأشجار
 category: mysteries
 subcategory: time-scales
 keywords: [أسماك القرش, أقدم الأشجار, الأوردوفيشي, الديفوني, غابة كايرو, واتيزا, الانقراضات الجماعية, Sharks older than trees, Wattieza, Archaeopteris, Cairo fossil forest]
-related: [oxford-older-than-aztecs, cleopatra-pyramid-moon, woolly-mammoths-wrangel-pyramids, trees-outnumber-stars, trex-closer-to-us-than-stegosaurus]
+related: [oxford-older-than-aztecs, cleopatra-pyramid-moon, woolly-mammoths-wrangel-pyramids, trees-outnumber-stars, trex-closer-to-us-than-stegosaurus, wadi-al-hitan-whale-valley]
 published: 2026-12-13
 reviewed: 2026-12-20
 reliability: established

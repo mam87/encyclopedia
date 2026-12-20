@@ -4,7 +4,7 @@ title: توشيكوشي سوبا — نودلز «عبور السنة» في ل�
 category: cultures
 subcategory: food
 keywords: [توشيكوشي سوبا, سوبا, نودلز الحنطة السوداء, أوميسوكا, رأس السنة اليابانية, عصر إيدو, Toshikoshi soba, soba, buckwheat noodles, Omisoka]
-related: [joya-no-kane, kfc-christmas-japan, dongzhi-winter-solstice, hogmanay-first-footing, twelve-grapes-spain]
+related: [joya-no-kane, kfc-christmas-japan, dongzhi-winter-solstice, hogmanay-first-footing, twelve-grapes-spain, soup-joumou-haiti]
 published: 2026-12-19
 reviewed: 2026-12-20
 reliability: mixed

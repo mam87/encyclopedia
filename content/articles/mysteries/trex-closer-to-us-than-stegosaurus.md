@@ -4,7 +4,7 @@ title: التيرانوصور أقرب زمنياً إلينا منه إلى ا�
 category: mysteries
 subcategory: time-scales
 keywords: [تيرانوصور, ستيغوصور, الديناصورات, الحقبة الوسطى, الزمن الجيولوجي, مقاييس الزمن, Tyrannosaurus rex, Stegosaurus, Mesozoic]
-related: [cleopatra-pyramid-moon, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, mary-anning-fossils]
+related: [cleopatra-pyramid-moon, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, mary-anning-fossils, wadi-al-hitan-whale-valley]
 published: 2026-12-20
 reviewed: 2026-12-20
 reliability: established

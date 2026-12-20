@@ -4,7 +4,7 @@ title: «العام القديم» في الإكوادور — دمى تُحرق
 category: traditions
 subcategory: ceremonies
 keywords: [الإكوادور, رأس السنة, آنيو بييخو, مونيغوتيس, الأرامل, الوصية, غواياكيل, حرق الدمى, Año Viejo, monigotes, viudas, Ecuador New Year]
-related: [up-helly-aa, dia-de-muertos, takanakuy-peru, joya-no-kane, mari-lwyd-wales, twelve-grapes-spain]
+related: [up-helly-aa, dia-de-muertos, takanakuy-peru, joya-no-kane, mari-lwyd-wales, twelve-grapes-spain, soup-joumou-haiti]
 published: 2026-12-17
 reviewed: 2026-12-20
 reliability: mixed

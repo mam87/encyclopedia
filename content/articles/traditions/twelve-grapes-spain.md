@@ -4,7 +4,7 @@ title: العنبات الاثنتا عشرة — سباق الإسبان مع �
 category: traditions
 subcategory: customs
 keywords: [إسبانيا, رأس السنة, العنب, بويرتا ديل سول, مدريد, ليلة رأس السنة, las doce uvas de la suerte, Puerta del Sol, Nochevieja]
-related: [hogmanay-first-footing, ano-viejo-ecuador, joya-no-kane, toshikoshi-soba]
+related: [hogmanay-first-footing, ano-viejo-ecuador, joya-no-kane, toshikoshi-soba, soup-joumou-haiti]
 published: 2026-12-20
 reviewed: 2026-12-20
 reliability: mixed

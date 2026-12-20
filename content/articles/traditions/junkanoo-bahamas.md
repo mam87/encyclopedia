@@ -4,9 +4,9 @@ title: جونكانو — كرنفال فجر الميلاد في شوارع ن�
 category: traditions
 subcategory: ceremonies
 keywords: [جونكانو, جزر البهاما, ناساو, شارع باي, يوم الملاكمة, جون كانو, الكاريبي, Junkanoo, Bahamas, Bay Street, John Canoe, Boxing Day]
-related: [up-helly-aa, ano-viejo-ecuador, las-posadas-mexico, sundiata-epic]
+related: [up-helly-aa, ano-viejo-ecuador, las-posadas-mexico, sundiata-epic, soup-joumou-haiti]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: موكب ليلي صاخب يجوب شوارع ناساو عاصمة جزر البهاما فجر 26 ديسمبر وفجر رأس السنة، بطبول جلد الماعز والأجراس النحاسية وأزياء ملونة من الورق المجعد. جذوره في احتفالات الأفارقة المستعبدين بعطلة الميلاد، وأصل اسمه موضع خلاف.

@@ -4,9 +4,9 @@ title: دونغجي — عيد الانقلاب الشتوي الصيني وكر
 category: cultures
 subcategory: festivals
 keywords: [دونغجي, الانقلاب الشتوي, تانغ يوان, جياوزي, الفصول الشمسية, الصين, كوريا, Dongzhi, winter solstice, tangyuan, jiaozi, patjuk]
-related: [yalda-night-iran, joya-no-kane, cowherd-weaver-girl-qixi, saturnalia-rome, toshikoshi-soba]
+related: [yalda-night-iran, joya-no-kane, cowherd-weaver-girl-qixi, saturnalia-rome, toshikoshi-soba, newgrange-winter-solstice, december-solstice-perihelion]
 published: 2026-12-16
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: "دونغجي عيد صيني قديم يوافق الانقلاب الشتوي بين 21 و23 ديسمبر، وهو الفصل الشمسي الثاني والعشرون في التقويم الصيني. تجتمع فيه العائلات على كرات الأرز الحلوة «تانغ يوان» في الجنوب وفطائر «جياوزي» في الشمال."

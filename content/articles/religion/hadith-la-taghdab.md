@@ -4,7 +4,7 @@ title: حديث «لا تغضب» — وصية من كلمتين تجمع خير
 category: religion
 subcategory: hadith
 keywords: [لا تغضب, أوصني, فردد مرارا, أبو هريرة, صحيح البخاري 6116, كتاب الأدب, باب الحذر من الغضب, الأربعون النووية, الحديث السادس عشر, ليس الشديد بالصرعة, والكاظمين الغيظ, ابن رجب, جامع العلوم والحكم, ابن حجر, فتح الباري, الوضوء عند الغضب, hadith, anger, do not become angry]
-related: [hadith-ittaqi-allah-haythuma-kunt, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-falyaqul-khayran-aw-liyasmut]
+related: [hadith-ittaqi-allah-haythuma-kunt, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-falyaqul-khayran-aw-liyasmut, hadith-al-mumin-al-qawi]
 published: 2026-12-18
 reviewed: 2026-12-20
 reliability: established

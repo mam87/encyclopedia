@@ -4,7 +4,7 @@ title: هنرييتا ليفيت — «الحاسبة» التي أعطت الف
 category: astronomy
 subcategory: stars-galaxies
 keywords: [هنرييتا ليفيت, النجوم القيفاوية, قانون ليفيت, سحابة ماجلان الصغرى, مرصد هارفارد, هابل, Henrietta Leavitt, Cepheid, Leavitt's law]
-related: [al-sufi-fixed-stars, voyager-1, venus-day-longer-than-year, mary-anning-fossils]
+related: [al-sufi-fixed-stars, voyager-1, venus-day-longer-than-year, mary-anning-fossils, sunlight-ancient-photons]
 published: 2026-12-15
 reviewed: 2026-12-20
 reliability: established

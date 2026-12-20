@@ -4,9 +4,9 @@ title: ليلة يلدا — سهرة أطول ليالي السنة في إير
 category: cultures
 subcategory: festivals
 keywords: [يلدا, شب چله, ليلة الأربعين, الانقلاب الشتوي, الرمان, البطيخ, إيران, أفغانستان, Yalda, Chella, UNESCO]
-related: [joya-no-kane, saint-lucia-day-sweden, omar-khayyam-rubaiyat, dongzhi-winter-solstice, saturnalia-rome]
+related: [joya-no-kane, saint-lucia-day-sweden, omar-khayyam-rubaiyat, dongzhi-winter-solstice, saturnalia-rome, newgrange-winter-solstice, december-solstice-perihelion]
 published: 2026-12-16
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: "يلدا أو «چله» سهرة عائلية تُقام في آخر ليلة من الخريف، أطول ليالي السنة، حول مائدة من الرمان والبطيخ والمكسرات والشعر والحكايات، وقد أدرجتها اليونسكو عام 2022 باسم إيران وأفغانستان معاً."

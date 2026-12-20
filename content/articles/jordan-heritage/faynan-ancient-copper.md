@@ -4,7 +4,7 @@ title: وادي فينان — مناجم النحاس الأقدم في الأ�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [وادي فينان, فينان, خربة النحاس, خربة فينان, فينون, النحاس, الخبث, أدوم, مناجم الملك سليمان, نلسون غلوك, توماس ليفي, محمد النجار, يوسابيوس القيصري, سلوانس أسقف غزة, WF16, Wadi Faynan, Feinan, Khirbat en-Nahas, Phaeno, Punon, Edom, Thomas Levy, Nelson Glueck]
-related: [dana-biosphere-reserve, petra-nabataean-capital, mesha-stele]
+related: [dana-biosphere-reserve, petra-nabataean-capital, mesha-stele, beidha-neolithic-village]
 published: 2026-12-20
 reviewed: 2026-12-20
 reliability: mixed

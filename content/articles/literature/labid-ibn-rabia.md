@@ -4,9 +4,9 @@ title: لبيد بن ربيعة — شاعر المعلقة الذي قال «أ
 category: literature
 subcategory: arabic-poetry
 keywords: [لبيد بن ربيعة, المعلقات, الشعراء المخضرمون, ألا كل شيء ما خلا الله باطل, بنو عامر, هوازن, الكوفة, Labid ibn Rabia, Muallaqat, mukhadram poets]
-related: [imru-al-qais-muallaqa, zuhayr-ibn-abi-sulma, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies]
+related: [imru-al-qais-muallaqa, zuhayr-ibn-abi-sulma, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies, al-shanfara-lamiyyat-al-arab]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: شاعر مخضرم من بني عامر، عاش نحو قرن (تقريباً 560–661م)، وإحدى قصائده من المعلقات. أسلم، وأثنى النبي ﷺ على شطر من شعره في حديث صحيح رواه البخاري (3841) ومسلم (2256)، وتروي المصادر أنه قلّ شعره أو انقطع بعد إسلامه.

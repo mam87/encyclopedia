@@ -4,9 +4,9 @@ title: «احفظ الله يحفظك» — وصية النبي ﷺ للغلام
 category: religion
 subcategory: hadith
 keywords: [حديث, ابن عباس, سنن الترمذي 2516, الأربعين النووية, احفظ الله يحفظك, التوكل, القضاء والقدر, Be mindful of Allah]
-related: [hadith-jibril, hadith-al-din-al-nasiha, hadith-kataba-al-ihsan, hadith-ittaqi-allah-haythuma-kunt]
+related: [hadith-jibril, hadith-al-din-al-nasiha, hadith-kataba-al-ihsan, hadith-ittaqi-allah-haythuma-kunt, hadith-al-mumin-al-qawi]
 published: 2026-12-17
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: وصية قصيرة وجّهها النبي ﷺ إلى عبد الله بن عباس وهو غلام، رواها الترمذي (2516) وقال «حسن صحيح»، وصححها الألباني. وهي الحديث التاسع عشر في الأربعين النووية، ولها رواية أطول في مسند أحمد فيها «تعرّف إلى الله في الرخاء يعرفك في الشدة».

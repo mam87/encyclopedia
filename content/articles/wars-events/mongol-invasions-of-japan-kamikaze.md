@@ -4,9 +4,9 @@ title: غزوا قوبلاي خان لليابان و«الريح الإلهية
 category: wars-events
 subcategory: battles
 keywords: [الغزو المغولي لليابان, قوبلاي خان, كاميكازي, الريح الإلهية, خليج هاكاتا, تاكاشيما, تاكيزاكي سوئيناغا, Mongol invasions of Japan, Kublai Khan, kamikaze, Hakata Bay, Takashima, Moko Shurai Ekotoba]
-related: [battle-of-ain-jalut, zheng-he-treasure-voyages, battle-of-talas]
+related: [battle-of-ain-jalut, zheng-he-treasure-voyages, battle-of-talas, forty-seven-ronin]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: mixed
 language: ar
 summary: حاول قوبلاي خان غزو اليابان مرتين، سنة 1274 وسنة 1281، فانتهت المحاولتان بالفشل، وارتبطت الثانية بإعصار دمّر أسطوله وسُمّي لاحقاً «كاميكازي» أي الريح الإلهية. لكن الآثار الغارقة قرب جزيرة تاكاشيما وقراءة المؤرخين للوثائق تكشف قصة أعقد من «معجزة العاصفة».

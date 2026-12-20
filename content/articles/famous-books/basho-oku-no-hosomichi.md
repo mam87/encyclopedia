@@ -4,9 +4,9 @@ title: ماتسو باشو و«الطريق الضيق إلى أقاصي الش�
 category: famous-books
 subcategory: world-classics
 keywords: [ماتسو باشو, الطريق الضيق إلى أقاصي الشمال, هايكو, هايبون, كاواي سورا, الأدب الياباني, Matsuo Bashō, Oku no Hosomichi, Narrow Road to the Deep North, haiku, haibun]
-related: [tale-of-genji, joya-no-kane, kintsugi-golden-repair, ibn-battuta, omar-khayyam-rubaiyat]
+related: [tale-of-genji, joya-no-kane, kintsugi-golden-repair, ibn-battuta, omar-khayyam-rubaiyat, forty-seven-ronin]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: في ربيع 1689 خرج الشاعر الياباني ماتسو باشو من إيدو (طوكيو) مع تلميذه سورا في رحلة مشياً نحو شمال اليابان قطعت نحو 2400 كيلومتر، ودوّنها في «الطريق الضيق إلى أقاصي الشمال»، وهو نص يمزج النثر بقصائد الهايكو ولم يُنشر إلا بعد وفاته.

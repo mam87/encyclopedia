@@ -4,9 +4,9 @@ title: تماثيل عين غزال — وجوه من جص عمرها تسعة �
 category: archaeology
 subcategory: sites
 keywords: [عين غزال, تماثيل عين غزال, عمان, العصر الحجري الحديث, الجص الجيري, متحف الأردن, Ain Ghazal statues, Neolithic, PPNB, lime plaster]
-related: [gobekli-tepe, mesha-stele, petra-nabataean-capital, amman-citadel-jabal-al-qalaa]
+related: [gobekli-tepe, mesha-stele, petra-nabataean-capital, amman-citadel-jabal-al-qalaa, beidha-neolithic-village]
 published: 2026-12-12
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: في سنة 1983 كشفت جرافة على أطراف عمّان حفرة فيها تماثيل بشرية من الجص الجيري، تبيّن أنها من أقدم التماثيل البشرية الكبيرة في العالم، إذ يعود تاريخها إلى نحو تسعة آلاف سنة. ومعناها لا يزال موضع اجتهاد بين العلماء.

@@ -4,9 +4,9 @@ title: هل لبس الفايكنغ خوذات بقرون؟ — أسطورة ص�
 category: general
 subcategory: misconceptions
 keywords: [الفايكنغ, خوذة بقرون, خوذة غيرموندبو, فاغنر, كارل إميل دوبلر, خاتم النيبلونغ, Vikings, horned helmet, Gjermundbu helmet, Carl Emil Doepler]
-related: [up-helly-aa, napoleon-height-myth, great-wall-space-myth, einstein-failed-math-myth]
+related: [up-helly-aa, napoleon-height-myth, great-wall-space-myth, einstein-failed-math-myth, ibn-fadlan-volga-journey]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 reliability: established
 language: ar
 summary: صورة المحارب الإسكندنافي بخوذة ذات قرنين لا أصل لها في آثار عصر الفايكنغ. الخوذة الوحيدة شبه الكاملة من ذلك العصر، خوذة غيرموندبو في النرويج، مستديرة بلا قرون، وقد شاعت القرون بفضل رسامي القرن التاسع عشر وأزياء أوبرا فاغنر سنة 1876.

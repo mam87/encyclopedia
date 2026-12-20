@@ -4,7 +4,7 @@ title: «لوسي» أو «دينكنش» — الهيكل العظمي الذي
 category: science
 subcategory: biology
 keywords: [لوسي, دينكنش, أسترالوبيثكس أفارينسيس, هدار, عفر, إثيوبيا, دونالد جوهانسون, المشي على قدمين, Lucy, Dinkinesh, Australopithecus afarensis, AL 288-1, Hadar, Donald Johanson]
-related: [dallol-danakil, ethiopian-calendar, gobekli-tepe, mary-anning-fossils]
+related: [dallol-danakil, ethiopian-calendar, gobekli-tepe, mary-anning-fossils, wadi-al-hitan-whale-valley]
 published: 2026-12-18
 reviewed: 2026-12-20
 reliability: established
