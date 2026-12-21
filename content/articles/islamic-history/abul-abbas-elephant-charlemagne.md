@@ -4,7 +4,7 @@ title: أبو العباس — فيل هارون الرشيد الذي عبر ج
 category: islamic-history
 subcategory: abbasid
 keywords: [أبو العباس, فيل, هارون الرشيد, شارلمان, إسحاق اليهودي, آخن, الحوليات الملكية الفرنجية, العباسيون, Abul-Abbas, Charlemagne, Harun al-Rashid, Royal Frankish Annals]
-related: [samarra-abbasid-capital, humayma-abbasid-cradle, al-jazari-mechanical-devices, ibn-fadlan-volga-journey]
+related: [samarra-abbasid-capital, humayma-abbasid-cradle, al-jazari-mechanical-devices, ibn-fadlan-volga-journey, charlemagne-coronation-800]
 published: 2026-12-21
 reviewed: 2026-12-21
 reliability: mixed

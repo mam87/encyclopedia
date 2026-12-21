@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-21",
+  "time": "15:25",
+  "edition": "طبعة العصر",
+  "number": 29,
+  "title": "تاج شارلمان في ليلة الميلاد، ونبات بورقتين يعيش ألف عام",
+  "intro": "في عصر أطول ليالي السنة نقرأ حروف تيفيناغ الأمازيغية، ونشهد تتويج شارلمان يوم عيد الميلاد سنة 800، ونقف عند حديث «خير نسائها خديجة»، ونتعرف إلى نبات ولويتشيا ذي الورقتين، ونفتح كتاب الأغاني، ونسير مع فتيان الصعوة في أيرلندا، ونستعيد حرب البسوس وثأر الزير سالم، ونصعد مدرجات باموكالي البيضاء، ونسأل عن حصن مكاور الأردني، ونختم ببلوتو الذي لم يُكمل سنته الأولى منذ اكتشافه.",
+  "accessed": "2026-12-21",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "تيفيناغ: أبجدية حفظها الطوارق في الصحراء ثم عادت إلى لافتات المغرب",
+      "status": "الاعتماد الرسمي ثابت، أما أصل الكتابة وأصل اسمها فمختلف فيهما",
+      "body": [
+        "على لافتات المدارس والوزارات في المغرب ترى حروفاً هندسية من دوائر وخطوط ونقاط: إنها «تيفيناغ»، أبجدية اللغة الأمازيغية. وجذورها في «الخط الليبي» القديم الذي انتشر من البحر المتوسط إلى جنوب النيجر، ومن جزر الكناري إلى سيوة.",
+        "كانت الكتابة القديمة تدوّن الحروف الساكنة وحدها، وتُكتب غالباً من الأسفل إلى الأعلى. واختفت من الشمال بعد القرن الثامن الميلادي، لكن الطوارق احتفظوا بها للألغاز والرسائل القصيرة وأبيات الغزل، وزيّنوا بها حلي النساء وأسلحة الرجال.",
+        "وفي القرن العشرين طوّر ناشطون أمازيغ في باريس «تيفيناغ الجديدة» بحروف علة كاملة. واعتمدها المعهد الملكي للثقافة الأمازيغية في المغرب سنة 2003، ودخلت معيار يونيكود في مارس 2005."
+      ],
+      "surprise": "اسم «تيفيناغ» قد يعني «الحروف الفينيقية»، إذ تربطه إحدى النظريات بالكلمة اللاتينية «Punicus».",
+      "why": "لأنها مثال على أن الكتابة جزء من الهوية، وأن حرفاً كاملاً قد يعيش قروناً على الهامش ثم يعود.",
+      "takeaway": "تيفيناغ الرسمية اليوم صيغة حديثة مبنية على الكتابة القديمة، وليست نسخة مطابقة لها.",
+      "article": "tifinagh-amazigh-script",
+      "sources": [
+        {
+          "title": "INALCO — The tifinagh / Berber alphabet: history and current status",
+          "url": "https://inalco.fr/en/tifinagh/berber-alphabet-history-and-current-status"
+        },
+        {
+          "title": "Wikipedia — Tifinagh",
+          "url": "https://enwp.org/Tifinagh"
+        },
+        {
+          "title": "Wikipedia — Standard Moroccan Amazigh",
+          "url": "https://en.wikipedia.org/wiki/Standard_Moroccan_Amazigh"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "عيد ميلاد سنة 800: تاج على رأس شارلمان ولقب غاب ثلاثة قرون",
+      "status": "الحدث ثابت، ومفاجأة شارلمان رواية يشك فيها المؤرخون",
+      "body": [
+        "في سنة 799 هاجم خصوم البابا ليو الثالث في روما وأرادوا أن يسملوا عينيه ويقطعوا لسانه، ففرّ إلى ملك الفرنجة شارلمان. فأعاده شارلمان إلى روما، ثم لحق به في نوفمبر 800.",
+        "في 23 ديسمبر أقسم البابا على الإنجيل أنه بريء من التهم الموجهة إليه. وبعد يومين، في قداس عيد الميلاد بكنيسة القديس بطرس، نهض شارلمان من صلاته فوضع البابا تاجاً على رأسه، وهتف الحاضرون به إمبراطوراً للرومان.",
+        "كتب كاتب سيرته أينهارد أن شارلمان قال إنه ما كان ليدخل الكنيسة لو علم بنية البابا. لكن مؤرخين معاصرين يرون أن الأمر أُعدّ قبل ذلك بسنتين."
+      ],
+      "surprise": "اسم «الإمبراطورية الرومانية المقدسة» لم يكن موجوداً في زمن شارلمان، بل ظهر بعده بزمن طويل.",
+      "why": "لأن هذا التتويج أحيا فكرة الإمبراطورية في غرب أوروبا، وعمّق الخلاف مع القسطنطينية.",
+      "takeaway": "الاحتفالات الدينية قد تحمل رسائل سياسية تتردد قروناً.",
+      "article": "charlemagne-coronation-800",
+      "sources": [
+        {
+          "title": "Lumen Learning (World History) — The Coronation of 800 CE",
+          "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-coronation-of-800-ce/"
+        },
+        {
+          "title": "Christian History Institute — Sacred kingship (Christopher Fee, issue 108)",
+          "url": "https://christianhistoryinstitute.org/magazine/article/sacred-kingship-charlemagne"
+        },
+        {
+          "title": "Live Science — Who was Charlemagne, the Carolingian Emperor of Europe?",
+          "url": "https://www.livescience.com/charlemagne-emperor-of-europe"
+        },
+        {
+          "title": "History Today — The Imperial Coronation of Charlemagne (Peter Munz)",
+          "url": "https://www.historytoday.com/print/pdf/node/49956/debug"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "«خير نسائها مريم بنت عمران، وخير نسائها خديجة»",
+      "status": "حديث صحيح متفق عليه: البخاري 3432، ومسلم 2430",
+      "body": [
+        "روى علي بن أبي طالب رضي الله عنه أنه سمع النبي ﷺ يقول: «خَيرُ نِسائِها مَريَمُ ابنةُ عِمرانَ، وخَيرُ نِسائِها خَديجةُ». أخرجه البخاري (3432) ومسلم (2430)، وزاد مسلم: «بنت خويلد».",
+        "وخديجة تاجرة من أشراف قريش، كانت تدير تجارتها من مكة عن طريق الوكلاء، واستأجرت النبي ﷺ في تجارة إلى الشام، ثم تزوجته. وكانت أول من آمن به حين جاءه الوحي، وتوفيت قبل الهجرة بنحو ثلاث سنوات.",
+        "وفي فهم العلماء: قال بعضهم إن كل واحدة منهما خير نساء زمانها، وقال آخرون إن مريم خير نساء بني إسرائيل وخديجة خير نساء هذه الأمة، وسكت الحديث عن المفاضلة بينهما."
+      ],
+      "surprise": "المشهور أن خديجة كانت في الأربعين عند زواجها، لكن روايات أخرى تجعلها أصغر من ذلك بكثير.",
+      "why": "لأن سيرتها تجمع المكانة الاقتصادية والسبق إلى الإيمان والوقوف مع الدعوة في أصعب أيامها.",
+      "takeaway": "نفرّق بين النص الصحيح في فضلها، وأخبار السيرة، وتفسيرات العلماء.",
+      "article": "khadija-bint-khuwaylid",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث «خير نسائها مريم ابنة عمران، وخير نسائها خديجة»",
+          "url": "https://dorar.net/hadith/sharh/150753"
+        },
+        {
+          "title": "موسوعة الأحاديث النبوية (HadeethEnc) — خير نسائها مريم بنت عمران، وخير نسائها خديجة بنت خويلد",
+          "url": "https://hadeethenc.com/ar/browse/hadith/65706"
+        },
+        {
+          "title": "Wikipedia — Khadija bint Khuwaylid",
+          "url": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid"
+        },
+        {
+          "title": "Encyclopedia.com (World Religions Reference Library) — Khadijah",
+          "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/khadijah"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "title": "ولويتشيا العجيبة: نبات بورقتين فقط يعيش أكثر من ألف وخمسمئة عام",
+      "status": "حقائق نباتية ثابتة، ونتائج الجينوم من دراسة محكّمة سنة 2021",
+      "body": [
+        "في الشريط الساحلي لصحراء ناميب، بين جنوب أنغولا وشمال ناميبيا، ينمو نبات لا يصنع طوال حياته إلا ورقتين. تنموان من قاعدتهما بلا توقف، فتتمزق أطرافهما حتى تبدوا كأشرطة ملتوية، وقد يبلغ طول الورقة أربعة أمتار.",
+        "اكتشفه النمساوي فريدريش ولويتش في أنغولا سنة 1859، وقد تعيش العينات الكبيرة أكثر من 1500 عام، معتمدة على الندى الكثيف ومياه جوفية يصلها بجذر وتدي عميق.",
+        "وفي 2021 كشف تحليل جينومه أنه مرّ بتضاعف كامل للجينوم قبل نحو 86 مليون سنة، وأن مستوى العلامات الكيميائية التي تضبط جيناته مرتفع جداً، وهو ما قد يساعد على تفسير عمره الطويل وتحمّله الجفاف."
+      ],
+      "surprise": "وصفه عالم النبات جوزف هوكر بأنه أعجب نبات جُلب إلى بلاده، وأقبحه أيضاً.",
+      "why": "لأن أسراره قد تساعد على فهم كيف تقاوم النباتات العطش في عالم تتسع فيه المناطق الجافة.",
+      "takeaway": "ما يبدو أوراقاً كثيرة هو ورقتان فقط تمزقتا مع الزمن.",
+      "article": "welwitschia-mirabilis",
+      "sources": [
+        {
+          "title": "Wan et al. (2021) — The Welwitschia genome reveals a unique biology underpinning extreme longevity in deserts (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275611"
+        },
+        {
+          "title": "University of Oxford Herbaria — Plants400: Welwitschia",
+          "url": "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/wx/Welwitschia"
+        },
+        {
+          "title": "Cornell University Conservatory — Welwitschia mirabilis: ‘Living fossil’ built for desert survival",
+          "url": "https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis"
+        },
+        {
+          "title": "Cambridge University Botanic Garden — Welwitschia mirabilis",
+          "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/welwitschia-mirabilis/"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية أو اقتباس موثق",
+      "title": "كتاب الأغاني: من مئة صوت لهارون الرشيد إلى «ديوان العرب»",
+      "status": "نسبة الكتاب ومضمونه ثابتان، ومدة تأليفه رواية المؤلف عن نفسه",
+      "body": [
+        "ألّف أبو الفرج الأصفهاني (284–356هـ) كتاب الأغاني انطلاقاً من «الأصوات المئة» التي اختيرت للخليفة هارون الرشيد، فذكر لكل صوت شاعره وملحنه وطريقة غنائه.",
+        "لكنه توسع حتى صار الكتاب موسوعة في أخبار الشعراء والمغنين والخلفاء والجواري، وصدرت طبعته القاهرية الكاملة في أربعة وعشرين مجلداً بين 1927 و1974، وتجاوزت تسعة آلاف صفحة.",
+        "وقال المؤلف إنه قضى خمسين سنة في تأليفه، ووصفه ابن خلدون بأنه «ديوان العرب». أما العلامات الموسيقية فيه فلم تعد مفهومة، فبقيت الكلمات وضاعت الألحان."
+      ],
+      "surprise": "من أشهر نسخه مخطوطة موصلية كُتبت نحو 1218م للأمير بدر الدين لؤلؤ، وبقيت منها ست منمنمات من روائع التصوير العربي.",
+      "why": "لأنه حفظ جزءاً كبيراً من الشعر العربي القديم وأخبار أصحابه وصورة الحياة الثقافية في العصر العباسي.",
+      "takeaway": "كتاب الأغاني موسوعة أدب وتاريخ، وأخباره تحتاج إلى موازنة ونقد.",
+      "article": "kitab-al-aghani",
+      "sources": [
+        {
+          "title": "Encyclopaedia Iranica — Ketāb al-Aḡānī",
+          "url": "https://mail.iranicaonline.org/articles/ketab-al-agani"
+        },
+        {
+          "title": "Wikipedia — Kitab al-Aghani",
+          "url": "https://en.wikipedia.org/wiki/Kitab_al-Aghani"
+        },
+        {
+          "title": "Encyclopedia.com (Columbia Encyclopedia) — Kitab al-Aghani",
+          "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/kitab-al-aghani"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة لشعب",
+      "title": "يوم الصعوة: بدلات قش وأقنعة في شوارع أيرلندا صبيحة 26 ديسمبر",
+      "status": "العادة قائمة وموثقة، وأصلها مجهول وتفسيراته حكايات شعبية",
+      "body": [
+        "في عيد القديس ستيفن، اليوم التالي لعيد الميلاد، يخرج «فتيان الصعوة» في بعض مناطق أيرلندا بأزياء من القش وأقنعة ووجوه ملونة، ومعهم الطبول والصفافير والكمان، فيطوفون على البيوت والحانات.",
+        "كان الصبية قديماً يصطادون طائر الصعوة الصغير، ويربطونه على عمود مزين، ويطلبون مالاً «لدفن الصعوة». أما اليوم فلا يُؤذى أي طائر، ويُحمل بدله عمود بالشرائط.",
+        "وفي بلدة دينغل صار اليوم أكبر احتفالات البلدة: أربع مجموعات لكل منها قائد وحصان خشبي وفرقة موسيقية، وتذهب معظم التبرعات إلى الجمعيات الخيرية المحلية."
+      ],
+      "surprise": "تُصنع بدلات القش الكاملة في ليالٍ متتالية من حزم طويلة من قش الشوفان.",
+      "why": "لأنها تبيّن كيف تتخلى العادات عن قسوتها القديمة وتحتفظ بروحها لتبقى.",
+      "takeaway": "قصص الصعوة التي خانت القديس ستيفن أو أيقظت الفايكنغ حكايات بلا دليل تاريخي.",
+      "article": "wren-day-ireland",
+      "sources": [
+        {
+          "title": "Horniman Museum — Wren Day: An Irish procession on the day after Christmas",
+          "url": "https://www.horniman.ac.uk/story/wren-day-an-irish-procession-on-the-day-after-christmas/"
+        },
+        {
+          "title": "Smithsonian Magazine — The Irish Used to Celebrate the Day After Christmas by Killing Wrens",
+          "url": "https://www.smithsonianmag.com/smart-news/the-irish-used-to-celebrate-the-day-after-christmas-by-killing-wrens-172713515/"
+        },
+        {
+          "title": "RTÉ Brainstorm — I'll see you the Wran's Day in Dingle",
+          "url": "https://www.rte.ie/brainstorm/2017/1219/928393-ill-see-you-the-wrans-day-in-dingle"
+        },
+        {
+          "title": "The Irish Times — Wren Day: Those that went before us kept it going from generation to generation",
+          "url": "https://www.irishtimes.com/ireland/2023/12/27/those-that-went-before-us-kept-it-going-from-generation-to-generation"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "title": "الزير سالم: ناقة واحدة وأربعون عاماً من الثأر",
+      "status": "رواية تراثية ذات نواة تاريخية، وتفاصيلها مختلف فيها",
+      "body": [
+        "يروي التراث أن كليب بن ربيعة، سيد تغلب، رمى ناقة امرأة تُدعى البسوس كانت في جوار ابن أختها جساس بن مرة من بكر، فقتل جساس كليباً، فاشتعلت حرب بين القبيلتين.",
+        "وقام بالثأر أخوه عدي بن ربيعة، الملقب بالمهلهل و«الزير سالم»، وكان معروفاً قبل ذلك بلهوه، فصار فارساً وشاعراً ترك مراثي كثيرة في أخيه.",
+        "وتقول الروايات إن الحرب دامت نحو أربعين سنة بدءاً من نحو 494م، لكن باحثين معاصرين يرون أن القصة تضخمت تدريجياً من نزاع محدود."
+      ],
+      "surprise": "تذكر الأخبار أن الشاعر عمرو بن كلثوم صاحب المعلقة حفيد المهلهل من ابنته ليلى.",
+      "why": "لأن حرب البسوس صارت مضرب المثل في الحروب العبثية التي تبدأ بسبب صغير وتأكل الأجيال.",
+      "takeaway": "السيرة الشعبية للزير أضافت بطولات خارقة لا وجود لها في أخبار الأدباء القدماء.",
+      "article": "zir-salem-basus-war",
+      "sources": [
+        {
+          "title": "Wikipedia — Basus War",
+          "url": "https://en.wikipedia.org/wiki/Basus_War"
+        },
+        {
+          "title": "Wikipedia — Al-Muhalhil",
+          "url": "https://en.wikipedia.org/wiki/Al-Muhalhil"
+        },
+        {
+          "title": "Wikipedia — Kulaib ibn Rabiah",
+          "url": "https://en.wikipedia.org/wiki/Kulaib_ibn_Rabiah"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "title": "باموكالي: «قلعة القطن» البيضاء التي صنعتها الينابيع الحارة",
+      "status": "تكوين جيولوجي موثق، وموقع تراث عالمي منذ 1988",
+      "body": [
+        "في جنوب غرب تركيا تنساب مياه ينابيع حارة مشبعة بكربونات الكالسيوم على جرف ارتفاعه نحو 200 متر. وحين يتصاعد منها ثاني أكسيد الكربون يترسب الكالسيوم ويتصلب صخراً أبيض يسمى الترافرتين.",
+        "وهكذا تكونت مدرجات وأحواض متدرجة ناصعة البياض، بعض درجاتها دون المتر وبعضها يبلغ ستة أمتار، فسماها الأتراك «باموكالي» أي قلعة القطن.",
+        "وفوقها أطلال مدينة هيرابوليس التي أسست حماماتها في القرن الثاني قبل الميلاد، ودمرها زلزال سنة 60م ثم أعيد بناؤها، وفيها كهف يخرج منه غاز خانق عدّه القدماء «بوابة بلوتو»."
+      ],
+      "surprise": "في «حوض كليوباترا» يسبح الزائر فوق أعمدة رخامية قديمة غارقة، والاسم تسمية سياحية لا دليل على صلتها بكليوباترا.",
+      "why": "لأن الموقع درس في هشاشة الطبيعة: فقد أضرّت الفنادق بتدفق الماء حتى هُدمت.",
+      "takeaway": "البياض صخر كلسي، لا ملح ولا ثلج.",
+      "article": "pamukkale-hierapolis",
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — Hierapolis-Pamukkale",
+          "url": "https://whc.unesco.org/en/list/485"
+        },
+        {
+          "title": "IUCN World Heritage Outlook — Hierapolis-Pamukkale",
+          "url": "https://worldheritageoutlook.iucn.org/node/1111"
+        },
+        {
+          "title": "Wikipedia — Pamukkale",
+          "url": "https://en.wikipedia.org/wiki/Pamukkale"
+        },
+        {
+          "title": "Wikipedia — Hierapolis",
+          "url": "https://en.wikipedia.org/wiki/Hierapolis"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "أي حصن أردني يطل على البحر الميت، أسسه الحشمونيون وجعله هيرودس الكبير قصراً، ويذكر المؤرخ يوسيفوس أن يوحنا المعمدان (يحيى عليه السلام) سُجن فيه وقُتل؟",
+      "options": [
+        "مكاور (ماخيروس)",
+        "قلعة الكرك",
+        "قصر العبد",
+        "قلعة الشوبك"
+      ],
+      "answer": 0,
+      "explanation": "ماخيروس، قرب قرية مكاور شرق البحر الميت، اسمها مشتق من الكلمة اليونانية «ماخيرا» أي السيف. بناها ألكسندر يانايوس نحو 90 ق.م، وحوّلها هيرودس الكبير نحو 30 ق.م إلى قصر ملكي ورثه ابنه هيرودس أنتيباس. ويذكر يوسيفوس أن أنتيباس سجن يوحنا المعمدان فيها وقتله، بينما لا تسمّي الأناجيل المكان. ودمّرها الرومان في شتاء 71/72م، وأعادت البعثة المجرية منذ 2009 نصب بعض أعمدة قصرها.",
+      "article": "machaerus-mukawir",
+      "sources": [
+        {
+          "title": "Jordan Times — Lost biblical fortress of Machaerus restored after 50 years of excavations",
+          "url": "https://jordantimes.com/news/local/lost-biblical-fortress-machaerus-restored-after-50-years-excavations"
+        },
+        {
+          "title": "Jordan Times — Fortress of Machaerus holds clues to region’s past",
+          "url": "https://jordantimes.com/news/local/fortress-machaerus-holds-clues-regions-past"
+        },
+        {
+          "title": "Vatican News — Uncovering the site of John the Baptist's martyrdom (2022)",
+          "url": "https://vaticannews.va/en/world/news/2022-02/uncovering-the-site-of-john-the-baptist-s-martyrdom.html"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "بلوتو لم يُكمل دورة واحدة حول الشمس منذ اكتشافه سنة 1930",
+      "status": "أرقام فلكية من ناسا",
+      "body": [
+        "اكتشف كلايد تومبو بلوتو يوم 18 فبراير 1930 في مرصد لويل بأريزونا. ومنذ ذلك اليوم مرت عقود كثيرة، لكن بلوتو لم يقطع بعدُ نصف مداره حول الشمس.",
+        "فهو يحتاج إلى نحو 248 سنة أرضية ليكمل دورة واحدة، ولن يعود إلى موضع اكتشافه إلا يوم 23 مارس 2178.",
+        "ومداره بيضاوي ومائل، حتى إنه كان أقرب إلى الشمس من نبتون بين 1979 و1999. واليوم الواحد عليه يدوم نحو 153 ساعة."
+      ],
+      "surprise": "اقترحت اسمه «بلوتو» فتاة إنجليزية في الحادية عشرة من عمرها تُدعى فينيشيا بيرني.",
+      "why": "لأنه يذكّرنا بأن مقاييس الزمن الكونية أبطأ بكثير من أعمار البشر.",
+      "takeaway": "تصنيفه كوكباً قزماً سنة 2006 لم يغيّر شيئاً في مداره.",
+      "article": "pluto-orbit-since-discovery",
+      "sources": [
+        {
+          "title": "NASA Science — Pluto: Facts",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+        },
+        {
+          "title": "NASA NSSDC — Pluto Fact Sheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+        },
+        {
+          "title": "Live Science — When Will Pluto Complete Its First Orbit Since Its Discovery?",
+          "url": "https://www.livescience.com/33390-pluto-first-complete-orbit.html"
+        },
+        {
+          "title": "NASA — What Is Pluto? (Grades 5-8)",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-pluto-grades-5-8/"
+        }
+      ]
+    }
+  ]
+}

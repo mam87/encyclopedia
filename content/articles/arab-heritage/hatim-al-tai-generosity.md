@@ -4,9 +4,9 @@ title: حاتم الطائي — الرجل الذي صار اسمه مثلاً 
 category: arab-heritage
 subcategory: arab-folk
 keywords: [حاتم الطائي, أكرم من حاتم, قبيلة طيء, حائل, عدي بن حاتم, الكرم العربي, الجاهلية, قصة حاتم طائي, Hatim al-Tai, Hatem Tai, Tayy, generosity, Qissa-e Hatim Tai]
-related: [arabic-coffee-gahwa, antarah-ibn-shaddad, zarqa-al-yamama, juha-and-nasreddin, proverb-khuffay-hunayn, hadith-falyaqul-khayran-aw-liyasmut]
+related: [arabic-coffee-gahwa, antarah-ibn-shaddad, zarqa-al-yamama, juha-and-nasreddin, proverb-khuffay-hunayn, hadith-falyaqul-khayran-aw-liyasmut, zir-salem-basus-war]
 published: 2026-12-17
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 reliability: tradition
 language: ar
 summary: "حاتم بن عبد الله بن سعد الطائي فارس وشاعر من قبيلة طيء، عاش في الجاهلية وتوفي نحو سنة 578م، فصار كرمه مضرب المثل: «أكرم من حاتم». وانتقلت أخباره إلى الأدب الفارسي والهندي حتى صار بطل حكايات مغامرات وأفلام، فاختلط فيه التاريخ بالحكاية."

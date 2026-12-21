@@ -4,9 +4,9 @@ title: أبجدية أوغاريت — ثلاثون حرفاً بالمسمار 
 category: languages
 subcategory: scripts
 keywords: [أوغاريت, رأس شمرا, الأبجدية الأوغاريتية, الكتابة المسمارية, اللاذقية, كلود شيفر, الأبجدية الكنعانية, Ugarit, Ras Shamra, Ugaritic alphabet, cuneiform alphabet]
-related: [hurrian-hymn-ugarit, linear-b-decipherment, mesha-stele, hangul-king-sejong, library-of-ashurbanipal]
+related: [hurrian-hymn-ugarit, linear-b-decipherment, mesha-stele, hangul-king-sejong, library-of-ashurbanipal, tifinagh-amazigh-script]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-21
 reliability: established
 language: ar
 summary: في مدينة أوغاريت قرب اللاذقية، خلال القرنين الرابع عشر والثالث عشر قبل الميلاد، استعمل الكتبة ثلاثين علامة مسمارية على ألواح الطين لكتابة لغتهم السامية كتابةً أبجدية، فجمعوا بين أداة بلاد الرافدين وفكرة الأبجدية الكنعانية، وجاء ترتيب حروفها قريباً من ترتيب الأبجدية التي نعرفها.
