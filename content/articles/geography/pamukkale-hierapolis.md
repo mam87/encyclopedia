@@ -4,7 +4,7 @@ title: باموكالي وهيرابوليس — «قلعة القطن» الب�
 category: geography
 subcategory: wonders
 keywords: [باموكالي, هيرابوليس, تركيا, الترافرتين, الينابيع الحارة, بوابة بلوتو, القديس فيلبس, اليونسكو, Pamukkale, Hierapolis, travertine, Plutonium]
-related: [dallol-danakil, lake-natron, giants-causeway, son-doong-cave]
+related: [dallol-danakil, lake-natron, giants-causeway, son-doong-cave, derinkuyu-underground-city]
 published: 2026-12-21
 reviewed: 2026-12-21
 reliability: established

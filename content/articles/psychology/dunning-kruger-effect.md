@@ -4,9 +4,9 @@ title: تأثير دانينغ-كروغر — لماذا يبالغ الأقل �
 category: psychology
 subcategory: biases
 keywords: [تأثير دانينغ-كروغر, الثقة الزائدة, ما وراء المعرفة, تقدير الذات, ماك آرثر ويلر, عصير الليمون, Dunning-Kruger effect, metacognition, Kruger and Dunning 1999]
-related: [bystander-effect-kitty-genovese, frequency-illusion-baader-meinhof, stroop-effect, miller-magical-number-seven, hawthorne-effect]
+related: [bystander-effect-kitty-genovese, frequency-illusion-baader-meinhof, stroop-effect, miller-magical-number-seven, hawthorne-effect, marshmallow-test]
 published: 2026-12-19
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 reliability: mixed
 language: ar
 summary: في دراسة نُشرت سنة 1999 وجد عالما النفس جاستن كروغر وديفيد دانينغ أن أضعف المشاركين أداءً قدّروا أنفسهم فوق المتوسط بكثير. صار المصطلح شائعاً جداً، لكن باحثين لاحقين يرون أن جزءاً كبيراً من النمط قد يكون أثراً إحصائياً.

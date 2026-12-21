@@ -4,9 +4,9 @@ title: الحميمة — القرية الأردنية التي خرجت منه
 category: islamic-history
 subcategory: abbasid
 keywords: [الحميمة, حوارة, العباسيون, علي بن عبد الله بن عباس, السفاح, المنصور, المهدي, الأنباط, الحارث الثالث, حسمى, طريق الملوك, Humayma, Hawara, Abbasid, Aretas III, Via Nova Traiana]
-related: [samarra-abbasid-capital, petra-nabataean-capital, battle-of-talas, qasr-kharana, ayla-early-islamic-aqaba]
+related: [samarra-abbasid-capital, petra-nabataean-capital, battle-of-talas, qasr-kharana, ayla-early-islamic-aqaba, round-city-of-baghdad]
 published: 2026-12-17
-reviewed: 2026-12-18
+reviewed: 2026-12-21
 reliability: established
 language: ar
 summary: "الحميمة موقع في جنوب الأردن بين البتراء والعقبة، أسسه الأنباط باسم «حوارة»، ثم صار حصناً رومانياً وبلدة بيزنطية. واشتراه علي بن عبد الله بن عباس في أواخر القرن السابع، فنشأ فيه أول خلفاء بني العباس، ومنه خُطط للثورة على الأمويين."

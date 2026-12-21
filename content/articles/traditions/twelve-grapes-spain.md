@@ -4,9 +4,9 @@ title: العنبات الاثنتا عشرة — سباق الإسبان مع �
 category: traditions
 subcategory: customs
 keywords: [إسبانيا, رأس السنة, العنب, بويرتا ديل سول, مدريد, ليلة رأس السنة, las doce uvas de la suerte, Puerta del Sol, Nochevieja]
-related: [hogmanay-first-footing, ano-viejo-ecuador, joya-no-kane, toshikoshi-soba, soup-joumou-haiti]
+related: [hogmanay-first-footing, ano-viejo-ecuador, joya-no-kane, toshikoshi-soba, soup-joumou-haiti, dia-de-los-santos-inocentes]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 reliability: mixed
 language: ar
 summary: يأكل الإسبان عند منتصف ليلة رأس السنة اثنتي عشرة حبة عنب مع دقات ساعة بويرتا ديل سول في مدريد. والعادة موثقة في الصحف منذ تسعينيات القرن التاسع عشر، أما أصلها فمختلف فيه بين تقليد البرجوازية للفرنسيين وسخرية العامة منهم، وحملة لتصريف فائض العنب سنة 1909.

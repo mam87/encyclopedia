@@ -4,7 +4,7 @@ title: نجيب محفوظ — موظف القاهرة الذي حمل الرو�
 category: biographies
 subcategory: lives
 keywords: [نجيب محفوظ, جائزة نوبل للآداب 1988, الثلاثية, بين القصرين, أولاد حارتنا, زقاق المدق, الرواية العربية, Naguib Mahfouz, Nobel Prize in Literature, Cairo Trilogy]
-related: [rabindranath-tagore, achebe-things-fall-apart, aladdin-hanna-diyab]
+related: [rabindranath-tagore, achebe-things-fall-apart, aladdin-hanna-diyab, ahmed-shawqi-prince-of-poets]
 published: 2026-12-21
 reviewed: 2026-12-21
 reliability: established

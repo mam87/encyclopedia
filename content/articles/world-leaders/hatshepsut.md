@@ -4,9 +4,9 @@ title: حتشبسوت — المرأة التي حكمت مصر فرعوناً �
 category: world-leaders
 subcategory: kings
 keywords: [حتشبسوت, مصر القديمة, الأسرة الثامنة عشرة, الدير البحري, بلاد بونت, تحتمس الثالث, سننموت, Hatshepsut, Deir el-Bahari, Punt, Djeser-Djeseru]
-related: [rosetta-stone, queen-nzinga-ndongo, code-of-hammurabi]
+related: [rosetta-stone, queen-nzinga-ndongo, code-of-hammurabi, rosetta-stone-champollion]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-21
 reliability: established
 language: ar
 summary: ملكة من الأسرة الثامنة عشرة في مصر القديمة، بدأت وصيّة على ربيبها الصغير تحتمس الثالث ثم أعلنت نفسها فرعوناً نحو عام 1473 ق.م. أرسلت بعثة شهيرة إلى بلاد بونت وشيّدت معبد الدير البحري، ثم مُحيت صورها بعد موتها، ولا يزال الدافع إلى ذلك موضع خلاف.

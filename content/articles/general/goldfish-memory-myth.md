@@ -4,7 +4,7 @@ title: ذاكرة السمكة الذهبية ليست ثلاث ثوانٍ
 category: general
 subcategory: misconceptions
 keywords: [السمكة الذهبية, ذاكرة السمك, ثلاث ثوان, تعلم الحيوان, كولوم براون, goldfish memory, fish cognition, myth]
-related: [napoleon-height-myth, great-wall-space-myth, banana-berry-strawberry, wombat-cube-feces, einstein-failed-math-myth, honey-long-shelf-life]
+related: [napoleon-height-myth, great-wall-space-myth, banana-berry-strawberry, wombat-cube-feces, einstein-failed-math-myth, honey-long-shelf-life, bacteria-human-cells-ratio]
 published: 2026-12-15
 reviewed: 2026-12-21
 reliability: established

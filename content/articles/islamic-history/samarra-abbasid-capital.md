@@ -4,7 +4,7 @@ title: سامرّاء — «سُرّ من رأى» عاصمة العباسيين
 category: islamic-history
 subcategory: abbasid
 keywords: [سامراء, سر من رأى, المعتصم, المتوكل, الملوية, الخلافة العباسية, اليونسكو, Samarra]
-related: [mutanabbi-death, hadith-innama-al-amal, madinat-al-zahra, al-jahiz, ibn-muqla-proportioned-script, humayma-abbasid-cradle, abu-tammam-amorium-ode, ibn-fadlan-volga-journey, abul-abbas-elephant-charlemagne]
+related: [mutanabbi-death, hadith-innama-al-amal, madinat-al-zahra, al-jahiz, ibn-muqla-proportioned-script, humayma-abbasid-cradle, abu-tammam-amorium-ode, ibn-fadlan-volga-journey, abul-abbas-elephant-charlemagne, round-city-of-baghdad]
 published: 2026-12-11
 reviewed: 2026-12-21
 reliability: established

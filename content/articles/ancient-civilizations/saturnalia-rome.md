@@ -4,9 +4,9 @@ title: الساتورناليا — العيد الروماني الذي يخد�
 category: ancient-civilizations
 subcategory: greece-rome
 keywords: [الساتورناليا, ساتورن, روما القديمة, 17 ديسمبر, البيليوس, سيد الفوضى, الهدايا, ماكروبيوس, Saturnalia, Saturn, pilleus, Io Saturnalia, Lord of Misrule, sigillaria]
-related: [yalda-night-iran, dongzhi-winter-solstice, saint-lucia-day-sweden, krampus]
+related: [yalda-night-iran, dongzhi-winter-solstice, saint-lucia-day-sweden, krampus, dia-de-los-santos-inocentes]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-21
 reliability: established
 language: ar
 summary: "كانت الساتورناليا تبدأ في 17 ديسمبر تكريماً للإله ساتورن، فتُغلق المحاكم، ويُباح القمار، ويلبس الجميع قبعة العبيد المعتَقين، ويجلس العبيد إلى الموائد. بدأت يوماً واحداً ثم صارت أسبوعاً، ويختلف الباحثون في مقدار أثرها على احتفالات الميلاد."

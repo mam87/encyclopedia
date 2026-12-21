@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-21",
+  "time": "23:39",
+  "edition": "طبعة المساء",
+  "number": 30,
+  "title": "معبد يولد كل عشرين عاماً، ومدينة نائمة تحت الأرض",
+  "intro": "في ليلة الانقلاب الشتوي نزور ضريح إيسه الذي يُبنى من جديد كل عشرين عاماً، ونقرأ حجر رشيد مع شامبليون، ونقف عند حديث «من سلك طريقاً يلتمس فيه علماً»، ونعيد النظر في اختبار حلوى المارشميلو، ونصحب أمير الشعراء أحمد شوقي، ونحذر مقالب يوم الأبرياء الإسباني، ونتعرف إلى «أم الماء» الأفريقية مامي واتا، وننزل إلى مدينة ديرينكويو تحت الأرض، ونسأل عن مؤسس بغداد المدورة، ونختم بتصحيح رقم شهير عن البكتيريا في أجسامنا.",
+  "accessed": "2026-12-21",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "ضريح إيسه: أقدس معابد اليابان لا يتجاوز عمر مبانيه عشرين عاماً",
+      "status": "ثابت: الدورة الثانية والستون جرت سنة 2013، أما سنة البداية الدقيقة فمصدرها التقاليد اليابانية",
+      "body": [
+        "في مدينة إيسه اليابانية يقوم «إيسه جينغو»، أقدس مزارات ديانة الشنتو. ومع ذلك فإن مبانيه الرئيسية تُبنى من جديد كل عشرين عاماً على أرض مجاورة، ثم تُنقل إليها الرموز المقدسة ويُفكك المبنى القديم، في طقس يسمى «شيكينن سينغو».",
+        "تقول المصادر اليابانية إن الطقس يعود إلى نحو سنة 690م، وكانت دورة 2013 هي الثانية والستين. ويُبنى كل شيء بخشب السرو الياباني «هينوكي» وبأدوات تقليدية، ويحتاج البرنامج كله إلى نحو ثماني سنوات من التحضير.",
+        "بدأت الدورة الحالية بطقوس قطع الأخشاب في مايو 2025، وتبلغ ذروتها في أكتوبر 2033. أما الأخشاب القديمة فلا تُرمى، بل تُوزع على مزارات أخرى في أنحاء اليابان."
+      ],
+      "surprise": "تصف هيئة السياحة اليابانية الفكرة بعبارة: «التغير من أجل البقاء دون تغيير».",
+      "why": "لأنه يقدم فهماً مختلفاً للتراث: الاستمرارية في المهارة والمعرفة، لا في عمر الخشب والحجر.",
+      "takeaway": "في إيسه يُصان التراث بإعادة صنعه، لا بتجميده.",
+      "article": "ise-jingu-shikinen-sengu",
+      "sources": [
+        {
+          "title": "Ise-Shima Tourism — Shikinen Sengu, the largest ritual at Ise Jingu, conducted every 20 years",
+          "url": "https://www.iseshima-kanko.jp/en/highlights/sengu_eg"
+        },
+        {
+          "title": "World History Encyclopedia — Ise Grand Shrine",
+          "url": "https://www.worldhistory.org/Ise_Grand_Shrine"
+        },
+        {
+          "title": "Smithsonian Magazine — This Japanese Shrine Has Been Torn Down and Rebuilt Every 20 Years for the Past Millennium (2013)",
+          "url": "https://www.smithsonianmag.com/smart-news/this-japanese-shrine-has-been-torn-down-and-rebuilt-every-20-years-for-the-past-millennium-575558/"
+        },
+        {
+          "title": "Nippon.com — Ise Jingu and the Shikinen Sengu",
+          "url": "https://www.nippon.com/en/articles/-/19360"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "حجر رشيد: لوح مكسور أعاد إلى المصريين القدماء أصواتهم",
+      "status": "حقيقة ثابتة، مع رواية مشكوك فيها عن إغماء شامبليون",
+      "body": [
+        "في يوليو 1799، خلال الحملة الفرنسية على مصر، لاحظ الضابط بيير فرانسوا بوشار حجراً داكناً مبنياً في جدار حصن قديم قرب رشيد. كان عليه مرسوم من سنة 196 ق.م للملك بطليموس الخامس، مكتوب ثلاث مرات: بالهيروغليفية والديموطيقية واليونانية.",
+        "انتقل الحجر إلى البريطانيين بموجب معاهدة الإسكندرية سنة 1801، ووصل إلى المتحف البريطاني سنة 1802. وتسابق العلماء على فك رموزه، وكان أبرزهم البريطاني توماس يونغ، الذي ربط بعض العلامات باسم بطليموس.",
+        "لكن الفرنسي جان فرانسوا شامبليون، الذي كان يجيد القبطية، هو من فهم النظام كله. وفي 27 سبتمبر 1822 أعلن أمام أكاديمية النقوش في باريس أنه فك رموز الهيروغليفية، وكان يونغ بين الحاضرين."
+      ],
+      "surprise": "شامبليون لم يرَ حجر رشيد بعينه قط، بل عمل على نسخ منقولة عنه.",
+      "why": "لأن فك الهيروغليفية سمح لنا بقراءة ما كتبه المصريون عن أنفسهم، بدل الاعتماد على ما كتبه عنهم الآخرون.",
+      "takeaway": "الحجر يحمل لغتين بثلاث كتابات، والمفتاح الحقيقي كان معرفة شامبليون بالقبطية.",
+      "article": "rosetta-stone-champollion",
+      "sources": [
+        {
+          "title": "Live Science — Science history: Rosetta stone is deciphered — Sept. 27, 1822",
+          "url": "https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822"
+        },
+        {
+          "title": "JSTOR Daily — Jean-François Champollion Deciphers the Rosetta Stone (2022)",
+          "url": "https://daily.jstor.org/jean-francois-champollion-deciphers-the-rosetta-stone/"
+        },
+        {
+          "title": "National Geographic — How the Rosetta Stone unlocked the secrets of ancient civilizations (2021)",
+          "url": "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "«من سلك طريقاً يلتمس فيه علماً»: حديث يجعل طلب المعرفة طريقاً إلى الجنة",
+      "status": "حديث صحيح: رواه مسلم (2699) عن أبي هريرة",
+      "body": [
+        "روى الإمام مسلم في صحيحه برقم 2699، عن أبي هريرة رضي الله عنه، حديثاً جامعاً يبدأ بفضل تنفيس الكرب عن المؤمن والتيسير على المعسر وستر المسلم، ويقول فيه صلى الله عليه وسلم: «من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة».",
+        "ويختم الحديث بقوله: «ومن بطّأ به عملُه لم يُسرع به نسبُه»، أي أن النسب لا يرفع من أخّره عمله. وفي المعنى نفسه حديث أبي الدرداء عند أبي داود والترمذي وغيرهما، ودرجته حسن، وفيه أن العلماء ورثة الأنبياء.",
+        "ومن اجتهادات الشراح أن «الطريق» يشمل الطريق الحسي كالمشي إلى مجالس العلم والسفر في طلبه، والطريق المعنوي كمطالعة الكتب والمدارسة."
+      ],
+      "quote": "«من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة» — صحيح مسلم 2699",
+      "surprise": "يجمع الحديث في نص واحد بين خدمة الناس وطلب العلم، ثم يقرر أن القيمة للعمل لا للنسب.",
+      "why": "لأنه يمنح جهد التعلم اليومي معنى أعمق، ويربطه بالأخلاق ومساعدة الآخرين.",
+      "takeaway": "الجملة المشهورة جزء من حديث أطول في صحيح مسلم، وحديث «العلماء ورثة الأنبياء» رواية أخرى عن أبي الدرداء.",
+      "article": "hadith-man-salaka-tariqan",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: من سلك طريقاً يلتمس فيه علماً (التخريج)",
+          "url": "https://dorar.net/h/KTo2Dd9e?osoul=1"
+        },
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: أحاديث مشابهة",
+          "url": "https://dorar.net/h/KTo2Dd9e?sims=1"
+        },
+        {
+          "title": "موسوعة الأحاديث النبوية (HadeethEnc) — حديث أبي الدرداء: من سلك طريقاً يبتغي فيه علماً",
+          "url": "https://hadeethenc.com/ar/browse/hadith/6267.md"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "title": "اختبار حلوى المارشميلو: هل يتنبأ صبر طفل في الرابعة بمستقبله؟",
+      "status": "نتيجة مختلف فيها: الارتباط موجود لكنه أضعف بكثير مما اشتهر",
+      "body": [
+        "في ستينيات القرن العشرين خيّر عالم النفس والتر ميشيل أطفالاً في روضة بجامعة ستانفورد بين قطعة حلوى الآن أو قطعتين إن انتظروا. وأظهرت متابعات لاحقة، على عينات صغيرة، أن الأطفال الأكثر صبراً حصلوا على نتائج دراسية أفضل.",
+        "انتشرت النتيجة على أنها دليل على أن ضبط النفس المبكر يصنع النجاح. لكن في سنة 2018 أعاد تايلر واتس وزميلاه التجربة بصورة مفاهيمية على 918 طفلاً من دراسة أمريكية طويلة المدى.",
+        "وجدوا أن الارتباط بالتحصيل في سن الخامسة عشرة كان نصف ما ذكرته الدراسات الأصلية، وأنه انخفض بمقدار الثلثين بعد احتساب خلفية الأسرة والقدرات المبكرة والبيئة المنزلية."
+      ],
+      "surprise": "ميشيل وزملاؤه أنفسهم كانوا يتوقعون أن تُظهر العينات الأكبر آثاراً أصغر.",
+      "why": "لأن القصة درس في قراءة العلم: النتيجة المثيرة من عينة صغيرة تحتاج إلى اختبار قبل أن تصبح حقيقة شعبية.",
+      "takeaway": "صبر الطفل أمام الحلوى مؤشر ضعيف على مستقبله، وكثير منه يعكس ظروف أسرته.",
+      "article": "marshmallow-test",
+      "sources": [
+        {
+          "title": "Watts, Duncan & Quan (2018) — Revisiting the Marshmallow Test, Psychological Science 29(7), DOI 10.1177/0956797618761661",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/0956797618761661"
+        },
+        {
+          "title": "PMC — Revisiting the Marshmallow Test (full text)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075"
+        },
+        {
+          "title": "APS Observer — A New Approach to the Marshmallow Test Yields Complicated Findings (2018)",
+          "url": "https://www.psychologicalscience.org/publications/observer/obsonline/a-new-approach-to-the-marshmallow-test-yields-complex-findings.html"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية",
+      "title": "أحمد شوقي: الشاعر الذي نُفي إلى الأندلس وعاد أميراً للشعراء",
+      "status": "سيرة ثابتة، مع اختلاف المصادر في بعض التواريخ",
+      "body": [
+        "وُلد أحمد شوقي في القاهرة سنة 1868 لأسرة متعددة الأصول، ودرس الحقوق في القاهرة ثم في مونبلييه وباريس، ودخل بعد عودته خدمة بلاط الخديوي عباس حلمي الثاني.",
+        "مع اندلاع الحرب العالمية الأولى نفاه البريطانيون إلى إسبانيا سنة 1914، وبقي هناك سنوات. وجمع شعره في ديوان من أربعة أجزاء هو «الشوقيات»، وفيه قصيدته «نهج البردة».",
+        "وكان إسهامه الأبرز في التجديد المسرح الشعري: «مجنون ليلى» و«مصرع كليوباترا» و«عنترة» و«قمبيز». وكتب حكايات شعرية للأطفال متأثراً بلافونتين، ورعى الموسيقار الشاب محمد عبد الوهاب. وفي 1927 بايعه الشعراء بلقب «أمير الشعراء»."
+      ],
+      "surprise": "كتب شوقي رواية تاريخية بعنوان «عذراء الهند» سنة 1897، قبل أن تطغى شهرته شاعراً.",
+      "why": "لأنه جسر بين الشعر العربي القديم والحديث، ودليل على أن التجديد لا يعني القطيعة مع التراث.",
+      "takeaway": "لقب «أمير الشعراء» جاء من مبايعة الشعراء سنة 1927، لا من قرار رسمي.",
+      "article": "ahmed-shawqi-prince-of-poets",
+      "sources": [
+        {
+          "title": "Wikipedia — Ahmed Shawqi",
+          "url": "https://en.wikipedia.org/wiki/Ahmed_Shawqi"
+        },
+        {
+          "title": "Encyclopædia Universalis — SHAWQĪ AḤMAD (1868-1932)",
+          "url": "https://www.universalis.fr/encyclopedie/ahmad-shawqi/"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة",
+      "title": "يوم الأبرياء: «كذبة أبريل» الإسبانية تأتي في 28 ديسمبر",
+      "status": "العادة ثابتة، وأصل تحولها إلى يوم مزاح غير معروف",
+      "body": [
+        "في 28 ديسمبر تمتلئ إسبانيا وكثير من بلدان أمريكا اللاتينية بالمقالب: دمى ورقية تُلصق على ظهور الغافلين، وملح بدل السكر، وأخبار كاذبة مازحة في الصحف. وحين ينجح المقلب يصيح صاحبه: «إينوسينتي، إينوسينتي!» أي: لقد خُدعت.",
+        "المفارقة أن أصل المناسبة ديني حزين: ذكرى أطفال بيت لحم الذين أمر هيرودس بقتلهم بحسب إنجيل متّى. ولا يوجد توثيق تاريخي مستقل للحادثة خارج الإنجيل.",
+        "وفي المكسيك عادة قديمة: من أعار شيئاً في هذا اليوم صار «بريئاً» مخدوعاً. أما بلدة إيبي الإسبانية فتقيم «انقلاباً» تمثيلياً يتراشق فيه المشاركون بالطحين والبيض في مهرجان «إلس إنفاريناتس»."
+      ],
+      "surprise": "صحيفة «ريفورما» المكسيكية نشرت سنة 2022 صفحة أولى ساخرة، ثم وضعت شريطاً يقول إن العدد «ليس صحيحاً تماماً».",
+      "why": "لأنه يبيّن كيف تتبدل معاني المناسبات عبر القرون، ويذكّر بأهمية التحقق من الأخبار.",
+      "takeaway": "يوم الأبرياء تقليد مستقل عن كذبة أبريل، وأصل مقالبه ما يزال مجهولاً.",
+      "article": "dia-de-los-santos-inocentes",
+      "sources": [
+        {
+          "title": "Wikipedia — Day of the Holy Innocents",
+          "url": "https://en.wikipedia.org/wiki/Day_of_the_Holy_Innocents"
+        },
+        {
+          "title": "The Local Spain — Why Spain turned a child massacre into its April Fool's Day (2020)",
+          "url": "https://www.thelocal.es/20201228/why-spain-turned-a-child-massacre-into-its-april-fools-day/"
+        },
+        {
+          "title": "Panoramas (University of Pittsburgh) — ¡Inocente, inocente! Day of the Innocents, Latin America's April Fools' Day (2017)",
+          "url": "https://panoramas.secure.pitt.edu/%E2%80%9C%C2%A1inocente-inocente%E2%80%9D-day-innocents-latin-america%E2%80%99s-april-fools%E2%80%99-day"
+        },
+        {
+          "title": "Mexico News Daily — Primer: why is Dec. 28 a day of tomfoolery in Mexico? (2022)",
+          "url": "https://mexiconewsdaily.com/news/primer-why-is-dec-28-a-day-of-tomfoolery-in-mexico/"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "title": "مامي واتا: «أم الماء» الأفريقية وصورتها التي جاءت من سيرك ألماني",
+      "status": "معتقد شعبي حي، وأصل صورته الحديثة نتيجة بحث فني",
+      "body": [
+        "على شواطئ غرب أفريقيا ووسطها يتحدث الناس عن «مامي واتا»، أي «أم الماء» بالإنجليزية المهجّنة: امرأة فاتنة تسكن الماء، نصفها حورية، وكثيراً ما تحمل أفعى. وتمتد صورتها إلى البرازيل وهايتي وجمهورية الدومينيكان.",
+        "يُعتقد أنها تجلب الثروة، حتى وُصفت بأنها روح «رأسمالية»، لكن العلاقة معها قد تتطلب تضحية كبيرة. وفتحت عبادتها للنساء طريقاً ليصبحن كاهنات ومعالجات ذوات نفوذ.",
+        "ويرى مؤرخ الفن هنري درووال أن صورتها الشهيرة ساحرةً للأفاعي مأخوذة من ملصق لسيرك هاغنبك طُبع في هامبورغ في ثمانينيات القرن التاسع عشر، ثم أعادت شركة هندية طبعه سنة 1955 فانتشر في أفريقيا."
+      ],
+      "surprise": "بحلول سنة 1901، بعد نحو خمس عشرة سنة من ظهور الملصق في هامبورغ، صارت صورة ساحرة الأفاعي تُفسَّر في أفريقيا على أنها مامي واتا.",
+      "why": "لأنها مثال على كيفية سفر الصور والأفكار بين القارات وتحولها إلى رموز مقدسة جديدة.",
+      "takeaway": "مامي واتا روح مركبة تجمع جذوراً محلية قديمة وصوراً وافدة من التجارة العالمية.",
+      "article": "mami-wata-water-spirit",
+      "sources": [
+        {
+          "title": "Henry John Drewal — Mami Wata: Arts for Water Spirits in Africa and Its Diasporas, African Arts 41(2), 2008",
+          "url": "https://staff.washington.edu/ellingsn/Drewal-Mami_Wata-AfAr.2008.41.2.pdf"
+        },
+        {
+          "title": "Smithsonian National Museum of African Art — Mami Wata figure (2009-16-1)",
+          "url": "https://www.si.edu/object/nmafa_2009-16-1"
+        },
+        {
+          "title": "Smithsonian Magazine — The Many Faces of Mami Wata",
+          "url": "https://www.smithsonianmag.com/smithsonian-institution/the-many-faces-of-mami-wata-44637742/"
+        },
+        {
+          "title": "University of Wisconsin–Madison — Drewal's 'Mami Wata' debuts in D.C. (2009)",
+          "url": "https://ls.wisc.edu/news/drewals-mami-wata-debuts-in-d-c"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "title": "ديرينكويو: مدينة تحت الأرض تتسع لعشرين ألف إنسان اكتُشفت بضربة مطرقة",
+      "status": "المدينة ثابتة، وتاريخ حفرها مختلف فيه",
+      "body": [
+        "في سنة 1963 هدم رجل جداراً في قبو بيته ببلدة ديرينكويو في كبادوكيا بوسط تركيا، فوجد خلفه ممراً يقود إلى مدينة كاملة محفورة في صخر «التوف» البركاني اللين.",
+        "تنزل المدينة نحو 85 متراً تحت الأرض، ويُقدَّر أنها كانت تؤوي نحو 20 ألف شخص مع ماشيتهم. وفيها اسطبلات ومطابخ ومعصرة نبيذ وكنائس وآبار وفتحات تهوية، وأبواب حجرية دائرية ضخمة تُدحرج من الداخل لإغلاق الممرات.",
+        "يختلف الباحثون في من حفرها أولاً: الحيثيون أم الفريجيون أم المسيحيون الأوائل، والمتفق عليه أن إضافات كثيرة تعود إلى العصر البيزنطي، وأنها استُعملت ملجأً في أزمنة الحروب والغارات."
+      ],
+      "surprise": "بعد التبادل السكاني سنة 1923 غادر سكانها اليونانيون وحملوا معهم ذكرى المدينة، فنُسيت عقوداً حتى أعادت كشفها مطرقة ذلك الرجل.",
+      "why": "لأنها تكشف براعة الإنسان حين يواجه الخطر، وقدرته على بناء عالم آمن تحت قدميه.",
+      "takeaway": "ديرينكويو كانت ملجأً وقت الخطر، لا مكاناً للسكن الدائم.",
+      "article": "derinkuyu-underground-city",
+      "sources": [
+        {
+          "title": "History.com — Derinkuyu: Turkey's Underground City",
+          "url": "https://www.history.com/articles/derinkuyu-turkey-underground-city"
+        },
+        {
+          "title": "Artnet News — Inside Turkey's Mysterious Ancient City That Once Sheltered Thousands Underground (2024)",
+          "url": "https://news.artnet.com/art-world/huge-derinkuyu-underground-city-turkey-2559408"
+        },
+        {
+          "title": "Atlas Obscura — Derinkuyu, Turkey's underground city (Strange Maps)",
+          "url": "https://www.atlasobscura.com/articles/derinkuyu-turkey-underground-city-strange-maps"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "أي خليفة عباسي أسس مدينة بغداد سنة 762م على شكل دائرة كاملة بأربعة أبواب يتوسطها قصره والمسجد الجامع؟",
+      "options": [
+        "هارون الرشيد",
+        "أبو جعفر المنصور",
+        "المأمون",
+        "المعتصم"
+      ],
+      "answer": 1,
+      "explanation": "بدأ أبو جعفر المنصور، ثاني خلفاء بني العباس، بناء «المدينة المدورة» سنة 762م على دجلة، واكتملت نحو 766–767م. أحاط بها خندق وسوران، وفُتحت فيها أربعة أبواب: الكوفة والبصرة وخراسان والشام، وفي مركزها قصر الخليفة تعلوه القبة الخضراء إلى جانب المسجد الجامع. وعُرفت رسمياً بمدينة السلام، ولم يبق منها اليوم أثر ظاهر فوق الأرض. أما المعتصم فهو الذي نقل العاصمة لاحقاً إلى سامراء.",
+      "article": "round-city-of-baghdad",
+      "sources": [
+        {
+          "title": "Smarthistory — Baghdad",
+          "url": "https://smarthistory.org/baghdad"
+        },
+        {
+          "title": "Archnet — Madina al-Mansur al-Mudawwara",
+          "url": "https://archnet.org/sites/3826"
+        },
+        {
+          "title": "Encyclopedia.com (Encyclopedia of Islam and the Muslim World) — Baghdad",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/baghdad-0"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "لا، البكتيريا في جسمك ليست أكثر من خلاياك بعشر مرات",
+      "status": "تصحيح علمي ثابت لرقم شائع، والأرقام الجديدة تقديرات",
+      "body": [
+        "تردد عقوداً أن عدد البكتيريا في جسم الإنسان يفوق خلاياه عشر مرات. لكن هذا الرقم جاء من حساب تقريبي سريع أجراه توماس لاكي سنة 1972.",
+        "في سنة 2016 أعاد باحثون من معهد وايزمان الحساب على «إنسان مرجعي» وزنه 70 كيلوغراماً، فقدّروا أن فيه نحو 38 تريليون بكتيريا مقابل نحو 30 تريليون خلية بشرية، أي بنسبة 1.3 إلى 1 تقريباً، ووزن البكتيريا كلها نحو 200 غرام.",
+        "ومعظم هذه البكتيريا يعيش في القولون. أما خلايانا البشرية فتهيمن عليها خلايا الدم الحمراء، التي تشكل وحدها نحو 84% من عددها."
+      ],
+      "surprise": "كل عملية إخراج تقلل محتوى القولون بما بين الربع والثلث، وقد تقلب النسبة مؤقتاً لصالح خلايانا!",
+      "why": "لأنها مثال على معلومة جذابة انتشرت نصف قرن دون مراجعة، وعلى أن العلم يصحح أرقامه.",
+      "takeaway": "العدد متقارب: نحو 38 تريليون بكتيريا مقابل 30 تريليون خلية بشرية.",
+      "article": "bacteria-human-cells-ratio",
+      "sources": [
+        {
+          "title": "Sender, Fuchs & Milo (2016) — Revised Estimates for the Number of Human and Bacteria Cells in the Body, PLOS Biology, DOI 10.1371/journal.pbio.1002533",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/4991899"
+        },
+        {
+          "title": "Weizmann Wonder Wander — Germs, Humans and Numbers (2016)",
+          "url": "https://wis-wander.weizmann.ac.il/node/7871"
+        },
+        {
+          "title": "Scientific American — Scientists Bust Myth That Our Bodies Have More Bacteria Than Human Cells (2016)",
+          "url": "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/"
+        }
+      ]
+    }
+  ]
+}
