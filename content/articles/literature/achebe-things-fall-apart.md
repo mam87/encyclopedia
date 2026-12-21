@@ -4,9 +4,9 @@ title: «الأشياء تتداعى» — رواية تشينوا أتشيبي 
 category: literature
 subcategory: world-literature
 keywords: [تشينوا أتشيبي, الأشياء تتداعى, أوكونكوو, أوموفيا, الإيبو, نيجيريا, ييتس, المجيء الثاني, صورة لأفريقيا, قلب الظلام, جائزة مان بوكر الدولية 2007, Chinua Achebe, Things Fall Apart, Igbo]
-related: [anansi-spider-tales, sundiata-epic, rabindranath-tagore]
+related: [anansi-spider-tales, sundiata-epic, rabindranath-tagore, naguib-mahfouz-nobel]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-21
 reliability: established
 language: ar
 summary: رواية نشرها النيجيري تشينوا أتشيبي سنة 1958، تروي حياة المصارع أوكونكوو في قرية من الإيبو حين وصل المبشرون والإدارة الاستعمارية. بيع منها أكثر من عشرة ملايين نسخة وتُرجمت إلى عشرات اللغات، وكادت مخطوطتها الوحيدة تضيع قبل نشرها.

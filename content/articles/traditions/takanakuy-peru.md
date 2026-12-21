@@ -4,9 +4,9 @@ title: تاكاناكوي — عيد ميلاد تُصفّى فيه خلافات
 category: traditions
 subcategory: customs
 keywords: [تاكاناكوي, البيرو, تشومبيفيلكاس, سانتو توماس, الكيتشوا, عيد الميلاد, الأنديز, Takanakuy, Chumbivilcas, Quechua, Peru]
-related: [dia-de-muertos, el-colacho-baby-jumping]
+related: [dia-de-muertos, el-colacho-baby-jumping, inti-raymi-cusco]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-21
 reliability: mixed
 language: ar
 summary: في الخامس والعشرين من ديسمبر يجتمع أهالي إقليم تشومبيفيلكاس في جبال الأنديز بالبيرو ليتبارزوا بالأيدي في احتفال اسمه «تاكاناكوي»، تُحسم فيه خلافات العام تحت أعين حكام، ثم يتصافح المتبارزون أو يتعانقون.

@@ -4,9 +4,9 @@ title: باتشاكوتي وماتشو بيتشو، الملك الذي «قلب
 category: world-leaders
 subcategory: kings
 keywords: [باتشاكوتي, باتشاكوتيك, الإنكا, ماتشو بيتشو, كوسكو, التشانكا, هيرام بينغهام, التأريخ بالكربون المشع, Pachacuti, Machu Picchu, Inca]
-related: [inca-khipu, potosi-cerro-rico, nazca-lines]
+related: [inca-khipu, potosi-cerro-rico, nazca-lines, inti-raymi-cusco]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 reliability: mixed
 language: ar
 summary: تنسب الروايات إلى باتشاكوتي تحويل مملكة كوسكو الصغيرة إلى إمبراطورية الإنكا، ويُرجَّح أن ماتشو بيتشو كانت ضيعته الملكية. وقد أظهر تأريخ بالكربون المشع سنة 2021 أن الموقع سُكن منذ نحو 1420م، أي قبل التاريخ التقليدي لتولّيه الحكم.
