@@ -4,9 +4,9 @@ title: الكرسي الذهبي عند الأشانتي — مقعد نزل م�
 category: folklore
 subcategory: mythology
 keywords: [الكرسي الذهبي, الأشانتي, أسانتي, غانا, أوكومفو أنوكيي, أوسي توتو, يا أسانتيوا, حرب الكرسي الذهبي, فريدريك هودجسون, Golden Stool, Sika Dwa Kofi, Asante, Yaa Asantewaa]
-related: [sundiata-epic, battle-of-adwa, queen-nzinga-ndongo, anansi-spider-tales]
+related: [sundiata-epic, battle-of-adwa, queen-nzinga-ndongo, anansi-spider-tales, kente-cloth-asante]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-22
 reliability: tradition
 language: ar
 summary: تروي تقاليد الأشانتي في غانا أن الكاهن أوكومفو أنوكيي أنزل كرسياً ذهبياً من السماء على الملك أوسي توتو، فصار رمز روح الأمة. وحين طلب الحاكم البريطاني الجلوس عليه سنة 1900 اندلعت حرب قادتها الملكة الأم يا أسانتيوا، وبقي الكرسي مصوناً لم يقع في أيدي البريطانيين.

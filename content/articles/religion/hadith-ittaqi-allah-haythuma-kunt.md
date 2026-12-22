@@ -4,9 +4,9 @@ title: حديث «اتق الله حيثما كنت» — ثلاث وصايا ت
 category: religion
 subcategory: hadith
 keywords: [اتق الله حيثما كنت, وأتبع السيئة الحسنة تمحها, وخالق الناس بخلق حسن, أبو ذر الغفاري, معاذ بن جبل, سنن الترمذي 1987, الأربعون النووية, الحديث الثامن عشر, ابن رجب, جامع العلوم والحكم, الألباني, التقوى, حسن الخلق, hadith, taqwa, good character]
-related: [hadith-kataba-al-ihsan, hadith-ihfaz-allah-yahfazk, hadith-la-yuminu-ahadukum, hadith-al-din-al-nasiha, hadith-la-taghdab, hadith-al-mumin-al-qawi]
+related: [hadith-kataba-al-ihsan, hadith-ihfaz-allah-yahfazk, hadith-la-yuminu-ahadukum, hadith-al-din-al-nasiha, hadith-la-taghdab, hadith-al-mumin-al-qawi, muadh-ibn-jabal]
 published: 2026-12-18
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: «اتق الله حيثما كنت، وأتبع السيئة الحسنة تمحها، وخالق الناس بخلق حسن» حديث رواه الترمذي (1987) عن أبي ذر، وروي عن معاذ بن جبل، وهو الثامن عشر في الأربعين النووية. حسّنه الترمذي، وفي بعض نسخ سننه «حسن صحيح»، وحسّنه الألباني.

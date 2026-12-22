@@ -4,9 +4,9 @@ title: الغاميلان — أوركسترا البرونز التي سحرت 
 category: arts
 subcategory: music
 keywords: [الغاميلان, إندونيسيا, جاوة, بالي, سليندرو, بيلوغ, بوروبودور, ديبوسي, Gamelan, Slendro, Pelog, Debussy]
-related: [kintsugi-golden-repair, hurrian-hymn-ugarit]
+related: [kintsugi-golden-repair, hurrian-hymn-ugarit, nyepi-bali-day-of-silence]
 published: 2026-12-14
-reviewed: 2026-12-18
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: الغاميلان فرقة موسيقية إندونيسية تقليدية تقوم على آلات نقر برونزية مطروقة باليد، وتعود شواهدها الأثرية إلى نقوش معبد بوروبودور في القرن الثامن. أدرجتها اليونسكو عام 2021 في قائمة التراث غير المادي، وتأثر بها ديبوسي بعد أن سمعها في معرض باريس عام 1889.

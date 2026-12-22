@@ -4,7 +4,7 @@ title: أحمد شوقي — أمير الشعراء الذي جدّد القص�
 category: literature
 subcategory: arabic-poetry
 keywords: [أحمد شوقي, أمير الشعراء, الشوقيات, مصرع كليوباترا, مجنون ليلى, النفي إلى الأندلس, محمد عبد الوهاب, الكلاسيكية الجديدة, Ahmed Shawqi, Prince of Poets, Arabic neoclassicism]
-related: [naguib-mahfouz-nobel, mutanabbi-death, madinat-al-zahra, ziryab-andalus-music, majnun-layla]
+related: [naguib-mahfouz-nobel, mutanabbi-death, madinat-al-zahra, ziryab-andalus-music, majnun-layla, kahlil-gibran-the-prophet]
 published: 2026-12-21
 reviewed: 2026-12-22
 reliability: established

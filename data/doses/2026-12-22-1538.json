@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-22",
+  "time": "15:38",
+  "edition": "طبعة العصر",
+  "number": 32,
+  "title": "فيلة تعبر الألب، وجزيرة تصمت يوماً كاملاً",
+  "intro": "في عصر اليوم نتأمل أشرطة الكنتي في بلاط الأشانتي، ونرافق هانيبال وفيلته عبر الألب، ونقف مع معاذ بن جبل ووصية النبي له، ونشهد أول حقنة أنسولين، ونقرأ قصة جبران و«النبي»، ونصمت مع بالي في يوم نيبي، ونطوي طيور الورق مع ساداكو، ونرى بحيرات بين كثبان البرازيل، ونسأل عن صاحب «تهافت الفلاسفة»، ونختم بقطعة حلوى صنعت الميكروويف.",
+  "accessed": "2026-12-22",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "الكِنتي: قماش ملوك الأشانتي يُحاك شريطاً شريطاً",
+      "status": "ثابت في جوهره: الصناعة والرعاية الملكية موثقتان، وقصة العنكبوت حكاية شعبية",
+      "body": [
+        "الكنتي أشهر منسوجات غانا، لكنه ليس قطعة واحدة: يُنسج على نول أفقي بدواسات أشرطةً ضيقة عرض كل منها نحو عشرة سنتيمترات، ثم تُخاط معاً. ويتكون ثوب الرجل من نحو 24 شريطاً.",
+        "يذكر متحف المتروبوليتان أن ملوك الأشانتي أحكموا السيطرة على صناعته، وأقاموا في القرن السابع عشر مركز نسيج ملكياً قرب كوماسي. وبدأ بخيوط قطنية زرقاء وبيضاء، ثم دخل الحرير المستورد بألوانه الزاهية.",
+        "ولبلدة بونوير لقب موطن الكنتي، وتروي حكاية شعبية أن شابين منها تعلما النسيج من عنكبوت. ولأكثر من 300 نقشة أسماء ومعانٍ مأخوذة من الأمثال والتاريخ."
+      ],
+      "surprise": "يُرجَّح أن اسم «كنتي» جاء من كلمة محلية تعني السلة، لأن سطح القماش يشبه السلة المنسوجة.",
+      "why": "لأنه مثال على قماش يتحول إلى لغة تُقرأ فيها المكانة والحكمة.",
+      "takeaway": "في الكنتي، كل نقشة جملة، وكل ثوب حكاية.",
+      "article": "kente-cloth-asante",
+      "sources": [
+        {
+          "title": "Smarthistory — Inspired by a spider’s web: Asante and Ewe kente cloth",
+          "url": "https://smarthistory.org/?p=20488"
+        },
+        {
+          "title": "The Metropolitan Museum of Art — Royal man's kente (prestige cloth)",
+          "url": "https://www.metmuseum.org/art/collection/search/894795"
+        },
+        {
+          "title": "Visit Ghana — Bonwire Kente",
+          "url": "https://visitghana.com/bonwire-kente/"
+        },
+        {
+          "title": "Wikipedia — Bonwire",
+          "url": "https://en.wikipedia.org/wiki/Bonwire"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "هانيبال يعبر جبال الألب بجيش وفيلة في وجه الشتاء",
+      "status": "ثابت: العبور وقع سنة 218 ق.م، مع خلاف في أعداد الجيش وطريق العبور",
+      "body": [
+        "في خريف 218 ق.م، في مطلع الحرب البونية الثانية، قاد القائد القرطاجي هانيبال جيشه من إسبانيا عبر جبال الألب ليفاجئ روما في إيطاليا نفسها، ومعه فيلة حرب يذكر أكثر المصادر أن عددها 37.",
+        "استغرق العبور 16 يوماً بحسب ليفيوس، ونزل الجيش إلى سهول إيطاليا وقد فقد نحو نصف رجاله ولم يبقَ من الفيلة إلا القليل.",
+        "ثم انتصر في تريبيا وتراسيمينو، وبلغ ذروته في كاناي سنة 216 ق.م حين قُتل عشرات الآلاف من الرومان. لكنه لم يُسقط روما، وهُزم في زاما سنة 202 ق.م."
+      ],
+      "surprise": "وجد باحثون في طين ممر «كول دو لا ترافيرسيت» آثاراً كيميائية لروث خيل كثيرة، قد تكون من دواب جيشه.",
+      "why": "لأنها تُظهر أن المفاجأة الاستراتيجية تربح معارك، لكنها لا تكفي وحدها لكسب حرب.",
+      "takeaway": "ربح هانيبال أشهر المعارك، وخسر الحرب.",
+      "article": "hannibal-crossing-the-alps",
+      "sources": [
+        {
+          "title": "World History Encyclopedia — Hannibal",
+          "url": "https://www.worldhistory.org/hannibal/.md"
+        },
+        {
+          "title": "Live Science — How (and Where) Did Hannibal Cross the Alps?",
+          "url": "https://www.livescience.com/62265-hannibal-alps-crossing-mystery.html"
+        },
+        {
+          "title": "National Geographic — Hannibal",
+          "url": "https://www.nationalgeographic.com/culture/people/reference/hannibal/"
+        },
+        {
+          "title": "HISTORY — Hannibal Crosses the Alps",
+          "url": "https://www.history.com/articles/hannibal-crosses-alps"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "معاذ بن جبل: «والله إني لأحبك» ووصية بعد كل صلاة",
+      "status": "حديث صحيح: أبو داود (1522) وصححه الألباني؛ وتفاصيل السيرة من كتب التراجم",
+      "body": [
+        "معاذ بن جبل صحابي أنصاري من الخزرج، شهد بيعة العقبة مع السبعين. وروى أبو داود (1522) أن النبي ﷺ أخذ بيده وقال: «يا معاذ، والله إني لأحبك»، ثم أوصاه ألا يدع في دبر كل صلاة أن يقول: «اللهم أعني على ذكرك وشكرك وحسن عبادتك». وصححه الألباني.",
+        "ووُصف بأنه أعلم الصحابة بالحلال والحرام في حديث صححه الألباني في صحيح الجامع (868).",
+        "وفي الشام استخلفه أبو عبيدة حين أصابه طاعون عمواس، فمات معاذ في الطاعون نفسه سنة 18هـ على الأرجح، وهو في نحو الثامنة والثلاثين بحسب أشهر الأقوال، ودُفن في غور الأردن."
+      ],
+      "quote": "«اللهم أعني على ذكرك وشكرك وحسن عبادتك» — سنن أبي داود 1522",
+      "surprise": "مات في عمر يُعد اليوم بداية الحياة المهنية، ومع ذلك عُدّ من كبار فقهاء الأمة.",
+      "why": "لأن دعاءه قصير يجمع الذكر والشكر وإحسان العبادة، ولأن قبره جزء من تاريخ الأردن.",
+      "takeaway": "قدّم النبي ﷺ المحبة قبل النصيحة، فكانت أبلغ أثراً.",
+      "article": "muadh-ibn-jabal",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: حديث «يا معاذ، والله إني لأحبك» (صحيح أبي داود 1522)",
+          "url": "https://dorar.net/h/s0Gq7uhM"
+        },
+        {
+          "title": "الدرر السنية — شرح حديث «لا تدعن في دبر كل صلاة»",
+          "url": "https://dorar.net/hadith/sharh/31125"
+        },
+        {
+          "title": "الدرر السنية — الحديث في عدة الصابرين لابن القيم",
+          "url": "https://dorar.net/hadith/sharh/80295"
+        },
+        {
+          "title": "موقع سورة القرآن — حديث «أعلمهم بالحلال والحرام معاذ بن جبل»",
+          "url": "https://surahquran.com/Hadith-118757.html"
+        },
+        {
+          "title": "تراجم — معاذ بن جبل (الاستيعاب، أسد الغابة، الأعلام)",
+          "url": "https://tarajm.com/people/15942"
+        },
+        {
+          "title": "ويكي شيعة — معاذ بن جبل (لموضع القبر في الشونة الشمالية)",
+          "url": "https://ar.wikishia.net/view/%D9%85%D8%B9%D8%A7%D8%B0_%D8%A8%D9%86_%D8%AC%D8%A8%D9%84"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "title": "الأنسولين: حقنة في يناير 1922 غيّرت مصير مرضى السكري",
+      "status": "ثابت: التواريخ موثقة، والخلاف على توزيع الفضل معروف",
+      "body": [
+        "في ليلة 31 أكتوبر 1920 دوّن الطبيب الكندي فريدريك بانتنغ فكرة لاستخلاص مادة البنكرياس التي تنظم السكر. وفي 17 مايو 1921 بدأ العمل في جامعة تورونتو مع الطالب تشارلز بست، الذي فاز بالمهمة برمية عملة.",
+        "نجحت التجارب على الكلاب، ثم نقّى الكيميائي جيمس كوليب المستخلص. وفي 11 يناير 1922 حُقن به الفتى ليونارد تومسون فلم تنجح المحاولة، لكن الحقنة الثانية في 23 يناير أعادت سكره إلى الطبيعي.",
+        "نال بانتنغ وماكلويد جائزة نوبل سنة 1923 واقتسما مكافأتها مع بست وكوليب، وبيعت براءات الاختراع لجامعة تورونتو بدولار واحد لكل مخترع."
+      ],
+      "surprise": "قبل الأنسولين لم يكن أمام مرضى السكري الشديد إلا تجويع أنفسهم لتأجيل الموت.",
+      "why": "لأن ملايين الناس يعيشون اليوم بفضل هذا الاكتشاف.",
+      "takeaway": "«الأنسولين لا يملكه أحد، بل يملكه العالم» — كما يُنسب إلى بانتنغ.",
+      "article": "insulin-discovery-banting-best",
+      "sources": [
+        {
+          "title": "The Canadian Encyclopedia — The Discovery of Insulin",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/the-discovery-of-insulin"
+        },
+        {
+          "title": "NobelPrize.org — The miracle discovery that reversed the diabetes death sentence",
+          "url": "https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence"
+        },
+        {
+          "title": "PBS NewsHour — How a medical student helped discover lifesaving insulin",
+          "url": "https://www.pbs.org/newshour/health/how-a-medical-student-helped-discover-lifesaving-insulin"
+        },
+        {
+          "title": "Diabetes UK — 100 years of insulin",
+          "url": "https://diabetes.org.uk/research/research-impact/insulin"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية أو اقتباس موثق",
+      "title": "جبران خليل جبران: «النبي» باع 1200 نسخة في عامه الأول ثم غزا العالم",
+      "status": "ثابت: السيرة والتواريخ موثقة، وأرقام المبيعات تقديرات متفاوتة",
+      "body": [
+        "وُلد جبران في بشري بلبنان في 6 يناير 1883، وهاجر مع أمه إلى بوسطن سنة 1895. وفي أبريل 1920 أسس في نيويورك «الرابطة القلمية» وكان رئيسها، وميخائيل نعيمة أمين سرها.",
+        "كتب بالعربية «الأجنحة المتكسرة» و«دمعة وابتسامة» و«المواكب»، ثم أصدر بالإنجليزية سنة 1923 كتاب «النبي»: ستة وعشرون فصلاً يجيب فيها الحكيم «المصطفى» أهل مدينة «أورفليس» عن الحب والعمل والموت.",
+        "باع الكتاب نحو 1200 نسخة في عامه الأول، ثم بلغ مليون نسخة سنة 1957، وتجاوز اليوم عشرة ملايين نسخة بأكثر من مئة لغة. وتوفي جبران في نيويورك في 10 أبريل 1931 ودُفن في بشري."
+      ],
+      "surprise": "كتب جبران أشهر أعماله بالإنجليزية، ثم تُرجم إلى العربية.",
+      "why": "لأنه نموذج لأديب عربي عبر إلى العالم، وجدّد مع أدباء المهجر الأدب العربي.",
+      "takeaway": "بعض الكتب تبدأ بهدوء، ثم لا تتوقف.",
+      "article": "kahlil-gibran-the-prophet",
+      "sources": [
+        {
+          "title": "Poetry Foundation — Kahlil Gibran",
+          "url": "https://www.poetryfoundation.org/poets/kahlil-gibran"
+        },
+        {
+          "title": "HISTORY — The Prophet by Kahlil Gibran is published",
+          "url": "https://www.history.com/this-day-in-history/September-23/the-prophet-kahlil-gibran-published"
+        },
+        {
+          "title": "JSTOR Daily — Kahlil Gibran, Godfather of the New Age",
+          "url": "https://daily.jstor.org/kahlil-gibran-godfather-of-the-new-age/"
+        },
+        {
+          "title": "Poets.org — Kahlil Gibran",
+          "url": "https://poets.org/poet/kahlil-gibran"
+        },
+        {
+          "title": "EBSCO Research Starters — Kahlil Gibran",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/kahlil-gibran"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة لشعب",
+      "title": "نيبي: يوم تصمت فيه جزيرة بالي كلها ويُغلق مطارها",
+      "status": "ثابت: الطقوس والإغلاق موثقة، وفكرة خداع الأرواح معتقد ديني",
+      "body": [
+        "في رأس السنة الساكية، الذي يقع عادة في مارس، يعيش هندوس بالي في إندونيسيا 24 ساعة من الصمت التام، من السادسة صباحاً إلى السادسة صباح اليوم التالي.",
+        "لا عمل ولا سفر ولا طبخ ولا أضواء، ويطوف حراس تقليديون يسمون «بيتشالانغ» الشوارع، ويُغلق مطار الجزيرة الدولي وتتوقف العبّارات، ويبقى السياح في فنادقهم.",
+        "وفي الليلة السابقة تخرج مواكب صاخبة بدمى عملاقة على هيئة شياطين تسمى «أوغوه أوغوه»، ثم تُحرق تطهيراً للقرى من الشر."
+      ],
+      "surprise": "يعتقد البالينيون أن الأرواح الشريرة إذا رأت الجزيرة مظلمة صامتة ظنتها مهجورة فرحلت عنها.",
+      "why": "لأنه نادر أن يتوقف مجتمع كامل يوماً واحداً ليصمت ويتأمل.",
+      "takeaway": "في بالي، يبدأ العام الجديد بالسكوت لا بالألعاب النارية.",
+      "article": "nyepi-bali-day-of-silence",
+      "sources": [
+        {
+          "title": "National Geographic — This day of silence brings a fresh start for Bali’s new year",
+          "url": "https://www.nationalgeographic.com/travel/article/nyepi-day-of-silence-bali"
+        },
+        {
+          "title": "Lonely Planet — Everything travelers need to know about Bali’s Day of Silence",
+          "url": "https://www.lonelyplanet.com/articles/bali-nyepi-new-year-day-of-silence"
+        },
+        {
+          "title": "SBS Indonesian — Bali's international airport to close 24 hours for Day of Silence",
+          "url": "https://www.sbs.com.au/language/indonesian/en/article/balis-international-airport-to-close-24-hours-for-day-of-silence/lb8spu2kp"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "title": "ساداكو ساساكي: طفلة هيروشيما وطيور الورق",
+      "status": "ثابت في جوهره: حياتها والنصب موثقان، وعدد الطيور مختلف فيه",
+      "body": [
+        "كانت ساداكو ساساكي في الثانية من عمرها حين أُلقيت القنبلة الذرية على هيروشيما في 6 أغسطس 1945، على بعد نحو 1.6 كيلومتر من بيتها. وفي فبراير 1955 شُخّصت باللوكيميا.",
+        "في المستشفى بدأت تطوي طيور الكركي الورقية، متأثرة بالمعتقد الياباني أن من يطوي ألف طائر تتحقق أمنيته. وتوفيت في 25 أكتوبر 1955 وهي في الثانية عشرة.",
+        "جمع زملاؤها التبرعات، فأقيم سنة 1958 «نصب سلام الأطفال» في هيروشيما، ويُقدَّم عنده نحو عشرة ملايين طائر ورقي كل عام."
+      ],
+      "surprise": "الرواية الشائعة أنها ماتت بعد 644 طائراً مصدرها رواية للأطفال، أما المصادر الموثقة فتقول إنها تجاوزت الألف.",
+      "why": "لأن قصتها حوّلت أرقام الضحايا إلى وجه طفلة، وجعلت الطائر الورقي رسالة سلام.",
+      "takeaway": "أحياناً يكون الرمز الأبسط هو الأبلغ.",
+      "article": "sadako-sasaki-paper-cranes",
+      "sources": [
+        {
+          "title": "Wikipedia — Sadako Sasaki",
+          "url": "https://en.wikipedia.org/wiki/Sadako_Sasaki"
+        },
+        {
+          "title": "U.S. National Park Service — The Story of Sadako Sasaki",
+          "url": "https://www.nps.gov/articles/000/the-story-of-sadako-sasaki.htm"
+        },
+        {
+          "title": "City of Hiroshima — Paper Cranes and Children’s Peace Monument",
+          "url": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html"
+        },
+        {
+          "title": "Nippon.com — Paper Cranes Bringing Hope to the World",
+          "url": "https://www.nippon.com/en/currents/d00424/paper-cranes-bringing-hope-to-the-world.html"
+        },
+        {
+          "title": "Japanese American National Museum — Sadako Crane",
+          "url": "https://janm.org/exhibits/sadako-crane"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "title": "لينسويس مارانيينسيس: كثبان بيضاء تمتلئ ببحيرات زرقاء",
+      "status": "ثابت: بحسب اليونسكو وناسا",
+      "body": [
+        "في ولاية مارانياو شمال شرق البرازيل يمتد أكبر حقل كثبان في أمريكا الجنوبية، يبلغ ارتفاع بعضها 30 متراً. واسمه «لينسويس» يعني بالبرتغالية الملاءات.",
+        "لكنه ليس صحراء: يتلقى نحو 125 سنتيمتراً من المطر سنوياً، فتتجمع المياه بين الكثبان فوق طبقة شبه كتيمة من الصخر والطين، فتتكون بحيرات عذبة صافية تبلغ ذروتها نحو يونيو ثم تجف أغلبها بحلول ديسمبر.",
+        "أُعلن محمية منذ 1981، وأدرجته اليونسكو في قائمة التراث العالمي سنة 2024."
+      ],
+      "surprise": "سمكة «الترايرا» تحفر تحت الرمل في الجفاف وتدخل في سبات حتى تعود الأمطار.",
+      "why": "لأنه يكسر التصور بأن الرمل يعني الجفاف دائماً.",
+      "takeaway": "ليس كل ما يشبه الصحراء صحراء.",
+      "article": "lencois-maranhenses",
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — Lençóis Maranhenses National Park",
+          "url": "https://whc.unesco.org/en/list/1611"
+        },
+        {
+          "title": "NASA Earth Observatory — The Paradox of Lençóis Maranhenses National Park",
+          "url": "https://science.nasa.gov/earth/earth-observatory/the-paradox-of-lencois-maranhenses-national-park/"
+        },
+        {
+          "title": "IUCN World Heritage Outlook — Lençóis Maranhenses National Park",
+          "url": "https://worldheritageoutlook.iucn.org/node/2588"
+        },
+        {
+          "title": "Live Science — Lençóis Maranhenses: Brazil's dune-filled expanse",
+          "url": "https://www.livescience.com/planet-earth/rivers-oceans/lencois-maranhenses-brazils-dune-filled-expanse-that-sits-at-the-intersection-of-3-biomes"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "من مؤلف كتاب «تهافت الفلاسفة» الذي انتقد فيه عشرين مسألة من آراء الفلاسفة، وردّ عليه ابن رشد بكتاب «تهافت التهافت»؟",
+      "options": [
+        "ابن سينا",
+        "أبو حامد الغزالي",
+        "الفارابي",
+        "ابن خلدون"
+      ],
+      "answer": 1,
+      "explanation": "ألّف أبو حامد الغزالي «تهافت الفلاسفة» نحو سنة 1095، وكان قد عُيّن أستاذاً في المدرسة النظامية ببغداد سنة 1091. انتقد فيه عشرين مسألة من فلسفة ابن سينا والفارابي، ورأى أن ثلاثاً منها تناقض الإسلام: قدم العالم، وعلم الله بالكليات دون الجزئيات، وإنكار بعث الأجساد. وردّ عليه ابن رشد بـ«تهافت التهافت» الذي تُرجم إلى اللاتينية سنتي 1328 و1526.",
+      "article": "al-ghazali-tahafut-al-falasifa",
+      "sources": [
+        {
+          "title": "Internet Encyclopedia of Philosophy — Al-Ghazālī",
+          "url": "https://iep.utm.edu/al-ghaza/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — al-Ghazali",
+          "url": "https://plato.stanford.edu/archives/sum2024/entries/al-ghazali/"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "الميكروويف وُلد من قطعة حلوى ذابت في جيب مهندس رادار",
+      "status": "ثابت: الاختراع والبراءة موثقان، وتفاصيل قصة الحلوى رواية متفاوتة",
+      "body": [
+        "كان المهندس الأمريكي بيرسي سبنسر يعمل في شركة رايثيون على «المغنطرون»، صمام أجهزة الرادار، حين لاحظ بحسب الرواية المشهورة أن قطعة حلوى في جيبه ذابت.",
+        "جرّب حبات الذرة ففرقعت، ثم بيضة فانفجرت. وقدّم طلب براءة الاختراع في 8 أكتوبر 1945.",
+        "وفي 1947 طُرح أول فرن تجاري «رادارينج»، بطول إنسان تقريباً ووزن نحو 340 كيلوغراماً. ولم يصل فرن منزلي صغير إلى السوق إلا سنة 1967 بسعر 495 دولاراً."
+      ],
+      "surprise": "سبنسر الذي اخترع جهازاً في أغلب مطابخ العالم لم يكمل دراسته الابتدائية.",
+      "why": "لأنها تُظهر كيف تتحول تقنيات الحرب إلى أدوات حياة يومية.",
+      "takeaway": "الصدفة تطرق الباب، لكن الفضول هو الذي يفتحه.",
+      "article": "microwave-oven-percy-spencer",
+      "sources": [
+        {
+          "title": "Lemelson-MIT — Percy Spencer",
+          "url": "https://lemelson.mit.edu/resources/percy-spencer"
+        },
+        {
+          "title": "IEEE Spectrum — A Brief History of the Microwave Oven",
+          "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+        },
+        {
+          "title": "Library of Congress, Inside Adams — Who Invented the Microwave Oven?",
+          "url": "https://blogs.loc.gov/inside_adams/2021/01/microwaves/"
+        },
+        {
+          "title": "APS News — This Month in Physics History: Percy Spencer and the microwave oven",
+          "url": "https://www.aps.org/publications/apsnews/201510/physicshistory.cfm"
+        },
+        {
+          "title": "Wikipedia — Percy Spencer",
+          "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+        }
+      ]
+    }
+  ]
+}

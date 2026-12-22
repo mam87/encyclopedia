@@ -4,9 +4,9 @@ title: الفيلكرو — شوكة نبات علقت بفراء كلب فصا�
 category: discoveries
 subcategory: inventions
 keywords: [فيلكرو, جورج دي ميسترال, الأرقطيون, محاكاة الطبيعة, لاصق الخطاف والحلقة, Velcro, George de Mestral, hook and loop, burdock, biomimicry]
-related: [wright-brothers-first-flight, rontgen-x-rays, al-jazari-mechanical-devices]
+related: [wright-brothers-first-flight, rontgen-x-rays, al-jazari-mechanical-devices, microwave-oven-percy-spencer]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: عاد المهندس السويسري جورج دي ميسترال من رحلة صيد سنة 1941 وقد علقت بملابسه وبفراء كلبه ثمار الأرقطيون الشائكة، فدرسها تحت المجهر، وبعد نحو عشر سنوات من التجارب ولد لاصق «الخطاف والحلقة» الذي سمّاه فيلكرو.

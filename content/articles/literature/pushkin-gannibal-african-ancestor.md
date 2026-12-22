@@ -4,9 +4,9 @@ title: بوشكين وجدّه الأفريقي — من طفل أسير في إ
 category: literature
 subcategory: world-literature
 keywords: [ألكسندر بوشكين, أبرام غانيبال, إبراهيم هانيبال, بطرس الأكبر, عربي بطرس الأكبر, لوغون, الكاميرون, الحبشة, ديودونيه غنامانكو, الأدب الروسي, Alexander Pushkin, Abram Gannibal, Hannibal, The Moor of Peter the Great, Arap Petra Velikogo, Logone-Birni, Gnammankou]
-related: [antarah-ibn-shaddad, rabindranath-tagore]
+related: [antarah-ibn-shaddad, rabindranath-tagore, hannibal-crossing-the-alps]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-22
 reliability: mixed
 language: ar
 summary: يُعدّ ألكسندر بوشكين أبا الأدب الروسي الحديث، وجدّ أمه أبرام غانيبال طفل أفريقي أُخذ إلى إسطنبول ثم إلى بلاط بطرس الأكبر، فصار ابنه في المعمودية ومهندساً وجنرالاً. أما موطنه الأول فما زال موضع خلاف بين من يضعه في الكاميرون ومن يضعه في الحبشة.

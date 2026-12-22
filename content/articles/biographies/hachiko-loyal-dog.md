@@ -4,9 +4,9 @@ title: هاتشيكو — الكلب الذي انتظر صاحبه عشر سن�
 category: biographies
 subcategory: true-stories
 keywords: [هاتشيكو, شيبويا, هيديسابورو أوينو, كلب أكيتا, طوكيو, الوفاء, Hachiko, Hachikō]
-related: [william-kamkwamba-windmill, christmas-truce-1914, forty-seven-ronin]
+related: [william-kamkwamba-windmill, christmas-truce-1914, forty-seven-ronin, sadako-sasaki-paper-cranes]
 published: 2026-12-15
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: mixed
 language: ar
 summary: هاتشيكو كلب من سلالة أكيتا اعتاد استقبال صاحبه الأستاذ أوينو في محطة شيبويا بطوكيو، وبعد وفاة الأستاذ عام 1925 ظل يتردد على المحطة قرابة عشر سنوات حتى مات عام 1935. وتختلط في قصته الحقائق بالإضافات.
