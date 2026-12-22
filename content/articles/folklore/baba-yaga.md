@@ -4,9 +4,9 @@ title: بابا ياغا — ساحرة الغابة السلافية وكوخه
 category: folklore
 subcategory: mythology
 keywords: [بابا ياغا, الحكايات الروسية, الفولكلور السلافي, كوخ على أرجل دجاجة, أفاناسييف, فاسيليسا الجميلة, موسورغسكي, Baba Yaga, Slavic folklore, Afanasyev]
-related: [krampus, anansi-spider-tales, pied-piper-hamelin]
+related: [krampus, anansi-spider-tales, pied-piper-hamelin, kitezh-invisible-city]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-22
 reliability: legend
 language: ar
 summary: "بابا ياغا شخصية من الحكايات الشعبية السلافية: عجوز تسكن الغابة في كوخ يقف على ساقَي دجاجة، وتطير في هاون وتمحو أثرها بمكنسة. تظهر أحياناً مفترسة للأطفال وأحياناً معينة للأبطال. أول ذكر مكتوب واضح لها في كتاب نحو روسي لِلومونوسوف عام 1755، وأصل اسمها ورموزها محل اجتهادات مختلفة."

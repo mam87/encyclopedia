@@ -4,9 +4,9 @@ title: بوتوسي والجبل الغني — مدينة الفضة التي �
 category: society
 subcategory: economy
 keywords: [بوتوسي, الجبل الغني, سيرو ريكو, الفضة, بوليفيا, الميتا, الإمبراطورية الإسبانية, Potosí, Cerro Rico, mita, silver]
-related: [lydian-first-coins, el-dorado-muisca, inca-khipu, nazca-lines, treaty-of-tordesillas, pachacuti-machu-picchu]
+related: [lydian-first-coins, el-dorado-muisca, inca-khipu, nazca-lines, treaty-of-tordesillas, pachacuti-machu-picchu, tupac-amaru-ii-rebellion]
 published: 2026-12-16
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: mixed
 language: ar
 summary: "اكتُشفت الفضة في جبل «سيرو ريكو» ببوليفيا عام 1545، فقامت عند سفحه مدينة بوتوسي على ارتفاع نحو 4000 متر، وصارت من أكبر مدن العالم وأغناها، على حساب عمل قسري قاسٍ ما زال عدد ضحاياه موضع خلاف."

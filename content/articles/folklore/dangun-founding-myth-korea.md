@@ -4,9 +4,9 @@ title: "أسطورة دانغون — الدبّة التي صارت أمّاً 
 category: folklore
 subcategory: mythology
 keywords: [دانغون, هوانونغ, هوانين, أونغنيو, الدبة والنمر, غوجوسون, سامغوك يوسا, إيريون, غايتشونجول, كوريا, Dangun, Tan'gun, Gojoseon, Samguk yusa, Gaecheonjeol]
-related: [hangul-king-sejong]
+related: [hangul-king-sejong, doljabi-korea-first-birthday]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-22
 reliability: legend
 language: ar
 summary: تروي أسطورة كورية أن ابن إله السماء نزل إلى جبل مقدس، وأن دبّة صبرت في كهف على أكل الشيح والثوم حتى صارت امرأة، فولدت دانغون الذي يُنسب إليه تأسيس مملكة غوجوسون سنة 2333 ق.م بحسب التقليد. ودوّنها راهب بوذي في القرن الثالث عشر، وما زالت كوريا الجنوبية تحتفل بها كل 3 أكتوبر.

@@ -4,9 +4,9 @@ title: أحمد شوقي — أمير الشعراء الذي جدّد القص�
 category: literature
 subcategory: arabic-poetry
 keywords: [أحمد شوقي, أمير الشعراء, الشوقيات, مصرع كليوباترا, مجنون ليلى, النفي إلى الأندلس, محمد عبد الوهاب, الكلاسيكية الجديدة, Ahmed Shawqi, Prince of Poets, Arabic neoclassicism]
-related: [naguib-mahfouz-nobel, mutanabbi-death, madinat-al-zahra, ziryab-andalus-music]
+related: [naguib-mahfouz-nobel, mutanabbi-death, madinat-al-zahra, ziryab-andalus-music, majnun-layla]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: "أحمد شوقي (1868–1932) شاعر مصري من رواد الكلاسيكية الجديدة في الشعر العربي. خدم في بلاط الخديوي، ونفاه البريطانيون إلى إسبانيا خلال الحرب العالمية الأولى، وكتب مسرحيات شعرية مثل «مجنون ليلى» و«مصرع كليوباترا»، ولُقّب سنة 1927 بأمير الشعراء."
