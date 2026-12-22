@@ -4,7 +4,7 @@ title: قماش الكِنتي — نسيج ملوك الأشانتي الذي �
 category: arts
 subcategory: visual-arts
 keywords: [الكنتي, الأشانتي, غانا, بونوير, النسيج, أنانسي, الإيوي, Kente, Asante, Bonwire, Ewe, strip weaving, Oyokoman]
-related: [golden-stool-asante, anansi-spider-tales, al-sadu-weaving]
+related: [golden-stool-asante, anansi-spider-tales, al-sadu-weaving, yoruba-talking-drum-dundun]
 published: 2026-12-22
 reviewed: 2026-12-22
 reliability: mixed

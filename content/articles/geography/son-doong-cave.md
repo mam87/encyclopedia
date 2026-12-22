@@ -4,9 +4,9 @@ title: كهف سون دونغ — أكبر ممر كهفي في العالم و�
 category: geography
 subcategory: wonders
 keywords: [سون دونغ, كهف سون دونغ, فونغ نها كي بانغ, فيتنام, هو خانه, هوارد ليمبرت, سور فيتنام العظيم, لآلئ الكهوف, الحفر الكارستية, Hang Sơn Đoòng, Son Doong, Phong Nha-Kẻ Bàng, Hồ Khanh, Howard Limbert, Great Wall of Vietnam, Hang Thung]
-related: [mount-roraima-tepui, giants-causeway, angel-falls]
+related: [mount-roraima-tepui, giants-causeway, angel-falls, jeita-grotto]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: في أعماق حديقة فونغ نها كي بانغ الوطنية بوسط فيتنام يمتد كهف سون دونغ، أكبر ممر كهفي معروف في العالم، وفيه غابة تنمو تحت فتحتين في السقف وجدار كلسي يسمى «سور فيتنام العظيم». اكتشفه صياد محلي سنة 1990، ولم يستكشفه العلماء إلا في 2009.

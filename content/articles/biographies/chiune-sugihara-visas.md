@@ -4,9 +4,9 @@ title: تشيونه سوغيهارا — الدبلوماسي الياباني �
 category: biographies
 subcategory: true-stories
 keywords: [تشيونه سوغيهارا, سيمبو سوغيهارا, كاوناس, ليتوانيا, تأشيرات العبور, يان زفارتنديك, كوراساو, كوبه, فلاديفوستوك, الصالحون بين الأمم, ياد فاشيم, Chiune Sugihara, Sempo Sugihara, Kaunas, Jan Zwartendijk, Curaçao, Righteous Among the Nations]
-related: [timbuktu-manuscripts-rescue, christmas-truce-1914, hachiko-loyal-dog]
+related: [timbuktu-manuscripts-rescue, christmas-truce-1914, hachiko-loyal-dog, nicholas-winton-czech-children]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: في صيف 1940 أصدر نائب القنصل الياباني في كاوناس بليتوانيا، تشيونه سوغيهارا، أكثر من ألفي تأشيرة عبور للاجئين يهود فارّين، مخالفاً تعليمات طوكيو، فعبروا سيبيريا إلى اليابان. وتختلف تقديرات عدد من نجوا بفضله اختلافاً كبيراً.

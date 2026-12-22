@@ -4,7 +4,7 @@ title: «دول جابي» — الطفل الكوري يختار مستقبله
 category: traditions
 subcategory: ceremonies
 keywords: [دول جابي, دول جانتشي, عيد الميلاد الأول, كوريا, الهانبوك, بايكسولغي, بايك إيل, doljabi, doljanchi, dol, Korean first birthday, baegil]
-related: [hangul-king-sejong, dangun-founding-myth-korea, dongzhi-winter-solstice, toshikoshi-soba]
+related: [hangul-king-sejong, dangun-founding-myth-korea, dongzhi-winter-solstice, toshikoshi-soba, kimjang-korea]
 published: 2026-12-22
 reviewed: 2026-12-22
 reliability: established

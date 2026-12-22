@@ -4,9 +4,9 @@ title: حديث «من سلك طريقاً يلتمس فيه علماً» — ط
 category: religion
 subcategory: hadith
 keywords: [من سلك طريقا يلتمس فيه علما, طلب العلم, صحيح مسلم 2699, أبو هريرة, العلماء ورثة الأنبياء, أبو الدرداء, seeking knowledge, hadith, Sahih Muslim]
-related: [hadith-al-mumin-kal-bunyan, hadith-innama-al-amal, hadith-kull-sulama-sadaqa, hadith-al-mumin-al-qawi]
+related: [hadith-al-mumin-kal-bunyan, hadith-innama-al-amal, hadith-kull-sulama-sadaqa, hadith-al-mumin-al-qawi, hadith-khayrukum-man-taallama-al-quran]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: "روى مسلم في صحيحه (برقم 2699) عن أبي هريرة رضي الله عنه حديثاً جامعاً في عون المسلم لأخيه، وفيه: «من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة». والحديث صحيح بإخراج مسلم له، وتؤيد معناه رواية أبي الدرداء في أن العلماء ورثة الأنبياء."

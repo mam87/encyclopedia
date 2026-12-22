@@ -4,9 +4,9 @@ title: بركان تامبورا 1815 والعام الذي بلا صيف
 category: wars-events
 subcategory: disasters
 keywords: [تامبورا, سومباوا, إندونيسيا, عام بلا صيف, "1816", فرانكنشتاين, ماري شيلي, Mount Tambora, Year Without a Summer]
-related: [lake-nyos-disaster, dancing-plague-1518, tunguska-event, indian-ocean-tsunami-2004]
+related: [lake-nyos-disaster, dancing-plague-1518, tunguska-event, indian-ocean-tsunami-2004, lisbon-earthquake-1755]
 published: 2026-12-12
-reviewed: 2026-12-21
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: في أبريل 1815 انفجر بركان تامبورا في إندونيسيا في أعنف ثوران شهده التاريخ المدوّن، فبرد مناخ الأرض، وجاء صيف 1816 بالثلج والمجاعة في أوروبا وأمريكا، وفي ذلك الصيف الكئيب وُلدت رواية «فرانكنشتاين».

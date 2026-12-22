@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-22",
+  "time": "23:40",
+  "edition": "طبعة المساء",
+  "number": 33,
+  "title": "رصاصة في مغارة، وقرش عاش أربعة قرون",
+  "intro": "في مساء اليوم نصغي إلى طبل يتكلم لغة اليوروبا، ونشهد صباح لشبونة الذي اهتزت فيه أوروبا، ونقف مع حديث «خيركم من تعلّم القرآن وعلّمه»، ونقرأ عمر قرش في عدسة عينه، ونتبع روبين داريو من نيكاراغوا إلى «أزرق»، ونجتمع مع جيران كوريا لصنع الكيمتشي، ونرافق نيكولاس وينتون في إنقاذ أطفال براغ، وندخل مغارة جعيتا على صدى رصاصة، ونسأل عن أسطوانة قورش، ونختم بدولة تعيش في اثنتي عشرة ساعة مختلفة.",
+  "accessed": "2026-12-22",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "الطبل المتكلم: كيف ينطق الدّندن لغة اليوروبا بلا كلمات",
+      "status": "ثابت: البنية والاستعمال موثقان، ودقة المحاكاة قيست في دراسات 2021",
+      "body": [
+        "الدّندن طبل على شكل ساعة رملية بغشاءين من الجلد تصل بينهما حبال شدّ. يعلّقه العازف تحت إبطه، فإذا ضغط الحبال بذراعه ارتفعت طبقة الصوت، وإذا أرخاها انخفضت.",
+        "ولأن لغة اليوروبا في نيجيريا لغة نغمية ذات ثلاث نغمات، يستطيع الطبال أن يعيد لحن الكلام وإيقاع مقاطعه، فيفهم السامعون منه أمثالاً وأشعار مديح وإعلانات.",
+        "وفي 2021 قارنت دراسة في مجلة Frontiers in Communication ثلاثين مقطعاً منطوقاً ومغنّى بعزف طبالين محترفين، فوجدت أن الطبل في «وضع الكلام» يحاكي خصائص اللغة بدقة كبيرة."
+      ],
+      "surprise": "الطبل لا يترجم الحروف بل اللحن، ولذلك يُفهم أسرع حين تكون العبارة مألوفة كالأمثال والألقاب.",
+      "why": "لأنه يكشف أن اللغة لحن أيضاً، وأن آلة موسيقية قد تحفظ التاريخ الشفهي لشعب كامل.",
+      "takeaway": "في بلاد اليوروبا، قد تسمع مثلاً شعبياً من طبل.",
+      "article": "yoruba-talking-drum-dundun",
+      "sources": [
+        {
+          "title": "Frontiers in Communication — Akinbo (2021), The Language of Gángan, A Yorùbá Talking Drum",
+          "url": "https://www.frontiersin.org/articles/10.3389/fcomm.2021.650382/full"
+        },
+        {
+          "title": "Frontiers Science News — Talking drum mimics speech to communicate (27 July 2021)",
+          "url": "https://www.frontiersin.org/news/2021/07/27/talking-drum-yoruba-mimic-speech-communication"
+        },
+        {
+          "title": "Smithsonian Magazine — How Does the West African Talking Drum Accurately Mimic Human Speech?",
+          "url": "https://www.smithsonianmag.com/smart-news/how-west-african-drums-really-talk-180978296/"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "زلزال لشبونة 1755: صباح عيد هزّ مدينة وهزّ الفلسفة الأوروبية",
+      "status": "ثابت في وقوعه، وتقديرات القوة والضحايا مختلف فيها",
+      "body": [
+        "في صباح الأول من نوفمبر 1755، يوم عيد جميع القديسين، اهتزت لشبونة نحو الساعة 9:40 والكنائس ممتلئة بالمصلين والشموع.",
+        "بعد نحو أربعين دقيقة اندفع تسونامي من ثلاث موجات إلى الميناء ووسط المدينة، ثم اشتعلت حرائق. ويُقدَّر أن نحو 85% من المباني دُمّرت، واحترقت مكتبة القصر الملكي بنحو 70 ألف مجلد.",
+        "أعاد ماركيز بومبال بناء وسط المدينة بشوارع متعامدة ومبانٍ مقاومة للزلازل، وأرسل استبياناً إلى الأبرشيات عن الهزة فصار رائداً لعلم الزلازل. وكتب فولتير بعدها قصيدته عن الكارثة ثم رواية «كانديد»."
+      ],
+      "surprise": "جُرّبت متانة المباني الجديدة بنماذج خشبية سار الجنود حولها لمحاكاة الاهتزاز.",
+      "why": "لأنه أول زلزال كبير يُدرس دراسة علمية، وأول مدينة أوروبية تُبنى بتصميم يراعي الزلازل.",
+      "takeaway": "من أنقاض لشبونة وُلد علم الزلازل وعمارة مقاومة للهزات.",
+      "article": "lisbon-earthquake-1755",
+      "sources": [
+        {
+          "title": "Wikipedia — 1755 Lisbon earthquake",
+          "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+        },
+        {
+          "title": "HISTORY — Earthquake takes heavy toll on Lisbon",
+          "url": "https://www.history.com/this-day-in-history/november-1/earthquake-takes-heavy-toll-on-lisbon"
+        },
+        {
+          "title": "Europeana — What was the impact of the Great Lisbon Earthquake in 1755?",
+          "url": "https://europeana.eu/eu/stories/what-was-the-impact-of-the-great-lisbon-earthquake-in-1755"
+        },
+        {
+          "title": "EBSCO Research Starters — Lisbon earthquake",
+          "url": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/lisbon-earthquake"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "«خيركم من تعلّم القرآن وعلّمه»: حديث أقعد تابعياً للتعليم عقوداً",
+      "status": "حديث صحيح: رواه البخاري (5027) عن عثمان بن عفان رضي الله عنه",
+      "body": [
+        "روى البخاري في كتاب فضائل القرآن برقم 5027 عن عثمان بن عفان رضي الله عنه عن النبي صلى الله عليه وسلم قال: «خيركم من تعلّم القرآن وعلّمه». وهو من أفراد البخاري، وأخرجه أبو داود (1452) والترمذي (2907).",
+        "وفي آخر الرواية أن أبا عبد الرحمن السلمي، راوي الحديث عن عثمان، أقرأ الناس من خلافة عثمان حتى زمن الحجاج، وقال: «وذاك الذي أقعدني مقعدي هذا».",
+        "ويذكر الشرّاح أن التعلم يشمل التلاوة والحفظ وفهم المعاني والأحكام، وأن التعليم نقل ذلك إلى الغير مع العمل به، وهذا من اجتهادهم في فهم النص."
+      ],
+      "quote": "«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ» — صحيح البخاري (5027)",
+      "surprise": "الحديث لم يبقَ نصاً في كتاب؛ فراويه التابعي جعله سبب حياة كاملة في تعليم القرآن.",
+      "why": "لأنه يجعل معيار الخيرية في التعلّم ونقل العلم النافع إلى الآخرين.",
+      "takeaway": "أن تتعلم آية وتعلّمها غيرك، فذلك من الخيرية التي وصفها الحديث.",
+      "article": "hadith-khayrukum-man-taallama-al-quran",
+      "sources": [
+        {
+          "title": "Sunnah.com — Sahih al-Bukhari 5027, كتاب فضائل القرآن",
+          "url": "https://sunnah.com/bukhari:5027"
+        },
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث خيركم من تعلم القرآن وعلمه (صحيح البخاري 5027)",
+          "url": "https://dorar.net/hadith/sharh/151215"
+        },
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: الحديث في صحيح الترمذي (2907) وتخريجه",
+          "url": "https://dorar.net/hadith/sharh/13180"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "title": "قرش غرينلاند: فقاري قد يعيش أربعة قرون، كشفت عمره عدسة عينه",
+      "status": "ثابت: دراسة محكّمة في Science (2016)، والأعمار تقديرات بهامش خطأ كبير",
+      "body": [
+        "لا يملك القرش عظاماً متكلسة تُعدّ حلقاتها، فلجأ فريق يقوده يوليوس نيلسن من جامعة كوبنهاغن إلى نواة عدسة العين، التي تتكون قبل الولادة ولا تتجدد طوال الحياة.",
+        "قاس الفريق الكربون المشع في عدسات 28 أنثى، مستفيداً من «نبضة القنبلة» التي خلّفتها التجارب النووية في الخمسينيات والستينيات.",
+        "وكان أكبرها طوله 502 سم وقُدّر عمره بنحو 392 عاماً بهامش 120 عاماً، وخلصت الدراسة إلى أن هذا القرش يعيش 272 عاماً على الأقل، وأن الإناث لا تتكاثر قبل نحو 150 عاماً."
+      ],
+      "surprise": "صارت آثار التجارب النووية في البحار «ساعة» لقياس أعمار كائنات وُلدت قبلها بقرون.",
+      "why": "لأن كائناً يتكاثر بعد قرن ونصف يحتاج إلى حماية خاصة من الصيد الجائر.",
+      "takeaway": "أطول الفقاريات عمراً يسبح ببطء في مياه القطب الشمالي.",
+      "article": "greenland-shark-longevity",
+      "sources": [
+        {
+          "title": "ScienceDaily (AAAS) — Longest-lived vertebrate is Greenland shark: Lifespan of 400 years",
+          "url": "https://sciencedaily.com/releases/2016/08/160811143218.htm"
+        },
+        {
+          "title": "Nature News — Greenland shark found to be at least 272 years old",
+          "url": "https://www.nature.com/articles/nature.2016.20406"
+        },
+        {
+          "title": "Scientific American — Newly Crowned Oldest Vertebrate May Live to 400",
+          "url": "https://www.scientificamerican.com/blog/artful-amoeba/newly-crowned-oldest-vertebrate-may-live-to-400/"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية أو اقتباس موثق",
+      "title": "روبين داريو: شاعر نيكاراغوا الذي جدّد الشعر الإسباني بكتاب اسمه «أزرق»",
+      "status": "ثابت: سيرة وأعمال موثقة",
+      "body": [
+        "وُلد فيليكس روبين غارسيا سارمينتو في 18 يناير 1867 في ميتابا بنيكاراغوا، التي تحمل اليوم اسم «مدينة داريو»، واشتهر باسمه الأدبي روبين داريو.",
+        "في تشيلي نشر سنة 1888 كتاب «أزرق...» في فالبارايسو، وضمّت طبعته الأولى 18 قصة نثرية و7 قصائد. وأثنى عليه الناقد الإسباني خوان باليرا، فانتشر اسم داريو في إسبانيا وأمريكا.",
+        "تلقّبه مؤسسة الشعر الأمريكية بأبي «المودرنيسمو»، حركة التجديد في الأدب المكتوب بالإسبانية، ومن ذرى شعره «نثر دنيوي» (1896) و«أناشيد الحياة والأمل» (1905). وتوفي في ليون بنيكاراغوا في 6 فبراير 1916."
+      ],
+      "surprise": "الكتاب الذي غيّر الشعر الإسباني كان أغلبه نثراً في طبعته الأولى.",
+      "why": "لأن قصته تُظهر أن التجديد الأدبي قد يأتي من أطراف العالم الناطق باللغة لا من مركزه.",
+      "takeaway": "من نيكاراغوا الصغيرة انطلقت ثورة في الشعر الإسباني.",
+      "article": "ruben-dario-modernismo",
+      "sources": [
+        {
+          "title": "Poetry Foundation — Rubén Darío",
+          "url": "https://www.poetryfoundation.org/poets/ruben-dario"
+        },
+        {
+          "title": "Academy of American Poets (poets.org) — Rubén Darío",
+          "url": "https://poets.org/poet/ruben-dario"
+        },
+        {
+          "title": "Memoria Chilena (Biblioteca Nacional de Chile) — Azul de Rubén Darío",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-3699.html"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة لشعب",
+      "title": "الكيمجانغ: يوم يجتمع فيه الجيران في كوريا لصنع كيمتشي الشتاء",
+      "status": "ثابت: تقليد حي مدرج في قائمة اليونسكو منذ 2013",
+      "body": [
+        "في أواخر الخريف تجتمع الأسر والجيران في كوريا لصنع كميات كبيرة من الكيمتشي، أي الخضار المخمّرة المتبّلة، تكفي الشتاء الطويل، ثم يتبادلونها بين البيوت.",
+        "والكيمجانغ ذروة دورة سنوية: تُشترى المأكولات البحرية للتخمير في الربيع، والملح في الصيف، ويُجفَّف الفلفل الأحمر ويُطحن في أواخره، وتتابع ربّات البيوت النشرات الجوية لاختيار اليوم المناسب.",
+        "وتنتقل طرق التحضير في الغالب من الحماة إلى كنّتها، ولذلك يختلف الطعم من بيت إلى بيت. وأدرجت اليونسكو هذه الممارسة سنة 2013 في قائمة التراث غير المادي."
+      ],
+      "surprise": "يرى خبراء أن أنواع الكيمتشي قد تبلغ نحو 200 نوع، بعضها مائي وغير حار.",
+      "why": "لأنه يُظهر كيف يتحول تحضير الطعام إلى رابطة بين الجيران والأجيال.",
+      "takeaway": "في كوريا، الشتاء يُواجه بالتعاون قبل المخزون.",
+      "article": "kimjang-korea",
+      "sources": [
+        {
+          "title": "UNESCO Intangible Cultural Heritage — Kimjang, making and sharing kimchi in the Republic of Korea",
+          "url": "https://ich.unesco.org/en/RL/00881"
+        },
+        {
+          "title": "Ministry of Culture, Sports and Tourism (Korea) — Kimjang goes global: The universal appeal of kimchi",
+          "url": "https://www.mcst.go.kr/english/policy/kocis/newsView.jsp?pSeq=291"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "title": "نيكولاس وينتون: سمسار بورصة أنقذ 669 طفلاً وأخفى القصة خمسين عاماً",
+      "status": "ثابت: موثق في متحف ذكرى الهولوكوست الأمريكي، مع خلاف في تفاصيل الرحلات",
+      "body": [
+        "قبيل عيد الميلاد 1938 ألغى نيكولاس وينتون، سمسار البورصة اللندني ذو التسعة والعشرين عاماً، عطلة تزلج وسافر إلى براغ بطلب من صديقه مارتن بليك، فرأى مخيمات اللاجئين وقرر إنقاذ الأطفال.",
+        "اشترطت بريطانيا أسرة مضيفة لكل طفل وضمانة قدرها 50 جنيهاً، فجمع المال والأسر من لندن، بينما تولّى تريفور تشادويك ودورين وورينر العمل في براغ. وانطلقت أول رحلة بالطائرة في 14 مارس 1939، وآخر قطار في 2 أغسطس.",
+        "أُنقذ نحو 669 طفلاً، أغلبهم يهود. ولم تُعرف القصة إلا سنة 1988 حين وجدت زوجته غريتا دفتر القصاصات في العلية، فالتقى بعض «أطفاله» في برنامج تلفزيوني بريطاني."
+      ],
+      "surprise": "كان قطار يحمل نحو 250 طفلاً مقرراً في الأول من سبتمبر 1939، فأُلغي مع اندلاع الحرب.",
+      "why": "لأن قصته تثبت أن إنساناً بلا منصب يستطيع أن يغيّر مصائر المئات.",
+      "takeaway": "عطلة تزلج ألغيت فصارت حياةً لمئات الأطفال.",
+      "article": "nicholas-winton-czech-children",
+      "sources": [
+        {
+          "title": "United States Holocaust Memorial Museum — Nicholas Winton and the Rescue of Children from Czechoslovakia, 1938–1939",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nicholas-winton-and-the-rescue-of-children-from-czechoslovakia-1938-1939"
+        },
+        {
+          "title": "Holocaust Memorial Day Trust — Sir Nicholas Winton",
+          "url": "https://hmd.org.uk/sir-nicholas-winton/"
+        },
+        {
+          "title": "Wikipedia — Nicholas Winton",
+          "url": "https://en.wikipedia.org/wiki/Nicholas_Winton"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "title": "مغارة جعيتا: رصاصة في الظلام كشفت أطول مغارة في الشرق الأوسط",
+      "status": "ثابت: معالم موثقة، واشتقاق الاسم ترجيح لغوي",
+      "body": [
+        "سنة 1836 دخل القس الأمريكي وليام تومسون فتحة في وادي نهر الكلب شمال بيروت، وأطلق رصاصة عند نهر جوفي، فأدرك من الصدى أنه أمام مغارة هائلة.",
+        "تتكون جعيتا من مغارتين متصلتين يقارب طولهما 9 كيلومترات: سفلى يجري فيها نهر لا تُزار إلا بالقارب، وعليا اكتشفها مستكشفان لبنانيان سنة 1958، وفيها هابطة طولها نحو 8.2 أمتار.",
+        "ويزود نبع المغارة بيروت بمياه الشرب، وقد أُغلقت سنة 1978 خلال الحرب الأهلية واستُعملت أنفاقها لتخزين الذخيرة، ثم أُعيد افتتاحها سنة 1995."
+      ],
+      "surprise": "افتُتحت المغارة العليا سنة 1969 بحفل للموسيقى الإلكترونية في جوف الجبل.",
+      "why": "لأنها كنز طبيعي ومصدر مياه حيوي لعاصمة كاملة في آن واحد.",
+      "takeaway": "تحت جبال كسروان نهر يسقي بيروت ويحمل واحدة من أطول الهوابط في العالم.",
+      "article": "jeita-grotto",
+      "sources": [
+        {
+          "title": "Wikipedia — Jeita Grotto",
+          "url": "https://en.wikipedia.org/wiki/Jeita_Grotto"
+        },
+        {
+          "title": "New7Wonders of Nature — Jeita Grotto, Lebanon",
+          "url": "https://nature.new7wonders.com/wonders/jeita-grotto-lebanon/"
+        },
+        {
+          "title": "Atlas Obscura — Jeita Grotto",
+          "url": "https://www.atlasobscura.com/places/jeita-grotto"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "ما القطعة الأثرية المكتوبة بالمسمارية البابلية بعد دخول ملك فارسي بابلَ سنة 539 ق.م، والتي وصفها شاه إيران سنة 1971 بأنها «أول ميثاق لحقوق الإنسان»؟",
+      "options": [
+        "شريعة حمورابي",
+        "أسطوانة قورش",
+        "حجر رشيد",
+        "مسلّة ميشع"
+      ],
+      "answer": 1,
+      "explanation": "أسطوانة قورش من الطين المشوي، كُتبت بالبابلية بعد استيلاء قورش على بابل سنة 539 ق.م، وعثر عليها هرمزد رسام سنة 1879، وهي في المتحف البريطاني (BM 90920). تذمّ نبونيد وتذكر إعادة المعبودات والمهجّرين، ويرى المتحف البريطاني أنها لا تذكر حقوق الإنسان أصلاً، وأن وصفها بالميثاق غريب على عصر قورش.",
+      "article": "cyrus-cylinder",
+      "sources": [
+        {
+          "title": "The British Museum — The Cyrus Cylinder (BM 90920)",
+          "url": "https://www.britishmuseum.org/collection/object/W_1880-0617-1941"
+        },
+        {
+          "title": "Wikipedia — Cyrus Cylinder",
+          "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+        },
+        {
+          "title": "The Metropolitan Museum of Art — Michael Seymour, The Later Legacy of Cyrus the Great",
+          "url": "https://www.metmuseum.org/en/perspectives/cyrus-the-great"
+        },
+        {
+          "title": "Getty — Understanding the Cyrus Cylinder",
+          "url": "https://www.getty.edu/news/understanding-the-cyrus-cylinder-getty-voices"
+        },
+        {
+          "title": "Smarthistory — The Cyrus Cylinder and Ancient Persia",
+          "url": "https://smarthistory.org/?p=22327"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "فرنسا لا روسيا: صاحبة أكبر عدد من المناطق الزمنية في العالم",
+      "status": "ثابت: رقم قياسي مسجل في موسوعة غينيس",
+      "body": [
+        "بفضل أقاليمها المتناثرة في المحيطات، تستعمل فرنسا 12 منطقة زمنية، تصير 13 حين تطبّق سان بيير وميكلون التوقيت الصيفي، بحسب موسوعة غينيس.",
+        "يمتد التوقيت الفرنسي من ناقص 10 ساعات في تاهيتي ببولينيزيا الفرنسية إلى زائد 12 ساعة في واليس وفوتونا، أي فارق 22 ساعة داخل دولة واحدة.",
+        "وتأتي بعدها روسيا والولايات المتحدة بـ11 منطقة لكل منهما، بينما تستعمل الصين منطقة واحدة رغم امتدادها على نحو خمسة نطاقات."
+      ],
+      "surprise": "حين تكون الساعة الثامنة صباحاً في واليس وفوتونا تكون العاشرة صباحاً في تاهيتي، لكن في اليوم السابق.",
+      "why": "لأنه يكشف أن امتداد الدولة وتفرّق أراضيها أهم من مساحتها في رسم ساعات يومها.",
+      "takeaway": "عدد المناطق الزمنية يقيس انتشار الدولة لا حجمها.",
+      "article": "france-most-time-zones",
+      "sources": [
+        {
+          "title": "timeanddate.com — Which Country Has the Most Time Zones?",
+          "url": "https://www.timeanddate.com/time/country-with-the-most-time-zones.html"
+        },
+        {
+          "title": "Guinness World Records — Country with the most time zones",
+          "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
+        },
+        {
+          "title": "Wikipedia — Time in France",
+          "url": "https://en.wikipedia.org/wiki/Time_in_France"
+        },
+        {
+          "title": "timeanddate.com — Time Zones Currently Being Used in France",
+          "url": "https://www.timeanddate.com/time/zone/france"
+        }
+      ]
+    }
+  ]
+}

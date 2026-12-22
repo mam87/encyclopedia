@@ -4,9 +4,9 @@ title: أسماك القرش أقدم من الأشجار
 category: mysteries
 subcategory: time-scales
 keywords: [أسماك القرش, أقدم الأشجار, الأوردوفيشي, الديفوني, غابة كايرو, واتيزا, الانقراضات الجماعية, Sharks older than trees, Wattieza, Archaeopteris, Cairo fossil forest]
-related: [oxford-older-than-aztecs, cleopatra-pyramid-moon, woolly-mammoths-wrangel-pyramids, trees-outnumber-stars, trex-closer-to-us-than-stegosaurus, wadi-al-hitan-whale-valley]
+related: [oxford-older-than-aztecs, cleopatra-pyramid-moon, woolly-mammoths-wrangel-pyramids, trees-outnumber-stars, trex-closer-to-us-than-stegosaurus, wadi-al-hitan-whale-valley, greenland-shark-longevity]
 published: 2026-12-13
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: تعود أقدم آثار أسماك القرش، وهي حراشف دقيقة، إلى نحو 450 مليون سنة، بينما لا يتجاوز عمر أقدم غابة أشجار معروفة نحو 386 مليون سنة. أي أن القروش سبحت في البحار عشرات ملايين السنين قبل أن تقوم أول غابة على اليابسة.

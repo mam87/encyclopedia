@@ -4,9 +4,9 @@ title: بارله — بلدة يمر الحد الدولي في صالونات 
 category: geography
 subcategory: borders
 keywords: [بارله هيرتوخ, بارله ناساو, الجيوب الحدودية, بلجيكا, هولندا, معاهدة ماستريخت 1843, Baarle-Hertog, Baarle-Nassau, enclaves]
-related: [bir-tawil, richat-structure]
+related: [bir-tawil, richat-structure, france-most-time-zones]
 published: 2026-12-15
-reviewed: 2026-12-15
+reviewed: 2026-12-22
 reliability: established
 language: ar
 summary: بارله بلدة على الحدود الهولندية البلجيكية تتكون من 22 جيباً بلجيكياً داخل هولندا، وثمانية جيوب هولندية سبعة منها داخل الجيوب البلجيكية. تعود جذور الحدود إلى معاهدات القرون الوسطى، ورُسمت معظمها في معاهدة ماستريخت 1843.
