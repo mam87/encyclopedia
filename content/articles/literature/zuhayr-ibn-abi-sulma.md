@@ -4,9 +4,9 @@ title: زهير بن أبي سلمى — شاعر الحكمة الذي مدح �
 category: literature
 subcategory: arabic-poetry
 keywords: [زهير بن أبي سلمى, المعلقات, الحوليات, حرب داحس والغبراء, هرم بن سنان, الحارث بن عوف, كعب بن زهير, مزينة, Zuhayr ibn Abi Sulma, Muallaqat]
-related: [imru-al-qais-muallaqa, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies, labid-ibn-rabia, al-shanfara-lamiyyat-al-arab]
+related: [imru-al-qais-muallaqa, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-khansa-elegies, labid-ibn-rabia, al-shanfara-lamiyyat-al-arab, al-nabigha-al-dhubyani]
 published: 2026-12-19
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: شاعر جاهلي من مزينة، عاش نحو 520–609م، وصاحب إحدى المعلقات السبع. مدح فيها هرم بن سنان والحارث بن عوف لأنهما تحمّلا ديات حرب داحس والغبراء بين عبس وذبيان، وعُرف بتنقيح قصائده حولاً كاملاً حتى سُمّيت «الحوليات».

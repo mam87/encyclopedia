@@ -4,9 +4,9 @@ title: "تأثير هوثورن: هل يعمل الناس بجد أكبر حين
 category: psychology
 subcategory: mass-behavior
 keywords: [تأثير هوثورن, مصنع هوثورن, إلتون مايو, تجارب الإضاءة, الملاحظة والسلوك, منهج البحث, Hawthorne effect, research participation effects]
-related: [dunning-kruger-effect, bystander-effect-kitty-genovese, stroop-effect, marshmallow-test]
+related: [dunning-kruger-effect, bystander-effect-kitty-genovese, stroop-effect, marshmallow-test, mozart-effect-myth]
 published: 2026-12-20
-reviewed: 2026-12-21
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: تقول القصة الشهيرة إن عمال مصنع هوثورن زاد إنتاجهم مع كل تغيير في الإضاءة لأنهم شعروا بأنهم مراقَبون. لكن إعادة تحليل البيانات الأصلية ومراجعات حديثة تكشف أن الأمر أعقد بكثير، وأن العلماء اليوم يتحدثون عن «آثار المشاركة في البحث» لا عن تأثير واحد ثابت.

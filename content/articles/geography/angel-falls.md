@@ -4,9 +4,9 @@ title: شلال أنجل — أعلى شلال في العالم يحمل اسم
 category: geography
 subcategory: wonders
 keywords: [شلال أنجل, كيريباكوباي ميرو, فنزويلا, أويان تيبوي, كانايما, جيمي أنجل, Angel Falls, Salto Ángel]
-related: [salar-de-uyuni, el-dorado-muisca, chimborazo-farthest-summit, mount-roraima-tepui, catatumbo-lightning, son-doong-cave, victoria-falls-mosi-oa-tunya]
+related: [salar-de-uyuni, el-dorado-muisca, chimborazo-farthest-summit, mount-roraima-tepui, catatumbo-lightning, son-doong-cave, victoria-falls-mosi-oa-tunya, cano-cristales]
 published: 2026-12-15
-reviewed: 2026-12-21
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: ينحدر شلال أنجل في فنزويلا من قمة جبل أويان تيبوي المسطحة مسافة 979 متراً، منها 807 أمتار في سقطة واحدة متصلة، فهو أعلى شلال في العالم. وسُمّي باسم طيار أمريكي هبط بطائرته فوق الجبل عام 1937.

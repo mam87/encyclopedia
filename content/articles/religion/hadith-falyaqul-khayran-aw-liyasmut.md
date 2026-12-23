@@ -4,9 +4,9 @@ title: حديث «فليقل خيراً أو ليصمت» — اللسان وا�
 category: religion
 subcategory: hadith
 keywords: [فليقل خيرا أو ليصمت, فليكرم جاره, فليكرم ضيفه, من كان يؤمن بالله واليوم الآخر, أبو هريرة, أبو شريح الخزاعي, صحيح البخاري 6018, صحيح البخاري 6475, صحيح مسلم 47, صحيح مسلم 48, الأربعون النووية, الحديث الخامس عشر, حفظ اللسان, حق الجار, الضيافة, جائزة الضيف, ابن حجر, فتح الباري, النووي, شرح مسلم, الشافعي, hadith, guest, neighbour, speak good or remain silent]
-related: [hadith-al-muslim-man-salima, hadith-la-taghdab, hadith-al-mumin-kal-bunyan, hatim-al-tai-generosity, as-salt-tolerance-hospitality]
+related: [hadith-al-muslim-man-salima, hadith-la-taghdab, hadith-al-mumin-kal-bunyan, hatim-al-tai-generosity, as-salt-tolerance-hospitality, hadith-min-husn-islam-al-mar]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: ثلاث وصايا تبدأ كل منها بعبارة «من كان يؤمن بالله واليوم الآخر»، وهي أن يقول المرء خيراً أو يصمت، وأن يكرم جاره، وأن يكرم ضيفه. الحديث متفق عليه من رواية أبي هريرة، وهو الخامس عشر في الأربعين النووية، وروى معناه أيضاً أبو شريح الخزاعي.

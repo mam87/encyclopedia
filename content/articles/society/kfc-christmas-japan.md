@@ -4,9 +4,9 @@ title: «كنتاكي في الكريسماس» — كيف صار الدجاج �
 category: society
 subcategory: social
 keywords: [اليابان, عيد الميلاد, كنتاكي, دجاج مقلي, تاكيشي أوكاوارا, حملة 1974, تسويق, Kentucky for Christmas, Kurisumasu ni wa Kentakkii, KFC Japan, Takeshi Okawara]
-related: [joya-no-kane, saturnalia-rome, frequency-illusion-baader-meinhof, toshikoshi-soba]
+related: [joya-no-kane, saturnalia-rome, frequency-illusion-baader-meinhof, toshikoshi-soba, lopburi-monkey-buffet-festival]
 published: 2026-12-17
-reviewed: 2026-12-19
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: "في بلد لا يتجاوز فيه المسيحيون نحو 1% من السكان، صار طلب الدجاج المقلي من كنتاكي عادة عائلية ليلة عيد الميلاد، بفضل حملة تسويقية أُطلقت عام 1974. أما قصة نشأة الفكرة فلها ثلاث روايات متعارضة."

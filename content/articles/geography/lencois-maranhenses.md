@@ -4,9 +4,9 @@ title: لينسويس مارانيينسيس — كثبان بيضاء تمتل�
 category: geography
 subcategory: wonders
 keywords: [لينسويس مارانيينسيس, البرازيل, مارانياو, كثبان رملية, بحيرات مطرية, اليونسكو 2024, سمكة الترايرا, Lençóis Maranhenses, Maranhão, dunes, lagoons, trahira]
-related: [namib-sand-sea, salar-de-uyuni, rub-al-khali-empty-quarter, atacama-desert]
+related: [namib-sand-sea, salar-de-uyuni, rub-al-khali-empty-quarter, atacama-desert, cano-cristales]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: "منتزه لينسويس مارانيينسيس الوطني في شمال شرق البرازيل يبدو صحراء من الكثبان البيضاء، لكنه يتلقى نحو 125 سنتيمتراً من المطر سنوياً، فتمتلئ الأودية بين كثبانه ببحيرات عذبة صافية. أُدرج في قائمة التراث العالمي سنة 2024."

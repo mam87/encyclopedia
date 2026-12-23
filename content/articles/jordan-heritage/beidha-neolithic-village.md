@@ -4,9 +4,9 @@ title: "البيضا قرب البترا: قرية عمرها تسعة آلاف 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [البيضا, سيق البارد, البترا الصغيرة, العصر الحجري الحديث, ما قبل الفخار, النطوفيون, ديانا كيركبرايد, بريان بيرد, Beidha, PPNB, Neolithic, Petra]
-related: [petra-nabataean-capital, ain-ghazal-statues, gobekli-tepe, faynan-ancient-copper, wadi-rum]
+related: [petra-nabataean-capital, ain-ghazal-statues, gobekli-tepe, faynan-ancient-copper, wadi-rum, shubayqa-oldest-bread]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: "على بعد نحو 3 كيلومترات شمال البترا، قرب سيق البارد، تقع قرية البيضا التي سكنها مزارعون من العصر الحجري الحديث قبل الفخار بين نحو 7200 و6500 ق.م، وانتقلت بيوتها من الشكل الدائري إلى المستطيل. نقّبت فيها ديانا كيركبرايد منذ أواخر الخمسينيات."

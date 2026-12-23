@@ -4,9 +4,9 @@ title: زرياب — موسيقيّ بغداد الذي صار أسطورة ق�
 category: arts
 subcategory: music
 keywords: [زرياب, أبو الحسن علي بن نافع, قرطبة, الأندلس, عبد الرحمن الثاني, العود, الوتر الخامس, إسحاق الموصلي, نفح الطيب, المقري, ابن حيان, المقتبس, Ziryab, Córdoba, al-Andalus, oud]
-related: [madinat-al-zahra, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm, samarra-abbasid-capital, kitab-al-aghani]
+related: [madinat-al-zahra, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm, samarra-abbasid-capital, kitab-al-aghani, abbas-ibn-firnas]
 published: 2026-12-20
-reviewed: 2026-12-21
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: وصل زرياب، الموسيقيّ القادم من العراق، إلى الأندلس سنة 822م في عهد الأمير عبد الرحمن الثاني، فصار أشهر مغنّي قرطبة. تنسب إليه الروايات وتراً خامساً للعود ومدرسة للغناء وتجديداً في الطعام واللباس والزينة، لكن الباحثين يرون أن كثيراً من هذه الصورة صنعته كتابات لاحقة مادحة.

@@ -4,9 +4,9 @@ title: السدو — نسيج البادية الذي حمل بيت الشَّ�
 category: arab-heritage
 subcategory: bedouin
 keywords: [السدو, النسيج البدوي, بيت الشعر, اليونسكو, الإمارات, الكويت, السعودية, قطر, Al Sadu, Bedouin weaving]
-related: [mansaf, wadi-rum, kintsugi-golden-repair, arabic-coffee-gahwa]
+related: [mansaf, wadi-rum, kintsugi-golden-repair, arabic-coffee-gahwa, ndebele-house-painting]
 published: 2026-12-12
-reviewed: 2026-12-14
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: السدو فن نسيج يدوي هندسي عند البدو، تغزله النساء من وبر الإبل وشعر الماعز وصوف الأغنام على نَول أرضي، ومنه صُنع بيت الشَّعر. أدرجته اليونسكو سنة 2011 في قائمة التراث الذي يحتاج إلى صون عاجل، ثم نقلته سنة 2025 إلى القائمة التمثيلية.

@@ -4,9 +4,9 @@ title: أشوكا — الإمبراطور الذي ندم على النصر و�
 category: world-leaders
 subcategory: kings
 keywords: [أشوكا, الإمبراطورية الماورية, حرب كالينغا, مراسيم أشوكا, الدارما, البراهمي, جيمس برينسب, Ashoka, Kalinga, Edicts of Ashoka, Dhamma]
-related: [code-of-hammurabi, silk-road, confucius-analects]
+related: [code-of-hammurabi, silk-road, confucius-analects, akbar-mughal-emperor]
 published: 2026-12-14
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: حكم أشوكا الإمبراطورية الماورية في الهند في القرن الثالث قبل الميلاد، وبعد حرب كالينغا الدامية أعلن ندمه في نقوش على الصخور والأعمدة، وتبنى سياسة «الدارما» القائمة على حسن السلوك والتسامح. ونقوشه من أقدم الوثائق المكتوبة في تاريخ الهند.

@@ -4,9 +4,9 @@ title: سونغكران — رأس السنة التايلندية الذي يُ
 category: traditions
 subcategory: ceremonies
 keywords: [سونغكران, تايلاند, رأس السنة, رش الماء, اليونسكو, سانكرانتي, Songkran, Thailand, Thai New Year]
-related: [ethiopian-calendar, dia-de-muertos, joya-no-kane]
+related: [ethiopian-calendar, dia-de-muertos, joya-no-kane, lopburi-monkey-buffet-festival]
 published: 2026-12-14
-reviewed: 2026-12-15
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: في منتصف أبريل من كل عام يحتفل التايلنديون برأس سنتهم التقليدية «سونغكران»، فيصبّون الماء المعطّر على أيدي كبار السن ويغسلون تماثيل بوذا ويتراشقون بالماء في الشوارع. وأدرجته اليونسكو في قائمة التراث غير المادي في ديسمبر 2023.

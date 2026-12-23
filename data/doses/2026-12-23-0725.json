@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-23",
+  "time": "07:25",
+  "edition": "طبعة الصباح",
+  "number": 34,
+  "title": "نهر بخمسة ألوان، وخبز أقدم من الزراعة",
+  "intro": "في صباح اليوم نتأمل جدران النديبيلي التي ترسمها النساء، وندخل «دار العبادة» مع الإمبراطور أكبر، ونقف مع حديث «من حسن إسلام المرء تركه ما لا يعنيه»، ونرى كيف أسقطت قارورة ملتوية العنق فكرة التولد التلقائي، ونجلس في قبة النابغة بسوق عكاظ، ونحضر وليمة القرود في لوبوري، ونفحص رواية طيران عباس بن فرناس، ونسير مع نهر الألوان الخمسة في كولومبيا، ونسأل عن أقدم خبز في البادية الأردنية، ونختم بأسطورة «تأثير موزارت».",
+  "accessed": "2026-12-23",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "title": "جدران النديبيلي: بيوت ترسمها النساء بالمثلثات والخطوط",
+      "status": "ثابت: الفن وارتباطه بهزيمة 1883 موثقان، وتاريخ نشأته الدقيق مختلف فيه",
+      "body": [
+        "في قرى النديبيلي الجنوبي بجنوب أفريقيا ترسم النساء على جدران البيوت أشكالاً هندسية جريئة: مثلثات وخطوطاً ودرجات بحدود سوداء وألوان زاهية على أرضية بيضاء، وتتعلمها الفتاة من أمها وجدتها.",
+        "وبعد هزيمة النديبيلي أمام البوير سنة 1883 وفقدانهم استقلالهم، صار هذا الفن تعبيراً عن الاستمرار الثقافي والمقاومة، بحسب موقع السياحة الرسمي لجنوب أفريقيا.",
+        "وحملت الفنانة إستر مالانغو، المولودة سنة 1935، هذا الفن إلى العالم؛ فشاركت في معرض «سحرة الأرض» بباريس سنة 1989، ورسمت سنة 1991 سيارة BMW 525i فكانت أول امرأة في مشروع «السيارات الفنية»."
+      ],
+      "surprise": "في 2024 نالت إستر مالانغو دكتوراه فخرية في الرياضيات تقديراً لبراعتها الهندسية المرسومة باليد.",
+      "why": "لأن الجدار قد يصير لغة يحفظ بها شعب هويته حين يخسر أرضه.",
+      "takeaway": "عند النديبيلي، واجهة البيت إعلان هادئ عن البقاء.",
+      "article": "ndebele-house-painting",
+      "sources": [
+        {
+          "title": "Wikipedia — Ndebele house painting",
+          "url": "https://en.wikipedia.org/wiki/Ndebele_house_painting"
+        },
+        {
+          "title": "South African Tourism — Culture and expression of identity: the Ndebele of South Africa",
+          "url": "https://www.southafrica.net/us/en/travel/article/culture-and-expression-of-identity-the-ndebele-of-south-africa"
+        },
+        {
+          "title": "South African History Online — Esther Mahlangu",
+          "url": "https://sahistory.org.za/people/esther-mahlangu"
+        },
+        {
+          "title": "Wikipedia — Esther Mahlangu",
+          "url": "https://en.wikipedia.org/wiki/Esther_Mahlangu"
+        },
+        {
+          "title": "TheCollector — How Ndebele Women Created One of Africa's Most Iconic Art Forms",
+          "url": "https://www.thecollector.com/ndebele-women-africa-iconic-art/"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "title": "أكبر المغولي: إمبراطور جمع علماء الأديان في «دار العبادة»",
+      "status": "ثابت في الوقائع الأساسية، ومختلف فيه في وصف «التوحيد الإلهي»",
+      "body": [
+        "نودي بأكبر إمبراطوراً للمغول في الهند في 14 فبراير 1556 وهو في الثالثة عشرة، وثبّت وصيّه بيرم خان حكمه بالانتصار في معركة بانيبات الثانية في 5 نوفمبر 1556.",
+        "حكم بلاداً أكثر سكانها من الهندوس، فألغى ضريبة الحجاج سنة 1563 والجزية سنة 1564، وبنى مدينة فتحبور سيكري، وأقام فيها سنة 1575–1576 «عبادت خانه» للمناظرات الدينية.",
+        "ثم تبنى مبدأ «الصلح الكل» أي السلام مع الجميع، ونقل عاصمته إلى لاهور سنة 1585، فبقيت مدينته الحمراء شاهدة على عشر سنوات فقط من المجد."
+      ],
+      "surprise": "يرى كثير من المؤرخين أنه ظل أمياً طوال حياته، ومع ذلك ضمت مكتبته نحو 24 ألف مخطوطة.",
+      "why": "لأن تجربته سؤال دائم: كيف يُحكم مجتمع متعدد الأديان؟",
+      "takeaway": "فتحبور سيكري: عاصمة بُنيت لتبقى، فعاشت عقداً واحداً.",
+      "article": "akbar-mughal-emperor",
+      "sources": [
+        {
+          "title": "Encyclopaedia Iranica — AKBAR I (Fritz Lehmann)",
+          "url": "https://www.iranicaonline.org/?p=5126"
+        },
+        {
+          "title": "EBSCO Research Starters — Akbar (Nancy Fix Anderson)",
+          "url": "https://ebsco.com/research-starters/history/akbar"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Fatehpur Sikri (No. 255)",
+          "url": "https://whc.unesco.org/en/list/255/"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "title": "«من حسن إسلام المرء تركه ما لا يعنيه»",
+      "status": "مختلف في درجته: حسّنه النووي، وصححه الألباني، ورجّح ابن رجب أنه مرسل",
+      "body": [
+        "عن أبي هريرة رضي الله عنه أن النبي ﷺ قال: «من حسن إسلام المرء تركه ما لا يعنيه». أخرجه الترمذي (2317) وقال: غريب، وابن ماجه (3976)، وابن حبان (229)، وهو الحديث الثاني عشر في الأربعين النووية.",
+        "قال النووي: حديث حسن، وصححه الألباني في صحيح الترمذي، بينما حكم ابن رجب في «جامع العلوم والحكم» بأنه مرسل.",
+        "ويشرح العلماء أن المقصود ترك ما لا يخص المسلم ولا يهمه من فضول الكلام والنظر والتدخل في شؤون الناس، والانشغال بما ينفعه في دينه ودنياه. وقال ابن رجب: هذا الحديث أصل من أصول الأدب."
+      ],
+      "quote": "«من حسن إسلام المرء تركه ما لا يعنيه» — سنن الترمذي 2317، سنن ابن ماجه 3976",
+      "surprise": "قال ابن القيم إن النبي ﷺ جمع الورع كله في هذه الكلمة الواحدة.",
+      "why": "لأنه قاعدة بسيطة لتنظيم الانتباه في زمن الفضول والضجيج.",
+      "takeaway": "قبل أن تتكلم أو تتدخل، اسأل: هل يعنيني هذا؟",
+      "article": "hadith-min-husn-islam-al-mar",
+      "sources": [
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: من حسن إسلام المرء تركه ما لا يعنيه (تخريج وأحكام)",
+          "url": "https://dorar.net/h/BVbLMECe?osoul=1"
+        },
+        {
+          "title": "الدرر السنية — شرح الحديث (صحيح الترمذي 2317)",
+          "url": "https://dorar.net/hadith/sharh/149025"
+        },
+        {
+          "title": "الدرر السنية — شرح الحديث (حكم السفاريني)",
+          "url": "https://dorar.net/hadith/sharh/147242"
+        },
+        {
+          "title": "موسوعة الأحاديث النبوية (HadeethEnc) — من حسن إسلام المرء",
+          "url": "https://hadeethenc.com/ar/browse/hadith/65255"
+        },
+        {
+          "title": "الدرر السنية — طريق آخر للحديث وحكم أبي حاتم عليه",
+          "url": "https://dorar.net/h/kuDW58Ov"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي",
+      "title": "قارورة عنق البجعة: تجربة أسقطت فكرة «التولد التلقائي»",
+      "status": "ثابت: التجربة ونتائجها وجائزة 1862 موثقة",
+      "body": [
+        "ظل كثيرون منذ أرسطو يعتقدون أن الحياة تتولد تلقائياً من المادة الجامدة، كالميكروبات في المرق المتروك.",
+        "فصمم لويس باستور قارورة يُغلى فيها المرق ثم يُلوى عنقها على شكل حرف S: يدخل الهواء بحرية، لكن الغبار والجراثيم تعلق في الانحناءة. فبقي المرق نقياً ما دام العنق سليماً، وفسد حين كُسر العنق أو أُميلت القارورة حتى لامس السائل الانحناءة.",
+        "ونال باستور بتجاربه جائزة ألومبير من أكاديمية العلوم في باريس سنة 1862، وشاعت معه عبارة «الحياة لا تأتي إلا من حياة»."
+      ],
+      "surprise": "الحل كان في شكل الزجاج وحده: انحناءة سمحت بالهواء ومنعت الغبار، فأسقطت حجة «الهواء الحيوي».",
+      "why": "لأن إثبات أن الجراثيم تأتي من الخارج أساس التعقيم وحفظ الغذاء والجراحة الآمنة.",
+      "takeaway": "كلما غليت ماءً لتعقيمه فأنت تطبق درس قارورة باستور.",
+      "article": "pasteur-swan-neck-flask",
+      "sources": [
+        {
+          "title": "Lumen Learning (OpenStax Microbiology) — Spontaneous Generation",
+          "url": "https://courses.lumenlearning.com/suny-microbiology/chapter/spontaneous-generation"
+        },
+        {
+          "title": "Memorial University of Newfoundland (Steven M. Carr) — Pasteur Swan-Neck Experiment",
+          "url": "https://mun.ca/biology/scarr/4270_Pasteur_experiment.html"
+        },
+        {
+          "title": "Gizmodo — That Time Louis Pasteur Won A Giant Prize For Designing A Flask",
+          "url": "https://gizmodo.com/that-time-louis-pasteur-won-a-giant-prize-for-designing-1641321197"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية",
+      "title": "النابغة الذبياني: حَكَم قبة عكاظ وصاحب الاعتذاريات",
+      "status": "ثابت في سيرته العامة، وأخبار المتجردة ومجلس عكاظ روايات أدبية",
+      "body": [
+        "زياد بن معاوية الذبياني، أبو أمامة، شاعر جاهلي عاش نحو 535–604م، ولُقب بالنابغة لأنه نبغ في الشعر دفعة واحدة وهو كبير، بحسب الأعلم الشنتمري.",
+        "كان من ندماء النعمان بن المنذر ملك الحيرة، ثم غضب عليه الملك — بسبب وصفه زوجته المتجردة في رواية، أو بسبب وشاية في رواية أخرى — ففر إلى الغساسنة، وأرسل قصائد اعتذار صارت تُعرف بالاعتذاريات.",
+        "وتروي كتب الأدب أن قبة كانت تُضرب له في سوق عكاظ، فيعرض عليه الشعراء قصائدهم ويفاضل بينهم، ومنهم الأعشى وحسان بن ثابت والخنساء."
+      ],
+      "quote": "فإنك شمسٌ والملوكُ كواكبٌ ... إذا طلعتْ لم يبدُ منهن كوكبُ — النابغة الذبياني",
+      "surprise": "قال للخنساء: «لولا أن أبا بصير أنشدني لقلت إنك أشعر الجن والإنس».",
+      "why": "لأنه يرينا الشعر الجاهلي سلطة اجتماعية تخاطب الملوك وتحكم في الأسواق.",
+      "takeaway": "«النابغة» لقب، واسمه زياد بن معاوية.",
+      "article": "al-nabigha-al-dhubyani",
+      "sources": [
+        {
+          "title": "المكتبة الشاملة — الأعلم الشنتمري، أشعار الشعراء الستة الجاهليين (ص28)",
+          "url": "https://shamela.ws/book/5449/28"
+        },
+        {
+          "title": "المكتبة الشاملة — الأعلم الشنتمري، أشعار الشعراء الستة الجاهليين (ص30)",
+          "url": "https://shamela.ws/book/5449/30"
+        },
+        {
+          "title": "Wikipedia — Al-Nabigha",
+          "url": "https://en.wikipedia.org/wiki/Al-Nabigha"
+        },
+        {
+          "title": "Encyclopaedia Britannica 1911 (StudyLight) — Nabigha Dhubyani",
+          "url": "https://www.studylight.org/encyclopedias/bri/n/nabigha-dhubyani.html"
+        },
+        {
+          "title": "الديوان — النابغة الذبياني: إني كأني لدى النعمان خبره",
+          "url": "https://www.aldiwan.net/poem2016.html"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة",
+      "title": "وليمة القرود في لوبوري: موائد تمدها مدينة تايلندية لآلاف القرود",
+      "status": "ثابت: المهرجان وموعده وبدايته سنة 1989، والأرقام تختلف بين المصادر",
+      "body": [
+        "في الأحد الأخير من نوفمبر يمد أهل مدينة لوبوري في تايلند نحو مئة طاولة مليئة بالفاكهة والخضار لقرود المكاك طويلة الذيل عند معبد فرا برانغ سام يوت الخمري.",
+        "بدأ المهرجان سنة 1989 على يد صاحب فندق محلي اسمه يونغيوث كيتواتانانوسونت، شكراً للقرود على جذب السياح، ويربطه كثيرون باحترام القرود في ملحمة «راماكين» وبطلها القرد هانومان.",
+        "لكن تكاثر القرود صار أزمة؛ فبحسب ويكيبيديا نقلاً عن رويترز، وُضع 1600 قرد في الأسر للتعقيم خلال خمسة أشهر في حملة سنة 2024."
+      ],
+      "surprise": "تقدّر المصادر طعام الوليمة بطنين أو أكثر، والقرود تشرب فيها العصير والمشروبات الغازية أيضاً.",
+      "why": "لأنه يطرح سؤالاً جاداً بثوب طريف: متى يصير تكريم الحيوان إضراراً به؟",
+      "takeaway": "مهرجان وُلد لشكر القرود، فصار جزءاً من نقاش حول كثرتها.",
+      "article": "lopburi-monkey-buffet-festival",
+      "sources": [
+        {
+          "title": "Bangkok Post — Monkey Buffet Festival in Lop Buri (photo story)",
+          "url": "https://www.bangkokpost.com/photo/323171"
+        },
+        {
+          "title": "Ripley's Believe It or Not! — Thailand's Eclectic Monkey Buffet Festival",
+          "url": "https://www.ripleys.com/stories/thailands-eclectic-monkey-buffet-festival"
+        },
+        {
+          "title": "Atlas Obscura — Monkey Buffet Festival",
+          "url": "https://atlasobscura.com/foods/monkey-buffet-festival"
+        },
+        {
+          "title": "Wikipedia — Monkey Buffet Festival",
+          "url": "https://en.wikipedia.org/wiki/Monkey_Buffet_Festival"
+        },
+        {
+          "title": "RICE Media — Of Monkeys & Men: A Precarious Truce in Lop Buri, Thailand",
+          "url": "https://www.ricemedia.co/?p=48570"
+        },
+        {
+          "title": "Deep Arrival — Lopburi Monkey Buffet Festival and the macaque shelter",
+          "url": "https://deeparrival.com/insights/food-culture/lopburi-monkey-buffet-festival-macaques-shelter/"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية",
+      "title": "عباس بن فرناس: محاولة طيران رُويت بعد سبعة قرون",
+      "status": "مختلط: العالم واختراعاته ثابتة، ومحاولة الطيران رواية متأخرة",
+      "body": [
+        "عاش عباس بن فرناس نحو 810–887م، وُلد في رندة وتوفي في قرطبة، وابتكر طريقة لقطع البلور الصخري أغنت الأندلس عن إرساله إلى مصر، وصنع ساعة مائية.",
+        "واشتهر بأنه كسا نفسه بالريش وطار مسافة ثم سقط فأصيب ظهره، لأنه نسي أن يصنع ذيلاً. لكن مصدر القصة هو المؤرخ المقري الذي كتب في القرن السابع عشر، أي بعده بنحو سبعة قرون، مستشهداً ببيت لشاعر معاصر له.",
+        "ورجّح المؤرخ لين وايت سنة 1961 وقوع المحاولة رغم ضعف الأدلة، ويحمل اسمه اليوم فوهة على القمر منذ 1976 وجسر في قرطبة منذ 2011."
+      ],
+      "surprise": "قصة الراهب الإنجليزي إيلمر الذي قفز من برج نحو 1010 تنتهي أيضاً بأنه نسي الذيل!",
+      "why": "لأن التمييز بين الموثق والمروي يحفظ لتراثنا العلمي مصداقيته.",
+      "takeaway": "ابن فرناس الحقيقي، صاحب البلور والساعة، مدهش بلا أسطورة.",
+      "article": "abbas-ibn-firnas",
+      "sources": [
+        {
+          "title": "Wikipedia — Abbas ibn Firnas",
+          "url": "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
+        },
+        {
+          "title": "AramcoWorld (Nov/Dec 2008) — Flights of Fancy on Manmade Wings",
+          "url": "https://archive.aramcoworld.com/issue/200806/flights.of.fancy.on.manmade.wings.htm"
+        },
+        {
+          "title": "El Legado Andalusí — Ibn Firnas, the longing to fly",
+          "url": "https://www.legadoandalusi.es/magazine/ibn-firnas-the-longing-to-fly-2/?lang=en"
+        },
+        {
+          "title": "Amusing Planet — Did Abbas Ibn Firnas Make History's First Flight?",
+          "url": "https://www.amusingplanet.com/2022/05/did-abbas-ibn-firnas-make-historys.html?m=0"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية",
+      "title": "كانيو كريستاليس: نهر الألوان الخمسة في كولومبيا",
+      "status": "ثابت: سبب اللون الأحمر وموسميته موثقان",
+      "body": [
+        "يجري كانيو كريستاليس نحو 100 كيلومتر في سلسلة سيرانيا دي لا ماكارينا بإقليم ميتا في كولومبيا، ويتلون قاعه في موسمه بالأحمر والأصفر والأخضر والأزرق والأسود.",
+        "والأحمر ليس من الطحالب، بل من نبتة مائية نادرة اسمها Rhyncholacis clavigera (سابقاً Macarenia clavigera) تلتصق بالصخور حيث يشتد التيار، ولا توجد إلا فيه وفي أنهار قليلة مجاورة.",
+        "ولا تتفجر الألوان إلا حين يكون منسوب الماء مناسباً بين موسمي المطر والجفاف، وذروتها بين سبتمبر ونوفمبر."
+      ],
+      "surprise": "صخور هضبة ماكارينا تكونت قبل نحو 1.2 مليار سنة، وهي امتداد لدرع غيانا القديم.",
+      "why": "لأنه يذكرنا بأن أجمل المشاهد الطبيعية قد تكون أكثرها هشاشة.",
+      "takeaway": "عند السباحة فيه يُمنع واقي الشمس حمايةً لألوانه.",
+      "article": "cano-cristales",
+      "sources": [
+        {
+          "title": "Wikipedia — Caño Cristales",
+          "url": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales"
+        },
+        {
+          "title": "Atlas Obscura — Caño Cristales",
+          "url": "https://atlasobscura.com/places/cano-cristales"
+        },
+        {
+          "title": "مكتبة الإسكندرية (SCIplanet) — Caño Cristales",
+          "url": "https://bibalex.org/SCIplanet/Article/Details?id=13559"
+        },
+        {
+          "title": "AOL News — This bizarre river in Colombia is called 'Liquid Rainbow' (2 July 2016)",
+          "url": "https://www.aol.com/news/2016-07-02-this-bizarre-river-in-colombia-is-called-liquid-rainbow-21423102.html"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "title": "أين عُثر على أقدم خبز معروف، عمره نحو 14,400 عام، صنعه صيادون وجامعو ثمار قبل ظهور الزراعة بأربعة آلاف عام على الأقل؟",
+      "options": [
+        "تشاتال هويوك في تركيا",
+        "موقع شبيقة 1 في البادية الأردنية",
+        "غوبكلي تبه في تركيا",
+        "أريحا في فلسطين"
+      ],
+      "answer": 1,
+      "explanation": "في موقع شبيقة 1 بالصحراء السوداء شمال شرق الأردن وجد فريق من جامعة كوبنهاغن وكلية لندن الجامعية بقايا متفحمة في موقدين نطوفيين، ظهرت على 24 منها خصائص الخبز المسطح المصنوع من القمح البري ودرنات نبات بري. ونُشرت الدراسة في PNAS في 16 يوليو 2018. وكانت أقدم أدلة الخبز قبلها من العصر الحجري الحديث، ومنها تشاتال هويوك.",
+      "article": "shubayqa-oldest-bread",
+      "sources": [
+        {
+          "title": "PNAS (PMC6077754) — Arranz-Otaegui et al. 2018, Archaeobotanical evidence reveals the origins of bread 14,400 years ago in northeastern Jordan",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077754"
+        },
+        {
+          "title": "UCL News — Bread predates agriculture by 4,000 years (16 July 2018)",
+          "url": "https://www.ucl.ac.uk/news/2018/jul/bread-predates-agriculture-4000-years"
+        },
+        {
+          "title": "University of Copenhagen — Archaeologists discover bread that predates agriculture by 4,000 years",
+          "url": "https://humanities.ku.dk/news/2018/archaeologists-discover-bread-that-predates-agriculture-by-4000-years"
+        },
+        {
+          "title": "Scientific American (blog) — Our 14,400-Year-Old Relationship with Bread",
+          "url": "https://www.scientificamerican.com/blog/anthropology-in-practice/our-14-400-year-old-relationship-with-bread/"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "title": "«تأثير موزارت»: الدراسة التي لم تُجرَ على أي طفل",
+      "status": "مختلف فيه: الأثر الأصلي صغير ومؤقت، والادعاء الشائع غير مثبت",
+      "body": [
+        "في 1993 نشرت مجلة Nature دراسة على 36 طالباً جامعياً استمعوا عشر دقائق إلى سوناتا لموزارت، فتحسن أداؤهم في مهمة مكانية بما يعادل 8–9 نقاط ذكاء، لكن الأثر لم يدم إلا 10–15 دقيقة.",
+        "ومع ذلك تحولت النتيجة إلى أسطورة «موزارت يرفع ذكاء الأطفال»، حتى قرر حاكم جورجيا سنة 1998 إهداء أقراص موسيقى كلاسيكية لكل مولود في الولاية.",
+        "ثم وجد تحليل تجميعي في Nature سنة 1999 شمل 16 دراسة أن أي تحسن صغير ولا يمس الذكاء العام، ولم تجد مراجعة أكبر سنة 2010 أثراً يُعتد به."
+      ],
+      "surprise": "قالت الباحثة الأصلية راوشر إن أي موسيقى ممتعة قد تحدث الأثر نفسه، فمن يكره موزارت لن يجد «تأثير موزارت».",
+      "why": "لأن القصة تعلمنا أن نسأل: على من أُجريت الدراسة؟ وماذا قاست؟ وكم دام أثرها؟",
+      "takeaway": "الدراسة الأصلية شملت طلاباً جامعيين، لا أطفالاً ولا رضعاً.",
+      "article": "mozart-effect-myth",
+      "sources": [
+        {
+          "title": "Nature (Springer) — Chabris 1999, Prelude or requiem for the 'Mozart effect'?",
+          "url": "https://link.springer.com/article/10.1038/23608"
+        },
+        {
+          "title": "NPR — Mozart Effect Was Just What We Wanted To Hear (28 June 2010)",
+          "url": "https://www.npr.org/2010/06/28/128104580/mozart-effect-was-just-what-we-wanted-to-hear"
+        },
+        {
+          "title": "McGill Office for Science and Society — The Mozart Effect",
+          "url": "https://www.mcgill.ca/oss/node/9857"
+        }
+      ]
+    }
+  ]
+}

@@ -4,9 +4,9 @@ title: قماش الكِنتي — نسيج ملوك الأشانتي الذي �
 category: arts
 subcategory: visual-arts
 keywords: [الكنتي, الأشانتي, غانا, بونوير, النسيج, أنانسي, الإيوي, Kente, Asante, Bonwire, Ewe, strip weaving, Oyokoman]
-related: [golden-stool-asante, anansi-spider-tales, al-sadu-weaving, yoruba-talking-drum-dundun]
+related: [golden-stool-asante, anansi-spider-tales, al-sadu-weaving, yoruba-talking-drum-dundun, ndebele-house-painting]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: "الكنتي نسيج غاني زاهي الألوان يُحاك في أشرطة ضيقة عرضها نحو عشرة سنتيمترات ثم تُخاط معاً. ارتبط ببلاط مملكة الأشانتي وبلدة بونوير، ولكل نقشة منه اسم ومعنى، أما قصة تعلّمه من العنكبوت فحكاية شعبية."

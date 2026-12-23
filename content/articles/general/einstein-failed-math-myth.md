@@ -4,9 +4,9 @@ title: هل رسب أينشتاين في الرياضيات؟ قصة خرافة 
 category: general
 subcategory: misconceptions
 keywords: [أينشتاين, رسوب أينشتاين في الرياضيات, ريبليز صدق أو لا تصدق, مدرسة آراو, معهد زيورخ التقني, التفاضل والتكامل, Einstein failed math myth, Ripley's Believe It or Not, Aargau, ETH Zurich]
-related: [napoleon-height-myth, goldfish-memory-myth, vikings-horned-helmets-myth, great-wall-space-myth]
+related: [napoleon-height-myth, goldfish-memory-myth, vikings-horned-helmets-myth, great-wall-space-myth, mozart-effect-myth]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: تنتشر مقولة إن أينشتاين رسب في الرياضيات، لكنها خرافة. فقد أتقن التفاضل والتكامل قبل الخامسة عشرة كما قال بنفسه سنة 1935 رداً على عمود «ريبليز صدق أو لا تصدق»، أما الامتحان الذي أخفق فيه فكان امتحان القبول في معهد زيورخ، وتفوق فيه في الرياضيات والفيزياء.

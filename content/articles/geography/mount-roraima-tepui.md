@@ -4,9 +4,9 @@ title: جبل رورايما — «العالم المفقود» على حدود
 category: geography
 subcategory: wonders
 keywords: [جبل رورايما, تيبوي, كانايما, فنزويلا, البرازيل, غيانا, البيمون, ماكونايما, إيفرارد إم ثورن, العالم المفقود, كونان دويل, Mount Roraima, tepui, Canaima National Park, The Lost World]
-related: [angel-falls, salar-de-uyuni, darien-gap, el-dorado-muisca, catatumbo-lightning, son-doong-cave, zhangjiajie-wulingyuan]
+related: [angel-falls, salar-de-uyuni, darien-gap, el-dorado-muisca, catatumbo-lightning, son-doong-cave, zhangjiajie-wulingyuan, cano-cristales]
 published: 2026-12-19
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: جبل مسطح القمة تحيط به جروف شبه عمودية، يرتفع 2,810 أمتار عند نقطة التقاء فنزويلا والبرازيل وغيانا. صخوره الرملية من أقدم صخور الأرض، وقمته معزولة منذ عشرات ملايين السنين، وأوحى بفكرة رواية «العالم المفقود» لآرثر كونان دويل.

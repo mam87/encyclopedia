@@ -4,9 +4,9 @@ title: امرؤ القيس — الملك الضليل ومعلقة «قفا ن�
 category: literature
 subcategory: arabic-poetry
 keywords: [امرؤ القيس, الملك الضليل, ذو القروح, قفا نبك, المعلقات, كندة, حجر بن الحارث, أنقرة, Imru' al-Qais, Mu'allaqa]
-related: [antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, tarafa-ibn-al-abd, zuhayr-ibn-abi-sulma, labid-ibn-rabia, al-shanfara-lamiyyat-al-arab]
+related: [antarah-ibn-shaddad, al-khansa-elegies, mutanabbi-death, tarafa-ibn-al-abd, zuhayr-ibn-abi-sulma, labid-ibn-rabia, al-shanfara-lamiyyat-al-arab, al-nabigha-al-dhubyani]
 published: 2026-12-16
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: "شاعر جاهلي من كندة، صاحب أشهر المعلقات «قفا نبك من ذكرى حبيب ومنزل»، تختلط سيرته بالروايات: مقتل أبيه، وطلب الثأر، والرحلة إلى قيصر، والحلة المسمومة، والموت في أنقرة."
