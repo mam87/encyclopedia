@@ -4,9 +4,9 @@ title: سلمان الفارسي — الباحث عن الحق من أصبها�
 category: prophets
 subcategory: companions
 keywords: [سلمان الفارسي, أبو عبد الله, أصبهان, جي, المكاتبة, الخندق, المدائن, لو كان الإيمان عند الثريا, سلمان منا أهل البيت, Salman al-Farisi, Salman the Persian]
-related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-ubayda-amin-al-umma]
+related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-ubayda-amin-al-umma, abu-dharr-al-ghifari]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: "سلمان الفارسي صحابي وُلد في قرية «جيّ» بأصبهان، وتنقّل بين الأديان والبلدان بحثاً عن الحق حتى بلغ المدينة عبداً مملوكاً، فأسلم وكاتب سيده على 300 نخلة وأربعين أوقية. ثبت فيه حديث «لو كان الإيمان عند الثريا» في الصحيحين، أما حديث «سلمان منا أهل البيت» فضعيف جداً."

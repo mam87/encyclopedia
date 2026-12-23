@@ -4,9 +4,9 @@ title: اليوم العالمي للغة العربية — لماذا 18 دي�
 category: languages
 subcategory: arabic-language
 keywords: [اليوم العالمي للغة العربية, 18 ديسمبر, القرار 3190, الجمعية العامة, الأمم المتحدة, اليونسكو, اللغات الرسمية الست, مجلس الأمن, القرار 528, الخط العربي, World Arabic Language Day, UN Arabic Language Day, resolution 3190]
-related: [ibn-muqla-proportioned-script, hindu-arabic-numerals, hangul-king-sejong, proverb-khuffay-hunayn]
+related: [ibn-muqla-proportioned-script, hindu-arabic-numerals, hangul-king-sejong, proverb-khuffay-hunayn, sibawayh-al-kitab]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: يُحتفل باليوم العالمي للغة العربية في 18 ديسمبر من كل عام، وهو اليوم الذي أصدرت فيه الجمعية العامة للأمم المتحدة سنة 1973 القرار 3190 بإدخال العربية ضمن لغاتها الرسمية ولغات العمل. ولم تكن العربية من لغات المنظمة عند تأسيسها، بل صارت سادسة لغاتها الرسمية.

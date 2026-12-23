@@ -4,7 +4,7 @@ title: إغناتس زيملفايس — الطبيب الذي طلب غسل ا�
 category: medicine
 subcategory: history-of-medicine
 keywords: [زيملفايس, غسل اليدين, حمى النفاس, فيينا, الكلور, التعقيم, Semmelweis, childbed fever, puerperal fever, chlorinated lime]
-related: [john-snow-broad-street-cholera, penicillin-discovery, carlos-chagas-disease, smallpox-eradication-ali-maow-maalin, pasteur-swan-neck-flask]
+related: [john-snow-broad-street-cholera, penicillin-discovery, carlos-chagas-disease, smallpox-eradication-ali-maow-maalin, pasteur-swan-neck-flask, landsteiner-blood-groups]
 published: 2026-12-16
 reviewed: 2026-12-23
 reliability: established

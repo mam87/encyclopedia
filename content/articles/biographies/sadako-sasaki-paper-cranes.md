@@ -4,9 +4,9 @@ title: ساداكو ساساكي — الطفلة التي طوت طيور ال�
 category: biographies
 subcategory: true-stories
 keywords: [ساداكو ساساكي, طيور الورق, سينبازورو, هيروشيما, نصب سلام الأطفال, اللوكيميا, الأوريغامي, Sadako Sasaki, paper cranes, senbazuru, Children's Peace Monument]
-related: [hachiko-loyal-dog, chiune-sugihara-visas, kintsugi-golden-repair]
+related: [hachiko-loyal-dog, chiune-sugihara-visas, kintsugi-golden-repair, hiroo-onoda]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: "كانت ساداكو ساساكي في الثانية من عمرها حين أُلقيت القنبلة الذرية على هيروشيما، وفي الثانية عشرة أصيبت باللوكيميا، فأخذت تطوي طيور الكركي الورقية أملاً في الشفاء. توفيت سنة 1955، وصار الطائر الورقي رمزاً عالمياً للسلام."

@@ -4,9 +4,9 @@ title: السيلبو غوميرو — لغة تُصفَّر بدل أن تُن�
 category: languages
 subcategory: world-languages
 keywords: [السيلبو غوميرو, لغة الصفير, لا غوميرا, جزر الكناري, الغوانش, اليونسكو, Silbo Gomero, whistled language, La Gomera]
-related: [hangul-king-sejong, hindu-arabic-numerals, yoruba-talking-drum-dundun]
+related: [hangul-king-sejong, hindu-arabic-numerals, yoruba-talking-drum-dundun, basque-language-isolate]
 published: 2026-12-13
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: السيلبو غوميرو لغة صفير تحاكي الإسبانية في جزيرة لا غوميرا بجزر الكناري، كانت تنقل الرسائل عبر الوديان العميقة لمسافة قد تبلغ خمسة كيلومترات. تُدرَّس في المدارس منذ 1999، وأدرجتها اليونسكو في قائمة التراث غير المادي عام 2009.

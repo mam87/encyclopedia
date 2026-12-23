@@ -4,9 +4,9 @@ title: دلتا أوكافانغو — نهر يموت في الصحراء لي�
 category: geography
 subcategory: wonders
 keywords: [دلتا أوكافانغو, بوتسوانا, كالاهاري, الموقع الألف, اليونسكو 2014, دلتا داخلية, الفيلة, Okavango Delta, Botswana, Kalahari]
-related: [azraq-oasis-wetland, salar-de-uyuni, lake-baikal, lake-natron, monarch-butterfly-migration, victoria-falls-mosi-oa-tunya]
+related: [azraq-oasis-wetland, salar-de-uyuni, lake-baikal, lake-natron, monarch-butterfly-migration, victoria-falls-mosi-oa-tunya, sundarbans-mangroves]
 published: 2026-12-14
-reviewed: 2026-12-21
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: دلتا أوكافانغو في بوتسوانا من الدلتاوات الداخلية القليلة في العالم التي لا تصب في بحر أو محيط، بل تتلاشى مياهها في رمال كالاهاري. وتبلغ فيضاناتها ذروتها في موسم الجفاف، وكانت عام 2014 الموقع رقم ألف في قائمة التراث العالمي.
