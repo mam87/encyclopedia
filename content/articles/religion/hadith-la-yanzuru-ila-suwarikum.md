@@ -4,9 +4,9 @@ title: حديث «إن الله لا ينظر إلى صوركم وأموالكم
 category: religion
 subcategory: hadith
 keywords: [إن الله لا ينظر إلى صوركم, التقوى ها هنا, لا تحاسدوا, أبو هريرة, صحيح مسلم 2564, أعمال القلوب, hadith, Sahih Muslim]
-related: [hadith-innama-al-amal, hadith-la-yuminu-ahadukum, hadith-al-tuhur-shatr-al-iman, hadith-al-halal-bayyin]
+related: [hadith-innama-al-amal, hadith-la-yuminu-ahadukum, hadith-al-tuhur-shatr-al-iman, hadith-al-halal-bayyin, hadith-sabaa-yuzilluhum-allah]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: "حديث صحيح رواه مسلم برقم 2564 عن أبي هريرة، يقرر أن الله لا يحاسب الناس على أشكالهم وأموالهم، بل ينظر إلى قلوبهم وأعمالهم، ويرتبط بحديث «التقوى ها هنا» في الموضع نفسه من صحيح مسلم."

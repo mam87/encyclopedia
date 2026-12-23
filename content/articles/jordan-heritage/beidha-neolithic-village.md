@@ -4,7 +4,7 @@ title: "البيضا قرب البترا: قرية عمرها تسعة آلاف 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [البيضا, سيق البارد, البترا الصغيرة, العصر الحجري الحديث, ما قبل الفخار, النطوفيون, ديانا كيركبرايد, بريان بيرد, Beidha, PPNB, Neolithic, Petra]
-related: [petra-nabataean-capital, ain-ghazal-statues, gobekli-tepe, faynan-ancient-copper, wadi-rum, shubayqa-oldest-bread]
+related: [petra-nabataean-capital, ain-ghazal-statues, gobekli-tepe, faynan-ancient-copper, wadi-rum, shubayqa-oldest-bread, jawa-black-desert-town]
 published: 2026-12-20
 reviewed: 2026-12-23
 reliability: established

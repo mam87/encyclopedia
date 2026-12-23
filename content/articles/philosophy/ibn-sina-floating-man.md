@@ -4,9 +4,9 @@ title: "«الرجل المعلّق في الهواء» — تجربة ابن س
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [ابن سينا, الرجل الطائر, الرجل المعلق في الهواء, الشفاء, كتاب النفس, الإشارات والتنبيهات, وعي الذات, النفس والبدن, ديكارت, Avicenna, Ibn Sina, Flying Man, Floating Man, thought experiment, self-awareness, Descartes]
-related: [hayy-ibn-yaqzan-ibn-tufayl, al-farabi-second-teacher, ibn-rushd-averroes, ship-of-theseus, ibn-al-haytham-optics]
+related: [hayy-ibn-yaqzan-ibn-tufayl, al-farabi-second-teacher, ibn-rushd-averroes, ship-of-theseus, ibn-al-haytham-optics, al-kindi-philosopher-of-the-arabs]
 published: 2026-12-18
-reviewed: 2026-12-19
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: تخيّل ابن سينا إنساناً خُلق دفعة واحدة معلّقاً في الهواء، لا يرى شيئاً ولا يلمس شيئاً ولا يحس بأعضائه، وسأل هل يعرف أنه موجود. تجربة ذهنية وردت في كتاب «الشفاء» و«الإشارات»، ويختلف الباحثون في تفسيرها وفي مدى شبهها بفكرة ديكارت.

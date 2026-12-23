@@ -4,9 +4,9 @@ title: جزيرة رون — حبة جوزة الطيب التي وُضعت في
 category: society
 subcategory: economy
 keywords: [جزيرة رون, جوزة الطيب, جزر باندا, الملوك, مانهاتن, أمستردام الجديدة, معاهدة بريدا 1667, ناثانيال كورتهوب, شركة الهند الشرقية الهولندية, VOC, Run Island, nutmeg, Treaty of Breda, New Amsterdam]
-related: [silk-road, potosi-cerro-rico, cacao-beans-aztec-currency, treaty-of-tordesillas]
+related: [silk-road, potosi-cerro-rico, cacao-beans-aztec-currency, treaty-of-tordesillas, tulip-mania-1637]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: جزيرة صغيرة في أرخبيل باندا الإندونيسي كانت مصدراً لجوزة الطيب، وتنازعت عليها إنجلترا وهولندا نصف قرن. وفي معاهدة بريدا سنة 1667 بقيت رون بيد الهولنديين ومانهاتن بيد الإنجليز. الحدث ثابت، أما وصفه بأنه «مقايضة» صريحة فتبسيط شائع.

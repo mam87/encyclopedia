@@ -4,9 +4,9 @@ title: بحيرة ناترون — البحيرة الحمراء القاتلة 
 category: nature
 subcategory: ecosystems
 keywords: [بحيرة ناترون, تنزانيا, النحام الصغير, الفلامنغو, بحيرة قلوية, الوادي المتصدع, Lake Natron, lesser flamingo, alkaline lake, Ramsar]
-related: [dallol-danakil, okavango-delta, lake-nyos-disaster, monarch-butterfly-migration, wadi-al-hitan-whale-valley]
+related: [dallol-danakil, okavango-delta, lake-nyos-disaster, monarch-butterfly-migration, wadi-al-hitan-whale-valley, lake-chad-shrinking]
 published: 2026-12-15
-reviewed: 2026-12-20
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: "بحيرة شديدة القلوية والحرارة في شمال تنزانيا، تتلوّن بالأحمر بفعل كائنات دقيقة محبة للملح. تبدو قاتلة لمعظم الكائنات، لكنها المكان الوحيد المنتظم لتكاثر طيور النحام الصغير في شرق أفريقيا، ويولد فيها نحو 75% من هذه الطيور في العالم."

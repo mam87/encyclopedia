@@ -4,9 +4,9 @@ title: ابن النفيس — الطبيب الدمشقي الذي وصف ال�
 category: medicine
 subcategory: history-of-medicine
 keywords: [ابن النفيس, الدورة الدموية الصغرى, شرح تشريح القانون, ابن سينا, جالينوس, هارفي, البيمارستان المنصوري]
-related: [al-sufi-fixed-stars, penicillin-discovery, john-snow-broad-street-cholera, phineas-gage]
+related: [al-sufi-fixed-stars, penicillin-discovery, john-snow-broad-street-cholera, phineas-gage, sushruta-samhita-rhinoplasty]
 published: 2026-12-12
-reviewed: 2026-12-14
+reviewed: 2026-12-23
 reliability: established
 language: ar
 summary: طبيب عربي من القرن الثالث عشر، وُلد في دمشق ومات في القاهرة. وهو أول من وصف مرور الدم من القلب إلى الرئتين ثم عودته إليه، قبل ويليام هارفي بنحو ثلاثة قرون ونصف.

@@ -4,7 +4,7 @@ title: السدو — نسيج البادية الذي حمل بيت الشَّ�
 category: arab-heritage
 subcategory: bedouin
 keywords: [السدو, النسيج البدوي, بيت الشعر, اليونسكو, الإمارات, الكويت, السعودية, قطر, Al Sadu, Bedouin weaving]
-related: [mansaf, wadi-rum, kintsugi-golden-repair, arabic-coffee-gahwa, ndebele-house-painting]
+related: [mansaf, wadi-rum, kintsugi-golden-repair, arabic-coffee-gahwa, ndebele-house-painting, henna-rituals-unesco]
 published: 2026-12-12
 reviewed: 2026-12-23
 reliability: established

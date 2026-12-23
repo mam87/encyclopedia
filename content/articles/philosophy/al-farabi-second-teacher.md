@@ -4,9 +4,9 @@ title: الفارابي — «المعلم الثاني» الذي جمع الم
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [الفارابي, المعلم الثاني, آراء أهل المدينة الفاضلة, إحصاء العلوم, كتاب الموسيقى الكبير, الفلسفة الإسلامية, al-Farabi, Alpharabius]
-related: [ibn-rushd-averroes, hayy-ibn-yaqzan-ibn-tufayl, muqaddimah-ibn-khaldun, ibn-sina-floating-man]
+related: [ibn-rushd-averroes, hayy-ibn-yaqzan-ibn-tufayl, muqaddimah-ibn-khaldun, ibn-sina-floating-man, al-kindi-philosopher-of-the-arabs]
 published: 2026-12-15
-reviewed: 2026-12-18
+reviewed: 2026-12-23
 reliability: mixed
 language: ar
 summary: أبو نصر الفارابي (نحو 870–950م) فيلسوف لُقّب بـ«المعلم الثاني» بعد أرسطو، وكتب في المنطق والسياسة، وألّف «كتاب الموسيقى الكبير» الذي تعدّه موسوعة ستانفورد أهم رسالة موسيقية في العالم الإسلامي في العصور الوسطى.

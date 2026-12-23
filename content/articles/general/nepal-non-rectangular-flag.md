@@ -4,7 +4,7 @@ title: علم نيبال — العلم الوطني الوحيد في العا�
 category: general
 subcategory: firsts
 keywords: [علم نيبال, راية مزدوجة, الهلال والشمس, الأحمر القرمزي, دستور نيبال, الملك ماهيندرا, Nepal flag, double pennon, non-rectangular flag, Rana dynasty]
-related: [france-most-time-zones, baarle-enclaves, bir-tawil]
+related: [france-most-time-zones, baarle-enclaves, bir-tawil, bhutan-gross-national-happiness]
 published: 2026-12-23
 reviewed: 2026-12-23
 reliability: established

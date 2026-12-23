@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-23",
+ "time": "23:38",
+ "edition": "طبعة المساء",
+ "number": 36,
+ "title": "وحش خرج من السينما، وبحيرة لم تختف",
+ "intro": "في مساء اليوم نزور بوتان التي كتبت السعادة في دستورها، ونعيد فحص قصة هوس التوليب في هولندا، ونتأمل حديث السبعة الذين يظلهم الله، ونتعلم كيف رمم الجراحون الهنود الأنوف قبل قرون، ونقرأ دعوة الكندي إلى قبول الحق من أين جاء، ونحضر ليلة الحناء في قائمة اليونسكو، ونتعقب التشوباكابرا إلى قاعة سينما، ونسأل هل تختفي بحيرة تشاد حقاً، ثم نختبر معرفتنا بمدينة جاوا في البادية الأردنية، ونختم بأول مؤلف يُعرف اسمه في التاريخ.",
+ "accessed": "2026-12-23",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "bhutan-gross-national-happiness",
+   "title": "بوتان: دولة كتبت «السعادة» في دستورها",
+   "status": "ثابت: المفهوم ومؤشره ونص الدستور موثقة، وتقييم نجاحه مختلف فيه",
+   "body": [
+    "في منتصف سبعينيات القرن العشرين طرح ملك بوتان الرابع جيغمي سينغي وانغتشوك فكرة «السعادة الوطنية الإجمالية»، ورأى أنها أهم من الناتج المحلي الإجمالي.",
+    "وفي 2008 نصت المادة التاسعة من الدستور على أن تسعى الدولة إلى الظروف التي تمكّن الناس من السعي إلى هذه السعادة، وتحولت لجنة التخطيط إلى «لجنة السعادة الوطنية الإجمالية».",
+    "ويُقاس المؤشر بتسعة مجالات، منها الصحة والتعليم وتوزيع الوقت والبيئة والثقافة، تتفرع إلى 33 مؤشراً. وفي استبيان 2015 ارتفعت قيمته إلى 0.756 بعد 0.743 في 2010."
+   ],
+   "surprise": "للفكرة جذر في قانون بوتاني من سنة 1729 يقول إن الحكومة التي لا تحقق السعادة لشعبها لا مبرر لوجودها.",
+   "why": "لأنها تطرح سؤالاً على كل دولة: هل يكفي الدخل وحده مقياساً للنجاح؟",
+   "takeaway": "ما نقيسه هو ما نهتم به، وبوتان اختارت أن تقيس الرفاه لا الإنتاج وحده.",
+   "sources": [
+    {
+     "title": "Asian Development Bank — Gross National Happiness in Bhutan: 12 Things to Know (2016)",
+     "url": "https://www.adb.org/news/features/gross-national-happiness-bhutan-12-things-know"
+    },
+    {
+     "title": "World Future Council (Future Policy) — Beyond GDP: Bhutan's Gross National Happiness Index",
+     "url": "https://www.futurepolicy.org/biodiversity-and-soil/bhutans-gross-national-happiness-index/"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "tulip-mania-1637",
+   "title": "هوس التوليب 1637: انهيار حقيقي وخراب مبالغ فيه",
+   "status": "ثابت: ارتفاع الأسعار وانهيارها في فبراير 1637؛ ومختلف فيه: حجم الضرر الاقتصادي",
+   "body": [
+    "بين ديسمبر 1636 وفبراير 1637 ارتفعت أسعار بصيلات التوليب في هولندا ارتفاعاً هائلاً، حتى بيع رطل من صنف «سويتسر» بـ1,100 غيلدر، أي نحو ثمن بيت لائق.",
+    "وفي أوائل فبراير 1637، بعد مزاد فاشل في هارلم، انهار السوق خلال أيام، ورفض كثير من المشترين الدفع، ثم سُويت العقود في هارلم مقابل 3.5% من ثمنها.",
+    "لكن المؤرخة آن غولدغار لم تجد في الأرشيفات إلا نحو 350 مشاركاً، أكثرهم تجار أثرياء، ولم تجد حالة إفلاس واحدة سببها التوليب وحده."
+   ],
+   "surprise": "صورة «المجتمع كله جُنّ» جاءت من كتاب تشارلز ماكاي سنة 1841، الذي اعتمد على منشورات ساخرة كتبها الوعاظ والأدباء سنة 1637.",
+   "why": "لأن القصة تُروى درساً في الفقاعات المالية، فمن المهم أن نعرف ما حدث فعلاً.",
+   "takeaway": "الأسواق قد تجن، والحكايات عنها قد تجن أكثر منها.",
+   "sources": [
+    {
+     "title": "Encyclopaedia Romana (University of Chicago) — Tulipomania",
+     "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/aconite/tulipomania.html"
+    },
+    {
+     "title": "History.com — There Never Was a Real Tulip Mania? (Dave Roos)",
+     "url": "https://www.history.com/news/tulip-mania-financial-crash-holland"
+    },
+    {
+     "title": "History Today — Tulipmania: An Overblown Crisis? (Anne Goldgar)",
+     "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-sabaa-yuzilluhum-allah",
+   "title": "سبعة يظلهم الله في ظله يوم لا ظل إلا ظله",
+   "status": "صحيح: متفق عليه — البخاري (660) ومسلم (1031) عن أبي هريرة",
+   "quote": "«سبعة يظلهم الله في ظله يوم لا ظل إلا ظله: الإمام العادل، وشاب نشأ في عبادة ربه، ورجل قلبه معلق في المساجد، ورجلان تحابا في الله اجتمعا عليه وتفرقا عليه، ورجل طلبته امرأة ذات منصب وجمال فقال: إني أخاف الله، ورجل تصدق أخفى حتى لا تعلم شماله ما تنفق يمينه، ورجل ذكر الله خالياً ففاضت عيناه» — رواه البخاري (660) ومسلم (1031)",
+   "body": [
+    "يرسم الحديث سبع صور: حاكماً عادلاً، وشاباً نشأ على العبادة، ورجلاً تعلق قلبه بالمساجد، وصديقين جمعتهما محبة الله، ورجلاً ترك الحرام خوفاً من الله رغم الإغراء، ومتصدقاً يخفي صدقته، وذاكراً بكى وحده.",
+    "ونقل الشراح عن ابن حجر أن المراد بالظل ظل العرش، لرواية سلمان عند سعيد بن منصور بإسناد حسن: «في ظل عرشه»، وأن ذكر الرجال خرج مخرج الغالب فالنساء يدخلن في هذا الفضل.",
+    "ونصّ العلماء على أن العدد ليس للحصر، ففي صحيح مسلم: «من أنظر معسراً أو وضع عنه أظله الله في ظله»."
+   ],
+   "surprise": "أكثر هذه الأعمال لا يراها الناس: صدقة السر، ودمعة الخلوة، والامتناع عن الحرام حين لا يعلم أحد.",
+   "why": "لأنه يجمع في جملة واحدة ميزان الإخلاص في الحكم والشباب والمال والعلاقات.",
+   "takeaway": "أعظم الأعمال في هذا الحديث ما يُعمل في السر.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث سبعة يظلهم الله (البخاري)",
+     "url": "https://dorar.net/hadith/sharh/6991"
+    },
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث سبعة يظلهم الله",
+     "url": "https://dorar.net/hadith/sharh/8956"
+    },
+    {
+     "title": "الدرر السنية — أصول الحديث: تخريج حديث سبعة يظلهم الله في الكتب الخمسة",
+     "url": "https://dorar.net/h/IIhrh1VM/osoul"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (HadeethEnc) — حديث سبعة يظلهم الله في ظله",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66234"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "sushruta-samhita-rhinoplasty",
+   "title": "أنف جديد من جلد الخد: جراحة هندية قديمة تعلّمها الإنجليز",
+   "status": "ثابت: الوصف في نص سوشروتا وانتقال الطريقة إلى أوروبا؛ وتقليدي: تاريخ سوشروتا نحو 600 ق.م",
+   "body": [
+    "يصف كتاب «سوشروتا سمهيتا» المنسوب إلى طبيب هندي عاش بحسب التقليد نحو 600 ق.م ترميم الأنف المقطوع: يُقص ورق نبات على قدر الجزء المفقود، ثم تُقطع من الخد شريحة جلدية تبقى متصلة لتأخذ الدم، ويوضع قصب في فتحتي الأنف للتنفس.",
+    "وكان قطع الأنف عقوبة معروفة، فتوارثت عائلات هندية هذه الجراحة، وتحولت مع الزمن إلى شريحة من الجبهة سُميت «الطريقة الهندية».",
+    "وفي 1794 نشرت مجلة لندنية قصة رجل اسمه كاوسجي استعاد أنفه بهذه الطريقة، فتمرن الجراح جوزيف كاربيو على الجثث وأجراها بنجاح في لندن سنة 1814."
+   ],
+   "surprise": "كان طلاب الجراحة في هذا التقليد يتدربون على الشق في القرع والخيار قبل أن يلمسوا مريضاً.",
+   "why": "لأن جذور الجراحة التجميلية الحديثة تمتد إلى نص طبي هندي قديم.",
+   "takeaway": "بعض أحدث العمليات تعلّمها الغرب من حرفيين في الشرق.",
+   "sources": [
+    {
+     "title": "PMC — Dave T. et al., Sushruta: The Father of Indian Surgical History (Plast Reconstr Surg Glob Open, 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000756/"
+    },
+    {
+     "title": "PMC — Shaye D.A., The history of nasal reconstruction (Curr Opin Otolaryngol Head Neck Surg, 2021)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507"
+    },
+    {
+     "title": "Hektoen International — Sushruta: the father of rhinoplasty (2024)",
+     "url": "https://hekint.org/2024/07/22/sushruta-the-father-of-rhinoplasty/"
+    },
+    {
+     "title": "ENT & Audiology News — The Indian method: Sushruta's influence on modern nasal reconstruction (2025)",
+     "url": "https://www.entandaudiologynews.com/features/history-of-ent/post/the-indian-method-sushruta-s-influence-on-modern-nasal-reconstruction"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "al-kindi-philosopher-of-the-arabs",
+   "title": "الكندي فيلسوف العرب: «لا نستحيي من الحق من أين أتى»",
+   "status": "ثابت: سيرته وكتابه «في الفلسفة الأولى»؛ والاقتباس منقول بالمعنى",
+   "body": [
+    "وُلد أبو يوسف يعقوب بن إسحاق الكندي في البصرة نحو 800م وتعلم في بغداد، ولُقب «فيلسوف العرب» لانتسابه إلى قبيلة كندة، ويُعدّ أول من سمّى نفسه فيلسوفاً في التراث العربي.",
+    "أشرف على إحدى حلقتي الترجمة الكبريين في القرن التاسع، وعلّم أحمد ابن الخليفة المعتصم، وأهدى إلى المعتصم كتابه «في الفلسفة الأولى».",
+    "وفي مقدمة الكتاب ردّ على من عاب الأخذ عن اليونان، فقال ما معناه: لا ينبغي أن نستحيي من استحسان الحق واقتنائه من أين أتى ولو من الأمم البعيدة، فلا شيء أولى بطالب الحق من الحق."
+   ],
+   "surprise": "خالف الكندي أرسطو صراحة، فاحتج بأن العالم ليس أزلياً وأن الله أوجده من العدم.",
+   "why": "لأن سؤاله عن المعرفة الوافدة ما زال يُطرح في كل عصر.",
+   "takeaway": "قيمة الفكرة في صوابها، لا في جنسية قائلها.",
+   "sources": [
+    {
+     "title": "Stanford Encyclopedia of Philosophy — Al-Kindi (Peter Adamson)",
+     "url": "https://plato.stanford.edu/ENTRIES/al-kindi/"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "henna-rituals-unesco",
+   "title": "ليلة الحناء: تراث ست عشرة دولة عربية في قائمة اليونسكو",
+   "status": "ثابت: الإدراج في ديسمبر 2024 بالقرار 19.COM 7.B.15",
+   "body": [
+    "في ديسمبر 2024 أدرجت اليونسكو «الحناء: الطقوس والممارسات الجمالية والاجتماعية» في القائمة التمثيلية للتراث غير المادي، بملف مشترك قدمته 16 دولة عربية منها الأردن وفلسطين.",
+    "تُقطف أوراق شجرة الحناء مرتين في السنة، وتُجفف وتُطحن وتُحضّر عجينة تنقش بها النساء الأيدي والأقدام وتصبغ الشعر، في الأعراس والولادات وغيرها، وتُهدى في مناسبات منها الحج.",
+    "وترافق النقش أغانٍ وأهازيج وأمثال، ويتوارثها الصغار عن الكبار بالملاحظة والتقليد والممارسة."
+   ],
+   "surprise": "حذر قرار اليونسكو نفسه من خطر «الإفراط في تسويق» الحناء تجارياً وفصلها عن سياقها.",
+   "why": "لأنها تراث تحمله النساء في البيوت أكثر مما تحمله المتاحف.",
+   "takeaway": "الحناء ليست لوناً على اليد فقط، بل أغنية وجماعة وذاكرة.",
+   "sources": [
+    {
+     "title": "UNESCO Intangible Cultural Heritage — Henna: rituals, aesthetic and social practices",
+     "url": "https://ich.unesco.org/en/RL/henna-rituals-aesthetic-and-social-practices-02116"
+    },
+    {
+     "title": "UNESCO — Decision of the Intergovernmental Committee 19.COM 7.B.15",
+     "url": "https://ich.unesco.org/en/decisions/19.COM/7.B.15"
+    },
+    {
+     "title": "The National — Henna, Nabulsi soap and Taif roses added to Unesco list (2024)",
+     "url": "https://www.thenationalnews.com/arts-culture/art-design/2024/11/29/unesco-list-arabic-coffee-henna-nabulsi-soap"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "chupacabra-legend",
+   "title": "التشوباكابرا: وحش وُلد في السينما قبل أن يولد في الحكايات",
+   "status": "غير مثبت: لا دليل على وجود الكائن؛ وأصل الوصف مرجح بتحقيق موثق",
+   "body": [
+    "في مارس 1995 انتشرت في بورتوريكو أخبار عن ماعز ميتة قيل إن دماءها امتُصت، فسُمّي الفاعل المجهول «تشوباكابرا»، أي «مصّاص الماعز».",
+    "وفي أغسطس 1995 وصفت شاهدة اسمها مادلين تولينتينو مخلوقاً على قدمين برأس بيضاوي وأشواك على الظهر، فصار وصفها الصورة الرسمية للوحش.",
+    "وبعد تحقيق دام خمس سنوات لاحظ الباحث بنجامين رادفورد أن الوصف يطابق مخلوق فيلم «Species» الذي عُرض في بورتوريكو في 7 يوليو 1995، واعترفت الشاهدة بأنها شاهدته. وأظهر تشريح الحيوانات أن دماءها لم تُمتص."
+   ],
+   "surprise": "«التشوباكابرات» التي ظهرت لاحقاً في تكساس كشفت تحاليل الحمض النووي أنها قيوط وكلاب مصابة بالجرب الشديد.",
+   "why": "لأنها تكشف كيف تولد الأساطير الحديثة من شاهد واحد وصورة في صحيفة.",
+   "takeaway": "اسأل دائماً عن الشاهد الأول، فهناك تبدأ الحكاية.",
+   "sources": [
+    {
+     "title": "Live Science — Chupacabra: Facts about the Mysterious Vampire Beast",
+     "url": "https://www.livescience.com/24036-chupacabra-facts.html"
+    },
+    {
+     "title": "Live Science — El Chupacabra Mystery Solved: Case of Mistaken Identity",
+     "url": "https://www.livescience.com/13356-el-chupacabra-mystery-solved.html"
+    },
+    {
+     "title": "Christian Science Monitor — El Chupacabra mystery origins traced to 1995 sci-fi film (2011)",
+     "url": "https://www.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film"
+    },
+    {
+     "title": "McGill Office for Science and Society — The Chupacabra (Jonathan Jarry, 2023)",
+     "url": "https://www.mcgill.ca/oss/node/9559"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "lake-chad-shrinking",
+   "title": "بحيرة تشاد: الانكماش حدث، لكنها لم تعد تختفي",
+   "status": "ثابت: الانكماش في السبعينيات والثمانينيات؛ مختلف فيه: وصف حالها اليوم",
+   "body": [
+    "في الستينيات غطت المياه المكشوفة في بحيرة تشاد نحو 25 ألف كم²، ثم انكمشت إلى أقل من ألفي كم² في الثمانينيات بعد جفاف الساحل، أي بأكثر من 90%.",
+    "لكن دراسة نشرها فريق بِن فام دوك في Scientific Reports سنة 2020، بالاعتماد على أقمار صناعية متعددة، وجدت أن مساحة البحيرة مستقرة منذ مطلع القرن، وأن مياهها الجوفية تتزايد.",
+    "ويأتي أكثر من 90% من مياهها عبر نهري شاري ولوغون، وتتقاسمها تشاد ونيجيريا والنيجر والكاميرون، وتوفر الغذاء والماء لنحو 50 مليون إنسان."
+   ],
+   "surprise": "في العصر الهولوسيني كانت البحيرة أكبر من حجمها الحالي بنحو 25 ضعفاً، وغطت نحو 350 ألف كم².",
+   "why": "لأن رقماً صحيحاً عن الثمانينيات يصبح مضللاً إذا قُدم وصفاً للحاضر.",
+   "takeaway": "الأرقام البيئية تحتاج دائماً إلى تاريخ.",
+   "sources": [
+    {
+     "title": "Scientific Reports (via PMC) — Pham-Duc et al., The Lake Chad hydrology under current climate change (2020)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7099084"
+    },
+    {
+     "title": "Mongabay — Lake Chad isn't shrinking, but climate change is causing other problems (2025)",
+     "url": "https://news.mongabay.com/2025/02/lake-chad-isnt-shrinking-but-climate-change-is-causing-other-problems/"
+    },
+    {
+     "title": "World Bank Data Blog — A shallow dive: the data behind the impacts of Lake Chad's shrinkage (2024)",
+     "url": "https://blogs.worldbank.org/en/opendata/shallow-dive--the-data-behind-the-impacts-of-lake-chad-s-shrinka"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "jawa-black-desert-town",
+   "title": "في أي منطقة من الأردن تقع أطلال جاوا، أقدم تجمع شبه حضري معروف في الأردن وصاحبة سد يوصف بأنه أقدم سد معروف في العالم؟",
+   "options": [
+    "وادي الأردن قرب أريحا",
+    "الحرة (الصحراء السوداء) في محافظة المفرق",
+    "سهول حوران قرب إربد",
+    "وادي رم جنوب الأردن"
+   ],
+   "answer": 1,
+   "explanation": "تقع جاوا في الحرة البازلتية بمحافظة المفرق شمال شرق الأردن، وتعود إلى أواخر الألف الرابع قبل الميلاد. بنى سكانها سدوداً وقنوات لجمع سيول وادي راجل، وتضع تحاليل الكربون المشع بناء سدها الأكبر بين 3500 و3400 ق.م. وقدّر منقّبها سفيند هيلمز (1972–1976) سكانها بين ثلاثة وخمسة آلاف.",
+   "sources": [
+    {
+     "title": "Wikipedia — Jawa, Jordan",
+     "url": "https://en.wikipedia.org/wiki/Jawa,_Jordan"
+    },
+    {
+     "title": "University of Oxford Podcasts — Fourth millennium colonisation of the basalt desert: Jawa and its hinterland (Bernd Müller-Neuhof, 2016)",
+     "url": "https://podcasts.ox.ac.uk/fourth-millennium-colonisation-basalt-desert-jawa-and-its-hinterland"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "enheduanna-first-named-author",
+   "title": "أول مؤلف يُعرف اسمه في التاريخ امرأة من العراق القديم",
+   "status": "ثابت: وجودها التاريخي؛ مختلف فيه: نسبة الترانيم إليها",
+   "body": [
+    "عاشت إنخيدوانا نحو 2300 ق.م، ابنةً للملك سرجون الأكدي، وكاهنةً عليا لإله القمر نانا في مدينة أور.",
+    "تُنسب إليها ترانيم سومرية تذكر فيها اسمها، منها «تمجيد إنانا»، ومجموعة «ترانيم المعابد» ذات الـ42 ترنيمة، ولذلك تُعدّ عند كثير من الباحثين أول مؤلف معروف بالاسم.",
+    "وفي 1927 عثر ليونارد وولي في أور على قرص حجري يصورها ويذكر أنها «ابنة سرجون ملك العالم». لكن نسخ ترانيمها كُتبت بعد وفاتها بنحو خمسة قرون، فاختلف الباحثون في نسبتها إليها."
+   ],
+   "surprise": "وصفت إنخيدوانا نفسها في إحدى ترانيمها بأنها «ناسجة هذا اللوح»، لا كاتبته.",
+   "why": "لأنها تعيد ترتيب صورتنا عن بدايات الأدب والتأليف.",
+   "takeaway": "أول «أنا» في الأدب المعروف قالتها كاهنة في أور.",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — Enheduanna (Joshua J. Mark)",
+     "url": "https://worldhistory.org/Enheduanna/"
+    },
+    {
+     "title": "National Geographic — Enheduanna, the princess who was the world's first known author",
+     "url": "https://www.nationalgeographic.com/history/article/enheduanna-princess-first-author"
+    },
+    {
+     "title": "EBSCO Research Starters — Enheduanna Becomes the First Named Author",
+     "url": "https://www.ebsco.com/research-starters/women-s-studies-and-feminism/enheduanna-becomes-first-named-author"
+    }
+   ]
+  }
+ ]
+}
