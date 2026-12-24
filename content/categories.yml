@@ -295,6 +295,7 @@
   en: Sports & Football
   icon: "⚽"
   subcategories:
+    - { id: barcelona, name: نادي برشلونة }
     - { id: football-history, name: تاريخ كرة القدم }
     - { id: arab-football, name: الكرة الأردنية والعربية }
     - { id: football-politics, name: كرة القدم والسياسة }

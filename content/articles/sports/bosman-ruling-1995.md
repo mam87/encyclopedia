@@ -4,7 +4,7 @@ title: "قضية بوسمان: لاعب مغمور غيّر سوق كرة الق
 category: sports
 subcategory: football-economy
 keywords: [قانون بوسمان, جان مارك بوسمان, محكمة العدل الأوروبية, انتقال حر, سوق الانتقالات, Bosman ruling, Free transfer]
-related: [dick-kerr-ladies-fa-ban-1921, football-laws-1863, tulip-mania-1637]
+related: [dick-kerr-ladies-fa-ban-1921, football-laws-1863, tulip-mania-1637, messi-barcelona-records]
 published: 2026-12-24
 reviewed: 2026-12-24
 reliability: established

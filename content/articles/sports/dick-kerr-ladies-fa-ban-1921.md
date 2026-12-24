@@ -4,7 +4,7 @@ title: "سيدات «ديك، كير»: ملأن ملعباً بـ53 ألف مت
 category: sports
 subcategory: football-history
 keywords: [كرة القدم النسائية, ديك كير ليديز, غوديسون بارك, الاتحاد الإنجليزي, حظر 1921, Dick Kerr Ladies, Women's football]
-related: [football-laws-1863, bosman-ruling-1995, jesse-owens-berlin-1936]
+related: [football-laws-1863, bosman-ruling-1995, jesse-owens-berlin-1936, barcelona-femeni]
 published: 2026-12-24
 reviewed: 2026-12-24
 reliability: established
