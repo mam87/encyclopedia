@@ -1,4 +1,4 @@
-# أقسام المكتبة (30 قسماً). يمكن إضافة أقسام وفروع جديدة بلا حدّ:
+# أقسام المكتبة (31 قسماً). يمكن إضافة أقسام وفروع جديدة بلا حدّ:
 # أضف عنصراً جديداً بمعرّف (id) لاتيني فريد، ثم استعمله في حقل category للمقالات.
 # تنبيه: لا تغيّر معرّف قسم موجود، لأن عنوان صفحته (/c/<id>/) منشور.
 
@@ -289,3 +289,16 @@
     - { id: firsts, name: أوائل وأرقام قياسية }
     - { id: everyday, name: أصل الأشياء اليومية }
     - { id: misconceptions, name: مفاهيم خاطئة شائعة }
+
+- id: sports
+  name: الرياضة وكرة القدم
+  en: Sports & Football
+  icon: "⚽"
+  subcategories:
+    - { id: football-history, name: تاريخ كرة القدم }
+    - { id: arab-football, name: الكرة الأردنية والعربية }
+    - { id: football-politics, name: كرة القدم والسياسة }
+    - { id: football-economy, name: اقتصاد كرة القدم }
+    - { id: sport-science, name: علم الرياضة ونفسيتها }
+    - { id: olympics, name: الأولمبياد وألعاب القوى }
+    - { id: ancient-sports, name: رياضات قديمة وتراثية }
