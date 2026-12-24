@@ -4,9 +4,9 @@ title: ابن بطوطة — الرحالة الذي خرج حاجاً وعاد 
 category: personalities
 subcategory: travelers
 keywords: [ابن بطوطة, الرحلة, تحفة النظار, طنجة, ابن جزي, أبو عنان المريني, Ibn Battuta]
-related: [mansa-musa, muqaddimah-ibn-khaldun, zheng-he-treasure-voyages, cervantes-captive-in-algiers, al-idrisi-tabula-rogeriana, hejaz-railway, basho-oku-no-hosomichi, ibn-fadlan-volga-journey]
+related: [mansa-musa, muqaddimah-ibn-khaldun, zheng-he-treasure-voyages, cervantes-captive-in-algiers, al-idrisi-tabula-rogeriana, hejaz-railway, basho-oku-no-hosomichi, ibn-fadlan-volga-journey, sinbad-the-sailor]
 published: 2026-12-12
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: رحالة مغربي من طنجة (1304–1368/69 تقريباً). خرج للحج سنة 1325، فتحولت رحلته إلى أسفار امتدت نحو ثلاثين عاماً في أفريقيا وآسيا وأوروبا، ثم أملى أخبارها في كتاب «الرحلة».

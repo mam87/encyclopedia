@@ -4,9 +4,9 @@ title: قلعة مكاور (ماخيروس) — حصن هيرودس المطل �
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [مكاور, ماخيروس, هيرودس, هيرودس أنتيباس, يوحنا المعمدان, يحيى بن زكريا, يوسيفوس, البحر الميت, مادبا, Machaerus, Mukawir, Herod, John the Baptist, Josephus]
-related: [al-maghtas-baptism-site, mount-nebo, madaba-mosaic-map, dead-sea, umm-ar-rasas-kastron-mefaa]
+related: [al-maghtas-baptism-site, mount-nebo, madaba-mosaic-map, dead-sea, umm-ar-rasas-kastron-mefaa, hammamat-main-hot-springs]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "على تلة شرق البحر الميت قرب قرية مكاور الأردنية تقوم أطلال ماخيروس، حصن أسسه الحشمونيون نحو 90 ق.م، وجعله هيرودس الكبير قصراً ملكياً، ودمّره الرومان في شتاء 71/72م. ويذكر المؤرخ يوسيفوس أن هيرودس أنتيباس سجن يوحنا المعمدان فيه وقتله."

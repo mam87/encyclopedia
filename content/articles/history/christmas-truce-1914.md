@@ -4,9 +4,9 @@ title: هدنة عيد الميلاد 1914 — حين خرج الأعداء من
 category: history
 subcategory: modern
 keywords: [هدنة عيد الميلاد, الحرب العالمية الأولى, الجبهة الغربية, بلوغستيرت, الأرض الحرام, كرة القدم, Christmas Truce 1914, Western Front, No Man's Land]
-related: [krampus, anglo-zanzibar-war, shackleton-endurance, chiune-sugihara-visas]
+related: [krampus, anglo-zanzibar-war, shackleton-endurance, chiune-sugihara-visas, silent-night-stille-nacht]
 published: 2026-12-13
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: في عيد الميلاد عام 1914 توقف القتال في أجزاء من الجبهة الغربية، وخرج جنود بريطانيون وألمان إلى الأرض الحرام يتبادلون الهدايا ويدفنون قتلاهم. الهدنة ثابتة تاريخياً، أما «مباراة كرة القدم الكبرى» فمبالغة، والثابت مباريات عفوية صغيرة.

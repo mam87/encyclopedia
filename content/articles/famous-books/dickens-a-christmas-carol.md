@@ -4,7 +4,7 @@ title: «ترنيمة عيد الميلاد» لديكنز — كتاب كتبه
 category: famous-books
 subcategory: world-classics
 keywords: [ترنيمة عيد الميلاد, تشارلز ديكنز, سكروج, جون ليتش, تشابمان وهول, A Christmas Carol, Charles Dickens, "1843"]
-related: [gutenberg-bible, jolabokaflod-iceland, christmas-truce-1914, achebe-things-fall-apart]
+related: [gutenberg-bible, jolabokaflod-iceland, christmas-truce-1914, achebe-things-fall-apart, silent-night-stille-nacht]
 published: 2026-12-24
 reviewed: 2026-12-24
 reliability: established

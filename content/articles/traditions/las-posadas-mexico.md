@@ -4,9 +4,9 @@ title: لاس بوساداس — تسع ليالٍ يطرق فيها المكس�
 category: traditions
 subcategory: ceremonies
 keywords: [لاس بوساداس, المكسيك, عيد الميلاد, 16 ديسمبر, أكولمان, البينياتا, البونتشي, أمريكا اللاتينية, Las Posadas, Mexico, piñata, Acolman]
-related: [dia-de-muertos, tio-de-nadal, saint-lucia-day-sweden, noche-de-rabanos-oaxaca, wigilia-empty-place-poland, simbang-gabi-philippines, poinsettia-legend-nochebuena]
+related: [dia-de-muertos, tio-de-nadal, saint-lucia-day-sweden, noche-de-rabanos-oaxaca, wigilia-empty-place-poland, simbang-gabi-philippines, poinsettia-legend-nochebuena, silent-night-stille-nacht]
 published: 2026-12-16
-reviewed: 2026-12-19
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "تقليد مكسيكي يمتد تسع ليالٍ من 16 إلى 24 ديسمبر، يعيد فيه الناس تمثيل بحث مريم ويوسف عن مأوى في بيت لحم، بمواكب وأغانٍ متبادلة بين من في الخارج ومن في الداخل، وينتهي كل مساء بالبينياتا والطعام. تُنسب بدايته إلى رهبان أوغسطينيين في أواخر القرن السادس عشر."

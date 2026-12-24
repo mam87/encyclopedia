@@ -4,9 +4,9 @@ title: سور خوانا إينيس دي لا كروث — الراهبة الت
 category: personalities
 subcategory: scholars
 keywords: [سور خوانا, خوانا إينيس دي لا كروث, إسبانيا الجديدة, المكسيك, الحلم الأول, الرد على الأخت فيلوتيا, تعليم المرأة, الملهمة العاشرة, Sor Juana Inés de la Cruz, Primero sueño, Respuesta a Sor Filotea, New Spain]
-related: [cervantes-captive-in-algiers, tale-of-genji, fatima-al-fihri-qarawiyyin, ruben-dario-modernismo]
+related: [cervantes-captive-in-algiers, tale-of-genji, fatima-al-fihri-qarawiyyin, ruben-dario-modernismo, gabriela-mistral]
 published: 2026-12-18
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: طفلة عصامية من قرية مكسيكية صارت أعلم أهل زمانها في إسبانيا الجديدة، فأدهشت نحو أربعين عالماً امتحنوها، ثم دخلت الدير لتتفرغ للقراءة والكتابة، وكتبت سنة 1691 دفاعاً شهيراً عن حق المرأة في التعلم، قبل أن تبيع مكتبتها وتموت في وباء سنة 1695.

@@ -4,9 +4,9 @@ title: الإدريسي و«نزهة المشتاق» — خريطة عربية 
 category: personalities
 subcategory: scholars
 keywords: [الإدريسي, نزهة المشتاق في اختراق الآفاق, روجر الثاني, صقلية, باليرمو, الخرائط, الأقاليم السبعة, al-Idrisi, Tabula Rogeriana, Roger II, Sicily]
-related: [ibn-battuta, zheng-he-treasure-voyages, treaty-of-tordesillas, ibn-fadlan-volga-journey]
+related: [ibn-battuta, zheng-he-treasure-voyages, treaty-of-tordesillas, ibn-fadlan-volga-journey, al-khwarizmi-algorithm-algebra]
 published: 2026-12-14
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: في بلاط الملك النورماني روجر الثاني في صقلية أنجز الجغرافي المغربي الأندلسي محمد الإدريسي عام 1154 كتاب «نزهة المشتاق في اختراق الآفاق» مع خريطة للعالم وسبعين خريطة جزئية، وجعل الجنوب في أعلاها، فصار عمله من أهم آثار الجغرافيا في العصور الوسطى.

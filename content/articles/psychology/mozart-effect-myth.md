@@ -4,9 +4,9 @@ title: «تأثير موزارت» — هل يجعلك الاستماع إلى �
 category: psychology
 subcategory: cognition
 keywords: [تأثير موزارت, موزارت, الذكاء, الاستدلال المكاني, راوشر, شابريس, التحليل التجميعي, Mozart effect, Rauscher Shaw Ky 1993, Chabris 1999, Pietschnig 2010, spatial reasoning]
-related: [dunning-kruger-effect, einstein-failed-math-myth, hawthorne-effect, marshmallow-test]
+related: [dunning-kruger-effect, einstein-failed-math-myth, hawthorne-effect, marshmallow-test, ebbinghaus-forgetting-curve]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: disputed
 language: ar
 summary: في 1993 نشرت مجلة Nature دراسة على 36 طالباً جامعياً وجدت تحسناً مؤقتاً في مهمة مكانية بعد عشر دقائق من الاستماع إلى سوناتا لموزارت، فتحولت سريعاً إلى أسطورة «موزارت يرفع ذكاء الأطفال»، ثم بيّنت مراجعات لاحقة أن الأثر صغير ومؤقت ولا يخص موزارت.

@@ -4,9 +4,9 @@ title: خريطة مادبا الفسيفسائية — أقدم خريطة لل
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [خريطة مادبا, فسيفساء مادبا, كنيسة القديس جورجيوس, مادبا, القدس, البحر الميت, نهر الأردن, الكاردو, كنيسة القيامة, Madaba Map, Madaba mosaic, St George church]
-related: [jerash-gerasa, dead-sea, mesha-stele, umm-al-jimal, al-maghtas-baptism-site, umm-ar-rasas-kastron-mefaa, mount-nebo]
+related: [jerash-gerasa, dead-sea, mesha-stele, umm-al-jimal, al-maghtas-baptism-site, umm-ar-rasas-kastron-mefaa, mount-nebo, hammamat-main-hot-springs]
 published: 2026-12-13
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: خريطة مادبا فسيفساء على أرضية كنيسة القديس جورجيوس في مادبا بالأردن، صُنعت في النصف الثاني من القرن السادس الميلادي، وهي أقدم خريطة معروفة للأرض المقدسة. تتوسطها القدس، وقد ساعدت علماء الآثار على تحديد مواقع معالم المدينة القديمة.

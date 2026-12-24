@@ -4,9 +4,9 @@ title: الغيريوول — مسابقة جمال يتزيّن فيها الر
 category: traditions
 subcategory: ceremonies
 keywords: [الغيريوول, الوودابي, الفولاني, النيجر, تشاد, إن غال, رقصة الياكي, مسابقة جمال الرجال, Gerewol, Guérewol, Wodaabe, Yaake]
-related: [el-colacho-baby-jumping, dia-de-muertos, lake-chad-shrinking]
+related: [el-colacho-baby-jumping, dia-de-muertos, lake-chad-shrinking, naadam-mongolia]
 published: 2026-12-12
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: في نهاية موسم المطر يجتمع رعاة الوودابي في النيجر وتشاد في مهرجان «الغيريوول»، حيث يتزيّن الشبان ويرقصون ساعات طويلة في صف واحد، بينما تختار الفتيات أجملهم. وهو مناسبة للتعارف والزواج، ومرآة لقيم شعب بدوي يقدّس الجمال والحياء معاً.

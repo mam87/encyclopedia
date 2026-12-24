@@ -4,9 +4,9 @@ title: مدينة المنصور المدوّرة — بغداد التي وُل
 category: islamic-history
 subcategory: abbasid
 keywords: [بغداد, المدينة المدورة, أبو جعفر المنصور, مدينة السلام, دار السلام, القبة الخضراء, اليعقوبي, الدولة العباسية, Round City of Baghdad, al-Mansur, Madinat al-Salam, Abbasid]
-related: [samarra-abbasid-capital, humayma-abbasid-cradle, battle-of-talas, abul-abbas-elephant-charlemagne, akbar-mughal-emperor]
+related: [samarra-abbasid-capital, humayma-abbasid-cradle, battle-of-talas, abul-abbas-elephant-charlemagne, akbar-mughal-emperor, sinbad-the-sailor, al-khwarizmi-algorithm-algebra]
 published: 2026-12-21
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "بدأ الخليفة العباسي أبو جعفر المنصور بناء بغداد سنة 762م على شكل دائرة محصنة بسورين وخندق وأربعة أبواب، يتوسطها قصره والمسجد الجامع. اكتمل البناء نحو 766–767م، ويُقدَّر قطرها بنحو كيلومترين، ولم يبق منها اليوم شيء ظاهر فوق الأرض."

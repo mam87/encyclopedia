@@ -4,9 +4,9 @@ title: ابن الهيثم وكتاب المناظر — حين خرج الضو�
 category: discoveries
 subcategory: muslim-inventors
 keywords: [ابن الهيثم, الحسن بن الهيثم, الحازن, كتاب المناظر, البصريات, الغرفة المظلمة, الكاميرا المظلمة, الحاكم بأمر الله, De Aspectibus, Alhazen, Ibn al-Haytham, Book of Optics, camera obscura]
-related: [ibn-sina-floating-man, al-jazari-mechanical-devices, al-sufi-fixed-stars, ibn-al-nafis-pulmonary-circulation]
+related: [ibn-sina-floating-man, al-jazari-mechanical-devices, al-sufi-fixed-stars, ibn-al-nafis-pulmonary-circulation, jagadish-chandra-bose]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: عالم وُلد في البصرة سنة 965م، وكتب «كتاب المناظر» في سبعة مجلدات، فشرح أن الرؤية تحدث بضوء ينعكس من الأشياء إلى العين، واستعمل الغرفة المظلمة ليثبت أن الضوء يسير في خطوط مستقيمة. علمه ثابت، أما تفاصيل سيرته، كقصة تظاهره بالجنون، فمختلف فيها.

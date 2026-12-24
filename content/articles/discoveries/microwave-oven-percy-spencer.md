@@ -4,9 +4,9 @@ title: فرن الميكروويف — قطعة شوكولاتة ذابت في �
 category: discoveries
 subcategory: inventions
 keywords: [الميكروويف, فرن الموجات الدقيقة, بيرسي سبنسر, رايثيون, المغنطرون, الرادار, رادارينج, Percy Spencer, microwave oven, Raytheon, magnetron, Radarange]
-related: [velcro-george-de-mestral, penicillin-discovery, rontgen-x-rays]
+related: [velcro-george-de-mestral, penicillin-discovery, rontgen-x-rays, jagadish-chandra-bose]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "اخترع المهندس الأمريكي بيرسي سبنسر فرن الميكروويف بعد أن لاحظ أن موجات المغنطرون، قلب أجهزة الرادار، تسخّن الطعام. قُدّمت براءة الاختراع في 8 أكتوبر 1945، وكان أول فرن تجاري بطول إنسان ووزن نحو 340 كيلوغراماً."

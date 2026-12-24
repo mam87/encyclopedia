@@ -4,9 +4,9 @@ title: زيمبابوي العظمى — مدينة حجرية بلا ملاط �
 category: history
 subcategory: empires
 keywords: [زيمبابوي العظمى, الشونا, السور العظيم, طيور الحجر الصابوني, تجارة الذهب, كيلوا, Great Zimbabwe, Shona]
-related: [mansa-musa, sundiata-epic, queen-nzinga-ndongo, mohenjo-daro]
+related: [mansa-musa, sundiata-epic, queen-nzinga-ndongo, mohenjo-daro, meroe-kush-pyramids]
 published: 2026-12-15
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: زيمبابوي العظمى مدينة حجرية في جنوب أفريقيا بُنيت ابتداءً من القرن الحادي عشر وازدهرت بين نحو 1300 و1450م، وجدرانها مرصوفة بالغرانيت دون ملاط. نسبها المستعمرون خطأً إلى أجانب، وصارت رمزاً وطنياً سُمّيت باسمه دولة زيمبابوي عام 1980.

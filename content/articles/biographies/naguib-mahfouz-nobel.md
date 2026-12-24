@@ -4,9 +4,9 @@ title: نجيب محفوظ — موظف القاهرة الذي حمل الرو�
 category: biographies
 subcategory: lives
 keywords: [نجيب محفوظ, جائزة نوبل للآداب 1988, الثلاثية, بين القصرين, أولاد حارتنا, زقاق المدق, الرواية العربية, Naguib Mahfouz, Nobel Prize in Literature, Cairo Trilogy]
-related: [rabindranath-tagore, achebe-things-fall-apart, aladdin-hanna-diyab, ahmed-shawqi-prince-of-poets]
+related: [rabindranath-tagore, achebe-things-fall-apart, aladdin-hanna-diyab, ahmed-shawqi-prince-of-poets, gabriela-mistral]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "نجيب محفوظ (1911–2006) روائي مصري، وأول كاتب لغته الأم العربية يفوز بجائزة نوبل للآداب سنة 1988. عمل موظفاً حكومياً حتى 1972، وكتب أكثر من ثلاثين رواية ومئات القصص، أشهرها ثلاثية القاهرة."

@@ -4,9 +4,9 @@ title: علاء الدين وعلي بابا — حكايات «يتيمة» ر�
 category: folklore
 subcategory: folk-tales
 keywords: [علاء الدين, علي بابا, ألف ليلة وليلة, حنا دياب, أنطوان غالان, الحكايات اليتيمة, مخطوطة غالان, هزار أفسانه, Aladdin, Hanna Diyab, Antoine Galland, orphan tales]
-related: [juha-and-nasreddin, anansi-spider-tales, cervantes-captive-in-algiers, kalila-wa-dimna, sirat-sayf-ibn-dhi-yazan, alf-layla-oldest-fragment]
+related: [juha-and-nasreddin, anansi-spider-tales, cervantes-captive-in-algiers, kalila-wa-dimna, sirat-sayf-ibn-dhi-yazan, alf-layla-oldest-fragment, sinbad-the-sailor]
 published: 2026-12-13
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: أشهر حكايات «ألف ليلة وليلة» في العالم، علاء الدين وعلي بابا، لا توجد في أقدم مخطوطاتها العربية. فقد سمعها المستشرق الفرنسي أنطوان غالان سنة 1709 في باريس من شاب ماروني من حلب اسمه حنا دياب، ونشرها دون أن يذكر اسمه.

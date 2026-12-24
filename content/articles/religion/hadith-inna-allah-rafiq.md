@@ -4,7 +4,7 @@ title: حديث «إن الله رفيق يحب الرفق» — اللين خُ
 category: religion
 subcategory: hadith
 keywords: [إن الله رفيق يحب الرفق, الرفق, العنف, عائشة, صحيح مسلم 2593, صحيح البخاري 6927, الأدب المفرد, kindness, gentleness, hadith, Sahih Muslim]
-related: [hadith-la-taghdab, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-ahabb-al-amal-adwamuha, hadith-ma-naqasat-sadaqa]
+related: [hadith-la-taghdab, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-ahabb-al-amal-adwamuha, hadith-ma-naqasat-sadaqa, hadith-man-la-yarham-la-yurham]
 published: 2026-12-22
 reviewed: 2026-12-24
 reliability: established

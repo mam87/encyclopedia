@@ -4,9 +4,9 @@ title: رابندرانات طاغور — شاعر البنغال الذي كت
 category: literature
 subcategory: world-literature
 keywords: [طاغور, رابندرانات طاغور, جيتانجالي, جائزة نوبل للآداب 1913, شانتينيكيتان, فيسفا بهاراتي, جانا غانا مانا, آمار شونار بانغلا, Rabindranath Tagore, Gitanjali, Nobel Prize 1913]
-related: [pushkin-gannibal-african-ancestor]
+related: [pushkin-gannibal-african-ancestor, jagadish-chandra-bose, gabriela-mistral]
 published: 2026-12-13
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: رابندرانات طاغور (1861–1941) شاعر بنغالي فاز بجائزة نوبل للآداب عام 1913، وكان أول فائز بها من خارج أوروبا. كتب النشيدين الوطنيين للهند وبنغلاديش، وتخلى عن لقب الفروسية البريطاني احتجاجاً على مذبحة أمريتسار.

@@ -4,9 +4,9 @@ title: اختبار حلوى المارشميلو — هل يتنبأ صبر ط�
 category: psychology
 subcategory: cognition
 keywords: [اختبار المارشميلو, تأجيل الإشباع, والتر ميشيل, ضبط النفس, إعادة التجربة, Marshmallow test, delay of gratification, Walter Mischel, Tyler Watts, replication]
-related: [dunning-kruger-effect, hawthorne-effect, miller-magical-number-seven, stroop-effect, mozart-effect-myth]
+related: [dunning-kruger-effect, hawthorne-effect, miller-magical-number-seven, stroop-effect, mozart-effect-myth, ebbinghaus-forgetting-curve]
 published: 2026-12-21
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "في ستينيات القرن العشرين خيّر الباحث والتر ميشيل أطفالاً في روضة بجامعة ستانفورد بين حلوى واحدة الآن واثنتين بعد الانتظار، وربطت متابعات لاحقة الصبر بنتائج دراسية أفضل. لكن دراسة كبيرة سنة 2018 وجدت العلاقة أضعف بكثير، وأن معظمها يتلاشى بعد احتساب خلفية الأسرة والقدرات المبكرة."

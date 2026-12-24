@@ -4,9 +4,9 @@ title: محمية الموجب — أخفض محمية طبيعية على وج�
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [وادي الموجب, محمية الموجب, محمية المحيط الحيوي, البحر الميت, الوعل النوبي, الأردن, Wadi Mujib, Mujib Biosphere Reserve]
-related: [dead-sea, azraq-oasis-wetland, wadi-rum, dana-biosphere-reserve]
+related: [dead-sea, azraq-oasis-wetland, wadi-rum, dana-biosphere-reserve, hammamat-main-hot-springs]
 published: 2026-12-15
-reviewed: 2026-12-19
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: تمتد محمية الموجب من شاطئ البحر الميت، نحو 400 متر تحت سطح البحر، إلى مرتفعات تبلغ 900 متر. أُنشئت عام 1987، وتوصف بأنها أخفض محمية طبيعية في العالم، وانضمت إلى الشبكة العالمية لمحميات المحيط الحيوي التابعة لليونسكو في 1 يوليو 2011.

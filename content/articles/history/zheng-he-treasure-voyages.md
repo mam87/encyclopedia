@@ -4,9 +4,9 @@ title: تشنغ خه — الأميرال المسلم الذي قاد أكبر 
 category: history
 subcategory: medieval
 keywords: [تشنغ خه, ما خه, أسطول الكنوز, سلالة مينغ, يونغلي, كاليكوت, ماليندي, الزرافة, Zheng He, Treasure voyages]
-related: [ibn-battuta, silk-road, mongol-invasions-of-japan-kamikaze, treaty-of-tordesillas]
+related: [ibn-battuta, silk-road, mongol-invasions-of-japan-kamikaze, treaty-of-tordesillas, sinbad-the-sailor]
 published: 2026-12-12
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: بين 1405 و1433 قاد تشنغ خه، وهو صبي مسلم من يونان أُسر ثم صار من رجال البلاط الصيني، سبع رحلات بحرية ضخمة بلغت الهند والخليج وسواحل شرق أفريقيا، ثم توقفت الرحلات فجأة وتفكك الأسطول.

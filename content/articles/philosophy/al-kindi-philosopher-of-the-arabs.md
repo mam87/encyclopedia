@@ -4,9 +4,9 @@ title: الكندي «فيلسوف العرب» — الحق يُقبل من أ�
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [الكندي, يعقوب بن إسحاق الكندي, فيلسوف العرب, الفلسفة الأولى, المعتصم, حركة الترجمة, بيت الحكمة, al-Kindi, philosopher of the Arabs, On First Philosophy, falsafa]
-related: [al-farabi-second-teacher, ibn-sina-floating-man, ibn-rushd-averroes, al-ghazali-tahafut-al-falasifa, hindu-arabic-numerals]
+related: [al-farabi-second-teacher, ibn-sina-floating-man, ibn-rushd-averroes, al-ghazali-tahafut-al-falasifa, hindu-arabic-numerals, al-khwarizmi-algorithm-algebra]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "أبو يوسف يعقوب بن إسحاق الكندي (نحو 800–870م) أول من عرّف نفسه فيلسوفاً في التراث العربي، ولُقّب «فيلسوف العرب». أشرف على حلقة من المترجمين في بغداد، وكتب «في الفلسفة الأولى» للخليفة المعتصم، ودافع فيه عن قبول الحق من أي أمة جاء."
