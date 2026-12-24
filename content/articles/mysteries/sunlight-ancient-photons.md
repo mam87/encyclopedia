@@ -4,7 +4,7 @@ title: "ضوء الشمس على وجهك: ثماني دقائق في الفضا
 category: mysteries
 subcategory: unusual
 keywords: [ضوء الشمس, الفوتون, نواة الشمس, الاندماج النووي, السير العشوائي, ثماني دقائق, NASA, photon random walk, solar core, sunlight]
-related: [saturn-floats-on-water, voyager-1, december-solstice-perihelion, venus-day-longer-than-year, henrietta-leavitt-cepheids, cosmic-microwave-background-discovery]
+related: [saturn-floats-on-water, voyager-1, december-solstice-perihelion, venus-day-longer-than-year, henrietta-leavitt-cepheids, cosmic-microwave-background-discovery, cecilia-payne-stars-hydrogen]
 published: 2026-12-20
 reviewed: 2026-12-24
 reliability: mixed

@@ -4,9 +4,9 @@ title: «لا يورونا» — المرأة الباكية التي تجوب �
 category: folklore
 subcategory: folk-tales
 keywords: [لا يورونا, المرأة الباكية, المكسيك, سيواكواتل, ساهاغون, المخطوطة الفلورنسية, مالينتشي, شوتشيميلكو, يوم الموتى, La Llorona, Weeping Woman, Cihuacoatl, Florentine Codex, La Malinche, Xochimilco]
-related: [dia-de-muertos, axolotl-xochimilco, baba-yaga, las-posadas-mexico, chupacabra-legend]
+related: [dia-de-muertos, axolotl-xochimilco, baba-yaga, las-posadas-mexico, chupacabra-legend, saci-perere-brazil]
 published: 2026-12-18
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: legend
 language: ar
 summary: «لا يورونا» شبح امرأة تبكي ليلاً قرب الأنهار والقنوات بحثاً عن أطفالها الذين أغرقتهم، وهي من أشهر حكايات المكسيك وأمريكا اللاتينية. يربطها بعض الباحثين بنذير «المرأة الباكية» في المخطوطة الفلورنسية وبالإلهة سيواكواتل، ويرى آخرون جذورها في الحكايات الأوروبية، والأرجح أنها مزيج من الاثنين.

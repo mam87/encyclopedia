@@ -4,9 +4,9 @@ title: الجاحظ — بائع السمك الذي صار إمام البيا�
 category: personalities
 subcategory: scholars
 keywords: [الجاحظ, عمرو بن بحر, كتاب الحيوان, البخلاء, البيان والتبيين, البصرة, المعتزلة, Al-Jahiz, Kitab al-Hayawan, Book of Animals]
-related: [abu-al-ala-al-maarri, samarra-abbasid-capital, kalila-wa-dimna, maqamat-al-hamadhani]
+related: [abu-al-ala-al-maarri, samarra-abbasid-capital, kalila-wa-dimna, maqamat-al-hamadhani, lisan-al-arab-ibn-manzur]
 published: 2026-12-14
-reviewed: 2026-12-15
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: أبو عثمان عمرو بن بحر الجاحظ (نحو 776–868/869م) أديب بصري من كبار كتّاب العصر العباسي، صاحب «الحيوان» و«البيان والتبيين» و«البخلاء». يُنسب إليه أنه سبق داروين إلى نظرية التطور، وهي مبالغة يرفضها مؤرخو العلم، كما أن قصة موته تحت كتبه رواية متأخرة.

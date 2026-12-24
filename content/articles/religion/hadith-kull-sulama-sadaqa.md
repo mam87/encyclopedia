@@ -4,7 +4,7 @@ title: حديث «كل سلامى من الناس عليه صدقة» — شكر
 category: religion
 subcategory: hadith
 keywords: [كل سلامى عليه صدقة, الكلمة الطيبة صدقة, إماطة الأذى عن الطريق, صلاة الضحى, أبو هريرة, صحيح البخاري, صحيح مسلم, hadith, charity, sadaqa]
-related: [hadith-al-muslim-man-salima, hadith-kataba-al-ihsan, hadith-inna-allah-tayyib, hadith-kalimatan-khafifatan, hadith-ma-naqasat-sadaqa]
+related: [hadith-al-muslim-man-salima, hadith-kataba-al-ihsan, hadith-inna-allah-tayyib, hadith-kalimatan-khafifatan, hadith-ma-naqasat-sadaqa, hadith-la-tahqiranna-min-al-maruf]
 published: 2026-12-19
 reviewed: 2026-12-24
 reliability: established

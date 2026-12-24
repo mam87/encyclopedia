@@ -4,9 +4,9 @@ title: راني جانسي لاكشمي باي — ملكة رفضت أن تسل
 category: world-leaders
 subcategory: kings
 keywords: [راني جانسي, لاكشمي باي, مانيكارنيكا, جانسي, ثورة 1857, مبدأ السقوط, دالهوزي, هيو روز, غواليور, Rani of Jhansi, Lakshmibai, Doctrine of Lapse, Indian Rebellion 1857]
-related: [queen-nzinga-ndongo, hatshepsut, ashoka-kalinga-edicts, akbar-mughal-emperor]
+related: [queen-nzinga-ndongo, hatshepsut, ashoka-kalinga-edicts, akbar-mughal-emperor, wu-zetian-female-emperor]
 published: 2026-12-19
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: وصيّة على عرش إمارة جانسي في شمال الهند، ضمّت شركة الهند الشرقية إمارتها بعد وفاة زوجها، فصارت من أبرز قادة ثورة 1857، وقُتلت في القتال قرب غواليور سنة 1858. سيرتها موثقة في خطوطها الكبرى، وتحيط بها روايات بطولية يصعب إثبات بعضها.

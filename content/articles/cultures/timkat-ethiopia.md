@@ -4,9 +4,9 @@ title: «تمكت» — عيد الغطاس الإثيوبي حين تخرج أ�
 category: cultures
 subcategory: festivals
 keywords: [تمكت, تيمكات, عيد الغطاس, الغطاس الإثيوبي, الكنيسة الإثيوبية الأرثوذكسية, تابوت, تابوت العهد, كتارا, حمّام فاسيلاداس, غوندار, أكسوم, اليونسكو, Timkat, Timket, ጥምቀት, Ethiopian Epiphany, Tabot, Ketera, Fasilides Bath, Gondar]
-related: [ethiopian-calendar, kebra-nagast, al-maghtas-baptism-site]
+related: [ethiopian-calendar, kebra-nagast, al-maghtas-baptism-site, genna-ethiopian-christmas]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "«تمكت» عيد تحتفل فيه الكنيسة الإثيوبية الأرثوذكسية بمعمودية المسيح في نهر الأردن، في الحادي عشر من شهر «طِر» (19 يناير غالباً). تُحمل فيه ألواح «التابوت» إلى الماء، ويسهر المؤمنون ليلتهم، ثم يُبارك الماء ويُرش على الحشود. وأدرجته اليونسكو في قائمة التراث الثقافي غير المادي عام 2019."

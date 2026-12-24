@@ -4,9 +4,9 @@ title: تيفيناغ — الأبجدية الأمازيغية التي حفظ�
 category: languages
 subcategory: scripts
 keywords: [تيفيناغ, الأمازيغية, الخط الليبي, الطوارق, إيركام, تيفيناغ الجديدة, يونيكود, Tifinagh, Libyco-Berber, Neo-Tifinagh, IRCAM, Amazigh]
-related: [ugarit-cuneiform-alphabet, hangul-king-sejong, nushu-womens-script, rongorongo-easter-island, tuareg-tagelmust-veil]
+related: [ugarit-cuneiform-alphabet, hangul-king-sejong, nushu-womens-script, rongorongo-easter-island, tuareg-tagelmust-veil, ogham-irish-script]
 published: 2026-12-21
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "تيفيناغ كتابة أمازيغية قديمة تعود جذورها إلى «الخط الليبي» في الألف الأول قبل الميلاد، واختفت من شمال أفريقيا وبقيت حية عند الطوارق، ثم أُحييت في صيغة حديثة اعتمدها المغرب سنة 2003 ودخلت يونيكود سنة 2005. أصلها الدقيق وأصل اسمها ما زالا موضع خلاف."

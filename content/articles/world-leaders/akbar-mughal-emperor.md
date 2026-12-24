@@ -4,9 +4,9 @@ title: أكبر المغولي — إمبراطور أمّي جمع العلما
 category: world-leaders
 subcategory: kings
 keywords: [أكبر, الدولة المغولية في الهند, فتحبور سيكري, عبادت خانه, الصلح الكل, الجزية, بانيبات, بيرم خان, Akbar, Mughal Empire, Fatehpur Sikri, Ibadat Khana, sulh-i kul, Panipat]
-related: [ashoka-kalinga-edicts, rani-lakshmibai-jhansi, round-city-of-baghdad]
+related: [ashoka-kalinga-edicts, rani-lakshmibai-jhansi, round-city-of-baghdad, wu-zetian-female-emperor]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: تولى أكبر عرش المغول في الهند سنة 1556 وهو في الثالثة عشرة، فوسّع الدولة وألغى الجزية سنة 1564، وجمع علماء الأديان للمناظرة في عبادت خانه بمدينته الجديدة فتحبور سيكري، ثم ترك المدينة سنة 1585. ويختلف المؤرخون في وصف «التوحيد الإلهي» الذي دعا إليه.

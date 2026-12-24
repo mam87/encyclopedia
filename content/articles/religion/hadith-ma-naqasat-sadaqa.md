@@ -4,7 +4,7 @@ title: حديث «ما نقصت صدقة من مال» — ثلاث معادلا
 category: religion
 subcategory: hadith
 keywords: [ما نقصت صدقة من مال, العفو, التواضع, صحيح مسلم 2588, أبو هريرة, الصدقة, القاضي عياض]
-related: [hadith-kull-sulama-sadaqa, hadith-inna-allah-tayyib, hadith-la-taghdab, hadith-inna-allah-rafiq, hatim-al-tai-generosity]
+related: [hadith-kull-sulama-sadaqa, hadith-inna-allah-tayyib, hadith-la-taghdab, hadith-inna-allah-rafiq, hatim-al-tai-generosity, hadith-la-tahqiranna-min-al-maruf]
 published: 2026-12-24
 reviewed: 2026-12-24
 reliability: established

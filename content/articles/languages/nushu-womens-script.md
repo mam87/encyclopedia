@@ -4,9 +4,9 @@ title: النوشو — الكتابة التي اخترعتها النساء ل
 category: languages
 subcategory: scripts
 keywords: [النوشو, كتابة النساء, جيانغيونغ, هونان, رسائل اليوم الثالث, الأخوات المتعاهدات, يانغ هوانيي, Nüshu, women's script, Jiangyong, Unicode]
-related: [hangul-king-sejong, rongorongo-easter-island, hindu-arabic-numerals]
+related: [hangul-king-sejong, rongorongo-easter-island, hindu-arabic-numerals, ogham-irish-script]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "النوشو كتابة مقطعية استعملتها نساء مقاطعة جيانغيونغ في هونان بجنوب الصين لتدوين لهجتهن المحلية، فكتبن بها الرسائل والأغاني بعيداً عن تعليم الرجال. لا يُعرف تاريخ نشأتها بدقة، وماتت آخر كاتبة متقنة لها عام 2004، ثم دخلت معيار يونيكود عام 2017."

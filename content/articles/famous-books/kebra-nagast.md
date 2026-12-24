@@ -4,7 +4,7 @@ title: «كبرا نجست» — مجد الملوك وحكاية ملكة سب�
 category: famous-books
 subcategory: world-classics
 keywords: [كبرا نجست, مجد الملوك, ملكة سبأ, ماكيدا, منليك الأول, سليمان, تابوت العهد, أكسوم, الأسرة السليمانية, يكونو أملاك, هيلا سيلاسي, Kebra Nagast, Glory of Kings, Makeda, Menelik I, Ark of the Covenant, Solomonic dynasty]
-related: [ethiopian-calendar, popol-vuh, sundiata-epic, tale-of-genji, sirat-sayf-ibn-dhi-yazan, timkat-ethiopia, meroe-kush-pyramids]
+related: [ethiopian-calendar, popol-vuh, sundiata-epic, tale-of-genji, sirat-sayf-ibn-dhi-yazan, timkat-ethiopia, meroe-kush-pyramids, genna-ethiopian-christmas]
 published: 2026-12-17
 reviewed: 2026-12-24
 reliability: legend

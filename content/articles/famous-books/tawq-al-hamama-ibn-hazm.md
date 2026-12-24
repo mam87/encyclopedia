@@ -4,9 +4,9 @@ title: «طوق الحمامة» لابن حزم — كتاب الحب الذي 
 category: famous-books
 subcategory: arabic-classics
 keywords: [طوق الحمامة, ابن حزم, الأندلس, قرطبة, الحب, مخطوطة ليدن, Ibn Hazm, The Ring of the Dove, Tawq al-Hamama]
-related: [ibn-zaydun-wallada, madinat-al-zahra, hayy-ibn-yaqzan-ibn-tufayl]
+related: [ibn-zaydun-wallada, madinat-al-zahra, hayy-ibn-yaqzan-ibn-tufayl, battle-of-zallaqa]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "«طوق الحمامة في الألفة والألاف» رسالة في الحب كتبها الفقيه الأندلسي ابن حزم القرطبي نحو عام 1022، تمزج النثر بالشعر وبقصص واقعية عرفها، ولم تصلنا إلا في مخطوطة واحدة محفوظة في جامعة ليدن."

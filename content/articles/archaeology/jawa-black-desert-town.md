@@ -4,9 +4,9 @@ title: جاوا في البادية الأردنية — مدينة محصنة �
 category: archaeology
 subcategory: lost-cities
 keywords: [جاوا, الحرة, الصحراء السوداء, المفرق, وادي راجل, العصر البرونزي المبكر, أقدم سد, سفيند هيلمز, Jawa, Black Desert, Harrat al-Sham, Wadi Rajil, oldest dam, Svend Helms]
-related: [beidha-neolithic-village, ain-ghazal-statues, shubayqa-oldest-bread, umm-al-jimal]
+related: [beidha-neolithic-village, ain-ghazal-statues, shubayqa-oldest-bread, umm-al-jimal, qasr-burqu]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "في قلب الحرة البازلتية شمال شرق الأردن بقيت أطلال جاوا، أقدم تجمع شبه حضري معروف في الأردن، من أواخر الألف الرابع قبل الميلاد. وقد بنى سكانها شبكة سدود وقنوات لجمع سيول وادي راجل، أكبرها يوصف بأنه أقدم سد معروف في العالم."

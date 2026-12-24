@@ -4,7 +4,7 @@ title: حديث «من لا يَرحم لا يُرحم» — قُبلة لطفل
 category: religion
 subcategory: hadith
 keywords: [من لا يرحم لا يرحم, الرحمة, الأقرع بن حابس, الحسن بن علي, تقبيل الأطفال, صحيح البخاري 5997, صحيح مسلم 2318, mercy hadith]
-related: [hadith-inna-allah-rafiq, hadith-kataba-al-ihsan, hadith-al-mumin-kal-bunyan, hadith-la-yuminu-ahadukum]
+related: [hadith-inna-allah-rafiq, hadith-kataba-al-ihsan, hadith-al-mumin-kal-bunyan, hadith-la-yuminu-ahadukum, hadith-la-tahqiranna-min-al-maruf]
 published: 2026-12-24
 reviewed: 2026-12-24
 reliability: established

@@ -4,9 +4,9 @@ title: أبو ذر الغفاري — صرخة التوحيد الأولى في 
 category: prophets
 subcategory: companions
 keywords: [أبو ذر الغفاري, غفار, إسلام أبي ذر, علي بن أبي طالب, العباس بن عبد المطلب, ماء زمزم, صحيح البخاري 3522, صحيح مسلم 2473, Abu Dharr al-Ghifari, companions]
-related: [salman-al-farisi, bilal-ibn-rabah, musab-ibn-umayr]
+related: [salman-al-farisi, bilal-ibn-rabah, musab-ibn-umayr, hadith-la-tahqiranna-min-al-maruf]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "أبو ذر الغفاري من أوائل من أسلموا، جاء من قبيلة غفار إلى مكة باحثاً عن النبي ﷺ، فأسلم ثم أعلن الشهادة جهاراً أمام قريش فضربوه حتى كاد يموت. وقصته ثابتة في صحيحي البخاري (3522) ومسلم (2473 و2474)."

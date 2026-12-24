@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-24",
+ "time": "23:38",
+ "edition": "طبعة المساء",
+ "number": 39,
+ "title": "نار زرقاء في جاوة، وإمبراطورة بلا شاهد، وميلاد في السابع من يناير",
+ "intro": "في مساء عشية الميلاد نقرأ أبجدية أيرلندية من خدوش على حواف الحجارة، ونشهد معركة الزلاقة في الأندلس، ونتأمل حديث «لا تحقرنّ من المعروف شيئاً»، ونتعرف إلى الطالبة التي اكتشفت أن النجوم من الهيدروجين، ونفتح «لسان العرب» لابن منظور، ونحتفل بالميلاد الإثيوبي في السابع من يناير، ونطارد الساسي في زوابع البرازيل، ونرى النار الزرقاء في بركان إيجين، ثم نختبر معرفتنا بنقش أموي في البادية الأردنية، ونختم بالمرأة الوحيدة التي حملت لقب إمبراطور الصين.",
+ "accessed": "2026-12-24",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "ogham-irish-script",
+   "title": "الأوغام: أبجدية من الخدوش على حواف الحجارة في أيرلندا",
+   "status": "ثابت: شكل الأبجدية وتاريخ النقوش؛ مختلف فيه: أصلها؛ تفسير متأخر: «أبجدية الأشجار»",
+   "body": [
+    "الأوغام أقدم كتابة عُرفت في أيرلندا، وترجع أقدم نقوشها إلى نحو القرن الرابع الميلادي. حروفها العشرون خطوط قصيرة تُنقر على جانبي خط أساسي، وكان الخط الأساسي في النقوش القديمة حافة الحجر نفسها.",
+    "يُقرأ النص من أسفل الجانب الأيسر صعوداً، ثم عبر القمة، ثم نزولاً. وأكثر النقوش أسماء أشخاص بصيغة «لفلان بن فلان» (X MAQI Y).",
+    "بقي نحو 400 نقش في أيرلندا وغرب بريطانيا، منها نحو 360 في أيرلندا، وأكثرها في كيري وكورك ووترفورد، بحسب جامعة ماينوث."
+   ],
+   "surprise": "يرجّح موقع أومنيغلوت أن الأوغام كانت تُنقش على العصي والأشجار أكثر من الحجر، لكن الخشب تحلل ولم يبق إلا الحجر.",
+   "why": "لأن ربط الحروف بأسماء الأشجار وبالكهنة الدرويد تفسير جاء بعد النقوش بقرون، وقصة الأوغام تعلّمنا الفرق بين ما يقوله الأثر وما أُضيف إليه.",
+   "takeaway": "أقدم كتابة أيرلندية كانت حافة الحجر سطرها والسكين قلمها.",
+   "sources": [
+    {
+     "title": "Wikipedia — Ogham",
+     "url": "https://en.wikipedia.org/wiki/Ogham"
+    },
+    {
+     "title": "Maynooth University — The 360 stones which show off the earliest writing in Ireland",
+     "url": "https://maynoothuniversity.ie/node/498882"
+    },
+    {
+     "title": "Omniglot — Ogham",
+     "url": "https://omniglot.com/writing/ogham.htm"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "battle-of-zallaqa",
+   "title": "الزلاقة 1086: يوم عبر المرابطون البحر لنجدة ملوك الطوائف",
+   "status": "ثابت: التاريخ والمكان والنتيجة؛ مختلف فيه: أعداد الجيوش؛ رواية غير موثقة: عبارة «رعي الإبل»",
+   "body": [
+    "بعد عام من سقوط طليطلة بيد ألفونسو السادس سنة 1085، استنجد ملوك الطوائف، ومنهم المعتمد بن عباد وابن الأفطس، بأمير المرابطين يوسف بن تاشفين.",
+    "في يوم الجمعة 12 رجب 479هـ (23 أكتوبر 1086) التقى الجيشان في سهل شمال بطليوس، وانتهت المعركة بهزيمة قشتالة وجرح ألفونسو نفسه.",
+    "عاد يوسف سريعاً إلى المغرب بعد وفاة ولي عهده، ثم رجع سنة 1090 وأنهى حكم ملوك الطوائف، ونُفي المعتمد إلى أغمات سنة 1091."
+   ],
+   "surprise": "الملك الذي دعا المرابطين وقاتل في مقدمة جيشهم صار بعد خمس سنوات أسيرهم في أغمات.",
+   "why": "لأن الزلاقة تبيّن أن النصر في معركة لا يعالج وحده الضعف والانقسام، ولأن أرقامها المتضاربة درس في قراءة المصادر.",
+   "takeaway": "أوقفت الزلاقة زحف قشتالة مؤقتاً، لكنها أنهت عصر ملوك الطوائف أنفسهم.",
+   "sources": [
+    {
+     "title": "Wikipedia — Battle of Sagrajas",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Sagrajas"
+    },
+    {
+     "title": "Wikipedia — Yusuf ibn Tashfin",
+     "url": "https://en.wikipedia.org/wiki/Yusuf_ibn_Tashfin"
+    },
+    {
+     "title": "De Re Militari — The Battle of Zallaqa, 1086 (from Abd al-Wahid al-Marrakushi)",
+     "url": "https://deremilitari.org/?p=1294"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-la-tahqiranna-min-al-maruf",
+   "title": "«لا تحقرنّ من المعروف شيئاً»: الوجه الطلق عمل صالح",
+   "status": "صحيح: رواه مسلم (2626)",
+   "body": [
+    "عن أبي ذر الغفاري رضي الله عنه قال: قال لي النبي ﷺ: «لا تحقرنّ من المعروف شيئاً، ولو أن تلقى أخاك بوجهٍ طلق».",
+    "رواه مسلم في صحيحه برقم (2626) في كتاب البر والصلة والآداب، وبوّب له: باب استحباب طلاقة الوجه عند اللقاء. وأورده النووي في رياض الصالحين (121) في باب كثرة طرق الخير.",
+    "وفسّر شرح الدرر السنية «الوجه الطلق» بالوجه الضاحك المستبشر، لا العابس المتجهم. ومن فوائده عند الشراح: الحث على الخير وإن قلّ، وإدخال السرور على الناس لتأليف القلوب."
+   ],
+   "surprise": "جعل الحديث أدنى درجات المعروف شيئاً لا يكلف مالاً ولا وقتاً: تعبير الوجه.",
+   "why": "لأن كثيراً منا يؤجل الخير حتى يقدر على الكبير منه، والحديث يفتح باب المعروف لكل إنسان مهما قلت إمكاناته.",
+   "takeaway": "لا تستصغر خيراً، فالبشاشة وحدها معروف.",
+   "sources": [
+    {
+     "title": "Sunnah.com — صحيح مسلم 2626: باب استحباب طلاقة الوجه عند اللقاء",
+     "url": "https://sunnah.com/muslim:2626"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية — شرح حديث: لا تحقرن من المعروف شيئا",
+     "url": "https://hadeethenc.com/ar/browse/hadith/5348"
+    },
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث لا تحقرن من المعروف شيئا",
+     "url": "https://dorar.net/hadith/sharh/17590"
+    },
+    {
+     "title": "Sunnah.com — رياض الصالحين 121: باب بيان كثرة طرق الخير",
+     "url": "https://sunnah.com/riyadussalihin:121"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "cecilia-payne-stars-hydrogen",
+   "title": "سيسيليا باين: الطالبة التي اكتشفت أن النجوم من الهيدروجين",
+   "status": "ثابت: الأطروحة ونتيجتها وتأكيدها عام 1929",
+   "body": [
+    "في أطروحتها للدكتوراه عام 1925، استعملت سيسيليا باين نظرية التأين للفيزيائي الهندي ميغناد ساها، فبيّنت أن اختلاف أطياف النجوم يعود إلى حرارتها لا إلى اختلاف عناصرها.",
+    "ووجدت أن الهيدروجين والهيليوم هما المكونان الرئيسيان للنجوم، خلافاً للرأي السائد بأن الشمس تشبه الأرض في تركيبها.",
+    "اعترض الفلكي هنري نوريس راسل، فأضافت إلى أطروحتها أن النتيجة «غير حقيقية على الأرجح». ثم وصل راسل نفسه إلى النتيجة عام 1929."
+   ],
+   "surprise": "وصف الفلكي أوتو ستروفه أطروحتها لاحقاً بأنها أروع أطروحة دكتوراه كُتبت في علم الفلك.",
+   "why": "لأن قصتها تُظهر كيف يمكن لسلطة الإجماع أن تؤخر الحقيقة، وكيف يفتح التعليم المتاح للجميع أبواباً غير متوقعة.",
+   "takeaway": "معلومة «الشمس من الهيدروجين» البديهية اليوم أثبتتها طالبة اضطرت إلى التشكيك فيها.",
+   "sources": [
+    {
+     "title": "Science History Institute — Cecilia Payne-Gaposchkin",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/"
+    },
+    {
+     "title": "Harvard Plate Stacks — Cecilia Payne-Gaposchkin: Education and Doctoral Thesis",
+     "url": "https://platestacks.cfa.harvard.edu/cecilia-payne-gaposchkin/education-and-doctoral-thesis"
+    },
+    {
+     "title": "Wikipedia — Cecilia Payne-Gaposchkin",
+     "url": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin"
+    },
+    {
+     "title": "AMNH — Cecilia Payne and the Composition of the Stars",
+     "url": "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/cecilia-payne-profile"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "كتاب وشخصية أدبية",
+   "article": "lisan-al-arab-ibn-manzur",
+   "title": "«لسان العرب»: معجم جمع خمسة كتب في كتاب واحد",
+   "status": "ثابت: المؤلف والمصادر والترتيب؛ تقريبي: عدد الكلمات",
+   "body": [
+    "أتمّ محمد بن مكرم بن منظور (630–711هـ) معجمه «لسان العرب» في القاهرة سنة 689هـ (1290م)، بعد حياة قضاها قاضياً في طرابلس وكاتباً في ديوان الإنشاء بمصر.",
+    "جمع فيه خمسة أصول: «تهذيب اللغة» للأزهري، و«المحكم» لابن سيده، و«الصحاح» للجوهري، وحواشي ابن بري على الصحاح، و«النهاية» لابن الأثير.",
+    "ورتّب الكلمات بحسب الحرف الأخير من الجذر ثم الأول، وهو ترتيب يخدم الباحث عن القوافي. ويُقال إنه يضم نحو 80 ألف كلمة."
+   ],
+   "surprise": "أشهر معجم عربي لم يدّعِ صاحبه فيه جديداً، بل قال إن من ينقل عنه فإنما ينقل عن الأصول الخمسة.",
+   "why": "لأنه ما زال بعد سبعة قرون جسراً بين قارئ العربية اليوم ولغة الشعر القديم والقرآن والحديث.",
+   "takeaway": "قيمة «لسان العرب» في الجمع والترتيب، وبهما تفوّق على مصادره.",
+   "sources": [
+    {
+     "title": "Wikipedia — Lisan al-Arab",
+     "url": "https://en.wikipedia.org/wiki/Lisan_al-Arab"
+    },
+    {
+     "title": "Wikipedia — Ibn Manzur",
+     "url": "https://en.wikipedia.org/wiki/Ibn_Manzur"
+    },
+    {
+     "title": "TDV İslâm Ansiklopedisi — LİSÂNÜ’l-ARAB",
+     "url": "https://islamansiklopedisi.org.tr/lisanul-arab"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة طريفة لشعب",
+   "article": "genna-ethiopian-christmas",
+   "title": "«غينا»: ميلاد إثيوبي في السابع من يناير بعد صيام 43 يوماً",
+   "status": "ثابت: الموعد والصوم والسهرة؛ رواية شعبية: نشأة لعبة غينا",
+   "body": [
+    "يحتفل المسيحيون الإثيوبيون بالميلاد في 7 يناير، الموافق 29 تاهساس في تقويمهم، ويسمونه «غينا» بالأمهرية و«ليديت» بالتغرينية.",
+    "يسبقه «صوم الأنبياء» 43 يوماً بلا لحوم ولا ألبان ولا بيض، ثم صلاة تمتد من نحو السادسة مساءً إلى الثالثة فجراً بثياب «النيتيلا» البيضاء والشموع.",
+    "ويتوافد عشرات الآلاف إلى كنائس لاليبيلا المنحوتة في الصخر، وينتهي الصوم بوليمة «دورو وات» مع خبز الإنجيرا. أما الهدايا وسانتا كلوز فلا دور لهما."
+   ],
+   "surprise": "تُلعب في العيد لعبة تشبه الهوكي اسمها أيضاً «غينا»، وتربطها الرواية الشعبية بفرح الرعاة ليلة الميلاد.",
+   "why": "لأنها تُظهر أن العيد الواحد يتخذ أشكالاً مختلفة بحسب التقويم والتاريخ، بعيداً عن الصورة التجارية المنتشرة.",
+   "takeaway": "في إثيوبيا يأتي الميلاد بعد صيام طويل وليلة صلاة، لا بعد التسوق.",
+   "sources": [
+    {
+     "title": "Wikipedia — Ethiopian Christmas",
+     "url": "https://en.wikipedia.org/wiki/Ethiopian_Christmas"
+    },
+    {
+     "title": "Ethiopian News Agency — Unique Features of Ethiopian Christmas ‘Genna’",
+     "url": "https://www.ena.et/en/?p=5346"
+    },
+    {
+     "title": "Africanews — Ethiopians unite to celebrate Christmas at iconic town of Lalibela",
+     "url": "https://www.africanews.com/2017/01/07/ethiopians-unite-to-celebrate-christmas-at-iconic-town-of-lalibela/"
+    },
+    {
+     "title": "Rough Guides — Celebrating Ethiopian Christmas",
+     "url": "https://roughguides.com/articles/ethiopian-christmas"
+    },
+    {
+     "title": "allAfrica (The Ethiopian Herald) — The Uniqueness of Genna Celebration in Ethiopia",
+     "url": "https://allafrica.com/stories/202401190093.html"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "saci-perere-brazil",
+   "title": "ساسي بيريري: الصبي ذو الساق الواحدة الذي يسكن الزوابع في البرازيل",
+   "status": "أسطورة شعبية؛ ثابت: استطلاع لوباتو وقانون ساو باولو",
+   "body": [
+    "الساسي أشهر شخصيات الفولكلور البرازيلي: صبي أسود بساق واحدة يدخّن الغليون، ويلبس قبعة حمراء سحرية تمنحه القدرة على الاختفاء، ويتنقل في الزوابع.",
+    "تقول الحكايات إن من يرمي غربالاً عليه صليب أو مسبحة في الزوبعة يستطيع حبسه في زجاجة، ومن يأخذ قبعته يطلب منه أمنية.",
+    "عام 1917 جمع الكاتب مونتيرو لوباتو روايات القراء عنه ونشرها في كتاب عام 1918. ومنذ 2004 تحتفل ولاية ساو باولو بيوم الساسي في 31 أكتوبر، في اليوم نفسه للهالوين."
+   ],
+   "surprise": "اجتمعت في الساسي ثلاثة شعوب: أصل من أساطير الغواراني، وصورة شيطانية من البرتغاليين، ولون وغليون وساق مفقودة من الأفارقة، بحسب رواية الكاتب موزار بنديتو.",
+   "why": "لأن الحكاية الشعبية سجل لتاريخ اختلاط الشعوب، ولأن إحياءها يطرح سؤال حماية التراث المحلي.",
+   "takeaway": "الساسي مقالب طفل، وتاريخ بلد كامل في قبعة حمراء.",
+   "sources": [
+    {
+     "title": "Wikipedia — Saci (folklore)",
+     "url": "https://en.wikipedia.org/wiki/Saci_(folklore)"
+    },
+    {
+     "title": "Politize! — Saci-Pererê: conheça a lenda e o Dia do Saci",
+     "url": "https://www.politize.com.br/saci-perere/"
+    },
+    {
+     "title": "O Povo — Dia do Saci: conheça a origem desta data",
+     "url": "https://mais.opovo.com.br/jornal/vidaearte/2020/10/30/dia-do-saci--conheca-origem-desta-data-e-relembre-obras-para--sacizar.html"
+    },
+    {
+     "title": "Educa Mais Brasil — Dia do Saci",
+     "url": "https://www.educamaisbrasil.com.br/enem/datas-comemorativas/dia-do-saci"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "article": "kawah-ijen-blue-fire",
+   "title": "كاواه إيجين: نار زرقاء وأكبر بحيرة شديدة الحموضة في العالم",
+   "status": "ثابت",
+   "body": [
+    "في فوهة بركان إيجين بجاوة الشرقية بحيرة فيروزية عرضها نحو كيلومتر وعمقها نحو 200 متر، وقيست حموضتها بأقل من 0.3، وتُعد أكبر بحيرة فوهة شديدة الحموضة في العالم.",
+    "وفي الليل تتوهج على جوانبها نار زرقاء ليست حمماً، بل غازات كبريتية تخرج بحرارة تصل إلى 600 درجة مئوية وتشتعل، وقد يرتفع لهبها إلى خمسة أمتار.",
+    "ويحمل عمال المناجم أحمالاً من الكبريت بين 75 و90 كيلوغراماً، يصعدون بها 300 متر إلى حافة الفوهة، وكثير منهم بلا أقنعة غاز مناسبة."
+   ],
+   "surprise": "يقول جيولوجي من هيئة المسح الأمريكية إنه سمع أن العمال يشعلون الكبريت أحياناً بأنفسهم لإنتاج اللهب الأزرق.",
+   "why": "لأن إيجين يجمع درساً في الكيمياء والجيولوجيا وقصة إنسانية عن العمل الشاق خلف صورة سياحية جميلة.",
+   "takeaway": "النار الزرقاء في إيجين كبريت يحترق، لا حمم.",
+   "sources": [
+    {
+     "title": "Wikipedia — Ijen",
+     "url": "https://en.wikipedia.org/wiki/Ijen"
+    },
+    {
+     "title": "National Geographic — Stunning Electric-Blue Flames Erupt From Volcanoes (2014)",
+     "url": "https://www.nationalgeographic.com/science/article/140130-kawah-ijen-blue-flame-volcanoes-sulfur-indonesia-pictures"
+    },
+    {
+     "title": "Live Science — Kawah Ijen: The volcano in Indonesia that holds the world's largest acidic lake",
+     "url": "https://www.livescience.com/planet-earth/geology/kawah-ijen-the-volcano-in-indonesia-that-holds-the-worlds-largest-acidic-lake-at-its-heart"
+    },
+    {
+     "title": "Smithsonian Magazine — Indonesian Volcano Contains Electric Blue Streams of Molten Sulfur (2015)",
+     "url": "https://www.smithsonianmag.com/smart-news/indonesian-volcano-contains-electric-blue-streams-molten-sulfur-180956512/"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "qasr-burqu",
+   "title": "على عتبة قصر برقع في البادية الأردنية نقش كوفي مؤرخ بسنة 81هـ (700م) يذكر أميراً «بنى هذه البيوت». من هو هذا الأمير الذي صار خليفة بعد خمس سنوات؟",
+   "options": [
+    "الوليد بن عبد الملك",
+    "هشام بن عبد الملك",
+    "يزيد بن معاوية",
+    "عمر بن عبد العزيز"
+   ],
+   "answer": 0,
+   "explanation": "يقول النقش، المحفور في ثلاثة أسطر على عتبة باب القاعة الرئيسية، ما معناه: «اللهم، بسم الله، هذا ما بنى الأمير الوليد بن أمير المؤمنين هذه البيوت، في سنة إحدى وثمانين». وكان أبوه عبد الملك بن مروان خليفة آنذاك، وتولى الوليد الخلافة من 705 إلى 715م. والقصر في الأصل نقطة مراقبة رومانية بيزنطية على شاطئ غدير برقع، جدده الأمويون.",
+   "sources": [
+    {
+     "title": "Islamic Awareness — The Qasr Burqu‘ Building Inscription Of Prince Al-Walid Dated 81 AH / 700 CE",
+     "url": "https://islamic-awareness.org/history/islam/inscriptions/burku"
+    },
+    {
+     "title": "EPI Identity Database (University of Warsaw) — Qasr Burqa; Qasr Burqu; Wadi al-Khudri",
+     "url": "https://epi-identity-database.uw.edu.pl/site/140"
+    },
+    {
+     "title": "Nabataea.net — Qasr Burqu’",
+     "url": "https://nabataea.net/explore/cities_and_sites/burqu-qasr"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "wu-zetian-female-emperor",
+   "title": "وو زيتيان: المرأة الوحيدة التي حملت لقب إمبراطور الصين",
+   "status": "ثابت: تواريخ الحكم؛ مختلف فيه: صورتها الأخلاقية",
+   "body": [
+    "بدأت وو زيتيان (624–705م) محظية في قصر الإمبراطور تايتسونغ، ثم صارت إمبراطورة زوجةً لابنه غاوتسونغ عام 655، وأدارت الدولة فعلياً بعد مرضه عام 660.",
+    "وفي عام 690 أعلنت سلالة جديدة باسم «تشو» وتوّجت نفسها إمبراطوراً، وحكمت حتى أطاح بها انقلاب في فبراير 705.",
+    "وسّعت امتحانات الخدمة المدنية، ودعمت البوذية، وابتكرت حروفاً صينية جديدة منها حرف اسمها، وأقامت في الوقت نفسه نظاماً قاسياً للمخبرين."
+   ],
+   "surprise": "أمام ضريحها في تشيانلينغ شاهد حجري ضخم بلا أي كتابة.",
+   "why": "لأن سيرتها كتبها مؤرخون معادون لها، فهي درس في قراءة التاريخ بعين ناقدة.",
+   "takeaway": "امرأة واحدة فقط في تاريخ الصين حملت لقب «هوانغدي»، وقبرها بلا كلمة.",
+   "sources": [
+    {
+     "title": "Wikipedia — Wu Zetian",
+     "url": "https://en.wikipedia.org/wiki/Wu_Zetian"
+    },
+    {
+     "title": "Origins (Ohio State University) — Wu Zetian: The Only Woman Emperor in Chinese History",
+     "url": "https://origins.osu.edu/read/wu-zetian-woman-emperor-china"
+    },
+    {
+     "title": "World History Encyclopedia — Wu Zetian",
+     "url": "https://www.worldhistory.org/Wu_Zetian"
+    }
+   ]
+  }
+ ]
+}

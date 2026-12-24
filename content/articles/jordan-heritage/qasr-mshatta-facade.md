@@ -4,9 +4,9 @@ title: قصر المشتى — قصر أموي في الأردن تقف واجه
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصر المشتى, الأمويون, الوليد بن يزيد, واجهة المشتى, متحف بيرغامون, برلين, عبد الحميد الثاني, Mshatta, Mshatta Facade, Pergamon Museum, Umayyad]
-related: [qasr-kharana, qusayr-amra]
+related: [qasr-kharana, qusayr-amra, qasr-burqu]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "قصر المشتى قصر أموي لم يكتمل، يقع نحو 30 كم جنوب عمّان قرب مطار الملكة علياء، ويُرجَّح أنه بُني في عهد الوليد الثاني (743–744م). وقد أهدى السلطان عبد الحميد الثاني واجهته المنحوتة إلى القيصر فيلهلم الثاني، فنُقلت إلى برلين عام 1903."

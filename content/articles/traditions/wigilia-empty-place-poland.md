@@ -4,7 +4,7 @@ title: "«فيغيليا» البولندية — مقعد فارغ ينتظر �
 category: traditions
 subcategory: customs
 keywords: [فيغيليا, بولندا, عشية عيد الميلاد, المقعد الفارغ, الضيف الغريب, أوبواتيك, النجمة الأولى, القش تحت المفرش, اثنا عشر طبقاً, الشبوط, Wigilia, opłatek, Gwiazdka, zbłąkany wędrowiec]
-related: [las-posadas-mexico, tio-de-nadal, saint-lucia-day-sweden, jolabokaflod-iceland, simbang-gabi-philippines, mari-lwyd-wales, silent-night-stille-nacht]
+related: [las-posadas-mexico, tio-de-nadal, saint-lucia-day-sweden, jolabokaflod-iceland, simbang-gabi-philippines, mari-lwyd-wales, silent-night-stille-nacht, genna-ethiopian-christmas]
 published: 2026-12-17
 reviewed: 2026-12-24
 reliability: mixed

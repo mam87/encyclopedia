@@ -4,9 +4,9 @@ title: التشوباكابرا «مصّاص الماعز» — كيف وُلد 
 category: mysteries
 subcategory: unsolved
 keywords: [التشوباكابرا, مصاص الماعز, بورتوريكو, مادلين تولينتينو, فيلم Species, بنجامين رادفورد, الجرب, القيوط, Chupacabra, goat sucker, Puerto Rico, Benjamin Radford, cryptid]
-related: [la-llorona, el-dorado-muisca, frequency-illusion-baader-meinhof]
+related: [la-llorona, el-dorado-muisca, frequency-illusion-baader-meinhof, saci-perere-brazil]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: unsupported
 language: ar
 summary: "في 1995 انتشرت في بورتوريكو أخبار عن وحش يمتص دماء الماعز سُمّي «تشوباكابرا». وتتبّع الباحث بنجامين رادفورد أصل الوصف إلى شاهدة شاهدت قبل أسابيع فيلم «Species»، وتبين أن الحيوانات المصابة لم تكن مستنزفة الدم."

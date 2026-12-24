@@ -4,7 +4,7 @@ title: سيمبانغ غابي — تسعة قداديس قبل الفجر تف�
 category: traditions
 subcategory: ceremonies
 keywords: [سيمبانغ غابي, الفلبين, قداس الديك, ميسا دي غايو, ميسا دي أغينالدو, عيد الميلاد, بوتو بومبونغ, بيبينغكا, البارول, فانوس النجمة, Simbang Gabi, Misa de Gallo, Misa de Aguinaldo, puto bumbong, bibingka, parol]
-related: [las-posadas-mexico, wigilia-empty-place-poland, saint-lucia-day-sweden, sagada-hanging-coffins, giant-lantern-festival-san-fernando]
+related: [las-posadas-mexico, wigilia-empty-place-poland, saint-lucia-day-sweden, sagada-hanging-coffins, giant-lantern-festival-san-fernando, genna-ethiopian-christmas]
 published: 2026-12-18
 reviewed: 2026-12-24
 reliability: mixed

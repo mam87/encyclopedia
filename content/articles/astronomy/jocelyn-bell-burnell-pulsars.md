@@ -4,7 +4,7 @@ title: جوسلين بيل بورنيل والنجوم النابضة — «خر
 category: astronomy
 subcategory: stars-galaxies
 keywords: [جوسلين بيل بورنيل, النجوم النابضة, البلسار, النجم النيوتروني, LGM-1, جائزة نوبل 1974, Jocelyn Bell Burnell, pulsar, PSR B1919+21, neutron star]
-related: [henrietta-leavitt-cepheids, voyager-1, sunlight-ancient-photons, al-sufi-fixed-stars, cosmic-microwave-background-discovery]
+related: [henrietta-leavitt-cepheids, voyager-1, sunlight-ancient-photons, al-sufi-fixed-stars, cosmic-microwave-background-discovery, cecilia-payne-stars-hydrogen]
 published: 2026-12-22
 reviewed: 2026-12-24
 reliability: established

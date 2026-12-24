@@ -4,9 +4,9 @@ title: «الكتاب» لسيبويه — أول نحو عربي جامع كت�
 category: famous-books
 subcategory: arabic-classics
 keywords: [سيبويه, الكتاب, النحو العربي, مدرسة البصرة, الخليل بن أحمد, يونس بن حبيب, المسألة الزنبورية, الكسائي, الأخفش, Sibawayh, al-Kitab, Arabic grammar, Basra]
-related: [world-arabic-language-day, al-jahiz, muqaddimah-ibn-khaldun]
+related: [world-arabic-language-day, al-jahiz, muqaddimah-ibn-khaldun, lisan-al-arab-ibn-manzur]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: "ألّف أبو بشر عمرو بن عثمان بن قنبر، الملقب بسيبويه، في القرن الثاني الهجري كتاباً لم يضع له عنواناً، فعُرف بـ«الكتاب»، وصار أساس علم النحو العربي. وتختلف المصادر في تاريخ مولده ووفاته، وتحيط بنهايته قصة «المسألة الزنبورية» الشهيرة."

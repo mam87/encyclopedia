@@ -4,7 +4,7 @@ title: حتشبسوت — المرأة التي حكمت مصر فرعوناً �
 category: world-leaders
 subcategory: kings
 keywords: [حتشبسوت, مصر القديمة, الأسرة الثامنة عشرة, الدير البحري, بلاد بونت, تحتمس الثالث, سننموت, Hatshepsut, Deir el-Bahari, Punt, Djeser-Djeseru]
-related: [rosetta-stone, queen-nzinga-ndongo, code-of-hammurabi, rosetta-stone-champollion, meroe-kush-pyramids]
+related: [rosetta-stone, queen-nzinga-ndongo, code-of-hammurabi, rosetta-stone-champollion, meroe-kush-pyramids, wu-zetian-female-emperor]
 published: 2026-12-19
 reviewed: 2026-12-24
 reliability: established

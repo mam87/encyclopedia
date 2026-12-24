@@ -4,9 +4,9 @@ title: جحا ونصر الدين خوجة — شخصيتان اندمجتا ع�
 category: folklore
 subcategory: folk-tales
 keywords: [جحا, نصر الدين خوجة, أبو الغصن دجين الفزاري, الجاحظ, جوفا, Giufà, Nasreddin, Juha, الحكايات الشعبية]
-related: [mutanabbi-death, el-colacho-baby-jumping, anansi-spider-tales, pied-piper-hamelin, aladdin-hanna-diyab, sirat-bani-hilal, kalila-wa-dimna, proverb-khuffay-hunayn]
+related: [mutanabbi-death, el-colacho-baby-jumping, anansi-spider-tales, pied-piper-hamelin, aladdin-hanna-diyab, sirat-bani-hilal, kalila-wa-dimna, proverb-khuffay-hunayn, saci-perere-brazil]
 published: 2026-12-11
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: جحا العربي شخصية أقدم من نصر الدين خوجة التركي بقرون، ويعود إلى العصر الأموي، ثم اندمجت حكايات الشخصيتين وانتشرت من صقلية إلى آسيا الوسطى.

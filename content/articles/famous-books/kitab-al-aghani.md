@@ -4,9 +4,9 @@ title: كتاب الأغاني — ديوان العرب الذي بدأ بمئ�
 category: famous-books
 subcategory: arabic-classics
 keywords: [كتاب الأغاني, أبو الفرج الأصفهاني, الأصوات المئة, هارون الرشيد, إبراهيم الموصلي, إسحاق الموصلي, ابن خلدون, Kitab al-Aghani, Abu al-Faraj al-Isfahani, Book of Songs]
-related: [ziryab-andalus-music, al-jahiz, maqamat-al-hamadhani, muqaddimah-ibn-khaldun, abul-abbas-elephant-charlemagne, majnun-layla]
+related: [ziryab-andalus-music, al-jahiz, maqamat-al-hamadhani, muqaddimah-ibn-khaldun, abul-abbas-elephant-charlemagne, majnun-layla, lisan-al-arab-ibn-manzur]
 published: 2026-12-21
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "كتاب الأغاني لأبي الفرج الأصفهاني (284–356هـ/897–967م) موسوعة ضخمة في الشعر والغناء وأخبار الشعراء والمغنين، بدأت بمئة صوت اختيرت للخليفة هارون الرشيد، ووصفها ابن خلدون بأنها «ديوان العرب». ويقول المؤلف إنه قضى خمسين سنة في تأليفها."

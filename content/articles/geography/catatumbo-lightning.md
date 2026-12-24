@@ -4,9 +4,9 @@ title: برق كاتاتومبو — البحيرة الفنزويلية الت�
 category: geography
 subcategory: wonders
 keywords: [برق كاتاتومبو, بحيرة ماراكايبو, فنزويلا, البرق, العواصف الرعدية, منارة ماراكايبو, جبال الأنديز, ناسا, Catatumbo lightning, Relámpago del Catatumbo, Lake Maracaibo, Faro de Maracaibo, TRMM LIS]
-related: [angel-falls, mount-roraima-tepui, lake-nyos-disaster, lightning-strikes-twice-myth]
+related: [angel-falls, mount-roraima-tepui, lake-nyos-disaster, lightning-strikes-twice-myth, kawah-ijen-blue-fire]
 published: 2026-12-20
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: فوق بحيرة ماراكايبو في فنزويلا، عند مصب نهر كاتاتومبو، تتكرر العواصف الرعدية ليلاً في معظم ليالي السنة. وقد أثبتت 16 سنة من رصد الأقمار الصناعية أن هذا المكان أكثر بقاع الأرض كثافة في البرق، بنحو 233 ومضة في الكيلومتر المربع كل سنة.

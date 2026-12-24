@@ -4,9 +4,9 @@ title: «من حسن إسلام المرء تركه ما لا يعنيه» — �
 category: religion
 subcategory: hadith
 keywords: [حديث, من حسن إسلام المرء, ما لا يعنيه, الأربعون النووية, الترمذي 2317, ابن ماجه 3976, ابن رجب, الورع, الفضول, Hadith, Nawawi Forty Hadith 12]
-related: [hadith-falyaqul-khayran-aw-liyasmut, hadith-al-muslim-man-salima, hadith-la-taghdab]
+related: [hadith-falyaqul-khayran-aw-liyasmut, hadith-al-muslim-man-salima, hadith-la-taghdab, hadith-la-tahqiranna-min-al-maruf]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: حديث يرويه أبو هريرة، أخرجه الترمذي (2317) وابن ماجه (3976) وابن حبان (229)، وهو الثاني عشر في الأربعين النووية. حسّنه النووي وصححه الألباني، ورجّح ابن رجب أنه مرسل. ومعناه أن ترك ما لا يخص المسلم من قول وفعل علامة على كمال إسلامه.
