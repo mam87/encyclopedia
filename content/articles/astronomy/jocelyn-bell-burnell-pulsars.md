@@ -4,9 +4,9 @@ title: جوسلين بيل بورنيل والنجوم النابضة — «خر
 category: astronomy
 subcategory: stars-galaxies
 keywords: [جوسلين بيل بورنيل, النجوم النابضة, البلسار, النجم النيوتروني, LGM-1, جائزة نوبل 1974, Jocelyn Bell Burnell, pulsar, PSR B1919+21, neutron star]
-related: [henrietta-leavitt-cepheids, voyager-1, sunlight-ancient-photons, al-sufi-fixed-stars]
+related: [henrietta-leavitt-cepheids, voyager-1, sunlight-ancient-photons, al-sufi-fixed-stars, cosmic-microwave-background-discovery]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "في 28 نوفمبر 1967 رصدت طالبة الدكتوراه جوسلين بيل في جامعة كامبريدج سلسلة نبضات راديوية تتكرر كل 1.3 ثانية تقريباً، فكانت أول نجم نابض يُكتشف. نال مشرفها أنتوني هيويش جائزة نوبل 1974 دونها، ثم نالت هي جائزة «بريكثرو» الخاصة سنة 2018 وتبرعت بقيمتها لطلاب الفيزياء."

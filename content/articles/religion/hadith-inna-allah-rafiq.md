@@ -4,9 +4,9 @@ title: حديث «إن الله رفيق يحب الرفق» — اللين خُ
 category: religion
 subcategory: hadith
 keywords: [إن الله رفيق يحب الرفق, الرفق, العنف, عائشة, صحيح مسلم 2593, صحيح البخاري 6927, الأدب المفرد, kindness, gentleness, hadith, Sahih Muslim]
-related: [hadith-la-taghdab, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-ahabb-al-amal-adwamuha]
+related: [hadith-la-taghdab, hadith-kataba-al-ihsan, hadith-inna-al-din-yusr, hadith-ahabb-al-amal-adwamuha, hadith-ma-naqasat-sadaqa]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: "روى مسلم في صحيحه (2593) عن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم قال: «يا عائشة، إن الله رفيق يحب الرفق، ويعطي على الرفق ما لا يعطي على العنف، وما لا يعطي على ما سواه». والحديث صحيح، وأصل قصته في صحيح البخاري (6927)."

@@ -4,9 +4,9 @@ title: «طوفان كتب الميلاد» — حين تصبح الكتب هد�
 category: cultures
 subcategory: festivals
 keywords: [طوفان كتب الميلاد, آيسلندا, ليلة الميلاد, هدايا الكتب, بوكاتيدِندي, القراءة, النشر, Jólabókaflóð, Christmas Book Flood, Bókatíðindi, Iceland]
-related: [wigilia-empty-place-poland, saint-lucia-day-sweden, gutenberg-bible]
+related: [wigilia-empty-place-poland, saint-lucia-day-sweden, gutenberg-bible, dickens-a-christmas-carol, icelandic-yule-lads-gryla]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: في آيسلندا تتدفق الكتب الجديدة على المكتبات في الأسابيع السابقة للميلاد، ويتبادلها الناس هدايا ليلة 24 ديسمبر ويقرؤونها في تلك الليلة. العادة حقيقية وموثقة، أما أصلها في سنوات الحرب العالمية الثانية فتختلف المصادر في تفصيله، وبعض ما يُروى عنها على الإنترنت مبالغ فيه.

@@ -4,9 +4,9 @@ title: قرش غرينلاند — فقاري قد يعيش أربعة قرون�
 category: nature
 subcategory: animals
 keywords: [قرش غرينلاند, أطول الفقاريات عمراً, عدسة العين, الكربون المشع, نبضة القنبلة, المحيط المتجمد الشمالي, Greenland shark, Somniosus microcephalus, eye lens radiocarbon, bomb pulse, Julius Nielsen]
-related: [sharks-older-than-trees, immortal-jellyfish, octopus-three-hearts]
+related: [sharks-older-than-trees, immortal-jellyfish, octopus-three-hearts, methuselah-bristlecone-pine]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 reliability: established
 language: ar
 summary: في أغسطس 2016 نشرت مجلة Science دراسة قدّرت أعمار 28 أنثى من قرش غرينلاند بقياس الكربون المشع في نواة عدسة العين، وخلصت إلى أن هذا القرش يعيش 272 عاماً على الأقل، وقد يقترب عمر أكبرها من أربعة قرون، فصار أطول الفقاريات المعروفة عمراً.

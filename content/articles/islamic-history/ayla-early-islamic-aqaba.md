@@ -4,9 +4,9 @@ title: أيلة — المدينة الإسلامية المبكرة المدف�
 category: islamic-history
 subcategory: rashidun
 keywords: [أيلة, العقبة, Ayla, Aqaba, آيلا, Aila, دونالد ويتكومب, Donald Whitcomb, المعهد الشرقي, جامعة شيكاغو, عثمان بن عفان, الباب المصري, يوحنة بن رؤبة, غزوة تبوك, زلزال 1068, الفرقة العاشرة, Legio X Fretensis, الأردن]
-related: [humayma-abbasid-cradle, battle-of-mutah, petra-nabataean-capital, wadi-rum]
+related: [humayma-abbasid-cradle, battle-of-mutah, petra-nabataean-capital, wadi-rum, aqaba-coral-reefs-thermal-refuge]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: على شاطئ العقبة بقايا مدينة أيلة الإسلامية المسوّرة ذات الأبواب الأربعة، التي كشفها دونالد ويتكومب من جامعة شيكاغو منذ 1986. يُرجَّح أنها أُسست نحو 650م في عهد عثمان بن عفان، مع أن بعض الباحثين يميلون إلى تأريخ أموي.

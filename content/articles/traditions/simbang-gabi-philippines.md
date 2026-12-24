@@ -4,9 +4,9 @@ title: سيمبانغ غابي — تسعة قداديس قبل الفجر تف�
 category: traditions
 subcategory: ceremonies
 keywords: [سيمبانغ غابي, الفلبين, قداس الديك, ميسا دي غايو, ميسا دي أغينالدو, عيد الميلاد, بوتو بومبونغ, بيبينغكا, البارول, فانوس النجمة, Simbang Gabi, Misa de Gallo, Misa de Aguinaldo, puto bumbong, bibingka, parol]
-related: [las-posadas-mexico, wigilia-empty-place-poland, saint-lucia-day-sweden, sagada-hanging-coffins]
+related: [las-posadas-mexico, wigilia-empty-place-poland, saint-lucia-day-sweden, sagada-hanging-coffins, giant-lantern-festival-san-fernando]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: من 16 إلى 24 ديسمبر يستيقظ الكاثوليك في الفلبين قبل الفجر لحضور تسعة قداديس تمهّد للميلاد، تقليد يعود إلى الحقبة الإسبانية، وترافقه كعكات الأرز البنفسجية وفوانيس النجوم، واعتقاد شعبي بأن من يكمل القداديس التسعة تُستجاب أمنيته.

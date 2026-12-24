@@ -4,9 +4,9 @@ title: تيس غافله — عملاق القش السويدي الذي يتر�
 category: cultures
 subcategory: festivals
 keywords: [ماعز غافله, تيس غافله, السويد, غافله, تيس عيد الميلاد, يولبوك, القش, عيد الميلاد, موسوعة غينيس, Gävlebocken, Gävle Goat, julbock, Yule goat]
-related: [saint-lucia-day-sweden, krampus, ano-viejo-ecuador, jolabokaflod-iceland]
+related: [saint-lucia-day-sweden, krampus, ano-viejo-ecuador, jolabokaflod-iceland, icelandic-yule-lads-gryla]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-24
 reliability: mixed
 language: ar
 summary: منذ سنة 1966 تنصب مدينة غافله السويدية مع بداية زمن المجيء تيساً ضخماً من القش طوله نحو 13 متراً، احتفالاً بعيد الميلاد. وقد صار هذا التيس مشهوراً في العالم لأن أكثر من نصف التيوس التي بُنيت أُحرقت أو خُرّبت.

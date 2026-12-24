@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-24",
+ "time": "07:39",
+ "edition": "طبعة الصباح",
+ "number": 37,
+ "title": "سلام وُقّع ليلة الميلاد، وصورة للأرض من وراء القمر",
+ "intro": "في صباح عشية الميلاد نزور سوق عكاظ حيث تبارى شعراء العرب، ونتتبع سلاماً وُقّع في غنت ليلة الميلاد 1814 ومعركة دارت بعده، ونتأمل حديث «ما نقصت صدقة من مال»، ونسمع ضجيجاً ظنه عالمان من الحمام فكان أقدم ضوء في الكون، ونقرأ قصة «ترنيمة عيد الميلاد» لديكنز، ونشاهد فوانيس الفلبين العملاقة، ونستقبل غيلان آيسلندا الثلاثة عشر، ونغوص في مرجان خليج العقبة، ثم نختبر معرفتنا بصورة «شروق الأرض»، ونختم بشجرة حية عمرها نحو خمسين قرناً.",
+ "accessed": "2026-12-24",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "souq-ukaz",
+   "title": "سوق عكاظ: سوق وبرلمان ومنبر للشعر قبل الإسلام",
+   "status": "ثابت: الموقع والموسم والوظائف؛ ومختلف فيه: تاريخ النهاية؛ ورواية: تعليق المعلقات",
+   "body": [
+    "كانت عكاظ سوقاً موسمية تقام بين نخلة والطائف في الحجاز نحو واحد وعشرين يوماً من شهر ذي القعدة، قبل موسم الحج وفي هدنة الأشهر الحرم.",
+    "لم تكن للبيع والشراء فقط: ففيها كانت القبائل تفتدي الأسرى، وتحلّ الثأرات، وتعلن الأحلاف، وتستمع إلى القصائد المتنافسة التي ساعدت على توحيد لغة الشعر.",
+    "وتذكر ويكيبيديا أن الخوارج نهبوها سنة 127هـ (725–726م)، وتذكر في موضع آخر أنها هُجرت سنة 745م. وفي العصر الحديث أعيد إحياء سوق في موقعها التاريخي."
+   ],
+   "surprise": "حتى مقال «أرامكو وورلد» الذي يروي قصة تعليق المعلقات على الكعبة يصفها بأنها «قصص كانت تُروى»، ويذكر أن بعضهم يرى المسابقة كلها من صنع أدباء متأخرين.",
+   "why": "لأنها تفسر كيف وصلتنا لغة الشعر الجاهلي موحدة رغم تعدد القبائل واللهجات.",
+   "takeaway": "الهدنة الدورية صنعت سوقاً، والسوق صنعت لغة مشتركة.",
+   "sources": [
+    {
+     "title": "Aramco World (1980) — The Fair at Ukaz",
+     "url": "https://archive.aramcoworld.com/issue/198002/the.fair.at.ukaz.htm"
+    },
+    {
+     "title": "Aramco World (1966) — The Poets of Ukaz",
+     "url": "https://archive.aramcoworld.com/issue/196602/the.poets.of.ukaz.htm"
+    },
+    {
+     "title": "Wikipedia — Souk Okaz",
+     "url": "https://en.wikipedia.org/wiki/Souk_Okaz"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "treaty-of-ghent-1814",
+   "title": "سلام وُقّع عشية الميلاد 1814، ومعركة دارت بعده بأسبوعين",
+   "status": "ثابت: وثائق المعاهدة وتواريخ التصديق موثقة في الأرشيف الأمريكي",
+   "body": [
+    "في 24 ديسمبر 1814 وقّع مفاوضون بريطانيون وأمريكيون، منهم جون كوينسي أدامز وهنري كلاي، معاهدة سلام في مدينة غنت لإنهاء حرب 1812.",
+    "لكن المادة الأولى نصت على أن القتال يتوقف «حالما تُصدَّق المعاهدة». وكانت الأخبار تحتاج إلى نحو ستة أسابيع لعبور الأطلسي.",
+    "وفي 8 يناير 1815 هزم أندرو جاكسون الهجوم البريطاني على نيو أورلينز. ثم وافق مجلس الشيوخ على المعاهدة بالإجماع في 16 فبراير 1815، وانتهت الحرب رسمياً في 17 فبراير."
+   ],
+   "surprise": "المعركة لم تدر «بعد انتهاء الحرب» كما يُشاع، فالحرب كانت قائمة قانونياً حتى التصديق، وإن كان السلام قد وُقّع.",
+   "why": "لأنها تبين الفرق بين توقيع المعاهدة وتصديقها، وكيف صنع بطء الأخبار أحداثاً كبرى.",
+   "takeaway": "التوقيع وعد، والتصديق هو الذي ينهي الحرب.",
+   "sources": [
+    {
+     "title": "U.S. National Archives — Treaty of Ghent (1814)",
+     "url": "https://www.archives.gov/milestone-documents/treaty-of-ghent"
+    },
+    {
+     "title": "National Park Service — The Treaty of Ghent (Jean Lafitte NHP)",
+     "url": "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm"
+    },
+    {
+     "title": "U.S. Senate — Senate Approves Treaty of Ghent",
+     "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-ma-naqasat-sadaqa",
+   "title": "«ما نقصت صدقة من مال»: ثلاث معادلات تخالف الحساب الظاهر",
+   "status": "حديث صحيح: رواه مسلم (2588) عن أبي هريرة",
+   "quote": "«ما نقصت صدقة من مال، وما زاد الله عبداً بعفو إلا عزاً، وما تواضع أحد لله إلا رفعه الله» — صحيح مسلم 2588",
+   "body": [
+    "روى مسلم في كتاب البر والصلة والآداب، باب استحباب العفو والتواضع، عن أبي هريرة رضي الله عنه هذا الحديث، ولم يروه البخاري. ودرجته: صحيح.",
+    "يذكر الشراح في «لا تنقص الصدقة المال» معنيين: أن الله يبارك في المال فيعوّض ما نقص منه، أو أن الثواب المضاعف يجبر النقص.",
+    "ونقل القاضي عياض في «إكمال المعلم» أن عزّ العافي يكون في قلوب الناس في الدنيا، أو في ثوابه في الآخرة، وقد يجتمعان."
+   ],
+   "surprise": "جعل الإمام مسلم عنوان الباب «العفو والتواضع» لا «الصدقة»، فالمحور عنده الأخلاق الاجتماعية لا المال وحده.",
+   "why": "لأنه يجيب عن ثلاثة مخاوف إنسانية: الخوف من الفقر، ومن الظهور بمظهر الضعيف، ومن فقدان المكانة.",
+   "takeaway": "العطاء والصفح والتواضع في الميزان النبوي ربح لا خسارة.",
+   "sources": [
+    {
+     "title": "Sunnah.com — Sahih Muslim 2588",
+     "url": "https://sunnah.com/muslim/45/90"
+    },
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث ما نقصت صدقة من مال",
+     "url": "https://dorar.net/hadith/sharh/17185"
+    },
+    {
+     "title": "الدرر السنية — موسوعة الأخلاق: العفو والصفح",
+     "url": "https://dorar.net/alakhlaq/2103"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "cosmic-microwave-background-discovery",
+   "title": "ضجيج ظنّاه من الحمام، فكان أقدم ضوء في الكون",
+   "status": "ثابت: الاكتشاف موثق ونال نوبل للفيزياء 1978",
+   "body": [
+    "في 1964 لاحظ أرنو بنزياس وروبرت ويلسون في مختبرات بل إشارة ميكروية بطول موجة 7.35 سم تأتي من كل الاتجاهات، عبر هوائي بوقي طوله نحو 20 قدماً في هولمدل بنيوجيرزي.",
+    "ظنّا أن السبب فضلات الحمام الذي يعشش في الهوائي، فنصبا له فخاً ونظّفا البوق، لكن الضجيج بقي.",
+    "وحين عرف روبرت ديكي من برينستون بالنتائج أدرك أنها بقايا حرارة الكون المبكر التي كان فريقه يبحث عنها، وحرارتها نحو 3 درجات فوق الصفر المطلق."
+   ],
+   "surprise": "تنقل جمعية الفيزياء الأمريكية أن ديكي قال لزملائه: «يا شباب، لقد سبقونا». ونال بنزياس وويلسون نوبل، ولم ينلها فريق برينستون.",
+   "why": "لأنه حوّل نشأة الكون من سؤال فلسفي إلى شيء يمكن قياسه.",
+   "takeaway": "الضجيج الذي تريد التخلص منه قد يكون هو الاكتشاف.",
+   "sources": [
+    {
+     "title": "APS News — This Month in Physics History: Discovery of the Cosmic Microwave Background",
+     "url": "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
+    },
+    {
+     "title": "American Physical Society — Historic Site: Holmdel Horn Antenna",
+     "url": "https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna"
+    },
+    {
+     "title": "Nokia Bell Labs — Confirming the Big Bang",
+     "url": "https://www.nokia.com/bell-labs/about/history/innovation-stories/confirming-big-bang/"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "dickens-a-christmas-carol",
+   "title": "«ترنيمة عيد الميلاد»: نفدت قبل العيد، ولم تُغنِ ديكنز",
+   "status": "ثابت: تاريخ النشر وحجم الطبعة موثقان في مكتبة الكونغرس",
+   "quote": "«كان مارلي ميتاً، بادئ ذي بدء» — الجملة الأولى في الرواية",
+   "body": [
+    "كتب تشارلز ديكنز قصة البخيل سكروج في نحو ستة أسابيع سنة 1843، وهو تحت ضغط الديون بعد ضعف مبيعات «مارتن تشزلويت».",
+    "اتفق مع الناشر تشابمان وهول على أن يتحمل هو التكاليف ويأخذ الأرباح، وأصرّ على غلاف مذهب ولوحات ملونة يدوياً للرسام جون ليتش.",
+    "صدر الكتاب في 19 ديسمبر 1843 بخمسة شلنات، ونفدت طبعته الأولى البالغة 6,000 نسخة قبل عشية الميلاد، لكن ربحه لم يتجاوز نحو 726 جنيهاً بعد طبعات عديدة."
+   ],
+   "surprise": "بعد نحو شهر من صدوره خاض ديكنز معركة قضائية مع ناشر طبع نسخاً مقرصنة منه.",
+   "why": "لأنه مثال على أدب يحمل رسالة اجتماعية عن واجب الغني تجاه الفقير، في قالب قصة أشباح مسلية.",
+   "takeaway": "نجاح الكتاب عند القراء لا يعني دائماً نجاحه المالي لصاحبه.",
+   "sources": [
+    {
+     "title": "National Endowment for the Arts — Ten Things to Know about Charles Dickens' A Christmas Carol (2020)",
+     "url": "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"
+    },
+    {
+     "title": "Library of Congress Blog — Highlighting the Holidays: A Tale of Two Publishings (2015)",
+     "url": "https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/"
+    },
+    {
+     "title": "HISTORY — A Christmas Carol is published",
+     "url": "https://www.history.com/this-day-in-history/a-christmas-carol-is-published"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "giant-lantern-festival-san-fernando",
+   "title": "فوانيس بارتفاع ستة أمتار ترقص بآلاف المصابيح في الفلبين",
+   "status": "ثابت: المهرجان وتقاليده؛ ومختلف فيه: سنة البداية",
+   "body": [
+    "في منتصف ديسمبر تتنافس أحياء مدينة سان فرناندو في إقليم بامبانغا بفوانيس ميلادية عملاقة، في مهرجان يسمى بلغة الكابامبانغان «ليغليغان بارول».",
+    "يبلغ ارتفاع الفانوس نحو 20 قدماً، وتضيئه آلاف المصابيح، وتحرك أضواءه أسطوانات فولاذية دوارة تسمى «الروتور» تصنع رقصة الضوء.",
+    "ويعود أصله إلى موكب «لوبيناس» الديني في ليالي التساعية قبل الميلاد في بلدة باكولور، ثم انتقل إلى سان فرناندو مع نقل عاصمة الإقليم إليها سنة 1904."
+   ],
+   "surprise": "قبل الحرب العالمية الثانية، بحسب مؤرخ محلي، كانت المسابقة تنتهي بتحطيم الفوانيس الخاسرة بأعمدة الخيزران، ولا ينجو إلا الفانوس الفائز.",
+   "why": "لأنه يبين كيف تتحول شعيرة دينية بسيطة إلى حرفة ومنافسة وهوية مدينة كاملة.",
+   "takeaway": "مدينة كاملة بنت هويتها على الضوء.",
+   "sources": [
+    {
+     "title": "Wikipedia — Giant Lantern Festival",
+     "url": "https://en.wikipedia.org/wiki/Giant_Lantern_Festival"
+    },
+    {
+     "title": "Philippine News Agency — Giant Lantern fest: Brightest Christmas stars on parade",
+     "url": "https://alpha.pna.gov.ph/articles/1018664"
+    },
+    {
+     "title": "SunStar — The giant lanterns of Pampanga",
+     "url": "https://www.sunstar.com.ph/more-articles/the-giant-lanterns-of-pampanga"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "icelandic-yule-lads-gryla",
+   "title": "ثلاثة عشر غولاً يزورون بيوت آيسلندا، آخرهم يصل الليلة",
+   "status": "أسطورة: الشخصيات خيالية، أما التقاليد وتاريخ نصوصها فموثقة",
+   "body": [
+    "في الفولكلور الآيسلندي ثلاثة عشر أخاً من الغيلان، أبناء الغولة غريلا، يصل أولهم ليلة 12 ديسمبر، ثم يصل واحد كل ليلة حتى يصل آخرهم «متسول الشموع» ليلة 24 ديسمبر.",
+    "لكل منهم اسم يصف شقاوته: لاعق الملعقة، وسارق النقانق، وصافق الأبواب، والمتلصص من النافذة. ويضع الأطفال حذاءً على النافذة، فيجد المهذب حلوى ويجد المشاغب حبة بطاطا متعفنة.",
+    "وثبّت الشاعر يوهانس أور كوتلوم العدد والأسماء في قصيدة نشرها سنة 1932، بعد أن عُرفت عبر القرون أسماء كثيرة تقارب الستين."
+   ],
+   "surprise": "يرافقهم «قط الميلاد» الضخم الذي يأكل من لم يحصل على ثياب جديدة قبل العيد، وربما كان ذلك حافزاً شعبياً على العمل في غزل الصوف شتاءً.",
+   "why": "لأنها تبين كيف تتطور الأساطير: غيلان التخويف صارت زواراً يحملون الهدايا.",
+   "takeaway": "الشاعر قد يثبّت تقليداً شعبياً أكثر مما يفعل المؤرخون.",
+   "sources": [
+    {
+     "title": "National Museum of Iceland — The Yule Lads",
+     "url": "https://www.thjodminjasafn.is/english/christmas/the-jule-lads/"
+    },
+    {
+     "title": "Wikipedia — Icelandic Christmas folklore",
+     "url": "https://en.wikipedia.org/wiki/Icelandic_Christmas_folklore"
+    },
+    {
+     "title": "Smithsonian Magazine — Meet the Thirteen Yule Lads, Iceland's Own Mischievous Santa Clauses",
+     "url": "https://www.smithsonianmag.com/smart-news/meet-the-thirteen-yule-lads-icelands-own-mischievous-santa-clauses-180948162/"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "aqaba-coral-reefs-thermal-refuge",
+   "title": "مرجان خليج العقبة: ملاذ حراري يقترب من حدوده",
+   "status": "ثابت: الأرقام والرصد الميداني؛ ومختلف فيه: تفسير «الحاجز الدافئ»",
+   "body": [
+    "في 2013 اقترح فاين وغيلدور وجنين في مجلة Global Change Biology أن مرجان خليج العقبة يملك عتبة ابيضاض مرتفعة على نحو استثنائي.",
+    "وتفسيرهم أن يرقات المرجان التي أعادت استيطان البحر الأحمر بعد العصر الجليدي عبرت «حاجزاً من المياه الدافئة» في جنوبه، فلم ينجح في العبور إلا ما يتحمل الحر.",
+    "وفي صيف 2024 ضربت الخليج موجة حر بحرية استمرت 113 يوماً وبلغت 32.6 درجة، فنجت خمسة أنواع دون ابيضاض جماعي، لكن ابيضاضاً بدأ يظهر في المياه الضحلة."
+   ],
+   "surprise": "سجلت موجة 2024 في الخليج 30 «أسبوع تسخين بالدرجات»، وهي أعلى قيمة سُجلت في العالم ذلك العام بحسب دراسة 2025.",
+   "why": "لأن شعاب العقبة قد تكون من آخر مخازن المرجان الصامد في عالم يسخن، وتحذر الدراسات من التلوث المحلي أيضاً.",
+   "takeaway": "الملاذ موجود، لكنه ليس بلا حدود.",
+   "sources": [
+    {
+     "title": "ScienceDaily (2013) — Corals in the Gulf of Eilat/Aqaba resistant to warming (A coral reef refuge in the Red Sea)",
+     "url": "https://sciencedaily.com/releases/2013/09/130929142700.htm"
+    },
+    {
+     "title": "PubMed — Fine, Gildor & Genin (2013), A coral reef refuge in the Red Sea, Global Change Biology",
+     "url": "https://www.pubmed.gov/23959950/"
+    },
+    {
+     "title": "Hebrew University CRIS — Reef building corals show resilience to the hottest marine heatwave on record in the Gulf of Aqaba (Frontiers in Marine Science, 2023)",
+     "url": "https://cris.huji.ac.il/en/publications/reef-building-corals-show-resilience-to-the-hottest-marine-heatwa/"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "apollo-8-earthrise",
+   "title": "في عشية الميلاد 1968 التقط رائد فضاء صورة «شروق الأرض» الشهيرة من مدار القمر. في أي مهمة كان ذلك؟",
+   "options": [
+    "أبولو 8",
+    "أبولو 11",
+    "جيميني 7",
+    "أبولو 13"
+   ],
+   "answer": 0,
+   "explanation": "التقط بيل أندرز الصورة يوم 24 ديسمبر 1968 في المدار الرابع لمركبة أبولو 8، التي كان طاقمها (بورمان ولوفل وأندرز) أول بشر يدورون حول القمر. التقط أولاً صورة بالأبيض والأسود، ثم الصورة الملونة الشهيرة ذات الرقم AS08-14-2383، ونشرتها ناسا في 30 ديسمبر 1968.",
+   "sources": [
+    {
+     "title": "NASA — Apollo 8 Astronaut Bill Anders Captures Earthrise",
+     "url": "https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise"
+    },
+    {
+     "title": "NASA Science — Apollo 8's Iconic Earthrise",
+     "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/"
+    },
+    {
+     "title": "National Geographic — Earthrise, the Apollo 8 photo at 50: how it changed the world",
+     "url": "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "methuselah-bristlecone-pine",
+   "title": "شجرة صنوبر حية عمرها نحو 4,850 عاماً، وموقعها سر",
+   "status": "ثابت مع خلاف في العمر الدقيق",
+   "body": [
+    "في جبال وايت بكاليفورنيا تعيش صنوبرة من نوع Pinus longaeva تُعرف باسم «متوشالح»، أخذ إدموند شولمان عينة منها سنة 1957، وتقدّر غينيس عمرها بنحو 4,856 عاماً في 2024.",
+    "وتخفي هيئة الغابات الأمريكية موقعها بالضبط لحمايتها.",
+    "وفي 1964 قُطعت على جبل ويلر في نيفادا شجرة من النوع نفسه تسمى «بروميثيوس»، فوُجد فيها 4,862 حلقة، وقُدّر عمرها بنحو 4,900 عام."
+   ],
+   "surprise": "خشب هذه الأشجار كشف أن تواريخ الكربون المشع كانت تعطي أعماراً أحدث من الحقيقة، فاستُعمل لمعايرتها.",
+   "why": "لأنها سجل حي للمناخ والتاريخ يمتد خشبها الميت إلى أكثر من 9,000 سنة.",
+   "takeaway": "أقدم الكائنات الحية ليست الأضخم، بل الأكثر صبراً على القسوة.",
+   "sources": [
+    {
+     "title": "National Park Service (Great Basin) — The Prometheus Story",
+     "url": "https://www.nps.gov/grba/learn/historyculture/the-prometheus-story.htm"
+    },
+    {
+     "title": "Wikipedia — Methuselah (pine tree)",
+     "url": "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+    },
+    {
+     "title": "Smithsonian Magazine — The oldest living tree",
+     "url": "https://www.smithsonianmag.com/blogs/smithsonian-books/2024/10/12/oldest-living-tree/"
+    }
+   ]
+  }
+ ]
+}
