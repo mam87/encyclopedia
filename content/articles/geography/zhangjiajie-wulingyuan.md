@@ -4,9 +4,9 @@ title: تشانغجياجيه — غابة من ثلاثة آلاف عمود ح�
 category: geography
 subcategory: wonders
 keywords: [تشانغجياجيه, وولينغيوان, هونان, أعمدة الحجر الرملي, جبل أفاتار هاليلويا, مصعد بايلونغ, Zhangjiajie, Wulingyuan, sandstone pillars, Avatar Hallelujah Mountain, UNESCO]
-related: [mount-roraima-tepui, giants-causeway, son-doong-cave, pamukkale-hierapolis]
+related: [mount-roraima-tepui, giants-causeway, son-doong-cave, pamukkale-hierapolis, ha-long-bay]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "في منطقة وولينغيوان بمقاطعة هونان الصينية ترتفع أكثر من ثلاثة آلاف عمود من الحجر الرملي الكوارتزي، يتجاوز كثير منها 200 متر. صارت المنطقة موقعاً للتراث العالمي سنة 1992، وكانت حديقة تشانغجياجيه أول حديقة غابات وطنية في الصين سنة 1982، واشتهرت عالمياً بعد أن رأى الناس فيها جبال فيلم «أفاتار» العائمة."

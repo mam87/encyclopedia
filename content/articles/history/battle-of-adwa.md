@@ -4,9 +4,9 @@ title: معركة عدوة — يوم هزمت إثيوبيا جيشاً أور�
 category: history
 subcategory: modern
 keywords: [معركة عدوة, منليك الثاني, الإمبراطورة طايتو, معاهدة وتشالي, المادة 17, معاهدة أديس أبابا, باراتييري, الاستعمار الإيطالي, الوحدة الأفريقية, Battle of Adwa, Adowa, Menelik II, Taytu Betul, Treaty of Wuchale, Uccialli, Treaty of Addis Ababa, Oreste Baratieri, Pan-Africanism]
-related: [anglo-zanzibar-war, queen-nzinga-ndongo, ethiopian-calendar, golden-stool-asante, hannibal-crossing-the-alps]
+related: [anglo-zanzibar-war, queen-nzinga-ndongo, ethiopian-calendar, golden-stool-asante, hannibal-crossing-the-alps, abebe-bikila-barefoot-rome-1960]
 published: 2026-12-18
-reviewed: 2026-12-22
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في الأول من مارس 1896 هزم جيش الإمبراطور منليك الثاني والإمبراطورة طايتو الجيشَ الإيطالي قرب بلدة عدوة شمال إثيوبيا، بعد خلاف على ترجمة مادة واحدة في معاهدة وتشالي. فاعترفت إيطاليا باستقلال إثيوبيا، وصارت المعركة رمزاً للمقاومة الأفريقية.

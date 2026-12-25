@@ -4,9 +4,9 @@ title: حديث «كل سلامى من الناس عليه صدقة» — شكر
 category: religion
 subcategory: hadith
 keywords: [كل سلامى عليه صدقة, الكلمة الطيبة صدقة, إماطة الأذى عن الطريق, صلاة الضحى, أبو هريرة, صحيح البخاري, صحيح مسلم, hadith, charity, sadaqa]
-related: [hadith-al-muslim-man-salima, hadith-kataba-al-ihsan, hadith-inna-allah-tayyib, hadith-kalimatan-khafifatan, hadith-ma-naqasat-sadaqa, hadith-la-tahqiranna-min-al-maruf]
+related: [hadith-al-muslim-man-salima, hadith-kataba-al-ihsan, hadith-inna-allah-tayyib, hadith-kalimatan-khafifatan, hadith-ma-naqasat-sadaqa, hadith-la-tahqiranna-min-al-maruf, hadith-la-yashkur-allah]
 published: 2026-12-19
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: حديث صحيح رواه أبو هريرة في البخاري (2989) ومسلم (1009)، يجعل على كل مفصل من مفاصل الإنسان صدقة كل يوم، ويوسّع معنى الصدقة لتشمل العدل بين اثنين وإعانة الرجل على دابته والكلمة الطيبة وكل خطوة إلى الصلاة وإماطة الأذى عن الطريق.

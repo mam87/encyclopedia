@@ -4,9 +4,9 @@ title: الأَلاسيتا — سوق الأمنيات المصغّرة في ل
 category: cultures
 subcategory: festivals
 keywords: [الألاسيتا, إيكيكو, لاباز, بوليفيا, الأيمارا, المجسمات المصغرة, Alasita, Ekeko, La Paz, اليونسكو]
-related: [dia-de-muertos, salar-de-uyuni, rai-stones-yap]
+related: [dia-de-muertos, salar-de-uyuni, rai-stones-yap, natitas-la-paz-skulls]
 published: 2026-12-14
-reviewed: 2026-12-14
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في كل 24 يناير تمتلئ شوارع لاباز البوليفية بمجسمات صغيرة لبيوت وسيارات وشهادات جامعية، يشتريها الناس على أمل أن ينالوا نظائرها الحقيقية في العام الجديد، وتحت رعاية «إيكيكو» إله الوفرة. وأدرجت اليونسكو هذه الطقوس في قائمة التراث غير المادي عام 2017.

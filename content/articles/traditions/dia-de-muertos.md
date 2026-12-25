@@ -4,9 +4,9 @@ title: يوم الموتى في المكسيك — عيد يستقبل فيه ا
 category: traditions
 subcategory: ceremonies
 keywords: [يوم الموتى, ديا دي مويرتوس, المكسيك, الأوفريندا, زهرة القطيفة, كاترينا, الأزتيك, Día de Muertos, Day of the Dead]
-related: [el-colacho-baby-jumping, ethiopian-calendar, gerewol-wodaabe, oxford-older-than-aztecs, famadihana-madagascar, sagada-hanging-coffins, alasita-la-paz-miniatures, songkran-thai-new-year, takanakuy-peru, las-posadas-mexico, la-llorona, monarch-butterfly-migration]
+related: [el-colacho-baby-jumping, ethiopian-calendar, gerewol-wodaabe, oxford-older-than-aztecs, famadihana-madagascar, sagada-hanging-coffins, alasita-la-paz-miniatures, songkran-thai-new-year, takanakuy-peru, las-posadas-mexico, la-llorona, monarch-butterfly-migration, natitas-la-paz-skulls]
 published: 2026-12-12
-reviewed: 2026-12-19
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في أول نوفمبر وثانيه يزيّن المكسيكيون البيوت والمقابر بالزهور البرتقالية والشموع والطعام، لاستقبال أرواح موتاهم في عيد يجمع جذوراً من حضارات ما قبل الإسبان وأعياداً كاثوليكية، وأدرجته اليونسكو تراثاً إنسانياً.

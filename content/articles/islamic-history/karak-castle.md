@@ -4,9 +4,9 @@ title: قلعة الكرك — حصن الصليبيين الذي حاصره ص�
 category: islamic-history
 subcategory: mamluk
 keywords: [قلعة الكرك, الكرك, الأردن, صلاح الدين, أرناط, رينالد دي شاتيون, حصار الكرك 1183, الأيوبيون, الظاهر بيبرس, مملكة ما وراء الأردن, Kerak Castle, Karak, Reynald of Châtillon, Saladin, Oultrejordain]
-related: [shobak-castle-montreal, battle-of-hattin, ajloun-castle, battle-of-ain-jalut, battle-of-mutah]
+related: [shobak-castle-montreal, battle-of-hattin, ajloun-castle, battle-of-ain-jalut, battle-of-mutah, qasr-bshir-roman-fort]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: "بُنيت قلعة الكرك جنوب الأردن نحو سنة 1142 مركزاً لإقطاعية «ما وراء الأردن» الصليبية، واشتهرت بحصار صلاح الدين لها عام 1183 أثناء حفل زفاف داخلها، ثم سقطت في يد الأيوبيين عام 1188 بعد معركة حطين، وتوسعت في عهد المماليك."

@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-25",
+ "time": "07:40",
+ "edition": "طبعة الصباح",
+ "number": 40,
+ "title": "فراشة تحلم برجل، وخريطة على جلد غزال، وعدّاء حافٍ يفتح روما",
+ "intro": "في صباح هذا اليوم نتأمل حلم الفراشة عند تشوانغ تسي، ونفتح خريطة بيري ريس العثمانية، ونقف عند حديث «لا يشكر الله من لا يشكر الناس»، ونشهد اكتشاف الفوسفور في مختبر خيميائي، ونستمع إلى «بانت سعاد» لكعب بن زهير، ونزور عيد الجماجم في لاباز، ونركض مع أبيبي بيكيلا حافياً في روما، ونبحر بين جزر ها لونغ، ثم نختبر معرفتنا بحصن روماني في الكرك، ونختم بفلكي فقد أنفه في مبارزة.",
+ "accessed": "2026-12-25",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "zhuangzi-butterfly-dream",
+   "title": "حلم الفراشة: الحكيم الصيني الذي لم يعد يدري أهو الحالم أم الحُلم",
+   "status": "ثابت: وجود الحكاية في الفصل الثاني من الكتاب؛ مختلف فيه: تفسيرها وتفاصيل حياة تشوانغ تسي",
+   "body": [
+    "تقول المصادر الصينية القديمة إن تشوانغ تسي ازدهر بين نحو 350 و300 ق.م، وإليه يُنسب كتاب يحمل اسمه صار من أسس الطاوية.",
+    "في ختام الفصل الثاني يحلم تشوانغ جو بأنه فراشة ترفرف سعيدة، ثم يستيقظ فلا يدري: أهو رجل حلم بأنه فراشة، أم فراشة تحلم الآن بأنها رجل؟",
+    "لا تنتهي الحكاية بالحيرة، بل بعبارة «تحوّل الأشياء»، ولذلك يقرؤها بعضهم دعوة إلى الشك، ويقرؤها آخرون تأملاً في التغير الدائم."
+   ],
+   "surprise": "الفصول السبعة الداخلية المنسوبة إلى تشوانغ تسي نفسه لا تذكر لاو تسي ولا كتابه، مع أن التراث يجعلهما معاً مؤسسَي الطاوية.",
+   "why": "لأن سؤال «كيف أعرف أن ما أعيشه حقيقي؟» ما زال حياً في الفلسفة وعلوم الدماغ بعد ألفي عام.",
+   "takeaway": "أقصر الحكايات قد تحمل أطول الأسئلة.",
+   "sources": [
+    {
+     "title": "Stanford Encyclopedia of Philosophy — Zhuangzi (Harold Roth, Spring 2006 archive)",
+     "url": "https://plato.stanford.edu/archives/spr2006/entries/zhuangzi/"
+    },
+    {
+     "title": "Haverford College, Decentered blog — Zhuangzi's Butterfly Dream",
+     "url": "https://blogsarchive.sites.haverford.edu/decentered/2016/06/zhuangzis-butterfly-dream"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "piri-reis-map-1513",
+   "title": "خريطة بيري ريس 1513: أمريكا على جلد غزال عثماني",
+   "status": "ثابت: التاريخ والمادة والاكتشاف عام 1929؛ مختلف فيه: عدد المصادر؛ ادعاء غير مثبت: القارة القطبية الخالية من الجليد",
+   "body": [
+    "رسم الأمير البحري العثماني بيري ريس سنة 919هـ (1513م) خريطة للعالم على جلد غزال، بقي منها جزء يُظهر سواحل العالم الجديد بعد 21 عاماً فقط من رحلة كولومبوس.",
+    "كتب بيري ريس على الخريطة أنه جمعها من نحو عشرين خريطة، وأن سواحل الغرب مأخوذة من خريطة لكولومبوس، وهي خريطة لم يُعثر عليها قط.",
+    "اكتُشفت الخريطة عام 1929 أثناء تحويل قصر طوب قابي إلى متحف، ثم عُرضت على مؤتمر المستشرقين في ليدن عام 1931."
+   ],
+   "surprise": "تروي «أرامكو وورلد» أن خريطة كولومبوس وصلت إلى عمه كمال ريس مع بحّار أُسر عام 1501، كان قد أبحر مع كولومبوس.",
+   "why": "لأن الخريطة تُظهر العثمانيين شركاء في عصر الكشوف، ولأن قصتها درس في التمييز بين قراءة المؤرخ وخيال الباحثين عن الغرائب.",
+   "takeaway": "ليست أقدم خريطة لأمريكا، لكنها قد تكون آخر أثر لخريطة كولومبوس المفقودة.",
+   "sources": [
+    {
+     "title": "Atlas Obscura — Piri Reis Map at Topkapı Palace",
+     "url": "https://atlasobscura.com/places/piri-reis-map-at-topkapi-palace"
+    },
+    {
+     "title": "AramcoWorld (Jan/Feb 1980) — Piri Reis and the Hapgood Hypotheses",
+     "url": "https://archive.aramcoworld.com/issue/198001/piri.reis.and.the.hapgood.hypotheses.htm"
+    },
+    {
+     "title": "Daily Sabah — Maps of Piri Reis: Harmony of art and science",
+     "url": "https://dailysabah.com/arts/maps-of-piri-reis-harmony-of-art-and-science/news"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-la-yashkur-allah",
+   "title": "«لا يشكر الله من لا يشكر الناس»: الشكر حلقة واحدة",
+   "status": "نص نبوي صحيح؛ والمعاني الثلاثة اجتهادات للشرّاح",
+   "body": [
+    "عن أبي هريرة رضي الله عنه، عن النبي ﷺ قال: «لا يَشكُرُ اللهَ مَن لا يَشكُرُ النَّاسَ». أخرجه أبو داود (4811)، والترمذي (1954) بلفظ «من لا يشكر الناس لا يشكر الله»، وأحمد (7504).",
+    "صححه الألباني في «صحيح الجامع» (6601)، وقال شعيب الأرناؤوط في تخريج سنن أبي داود: إسناده صحيح.",
+    "وللشرّاح في معناه أقوال: أن الله لا يقبل شكر من يجحد معروف الناس، أو أن من طبعه الجحود مع الناس يجحد نعم الله، أو أن من لم يشكر الناس فكأنه لم يشكر الله."
+   ],
+   "quote": "«لا يَشكُرُ اللهَ مَن لا يَشكُرُ النَّاسَ» — سنن أبي داود (4811)",
+   "surprise": "الحديث في لفظه الأشهر سبع كلمات فقط، لكنه يجمع علاقة الإنسان بربه وعلاقته بالناس.",
+   "why": "لأنه يجعل الاعتراف بالمعروف عبادة، لا مجاملة اجتماعية.",
+   "takeaway": "قل «شكراً» لمن أحسن إليك، فهي جزء من شكرك لله.",
+   "sources": [
+    {
+     "title": "موسوعة الحديث — لا يشكر الله من لا يشكر الناس (تخريج سنن أبي داود 4811، الأرناؤوط)",
+     "url": "https://surahquran.com/Hadith-128953.html"
+    },
+    {
+     "title": "موسوعة الحديث — لا يشكر الله من لا يشكر الناس (الترغيب والترهيب للمنذري)",
+     "url": "https://surahquran.com/Hadith-48466.html"
+    },
+    {
+     "title": "موسوعة الحديث — من لا يشكر الناس لا يشكر الله (صحيح الجامع 6601، الألباني)",
+     "url": "https://surahquran.com/Hadith-35588.html"
+    },
+    {
+     "title": "موسوعة الحديث — لا يشكر الله من لا يشكر الناس (صحيح الترغيب 973)",
+     "url": "https://surahquran.com/Hadith-34895.html"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "hennig-brand-phosphorus",
+   "title": "هينيغ براند 1669: بحث عن الذهب في البول فوجد الفوسفور",
+   "status": "ثابت: الاكتشاف عام 1669 في هامبورغ؛ مختلف فيه: مهنة براند وكميات البول",
+   "body": [
+    "كان هينيغ براند في هامبورغ يبحث عن «حجر الفلاسفة» الذي ظن الخيميائيون أنه يحول المعادن الخسيسة إلى ذهب.",
+    "غلى كميات هائلة من البول، تقدّرها المصادر بأكثر من 1200 غالون، ثم سخّن البقايا ساعات طويلة، فتكثفت قطرات بيضاء تتوهج في الظلام.",
+    "سُمّيت المادة «فوسفور»، أي «حامل الضوء». وكتم براند السر، ثم باعه بمئتي تالر، قبل أن يحضّره كونكل (1678) وبويل (1680) مستقلين."
+   ],
+   "surprise": "الفوسفور هو العنصر الوحيد الذي اكتُشف أولاً في البول، بحسب الجمعية الملكية للكيمياء.",
+   "why": "لأن القصة تبيّن كيف خرجت الكيمياء الحديثة من رحم الخيمياء، وكيف يقود هدف خاطئ أحياناً إلى اكتشاف حقيقي.",
+   "takeaway": "لم يجد براند الذهب، لكنه وجد عنصراً يدخل في عظامنا وأسمدة العالم.",
+   "sources": [
+    {
+     "title": "Science History Institute, Distillations — Hennig Brandt and the Discovery of Phosphorus",
+     "url": "https://www.sciencehistory.org/distillations/hennig-brandt-and-the-discovery-of-phosphorus"
+    },
+    {
+     "title": "Wikipedia — Hennig Brand",
+     "url": "https://en.wikipedia.org/wiki/Hennig_Brand"
+    },
+    {
+     "title": "Royal Society of Chemistry, Education in Chemistry — The medicinal history of phosphorus",
+     "url": "https://edu.rsc.org/feature/the-medicinal-history-of-phosphorus/2020257.article"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "kab-ibn-zuhayr-banat-suad",
+   "title": "كعب بن زهير و«بانت سعاد»: البردة الأولى",
+   "status": "ثابت: الهجاء ثم التوبة وإنشاد القصيدة؛ رواية متوارثة: قصة البردة وانتقالها إلى الخلفاء",
+   "body": [
+    "كعب بن زهير ابن الشاعر الجاهلي زهير بن أبي سلمى، هجا النبي ﷺ بعد إسلام أخيه بُجير، فأُهدر دمه بعد فتح مكة.",
+    "تروي المصادر أنه دخل المسجد في المدينة ووضع يده في يد النبي ﷺ دون أن يعرّف بنفسه، ثم أعلن إسلامه وأنشد قصيدته «بانت سعاد».",
+    "يروي التراث أن النبي ﷺ ألقى عليه بردته، فسُمّيت القصيدة «البردة»، قبل بردة البوصيري بستة قرون."
+   ],
+   "quote": "«نُبِّئتُ أن رسول الله أوعدني ... والعفو عند رسول الله مأمولُ» — كعب بن زهير",
+   "surprise": "تُروى الأبيات بألفاظ مختلفة، فالبيت المشهور يُروى «إن الرسول لنور يُستضاء به» ويُروى «لسيف يُستضاء به».",
+   "why": "لأن القصيدة تقف عند منعطف بين الجاهلية والإسلام، وتؤسس فن المديح النبوي.",
+   "takeaway": "قصيدة اعتذار صارت أول مدحة نبوية في العربية.",
+   "sources": [
+    {
+     "title": "Wikipedia — Ka'b ibn Zuhayr",
+     "url": "https://en.wikipedia.org/wiki/Ka%27b_ibn_Zuhayr"
+    },
+    {
+     "title": "Islam.wiki — Ka'b ibn Zuhayr",
+     "url": "https://islam.wiki/people/ka-b-ibn-zuhayr"
+    },
+    {
+     "title": "إسلام أون لاين — بانت سعاد فقلبي اليوم متبول",
+     "url": "https://islamonline.net/31918"
+    },
+    {
+     "title": "Wikipedia — Relics of Muhammad",
+     "url": "https://en.wikipedia.org/wiki/Relics_of_Muhammad"
+    },
+    {
+     "title": "British Library, Endangered Archives (EAP879) — القصيدة المعروفة ببانت سعاد",
+     "url": "https://eap.bl.uk/archive-file/EAP879-26-170"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "natitas-la-paz-skulls",
+   "title": "عيد النياتيتاس في بوليفيا: جماجم بقبعات ونظارات شمسية",
+   "status": "ثابت: الموعد والمكان وموقف الكنيسة؛ مختلف فيه: عمق الجذور التاريخية؛ معتقد شعبي: قدرة الجماجم",
+   "body": [
+    "في 8 نوفمبر من كل عام يحمل آلاف البوليفيين جماجم بشرية مزينة إلى المقبرة العامة في لاباز، بعد عيد الأموات بنحو أسبوع.",
+    "تُزيَّن الجماجم بالزهور والقبعات والنظارات الشمسية، وتُقدَّم لها أوراق الكوكا والسجائر، ويُعتقد أنها تحرس البيت وتجلب الحظ.",
+    "يُنسب العيد إلى شعب الأيمارا، ووصفته أبرشية لاباز عام 2008 بأنه «غير مسيحي»، لكن بعض الكهنة ما زالوا يباركون الجماجم."
+   ],
+   "surprise": "كلمة «نياتيتا» تعني تقريباً «الصغيرة ذات الأنف الأفطس»، في إشارة إلى الجمجمة التي فقدت أنفها.",
+   "why": "لأن نظرة الشعوب إلى الموتى تكشف نظرتها إلى الحياة والأسرة والأسلاف.",
+   "takeaway": "في لاباز يحتفلون بالموتى بالموسيقى والزهور، لا بالحزن وحده.",
+   "sources": [
+    {
+     "title": "Smithsonian Magazine — Meet the Celebrity Skulls of Bolivia's Fiesta de las Ñatitas",
+     "url": "https://www.smithsonianmag.com/arts-culture/meet-celebrity-skulls-bolivias-fiesta-de-las-natitas-180957289/"
+    },
+    {
+     "title": "Atlas Obscura — Why Bolivians Party With Their Relatives' Skulls",
+     "url": "https://www.atlasobscura.com/articles/fiesta-de-las-natitas"
+    },
+    {
+     "title": "Wikipedia — Ñatita",
+     "url": "https://en.wikipedia.org/wiki/%C3%91atita"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "abebe-bikila-barefoot-rome-1960",
+   "title": "أبيبي بيكيلا: العدّاء الحافي الذي فتح روما",
+   "status": "ثابت: الأزمنة والأرقام والتواريخ؛ مختلف فيه: تفاصيل سبب الركض حافياً",
+   "body": [
+    "في 10 سبتمبر 1960 ركض الجندي الإثيوبي أبيبي بيكيلا ماراثون أولمبياد روما حافي القدمين، بعد أن تمزق حذاؤه ولم يجد بديلاً مناسباً.",
+    "أنهى السباق عند قوس قسطنطين في ساعتين و15 دقيقة و16.2 ثانية، رقماً قياسياً عالمياً، فصار أول أفريقي أسود يفوز بالماراثون الأولمبي.",
+    "ثم فاز في طوكيو 1964 بعد نحو أربعين يوماً من عملية استئصال الزائدة، قبل أن يشلّه حادث سيارة عام 1969، ويتوفى عام 1973 عن 41 عاماً."
+   ],
+   "surprise": "بدأ هجومه الحاسم قرب مسلة أكسوم، التي أخذتها إيطاليا من إثيوبيا بعد غزوها عام 1936.",
+   "why": "لأن قصته فتحت الطريق أمام أجيال من عدّائي شرق أفريقيا، وتجمع الموهبة والإرادة والمأساة.",
+   "takeaway": "أحياناً يكون الحذاء الممزق بداية أسطورة.",
+   "sources": [
+    {
+     "title": "World Athletics — Abebe Bikila wins the marathon at the 1960 Olympic Games in Rome",
+     "url": "https://worldathletics.org/heritage/news/abebe-bikila-1960-olympic-marathon-victory"
+    },
+    {
+     "title": "Olympics.com — Barefooted Bikila steps in for heroic marathon triumph",
+     "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
+    },
+    {
+     "title": "Wikipedia — Abebe Bikila",
+     "url": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "ha-long-bay",
+   "title": "خليج ها لونغ: نحو 1600 جزيرة كلسية حيث «نزل التنين»",
+   "status": "ثابت: التكوين الكلسي وتواريخ الإدراج؛ تقدير: عدد الجزر؛ أسطورة: قصة التنانين",
+   "body": [
+    "في شمال شرق فيتنام تنهض من مياه خليج ها لونغ نحو 1600 جزيرة وصخرة كلسية، وفي بعض المصادر 1969.",
+    "تكوّن هذا المشهد الكارستي خلال نحو 20 مليون سنة، حين غمر البحر سهلاً من القمم الكلسية فتحولت إلى جزر وأبراج.",
+    "أدرجته اليونسكو في التراث العالمي عام 1994، ووسّعت الموقع عام 2000 لقيمته الجيولوجية، ثم عام 2023 ليضم أرخبيل كات با."
+   ],
+   "surprise": "اسم «ها لونغ» يعني «التنين الهابط»، وتروي الأسطورة أن تنانين بصقت جواهر صارت جزراً تصد الغزاة.",
+   "why": "لأن الخليج كتاب مفتوح لتاريخ الأرض، ولأنه يطرح سؤال التوفيق بين السياحة والحماية.",
+   "takeaway": "الماء والزمن أمهر النحاتين.",
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre — Ha Long Bay - Cat Ba Archipelago",
+     "url": "https://whc.unesco.org/ES/list/672"
+    },
+    {
+     "title": "Wikipedia — Hạ Long Bay",
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+    },
+    {
+     "title": "Smithsonian Ocean — Ha Long Bay, Vietnam",
+     "url": "https://ocean.si.edu/node/108588"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "qasr-bshir-roman-fort",
+   "title": "حصن روماني مربع بأربعة أبراج في محافظة الكرك، يُعدّ من أفضل الحصون الرومانية حفظاً، وفوق بابه نقش لاتيني من عهد الحكام الأربعة (293–305م). ما اسمه؟",
+   "options": [
+    "قصر بشير",
+    "قصر الحلابات",
+    "قلعة الكرك",
+    "قصر برقع"
+   ],
+   "answer": 0,
+   "explanation": "قصر بشير حصن مربع طول ضلعه نحو 57 متراً، يقع على بعد نحو 15 كيلومتراً شمال شرق معسكر اللجون الروماني. ويذكر نقش بوابته الأباطرة ديوقلديانوس ومكسيميانوس والقيصرين قسطنطيوس وغاليريوس، وحاكم ولاية العربية أوريليوس أسكليبياديس. أما قصر الحلابات فحصن روماني جدده الأمويون، وقلعة الكرك صليبية، وقصر برقع نقطة مراقبة جددها الأمويون.",
+   "sources": [
+    {
+     "title": "Wikipedia — Qasr Bshir",
+     "url": "https://en.wikipedia.org/wiki/Qasr_Bshir"
+    },
+    {
+     "title": "Livius — Mobene (Qasr Bshir)",
+     "url": "https://livius.org/articles/place/mobene-qasr-bshir"
+    },
+    {
+     "title": "Livius — Qasr Bshir, Gate inscription",
+     "url": "https://www.livius.org/pictures/jordan/mobene-qasr-bshir/qasr-bshir-gate-inscription/"
+    },
+    {
+     "title": "The Past — Qasr Bshir: conserving a special Roman fort",
+     "url": "https://the-past.com/feature/qasr-bshir-conserving-a-special-roman-fort/"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "tycho-brahe-metal-nose",
+   "title": "تيخو براهي: الفلكي الذي فقد أنفه في مبارزة على مسألة رياضية",
+   "status": "ثابت: المبارزة ونتائج نبش القبر؛ مختلف فيه: سبب الخلاف ومادة أنف المناسبات؛ طرفة: الأيل السكران",
+   "body": [
+    "في حفل زفاف عام 1566 تبارز الشاب الدنماركي تيخو براهي مع ابن عمه بسبب خلاف رياضي، ففقد جزءاً من أنفه وعاش بأنف صناعي.",
+    "شاع أن الأنف من الذهب أو الفضة، لكن نبش قبره في براغ عام 2010 كشف آثار النحاس والزنك في عظام الأنف، أي النحاس الأصفر.",
+    "ونفى التحليل نفسه أسطورة موته مسموماً بالزئبق، فالأرجح أنه مات بتسمم بولي بعد مأدبة رفض أن يقوم منها لقضاء حاجته."
+   ],
+   "surprise": "اتُّهم مساعده كيبلر بتسميمه طمعاً في أرصاده، لكن كمية الزئبق لم تكن كافية للقتل.",
+   "why": "لأن العلم الحديث يصحح روايات التاريخ، ولأن أرصاد هذا الرجل مهدت لقوانين كيبلر.",
+   "takeaway": "عبقري بأنف من النحاس غيّر فهمنا لحركة الكواكب.",
+   "sources": [
+    {
+     "title": "Scientific American — Cold Case Files: Tycho Brahe Not Poisoned After All",
+     "url": "https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/"
+    },
+    {
+     "title": "Live Science — Tycho Brahe Died from Pee, Not Poison",
+     "url": "https://www.livescience.com/24835-astronomer-tycho-brahe-death.html"
+    },
+    {
+     "title": "Nautilus — Why Renaissance Astronomer Tycho Brahe Is Still a Star",
+     "url": "https://nautil.us/why-renaissance-astronomer-tycho-brahe-is-still-a-star-236389"
+    },
+    {
+     "title": "CORDIS (European Commission) — Scientists exhume 16th century pioneer of astronomy",
+     "url": "https://cordis.europa.eu/article/id/32763-scientists-exhume-16th-century-pioneer-of-astronomy"
+    }
+   ]
+  }
+ ]
+}

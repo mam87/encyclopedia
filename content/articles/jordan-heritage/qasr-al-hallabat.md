@@ -4,9 +4,9 @@ title: قصر الحلابات — حصن روماني صار قصراً أمو�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصر الحلابات, قصور البادية, الأمويون, هشام بن عبد الملك, حمام الصرح, الطريق الجديد لتراجان, الزرقاء, Qasr al-Hallabat, Hammam al-Sarah, desert castles, Umayyad]
-related: [qusayr-amra, qasr-kharana, qasr-mshatta-facade, umm-al-jimal, qasr-al-abd-iraq-al-amir, qasr-burqu]
+related: [qusayr-amra, qasr-kharana, qasr-mshatta-facade, umm-al-jimal, qasr-al-abd-iraq-al-amir, qasr-burqu, qasr-bshir-roman-fort]
 published: 2026-12-19
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: موقع في محافظة الزرقاء شمال شرق عمّان، بدأ حصناً رومانياً لحماية الحدود الشرقية في القرنين الثاني والثالث الميلاديين، ثم أعاد الأمويون بناءه قصراً فخماً بفسيفساء وجداريات ومسجد وبرك ماء، ويتبعه حمام الصرح على بعد نحو كيلومترين شرقاً.

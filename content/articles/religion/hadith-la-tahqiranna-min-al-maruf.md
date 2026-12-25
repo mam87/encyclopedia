@@ -4,9 +4,9 @@ title: حديث «لا تحقرنّ من المعروف شيئاً» — حين 
 category: religion
 subcategory: hadith
 keywords: [لا تحقرن من المعروف شيئا, بوجه طلق, طلاقة الوجه, أبو ذر الغفاري, صحيح مسلم 2626, كتاب البر والصلة والآداب, رياض الصالحين, كثرة طرق الخير, المعروف, hadith, cheerful face, good deeds]
-related: [hadith-kull-sulama-sadaqa, hadith-ma-naqasat-sadaqa, abu-dharr-al-ghifari, hadith-al-mumin-kal-bunyan, hadith-man-la-yarham-la-yurham, hadith-min-husn-islam-al-mar]
+related: [hadith-kull-sulama-sadaqa, hadith-ma-naqasat-sadaqa, abu-dharr-al-ghifari, hadith-al-mumin-kal-bunyan, hadith-man-la-yarham-la-yurham, hadith-min-husn-islam-al-mar, hadith-la-yashkur-allah]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "قال النبي ﷺ لأبي ذر: «لا تحقرنّ من المعروف شيئاً، ولو أن تلقى أخاك بوجه طلق». حديث صحيح رواه مسلم (2626) في كتاب البر والصلة والآداب، ويجعل الابتسامة والبشاشة عند اللقاء من المعروف الذي لا ينبغي الاستهانة به."

@@ -4,9 +4,9 @@ title: عبد الرحمن الصوفي — أول من وصف مجرة أخرى
 category: astronomy
 subcategory: islamic-astronomy
 keywords: [عبد الرحمن الصوفي, صور الكواكب الثابتة, مجرة أندروميدا, المرأة المسلسلة, السحابة الصغيرة, عضد الدولة, Azophi]
-related: [voyager-1, qusayr-amra, venus-day-longer-than-year, henrietta-leavitt-cepheids, cowherd-weaver-girl-qixi, ibn-al-haytham-optics, cecilia-payne-stars-hydrogen]
+related: [voyager-1, qusayr-amra, venus-day-longer-than-year, henrietta-leavitt-cepheids, cowherd-weaver-girl-qixi, ibn-al-haytham-optics, cecilia-payne-stars-hydrogen, tycho-brahe-metal-nose]
 published: 2026-12-12
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: فلكي من القرن العاشر الميلادي، ألّف سنة 964 «كتاب صور الكواكب الثابتة»، وفيه أقدم وصف مكتوب معروف لمجرة أندروميدا، ووصفها بأنها «لطخة سحابية».

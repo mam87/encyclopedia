@@ -4,9 +4,9 @@ title: قارورة عنق البجعة — تجربة باستور التي أ�
 category: science
 subcategory: biology
 keywords: [لويس باستور, عنق البجعة, التولد التلقائي, جائزة ألومبير, فرانشيسكو ريدي, نيدهام, سبالانزاني, بوشيه, الأحياء الدقيقة, Louis Pasteur, swan-neck flask, spontaneous generation, Alhumbert Prize, Pouchet]
-related: [semmelweis-handwashing, john-snow-broad-street-cholera, penicillin-discovery]
+related: [semmelweis-handwashing, john-snow-broad-street-cholera, penicillin-discovery, hennig-brand-phosphorus]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: ظل كثيرون قروناً يعتقدون أن الحياة تنشأ من المادة الجامدة. ثم صمم لويس باستور قارورة ذات عنق ملتوٍ يدخلها الهواء ولا يدخلها الغبار، فبقي المرق فيها نقياً ما دام العنق سليماً، ونال بتجاربه جائزة ألومبير من أكاديمية العلوم في باريس سنة 1862.

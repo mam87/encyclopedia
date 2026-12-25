@@ -4,9 +4,9 @@ title: أم الجمال — الواحة السوداء في بادية الأ�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [أم الجمال, المفرق, البازلت, اليونسكو, التراث العالمي, الكنائس البيزنطية, Umm al-Jimal, basalt, Jordan]
-related: [jerash-gerasa, madaba-mosaic-map, qusayr-amra, petra-nabataean-capital, umm-ar-rasas-kastron-mefaa, pella-tabaqat-fahl, as-salt-tolerance-hospitality, jawa-black-desert-town]
+related: [jerash-gerasa, madaba-mosaic-map, qusayr-amra, petra-nabataean-capital, umm-ar-rasas-kastron-mefaa, pella-tabaqat-fahl, as-salt-tolerance-hospitality, jawa-black-desert-town, qasr-bshir-roman-fort]
 published: 2026-12-14
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: بلدة ريفية من الحجر البازلتي الأسود في شمال شرق الأردن، ازدهرت في العصرين البيزنطي والإسلامي المبكر، وفيها ست عشرة كنيسة وشبكة خزانات مياه. أدرجتها اليونسكو في قائمة التراث العالمي عام 2024.

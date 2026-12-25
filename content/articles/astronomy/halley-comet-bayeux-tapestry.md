@@ -4,9 +4,9 @@ title: مذنب هالي — من نسيج بايو إلى المسبار جوت
 category: astronomy
 subcategory: solar-system
 keywords: [مذنب هالي, إدموند هالي, نسيج بايو, معركة هاستينغز, باليتش, المسبار جوتو, مذنب دوري, Halley's Comet, 1P/Halley, Bayeux Tapestry, Giotto]
-related: [voyager-1, tunguska-event]
+related: [voyager-1, tunguska-event, tycho-brahe-metal-nose]
 published: 2026-12-17
-reviewed: 2026-12-18
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: ظهر مذنب هالي في سماء إنجلترا سنة 1066 فطُرّز في نسيج بايو، ثم تنبأ إدموند هالي سنة 1705 بعودته سنة 1758، فرآه فلاح ألماني ليلة عيد الميلاد من تلك السنة، وزاره المسبار الأوروبي جوتو سنة 1986، ويعود مرة أخرى سنة 2061.

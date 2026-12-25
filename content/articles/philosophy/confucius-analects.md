@@ -4,9 +4,9 @@ title: كونفوشيوس و«المختارات» — حكيم الصين وك�
 category: philosophy
 subcategory: eastern
 keywords: [كونفوشيوس, كونغ تشيو, كونغزي, المختارات, لون يو, الرن, اللي, الجونزي, الفلسفة الصينية, Confucius, Kongzi, Analects, Lunyu, ren, li, junzi]
-related: [ship-of-theseus, zeno-achilles-tortoise, ashoka-kalinga-edicts]
+related: [ship-of-theseus, zeno-achilles-tortoise, ashoka-kalinga-edicts, zhuangzi-butterfly-dream]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: عاش كونفوشيوس في دولة لو الصينية بحسب التقليد بين 551 و479 ق.م، ولم يكتب كتاباً بنفسه. وأقواله وصلتنا في «المختارات» التي جمعها تلاميذه وأتباعهم على مدى أجيال، ويختلف العلماء في زمن تكوّنها، وكثير مما يُنسب إليه اليوم على الإنترنت لم يقله.

@@ -4,9 +4,9 @@ title: فتح القسطنطينية 1453 — سفن تسير على الياب�
 category: wars-events
 subcategory: battles
 keywords: [فتح القسطنطينية, محمد الفاتح, قسطنطين الحادي عشر, القرن الذهبي, مدفع أوربان, الأسوار الثيودوسية, آيا صوفيا, Fall of Constantinople, Mehmed II, Golden Horn, Theodosian Walls]
-related: [battle-of-yarmouk, battle-of-ain-jalut, battle-of-talas, hejaz-railway]
+related: [battle-of-yarmouk, battle-of-ain-jalut, battle-of-talas, hejaz-railway, piri-reis-map-1513]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في 29 مايو 1453 دخل السلطان العثماني محمد الثاني، وهو في الحادية والعشرين، مدينة القسطنطينية بعد حصار دام نحو ثمانية أسابيع، استعمل فيه مدافع عملاقة ونقل سفنه براً إلى القرن الذهبي، فطُويت صفحة الإمبراطورية البيزنطية.

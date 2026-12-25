@@ -4,9 +4,9 @@ title: "جيسي أوينز في برلين 1936: أربع ذهبيات وحكا
 category: sports
 subcategory: olympics
 keywords: [جيسي أوينز, أولمبياد برلين 1936, هتلر, لوتس لونغ, ألعاب القوى, الوثب الطويل, Jesse Owens, Luz Long, 1936 Olympics]
-related: [dick-kerr-ladies-fa-ban-1921, football-war-1969, mesoamerican-ballgame]
+related: [dick-kerr-ladies-fa-ban-1921, football-war-1969, mesoamerican-ballgame, abebe-bikila-barefoot-rome-1960]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: "فاز العداء الأمريكي الأسود جيسي أوينز بأربع ذهبيات في برلين النازية. الإنجاز ثابت، أما قصة تجاهل هتلر له ونصيحة منافسه الألماني فأكثر تعقيداً مما يُروى."
