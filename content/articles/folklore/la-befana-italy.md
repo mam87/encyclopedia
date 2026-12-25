@@ -4,9 +4,9 @@ title: لا بيفانا — العجوز الإيطالية التي تبحث �
 category: folklore
 subcategory: folk-tales
 keywords: [بيفانا, لا بيفانا, عيد الغطاس, إيطاليا, المجوس, فحم الحلوى, أوربانيا, Befana, Epiphany, Italy, carbone]
-related: [krampus, saint-lucia-day-sweden, baba-yaga, twelve-grapes-spain]
+related: [krampus, saint-lucia-day-sweden, baba-yaga, twelve-grapes-spain, rosca-de-reyes-mexico]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-25
 reliability: legend
 language: ar
 summary: "بيفانا شخصية من الفولكلور الإيطالي: عجوز تطير على مكنسة ليلة 5 يناير فتملأ جوارب الأطفال بالحلوى أو «الفحم». تقول الحكاية إنها رفضت مرافقة المجوس إلى الطفل يسوع ثم ندمت، وأصلها الحقيقي غير معروف وتتنازعه نظريات عدة."

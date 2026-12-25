@@ -4,9 +4,9 @@ title: اللغة الباسكية (الأوسكارا) — اللغة المع�
 category: languages
 subcategory: world-languages
 keywords: [اللغة الباسكية, الأوسكارا, لغة معزولة, إقليم الباسك, نافارا, الأوسكارا الموحدة, Basque, Euskara, language isolate, Euskaltzaindia, Euskara Batua]
-related: [silbo-gomero-whistled-language, tifinagh-amazigh-script, hangul-king-sejong]
+related: [silbo-gomero-whistled-language, tifinagh-amazigh-script, hangul-king-sejong, esperanto-zamenhof-1887]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "الباسكية، أو «الأوسكارا» كما يسميها أهلها، هي اللغة المعزولة الوحيدة المعروفة في أوروبا: لا ترتبط بالهندوأوروبية ولا بأي لغة حية أخرى. ويتحدثها اليوم نحو 806 آلاف شخص على جانبي جبال البرانس بين إسبانيا وفرنسا."

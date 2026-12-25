@@ -4,9 +4,9 @@ title: جبل القلعة في عمّان — تسعة آلاف عام على �
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [جبل القلعة, قلعة عمان, ربة عمون, فيلادلفيا, معبد هرقل, القصر الأموي, متحف الآثار الأردني, Amman Citadel, Jabal al-Qal'a, Temple of Hercules, Umayyad Palace, Rabbath Ammon, Philadelphia]
-related: [ain-ghazal-statues, jerash-gerasa, umm-qais-gadara, qasr-kharana, qusayr-amra, qasr-mshatta-facade]
+related: [ain-ghazal-statues, jerash-gerasa, umm-qais-gadara, qasr-kharana, qusayr-amra, qasr-mshatta-facade, amman-roman-theatre]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "جبل القلعة تلّ على شكل حرف L يطل على وسط عمّان، سكنه الإنسان منذ العصر الحجري الحديث، وكان قلب ربة عمون ثم فيلادلفيا. وتجتمع فوقه بقايا معبد روماني من عهد ماركوس أوريليوس، وكنيسة بيزنطية، وقصر أموي من القرن الثامن الميلادي."

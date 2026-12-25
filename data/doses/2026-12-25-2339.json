@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-25",
+ "time": "23:39",
+ "edition": "طبعة المساء",
+ "number": 42,
+ "title": "لغة من وارسو، ومعاهدة فرعون، وأميرة عادت إلى القمر",
+ "intro": "في مساء هذا اليوم نتعرف إلى لغة صنعها طبيب عيون في وارسو، ونقرأ أقدم معاهدة سلام وصلنا نصها بين رمسيس الثاني والحيثيين، ونقف عند حديث «بُني الإسلام على خمس»، ونلتقي رجلاً قال إن القارات تتحرك، ونرافق طه حسين من قريته إلى السوربون، ونقطع كعكة الملوك في المكسيك، ونروي حكاية أميرة القمر اليابانية، ونصعد كليمنجارو، ثم نختبر معرفتنا بمدرج عمّان الروماني، ونختم بشركة ألعاب بدأت بأوراق اللعب.",
+ "accessed": "2026-12-25",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "esperanto-zamenhof-1887",
+   "title": "الإسبرانتو: لغة صنعها طبيب عيون ليتفاهم الناس",
+   "status": "ثابت: الكتاب الأول 26 يوليو 1887 ومؤتمر 1905؛ مختلف فيه بشدة: عدد المتحدثين اليوم",
+   "body": [
+    "في 26 يوليو 1887 صدر في وارسو كتيّب صغير بتوقيع «الدكتور إسبرانتو»، أي «الذي يأمل»، فيه 16 قاعدة نحوية ومعجم من 917 جذراً.",
+    "صاحبه طبيب العيون لودفيك زامنهوف من بياويستوك، المدينة التي قسّمتها أربع لغات وأربعة شعوب يرتاب بعضها في بعض.",
+    "ثم صار اسمه المستعار اسماً للغة، وعُقد أول مؤتمر عالمي لها عام 1905 في بولوني سور مير بفرنسا."
+   ],
+   "surprise": "مُنعت الإسبرانتو في ألمانيا النازية عام 1935، واضطُهد متحدثوها في عهد ستالين، فاللغة المحايدة بدت خطراً على الأنظمة الشمولية.",
+   "why": "لأنها تجربة نادرة: لغة لها مؤلف وتاريخ ميلاد، ما زال يتعلمها الناس بعد أكثر من قرن.",
+   "takeaway": "اللغة ليست أداة تواصل فقط، بل هوية وقوة أيضاً.",
+   "sources": [
+    {
+     "title": "Wikipedia — Unua Libro",
+     "url": "https://en.wikipedia.org/wiki/Unua_Libro"
+    },
+    {
+     "title": "Wikipedia — Esperanto",
+     "url": "https://en.wikipedia.org/wiki/Esperanto"
+    },
+    {
+     "title": "Europeana — How Esperanto started and developed",
+     "url": "https://www.europeana.eu/stories/how-esperanto-started-and-developed"
+    },
+    {
+     "title": "British Library European studies blog — La Unua Libro (2013)",
+     "url": "https://britishlibrary.typepad.co.uk/european/2013/07/la-unua-libro.html"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "egyptian-hittite-peace-treaty",
+   "title": "رمسيس الثاني والحيثيون: أقدم معاهدة سلام وصلنا نصها",
+   "status": "ثابت: الطرفان ونسخ الكرنك وحاتوشا؛ مختلف فيه: التاريخ الدقيق (نحو 1259 أو 1269 ق.م)",
+   "body": [
+    "بعد معركة قادش (نحو 1274 ق.م) التي انتهت دون حسم، اختار رمسيس الثاني ملك مصر وحاتوسيلي الثالث ملك الحيثيين الصلح.",
+    "نصت المعاهدة على عدم الاعتداء، والتحالف إذا هاجم أحدَهما طرفٌ ثالث، وتسليم الفارين مع ضمانات لهم.",
+    "ضاعت الألواح الفضية الأصلية، وبقي النص على جدار في الكرنك وعلى ألواح طينية من حاتوشا في تركيا، وفي 2026 أُعلن العثور على قطعة جديدة منه."
+   ],
+   "quote": "«رمسيس، الملك العظيم، ملك مصر، في سلام حسن وأخوّة حسنة مع حاتوسيلي، الملك العظيم، ملك خاتي» — من نص المعاهدة كما تترجمه جمعية الآثار التوراتية",
+   "surprise": "في مقر الأمم المتحدة نسخة نحاسية من لوح المعاهدة، أهدتها تركيا عام 1970.",
+   "why": "لأن الدبلوماسية والتحالفات المكتوبة ليست اختراعاً حديثاً، بل عمرها أكثر من ثلاثة آلاف سنة.",
+   "takeaway": "قد تنتهي أطول الحروب حين يدرك الطرفان أن أحداً لن ينتصر.",
+   "sources": [
+    {
+     "title": "UN Photo — Replica of Hittite-Egyptian peace treaty presented to the UN (24 September 1970)",
+     "url": "https://media.un.org/photo/en/asset/oun7/oun7755654"
+    },
+    {
+     "title": "Smithsonian Magazine — Researchers in Turkey unearth fragment of the world's oldest peace treaty",
+     "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
+    },
+    {
+     "title": "Biblical Archaeology Society — Good Peace: The Hittite-Egyptian Treaty",
+     "url": "https://library.biblicalarchaeology.org/sidebar/good-peace-the-hittite-egyptian-treaty/"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-buniya-al-islam-ala-khams",
+   "title": "«بُني الإسلام على خمس»: البناء وأركانه",
+   "status": "صحيح: البخاري (8) ومسلم (16) عن ابن عمر؛ والشرح من فهم العلماء",
+   "body": [
+    "عن عبد الله بن عمر رضي الله عنهما قال: قال رسول الله ﷺ: «بُنِيَ الإسْلَامُ علَى خَمْسٍ: شَهَادَةِ أنْ لا إلَهَ إلَّا اللَّهُ وأنَّ مُحَمَّدًا رَسولُ اللَّهِ، وإقَامِ الصَّلَاةِ، وإيتَاءِ الزَّكَاةِ، والحَجِّ، وصَوْمِ رَمَضَانَ» (البخاري 8، ومسلم 16 بلفظ قريب).",
+    "وفي رواية عند مسلم قال رجل: «الحج وصيام رمضان؟» فقال ابن عمر: «لا، صيام رمضان والحج، هكذا سمعته من رسول الله».",
+    "ويشرح العلماء الحديث بأن الإسلام بناء، والأركان دعائمه التي لا يقوم إلا بها، وسائر الشرائع تكملة البناء."
+   ],
+   "surprise": "الشهادتان في الحديث ركن واحد لا ركنان، لأنهما متلازمتان.",
+   "why": "لأنه الحديث الذي نأخذ منه قائمة الأركان الخمسة التي نحفظها منذ الطفولة.",
+   "takeaway": "الأساس المتين أول البناء، لكنه ليس البناء كله.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: بني الإسلام على خمس",
+     "url": "https://dorar.net/h/TCubdkk0?sims=1"
+    },
+    {
+     "title": "موقع سورة القرآن — حديث بني الإسلام على خمس (البخاري ومسلم)",
+     "url": "https://surahquran.com/Hadith-7604.html"
+    },
+    {
+     "title": "موقع سورة القرآن — حديث بني الإسلام على خمس (رواية النسائي)",
+     "url": "https://surahquran.com/Hadith-7609.html"
+    },
+    {
+     "title": "موقع سورة القرآن — حديث يا ابن أخي بني الإسلام على خمس (البخاري 4514)",
+     "url": "https://surahquran.com/Hadith-7610.html"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "wegener-continental-drift",
+   "title": "ألفرد فيغنر: الرجل الذي قال إن القارات تتحرك",
+   "status": "ثابت: كتاب 1915 وموته في غرينلاند 1930؛ ملاحظة: الآلية التي اقترحها كانت خاطئة",
+   "body": [
+    "في 1915 نشر عالم الأرصاد الألماني ألفرد فيغنر كتاب «نشأة القارات والمحيطات»، وقال إن القارات كانت كتلة واحدة سمّاها «بانجيا» ثم تباعدت.",
+    "استدل بتطابق السواحل، وبأحافير متطابقة على ضفتي الأطلسي، وبصخور وجبال متشابهة في قارات متباعدة.",
+    "لكنه لم يقدم آلية مقنعة، فرفضه أغلب الجيولوجيين، ومات في جليد غرينلاند عام 1930 قبل أن تعيد إليه تكتونية الصفائح الاعتبار في الستينيات."
+   ],
+   "surprise": "وجد فيغنر أحافير نباتات استوائية في جزيرة سفالبارد القطبية.",
+   "why": "لأن فهمنا اليوم لحركة القشرة الأرضية بدأ بفكرة سُخر منها.",
+   "takeaway": "الفكرة الصحيحة قد تحتاج إلى جيل كامل حتى يكتمل دليلها.",
+   "sources": [
+    {
+     "title": "USGS — This Dynamic Earth: Alfred Lothar Wegener",
+     "url": "https://pubs.usgs.gov/gip/dynamic/wegener.html"
+    },
+    {
+     "title": "UC Museum of Paleontology (Berkeley) — Alfred Wegener (1880-1930)",
+     "url": "https://ucmp.berkeley.edu/history/wegener.html"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "taha-hussein-al-ayyam",
+   "title": "طه حسين: الصبي الكفيف الذي صار عميد الأدب العربي",
+   "status": "ثابت: دكتوراه 1914 و«الأيام»؛ مختلف فيه: بعض التواريخ والحكم على «في الشعر الجاهلي»",
+   "body": [
+    "فقد طه حسين بصره في الثانية من عمره في قرية بالمنيا، ثم درس في الأزهر والجامعة المصرية.",
+    "في 1914 صار أول من نال الدكتوراه من الجامعة المصرية برسالة عن كفيف آخر: أبي العلاء المعري، ثم نال دكتوراه ثانية من السوربون عن ابن خلدون.",
+    "كتب سيرته «الأيام» بضمير الغائب، ونُشر جزؤها الأول في مجلة الهلال بين 1926 و1927، وتُرجم إلى الإنجليزية عام 1932."
+   ],
+   "surprise": "رُشّح لجائزة نوبل للآداب مرات كثيرة، تذكرها ويكيبيديا بإحدى وعشرين مرة.",
+   "why": "لأن معاركه حول التعليم المجاني والتفكير النقدي في التراث ما زالت حاضرة.",
+   "takeaway": "العائق قد يصير دافعاً.",
+   "sources": [
+    {
+     "title": "Wikipedia — Taha Hussein",
+     "url": "https://en.wikipedia.org/wiki/Taha_Hussein"
+    },
+    {
+     "title": "Wikipedia — The Days (book)",
+     "url": "https://en.wikipedia.org/wiki/The_Days_(book)"
+    },
+    {
+     "title": "Leiden Islam Blog — A Blind Dean of Arabic Literature: The Legacy of Taha Hussein",
+     "url": "https://leidenislamblog.nl/articles/a-blind-dean-of-arabic-literature-the-legacy-of-taha-hussein"
+    },
+    {
+     "title": "Encyclopedia.com — Husayn, Taha (1889-1973)",
+     "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/husayn-taha-1889-1973"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "rosca-de-reyes-mexico",
+   "title": "روسكا دي ريس: كعكة فيها طفل مخبوء",
+   "status": "ثابت: موعد 6 يناير ووليمة 2 فبراير؛ تفسيرات شعبية: معاني الرموز؛ مختلف فيه: الأصل البعيد",
+   "body": [
+    "في السادس من يناير، يوم الملوك، يقطع المكسيكيون كعكة بيضاوية تسمى «روسكا دي ريس» مزينة بفواكه مسكّرة.",
+    "داخل العجين تُخبأ دمى صغيرة للطفل يسوع، وتربط الرواية الشعبية ذلك باختبائه من بطش هيرودس.",
+    "ومن يجد الدمية عليه أن يقيم وليمة تاماليس في الثاني من فبراير، يوم الكانديلاريا."
+   ],
+   "surprise": "الفوز في هذه الكعكة حظ وورطة معاً: بركة لصاحب الدمية، ووليمة على حسابه.",
+   "why": "لأنها تجمع في طبق واحد عادة أوروبية قديمة وذرة الشعوب الأصلية في أمريكا.",
+   "takeaway": "العادات تتبدل حين تعبر البحار، لكنها تحتفظ بروحها: جمع الناس حول الطعام.",
+   "sources": [
+    {
+     "title": "Smithsonian Center for Folklife — There's a Baby in My Cake! Luck of La Rosca de Reyes (2023)",
+     "url": "https://folklife.si.edu/magazine/foodways-holidays-rosca-de-reyes"
+    },
+    {
+     "title": "Mexico News Daily — Taste of Mexico: Rosca de Reyes (2025)",
+     "url": "https://mexiconewsdaily.com/lifestyle/food/taste-of-mexico-rosca-de-reyes/"
+    },
+    {
+     "title": "ABC7 Los Angeles — Día de la Candelaria and tamales explained (2026)",
+     "url": "https://abc7.com/post/dia-de-la-candelaria-what-is-it-and-why-tamales-are-part-catholic-tradition/18503922/"
+    },
+    {
+     "title": "Global Voices — Rosca de Reyes: More Than a Cake for Three Kings (2016)",
+     "url": "https://globalvoices.org/2016/01/07/rosca-de-reyes-more-than-a-cake-for-three-kings/"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "tale-of-the-bamboo-cutter",
+   "title": "حكاية قاطع الخيزران: الأميرة التي عادت إلى القمر",
+   "status": "أسطورة أدبية من عصر هييان؛ مختلف فيه: المؤلف وتاريخ التأليف",
+   "body": [
+    "يجد عجوز ياباني في ساق خيزران مضيء طفلة بحجم الإبهام، فتكبر في ثلاثة أشهر وتصير الأميرة كاغويا.",
+    "تطلب من خطّابها الخمسة أشياء مستحيلة، كرداء من جلد «فأر النار» وجوهرة من عنق تنين، فيحتالون ويفشلون، وترفض حتى الإمبراطور.",
+    "ثم تعود إلى «عاصمة القمر»، فيأمر الإمبراطور بحرق رسالتها وإكسير الخلود على أعلى جبل."
+   ],
+   "surprise": "تفسر الحكاية اسم جبل فوجي بكلمة «فوشي»، أي «الذي لا يموت»، وهو تفسير أسطوري لا لغوي.",
+   "why": "لأن «حكاية غينجي» وصفتها بأنها «جدّة الحكايات كلها»، وهي من أقدم النثر الياباني.",
+   "takeaway": "ما قيمة حياة طويلة بلا من نحب؟",
+   "sources": [
+    {
+     "title": "Wikipedia — The Tale of the Bamboo Cutter",
+     "url": "https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter"
+    },
+    {
+     "title": "JapanPitt (University of Pittsburgh) — Taketori monogatari",
+     "url": "https://japanpitt.pitt.edu/taxonomy/term/2221"
+    },
+    {
+     "title": "Samurai Archives Wiki — Taketori Monogatari",
+     "url": "https://samurai-archives.com/wiki/Taketori_Monogatari"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "kilimanjaro-free-standing-mountain",
+   "title": "كليمنجارو: جبل وحيد وثلوج تذوب",
+   "status": "ثابت: الارتفاع 5,895 م وتراجع الجليد؛ مختلف فيه: وزن أسباب التراجع",
+   "body": [
+    "يرتفع كليمنجارو في تنزانيا إلى 5,895 متراً عند قمة أوهورو، وهو أعلى جبل منفرد فوق سطح البحر في العالم.",
+    "يتكون من ثلاثة مخاريط بركانية: كيبو وماوينزي وشيرا، وأُدرج منتزهه في التراث العالمي عام 1987.",
+    "اختفى نحو 85% من غطائه الجليدي بين 1912 و2011، ويُقدَّر أن معظم ما بقي سيختفي بحلول 2040."
+   ],
+   "surprise": "جزء من جليده لا يذوب بل «يتسامى»: يتحول مباشرة من جليد إلى بخار في الهواء الجاف.",
+   "why": "لأن جليد كليمنجارو صار مقياساً حياً لتغير مناخ الأرض.",
+   "takeaway": "ما يحدث على قمة بعيدة مرتبط بالهواء الذي نتنفسه جميعاً.",
+   "sources": [
+    {
+     "title": "IUCN World Heritage Outlook — Kilimanjaro National Park",
+     "url": "https://worldheritageoutlook.iucn.org/node/1030"
+    },
+    {
+     "title": "Wikipedia — Mount Kilimanjaro",
+     "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "amman-roman-theatre",
+   "title": "في وسط البلد بعمّان مدرج روماني منحوت في سفح تل، بُني في القرن الثاني الميلادي في عهد الإمبراطور أنطونينوس بيوس حين كانت المدينة تُسمى «فيلادلفيا». كم متفرجاً يتسع له تقريباً؟",
+   "options": [
+    "نحو 1,500 متفرج",
+    "نحو 6,000 متفرج",
+    "نحو 15,000 متفرج",
+    "نحو 40,000 متفرج"
+   ],
+   "answer": 1,
+   "explanation": "يتسع المدرج الروماني في عمّان لنحو ستة آلاف متفرج، وتتفق على ذلك المصادر. وقد نُحت في السفح الشمالي للتل ووُجّهت مقاعده شمالاً حتى لا تكون الشمس في عيون الجمهور، وبدأ ترميمه عام 1957، وما زال يستضيف معرض عمّان للكتاب ومهرجان البلد الموسيقي. أما الأوديون المجاور فمسرح أصغر يتسع لنحو 500 متفرج.",
+   "sources": [
+    {
+     "title": "Wikipedia — Roman Theatre (Amman)",
+     "url": "https://en.wikipedia.org/wiki/Roman_Theatre_(Amman)"
+    },
+    {
+     "title": "History Hit — Amman Roman Theatre",
+     "url": "https://www.historyhit.com/locations/amman-roman-theatre/"
+    },
+    {
+     "title": "Arab News — Jordan's ancient Roman theater attracts 90,000 visitors in 2023",
+     "url": "https://arabnews.com/node/2346781/lifestyle"
+    },
+    {
+     "title": "Lonely Planet — Roman Theatre, Amman",
+     "url": "https://www.lonelyplanet.com/points-of-interest/roman-theatre/1105394"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "nintendo-1889-hanafuda",
+   "title": "نينتندو بدأت بأوراق اللعب عام 1889",
+   "status": "ثابت: البداية بأوراق الهانافودا في كيوتو؛ مختلف فيه: سنة التأسيس الدقيقة (1889 أو 1892)",
+   "body": [
+    "الشركة التي صنعت ماريو تقول إنها تأسست في كيوتو في 23 سبتمبر 1889، حين بدأ فوساجيرو ياماأوتشي صنع أوراق اللعب اليابانية «هانافودا».",
+    "جربت لاحقاً مشاريع غريبة، منها سيارات أجرة عام 1960 وأرز فوري، وفشلت كلها، ثم نجحت في الألعاب.",
+    "وفي 1966 طرحت لعبة «ألترا هاند» لمهندس صيانة شاب اسمه غونبي يوكوي، ثم جاءت «غيم آند ووتش» عام 1980 و«فاميكوم» عام 1983."
+   ],
+   "surprise": "ما زالت نينتندو تضع شعارها القديم على أوراق الهانافودا التي تبيعها اليوم.",
+   "why": "لأنها تذكّرنا بأن الشركات الكبرى قد تكون قصصها أقدم وأغرب مما نتخيل.",
+   "takeaway": "قد يأتي النجاح بعد سلسلة من التجارب الفاشلة.",
+   "sources": [
+    {
+     "title": "Nintendo — Corporate Information: Company History",
+     "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+    },
+    {
+     "title": "Wikipedia — History of Nintendo",
+     "url": "https://en.wikipedia.org/wiki/History_of_Nintendo"
+    },
+    {
+     "title": "Wikipedia — Fusajiro Yamauchi",
+     "url": "https://en.wikipedia.org/wiki/Fusajiro_Yamauchi"
+    },
+    {
+     "title": "TechRadar — Nintendo might be younger than it claims to be, or much older (2022)",
+     "url": "https://techradar.com/news/nintendo-might-be-younger-than-it-claims-to-be-or-much-older"
+    }
+   ]
+  }
+ ]
+}

@@ -4,9 +4,9 @@ title: ماري آنينغ — صائدة الحفريات التي غيّرت �
 category: personalities
 subcategory: forgotten
 keywords: [ماري آنينغ, لايم ريجيس, الحفريات, الإكثيوصور, البليزيوصور, التيروصور, ديمورفودون, الكوبروليت, الساحل الجوراسي, الجمعية الجيولوجية, Mary Anning, Lyme Regis, Ichthyosaurus, Plesiosaurus, Dimorphodon, coprolites]
-related: [henrietta-leavitt-cepheids, lucy-australopithecus-afarensis, sharks-older-than-trees, trex-closer-to-us-than-stegosaurus]
+related: [henrietta-leavitt-cepheids, lucy-australopithecus-afarensis, sharks-older-than-trees, trex-closer-to-us-than-stegosaurus, wegener-continental-drift]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: ماري آنينغ (1799–1847) امرأة فقيرة من بلدة لايم ريجيس الإنجليزية، اكتشفت مع أخيها هيكل إكثيوصور، ثم أول هيكل كامل للبليزيوصور (1823) وأول تيروصور يُعثر عليه خارج ألمانيا (1828)، وكانت من أوائل من فهموا الحفريات الروثية، لكن الجمعية الجيولوجية لم تقبلها عضواً لأنها امرأة.

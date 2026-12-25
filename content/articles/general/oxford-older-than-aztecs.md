@@ -4,9 +4,9 @@ title: جامعة أكسفورد أقدم من إمبراطورية الأزتك
 category: general
 subcategory: misconceptions
 keywords: [أكسفورد, الأزتك, تينوتشتيتلان, المكسيك, "1096", "1325", التحالف الثلاثي, كورتيس, القرويين, Oxford, Aztec Empire, Tenochtitlan]
-related: [cleopatra-pyramid-moon, fatima-al-fihri-qarawiyyin, dia-de-muertos, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, anglo-zanzibar-war]
+related: [cleopatra-pyramid-moon, fatima-al-fihri-qarawiyyin, dia-de-muertos, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, anglo-zanzibar-war, nintendo-1889-hanafuda]
 published: 2026-12-12
-reviewed: 2026-12-14
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: كان التدريس قائماً في أكسفورد بصورة ما سنة 1096، أما مدينة تينوتشتيتلان عاصمة الأزتك فلم تُؤسس إلا نحو 1325، ولم تقم إمبراطوريتهم إلا بعد تحالف 1428. فالجامعة الإنجليزية أقدم من الإمبراطورية التي نتخيلها «قديمة جداً».

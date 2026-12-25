@@ -4,9 +4,9 @@ title: حكاية غينجي — رواية كتبتها سيدة في بلاط 
 category: famous-books
 subcategory: world-classics
 keywords: [حكاية غينجي, موراساكي شيكيبو, عصر هييان, الإمبراطورة شوشي, الأدب الياباني, أول رواية, The Tale of Genji, Genji Monogatari, Murasaki Shikibu, Heian]
-related: [kintsugi-golden-repair, rabindranath-tagore, cowherd-weaver-girl-qixi, basho-oku-no-hosomichi, forty-seven-ronin, wu-zetian-female-emperor]
+related: [kintsugi-golden-repair, rabindranath-tagore, cowherd-weaver-girl-qixi, basho-oku-no-hosomichi, forty-seven-ronin, wu-zetian-female-emperor, tale-of-the-bamboo-cutter]
 published: 2026-12-13
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: حكاية غينجي عمل نثري ياباني ضخم من 54 فصلاً كتبته سيدة في البلاط تُعرف بموراساكي شيكيبو، واكتمل نحو 1020م. يُوصف كثيراً بأنه من أقدم الروايات في العالم أو أولها، مع تحفظ الباحثين على هذا الوصف.
