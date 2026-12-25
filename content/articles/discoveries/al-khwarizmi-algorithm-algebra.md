@@ -4,9 +4,9 @@ title: الخوارزمي — رجل أعطى العالم كلمتَي «الج
 category: discoveries
 subcategory: muslim-inventors
 keywords: [الخوارزمي, محمد بن موسى الخوارزمي, الجبر والمقابلة, الخوارزمية, بيت الحكمة, المأمون, الأرقام الهندية, al-Khwarizmi, algorithm, algebra, al-jabr, House of Wisdom]
-related: [hindu-arabic-numerals, round-city-of-baghdad, al-idrisi-tabula-rogeriana, al-kindi-philosopher-of-the-arabs]
+related: [hindu-arabic-numerals, round-city-of-baghdad, al-idrisi-tabula-rogeriana, al-kindi-philosopher-of-the-arabs, ramanujan-1729]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: "عاش محمد بن موسى الخوارزمي في بغداد العباسية نحو 780–850م، وعمل في بيت الحكمة أيام المأمون. من عنوان كتابه في «الجبر والمقابلة» جاءت كلمة algebra، ومن الصيغة اللاتينية لاسمه في ترجمة كتابه عن الحساب الهندي جاءت كلمة algorithm التي تقوم عليها الحوسبة اليوم."

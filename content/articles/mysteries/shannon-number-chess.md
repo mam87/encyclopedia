@@ -4,9 +4,9 @@ title: رقم شانون — مباريات شطرنج أكثر من ذرات ا
 category: mysteries
 subcategory: unusual
 keywords: [رقم شانون, كلود شانون, الشطرنج, شجرة اللعبة, تعقيد اللعبة, ذرات الكون, الشطرنج الحاسوبي, Shannon number, Claude Shannon, game-tree complexity, 10^120]
-related: [trees-outnumber-stars, hindu-arabic-numerals]
+related: [trees-outnumber-stars, hindu-arabic-numerals, ramanujan-1729]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في سنة 1950 قدّر عالم الرياضيات الأمريكي كلود شانون أن عدد مسارات مباراة الشطرنج يبلغ نحو 10 مرفوعة إلى القوة 120، وهو تقدير تقريبي أدنى يفوق عدد الذرات في الكون المرئي بكثير، لكنه لا يعني عدد أوضاع الرقعة، فهذه أقل بكثير.

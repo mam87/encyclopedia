@@ -4,9 +4,9 @@ title: التيرانوصور أقرب زمنياً إلينا منه إلى ا�
 category: mysteries
 subcategory: time-scales
 keywords: [تيرانوصور, ستيغوصور, الديناصورات, الحقبة الوسطى, الزمن الجيولوجي, مقاييس الزمن, Tyrannosaurus rex, Stegosaurus, Mesozoic]
-related: [cleopatra-pyramid-moon, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, mary-anning-fossils, wadi-al-hitan-whale-valley]
+related: [cleopatra-pyramid-moon, sharks-older-than-trees, woolly-mammoths-wrangel-pyramids, mary-anning-fossils, wadi-al-hitan-whale-valley, devonian-day-coral-rings]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: عاش الستيغوصور قبل نحو 150 مليون سنة، وظهر التيرانوصور قبل نحو 68 مليون سنة، فبينهما قرابة 80 مليون سنة، وهي مسافة أطول من الـ66 مليون سنة التي تفصل آخر تيرانوصور عن عصرنا.

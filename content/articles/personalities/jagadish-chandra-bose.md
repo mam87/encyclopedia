@@ -4,9 +4,9 @@ title: جاغاديش تشاندرا بوس — الفيزيائي الهندي 
 category: personalities
 subcategory: scholars
 keywords: [جاغاديش تشاندرا بوس, الموجات الدقيقة, الميكروويف, كاشف الغالينا, الكريسكوغراف, فسيولوجيا النبات, معهد بوس, Jagadish Chandra Bose, microwaves, crescograph, Bose Institute]
-related: [rabindranath-tagore, rontgen-x-rays, ibn-al-haytham-optics, microwave-oven-percy-spencer]
+related: [rabindranath-tagore, rontgen-x-rays, ibn-al-haytham-optics, microwave-oven-percy-spencer, ramanujan-1729]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: "في نوفمبر 1895 وقف الفيزيائي البنغالي جاغاديش تشاندرا بوس في قاعة مدينة كلكتا، وأرسل موجات راديوية قصيرة جداً عبر جدارين فقرعت جرساً وأشعلت بارود. كان من رواد الموجات المليمترية وكواشف أشباه الموصلات، ثم انتقل إلى دراسة استجابة النبات، وبقي متردداً في تسجيل براءات اختراعاته."

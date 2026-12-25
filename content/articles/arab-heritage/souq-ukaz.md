@@ -4,9 +4,9 @@ title: سوق عكاظ — حيث اجتمع الشعر والتجارة وال�
 category: arab-heritage
 subcategory: arab-folk
 keywords: [سوق عكاظ, عكاظ, الطائف, ذو القعدة, الأشهر الحرم, حرب الفجار, المعلقات, Souk Okaz, Ukaz]
-related: [imru-al-qais-muallaqa, labid-ibn-rabia, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-nabigha-al-dhubyani, al-khansa-elegies]
+related: [imru-al-qais-muallaqa, labid-ibn-rabia, tarafa-ibn-al-abd, antarah-ibn-shaddad, al-nabigha-al-dhubyani, al-khansa-elegies, jarir-farazdaq-naqaid]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: سوق موسمية أقيمت كل عام في ذي القعدة بين نخلة والطائف قبل موسم الحج، فاجتمعت فيها التجارة وفض النزاعات ومسابقات الشعر. ودمرها الخوارج في القرن الثاني الهجري، ثم أعيد إحياء موقعها في العصر الحديث.

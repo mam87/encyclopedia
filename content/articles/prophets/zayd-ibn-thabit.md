@@ -4,9 +4,9 @@ title: زيد بن ثابت — الشاب الذي جمع القرآن وقال
 category: prophets
 subcategory: companions
 keywords: [زيد بن ثابت, جمع القرآن, كاتب الوحي, يوم اليمامة, صحيح البخاري 4986, صحيح البخاري 4987, جامع الترمذي 2715, السريانية, Zayd ibn Thabit, Quran compilation]
-related: [abdullah-ibn-masud, salman-al-farisi, musab-ibn-umayr]
+related: [abdullah-ibn-masud, salman-al-farisi, musab-ibn-umayr, abu-hurayrah]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "صحابي أنصاري من كتّاب الوحي، كلّفه أبو بكر بجمع القرآن في صحف بعد مقتل كثير من القرّاء يوم اليمامة (صحيح البخاري 4986)، ثم كان في مقدمة اللجنة التي نسخت المصاحف في عهد عثمان (البخاري 4987). وروى أن النبي ﷺ أمره بتعلّم كتاب يهود فتعلّمه في نصف شهر (الترمذي 2715، حسن صحيح)."

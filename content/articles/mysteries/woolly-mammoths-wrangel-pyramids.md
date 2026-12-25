@@ -4,9 +4,9 @@ title: الماموث الصوفي عاش بعد بناء الهرم الأكب�
 category: mysteries
 subcategory: time-scales
 keywords: [الماموث الصوفي, جزيرة رانغل, الانقراض, الهرم الأكبر, خوفو, جزيرة سانت بول, علم الجينات القديمة, Woolly mammoth, Wrangel Island, extinction, Great Pyramid]
-related: [cleopatra-pyramid-moon, oxford-older-than-aztecs, sharks-older-than-trees, trex-closer-to-us-than-stegosaurus]
+related: [cleopatra-pyramid-moon, oxford-older-than-aztecs, sharks-older-than-trees, trex-closer-to-us-than-stegosaurus, devonian-day-coral-rings]
 published: 2026-12-13
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: آخر مجموعة من الماموث الصوفي عاشت في جزيرة رانغل النائية حتى نحو 4000 عام مضت، أي بعد بناء الهرم الأكبر في الجيزة بنحو خمسة قرون. وما زال سبب انقراضها النهائي غير معروف.

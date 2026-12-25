@@ -4,9 +4,9 @@ title: المغطس — موقع «بيت عنيا عبر الأردن» على 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [المغطس, بيت عنيا عبر الأردن, نهر الأردن, تل مار إلياس, يوحنا المعمدان, اليونسكو 2015, Al-Maghtas, Bethany Beyond the Jordan]
-related: [madaba-mosaic-map, dead-sea, wadi-mujib-reserve, mount-nebo, timkat-ethiopia, machaerus-mukawir]
+related: [madaba-mosaic-map, dead-sea, wadi-mujib-reserve, mount-nebo, timkat-ethiopia, machaerus-mukawir, deir-ain-abata-lots-cave]
 published: 2026-12-15
-reviewed: 2026-12-21
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: المغطس موقع أثري على الضفة الشرقية لنهر الأردن، على بعد نحو 9 كم شمال البحر الميت، يُعتقد في التقليد المسيحي أنه موضع تعميد يوحنا المعمدان للمسيح. أُدرج في قائمة التراث العالمي لليونسكو عام 2015، ويضم بقايا رومانية وبيزنطية.

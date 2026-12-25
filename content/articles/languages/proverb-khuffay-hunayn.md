@@ -4,9 +4,9 @@ title: «رجع بخُفَّي حُنين» — حكاية مثلٍ عن الخ�
 category: languages
 subcategory: proverbs
 keywords: [رجع بخفي حنين, أخيب من حنين, حنين الإسكاف, الحيرة, مجمع الأمثال, الميداني, أبو عبيد القاسم بن سلام, أبو هلال العسكري, جمهرة الأمثال, الأمثال العربية, Khuffay Hunayn, Arabic proverbs]
-related: [zarqa-al-yamama, juha-and-nasreddin, hatim-al-tai-generosity, world-arabic-language-day]
+related: [zarqa-al-yamama, juha-and-nasreddin, hatim-al-tai-generosity, world-arabic-language-day, jaza-sinnimar]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-25
 reliability: tradition
 language: ar
 summary: «رجع بخفي حنين» مثل عربي يقال لمن عاد من مسعاه خائباً. دوّنته كتب الأمثال منذ القرن الثالث الهجري، وروت في أصله حكايات مختلفة، أشهرها حكاية إسكاف الحيرة والأعرابي الذي أضاع ناقته من أجل زوج من الخفاف. فالمثل حقيقة لغوية ثابتة، أما الحكاية فرواية تراثية لا يمكن التحقق منها.

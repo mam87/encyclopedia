@@ -4,9 +4,9 @@ title: النابغة الذبياني — حَكَم الشعراء في قبة
 category: literature
 subcategory: arabic-poetry
 keywords: [النابغة الذبياني, زياد بن معاوية, أبو أمامة, سوق عكاظ, النعمان بن المنذر, الحيرة, الغساسنة, الاعتذاريات, المتجردة, الخنساء, حسان بن ثابت, al-Nabigha al-Dhubyani, Ukaz, al-Hira]
-related: [zuhayr-ibn-abi-sulma, al-khansa-elegies, imru-al-qais-muallaqa, labid-ibn-rabia, souq-ukaz]
+related: [zuhayr-ibn-abi-sulma, al-khansa-elegies, imru-al-qais-muallaqa, labid-ibn-rabia, souq-ukaz, jarir-farazdaq-naqaid]
 published: 2026-12-23
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: زياد بن معاوية الذبياني، المعروف بالنابغة (نحو 535–604م)، شاعر جاهلي عاش في بلاط النعمان بن المنذر في الحيرة، ثم فرّ إلى الغساسنة بعد غضب الملك عليه، واشتهر بقصائد الاعتذار، وتروي كتب الأدب أن قبة كانت تُضرب له في سوق عكاظ ليحكم بين الشعراء.

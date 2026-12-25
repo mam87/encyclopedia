@@ -4,9 +4,9 @@ title: أبو تمام وقصيدة فتح عمورية — «السيف أصد�
 category: literature
 subcategory: arabic-poetry
 keywords: [أبو تمام, حبيب بن أوس الطائي, فتح عمورية, السيف أصدق أنباء من الكتب, المعتصم, وا معتصماه, ديوان الحماسة, البديع, Abu Tammam, Amorium, Hamasa]
-related: [mutanabbi-death, samarra-abbasid-capital, abu-al-ala-al-maarri, zuhayr-ibn-abi-sulma]
+related: [mutanabbi-death, samarra-abbasid-capital, abu-al-ala-al-maarri, zuhayr-ibn-abi-sulma, jarir-farazdaq-naqaid]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: أبو تمام حبيب بن أوس الطائي (ت 231هـ/845م) من كبار شعراء العصر العباسي، خلّد فتح المعتصم لعمورية سنة 223هـ/838م بقصيدة مطلعها «السيف أصدق أنباءً من الكتب» سخر فيها من المنجمين، وجمع مختارات «ديوان الحماسة». أما قصة «وا معتصماه» فرواية متأخرة الصياغة تختلف عنها روايات المؤرخين.

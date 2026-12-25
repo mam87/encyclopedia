@@ -4,9 +4,9 @@ title: "الانقلاب الشتوي والحضيض: لماذا نبرد ونح
 category: astronomy
 subcategory: solar-system
 keywords: [الانقلاب الشتوي, أقصر يوم, الحضيض الشمسي, الأوج, ميل محور الأرض, الفصول, December solstice, perihelion, aphelion, axial tilt]
-related: [newgrange-winter-solstice, yalda-night-iran, dongzhi-winter-solstice, eratosthenes-earth-circumference, sunlight-ancient-photons, cecilia-payne-stars-hydrogen]
+related: [newgrange-winter-solstice, yalda-night-iran, dongzhi-winter-solstice, eratosthenes-earth-circumference, sunlight-ancient-photons, cecilia-payne-stars-hydrogen, devonian-day-coral-rings]
 published: 2026-12-20
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "يقع الانقلاب الشتوي لعام 2026 في 21 ديسمبر، وبعده بنحو أسبوعين تبلغ الأرض أقرب نقاطها إلى الشمس. فالشتاء الشمالي لا يصنعه البعد عن الشمس، بل ميل محور الأرض بنحو 23.5 درجة."

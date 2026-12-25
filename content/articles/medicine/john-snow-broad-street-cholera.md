@@ -4,9 +4,9 @@ title: جون سنو ومضخة برود ستريت — الخريطة التي 
 category: medicine
 subcategory: diseases
 keywords: [جون سنو, الكوليرا, برود ستريت, سوهو, لندن 1854, علم الأوبئة, نظرية الهواء الفاسد, John Snow, cholera, Broad Street pump, epidemiology]
-related: [ibn-al-nafis-pulmonary-circulation, penicillin-discovery, cinchona-quinine, phineas-gage, semmelweis-handwashing, smallpox-eradication-ali-maow-maalin, pasteur-swan-neck-flask]
+related: [ibn-al-nafis-pulmonary-circulation, penicillin-discovery, cinchona-quinine, phineas-gage, semmelweis-handwashing, smallpox-eradication-ali-maow-maalin, pasteur-swan-neck-flask, quarantine-ragusa-1377]
 published: 2026-12-12
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: في صيف 1854 قتلت الكوليرا نحو 500 شخص في عشرة أيام في حي سوهو بلندن. فرسم الطبيب جون سنو خريطة للوفيات، وتتبّع المرض إلى مضخة ماء واحدة، فأُزيل ذراعها في 8 سبتمبر، وصارت القصة لحظة ميلاد رمزية لعلم الأوبئة الحديث.

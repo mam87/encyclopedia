@@ -4,9 +4,9 @@ title: حديث «ما نقصت صدقة من مال» — ثلاث معادلا
 category: religion
 subcategory: hadith
 keywords: [ما نقصت صدقة من مال, العفو, التواضع, صحيح مسلم 2588, أبو هريرة, الصدقة, القاضي عياض]
-related: [hadith-kull-sulama-sadaqa, hadith-inna-allah-tayyib, hadith-la-taghdab, hadith-inna-allah-rafiq, hatim-al-tai-generosity, hadith-la-tahqiranna-min-al-maruf]
+related: [hadith-kull-sulama-sadaqa, hadith-inna-allah-tayyib, hadith-la-taghdab, hadith-inna-allah-rafiq, hatim-al-tai-generosity, hadith-la-tahqiranna-min-al-maruf, abu-hurayrah]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: حديث صحيح رواه مسلم (2588) عن أبي هريرة، يجمع ثلاث قواعد أخلاقية - الصدقة لا تنقص المال، والعفو يزيد العزة، والتواضع لله يرفع صاحبه. ونعرض نصه وتخريجه وشرح العلماء له.

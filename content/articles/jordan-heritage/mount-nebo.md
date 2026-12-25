@@ -4,9 +4,9 @@ title: جبل نيبو — حيث تقول التوراة إن موسى رأى �
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [جبل نيبو, صياغة, رأس صياغة, مادبا, موسى, سفر التثنية, إيجيريا, الفسيفساء البيزنطية, حراسة الأراضي المقدسة, الفرنسيسكان, الأفعى النحاسية, Mount Nebo, Siyagha, Memorial of Moses, Egeria]
-related: [madaba-mosaic-map, umm-ar-rasas-kastron-mefaa, al-maghtas-baptism-site, dead-sea]
+related: [madaba-mosaic-map, umm-ar-rasas-kastron-mefaa, al-maghtas-baptism-site, dead-sea, deir-ain-abata-lots-cave]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-25
 reliability: tradition
 language: ar
 summary: على قمة صياغة في جبل نيبو غرب مادبا، تحفظ كنيسة بيزنطية ودير قديم تقليداً مسيحياً عمره ستة عشر قرناً يربط المكان بموسى عليه السلام، وفيها فسيفساء من القرن السادس. والارتباط بموسى تقليد ديني، أما الكنيسة والفسيفساء فحقائق أثرية ثابتة.

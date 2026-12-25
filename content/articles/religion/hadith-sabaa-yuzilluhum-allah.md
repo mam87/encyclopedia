@@ -4,9 +4,9 @@ title: حديث «سبعة يظلهم الله في ظله يوم لا ظل إل
 category: religion
 subcategory: hadith
 keywords: [سبعة يظلهم الله, ظل العرش, الإمام العادل, شاب نشأ في عبادة الله, صدقة السر, أبو هريرة, صحيح البخاري, صحيح مسلم, hadith seven shaded, Bukhari 660, Muslim 1031]
-related: [hadith-innama-al-amal, hadith-la-yanzuru-ila-suwarikum, hadith-al-mumin-kal-bunyan]
+related: [hadith-innama-al-amal, hadith-la-yanzuru-ila-suwarikum, hadith-al-mumin-kal-bunyan, abu-hurayrah]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "حديث متفق عليه رواه أبو هريرة، يذكر سبعة أصناف من الناس يظلهم الله يوم القيامة: الإمام العادل، والشاب الناشئ في العبادة، ومن تعلق قلبه بالمساجد، والمتحابين في الله، ومن دعته امرأة فقال إني أخاف الله، والمتصدق سراً، ومن ذكر الله خالياً ففاضت عيناه."

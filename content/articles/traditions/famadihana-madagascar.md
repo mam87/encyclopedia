@@ -4,7 +4,7 @@ title: الفاماديهانا — «قلب الموتى» في مرتفعات 
 category: traditions
 subcategory: ceremonies
 keywords: [فاماديهانا, قلب العظام, مدغشقر, الميرينا, الأسلاف, الدفن الثانوي, لامبا مينا, Famadihana, turning of the bones, Merina, Madagascar]
-related: [dia-de-muertos, sagada-hanging-coffins, natitas-la-paz-skulls]
+related: [dia-de-muertos, sagada-hanging-coffins, natitas-la-paz-skulls, ga-fantasy-coffins-ghana]
 published: 2026-12-13
 reviewed: 2026-12-25
 reliability: established

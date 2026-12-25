@@ -4,9 +4,9 @@ title: بحيرة تشاد — هل تختفي حقاً؟ قصة «الانكم�
 category: nature
 subcategory: ecosystems
 keywords: [بحيرة تشاد, الساحل الأفريقي, نهر شاري, لوغون, الجفاف, المياه الجوفية, بوكو حرام, Lake Chad, Sahel, Chari River, Pham-Duc 2020, shrinking lake]
-related: [lake-natron, okavango-delta, gerewol-wodaabe, lake-assal-djibouti]
+related: [lake-natron, okavango-delta, gerewol-wodaabe, lake-assal-djibouti, aral-sea-disaster]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: "انكمشت المياه المكشوفة في بحيرة تشاد من نحو 25 ألف كم² في الستينيات إلى أقل من ألفي كم² في الثمانينيات بعد جفاف الساحل. لكن دراسة بالأقمار الصناعية سنة 2020 وجدت أن البحيرة مستقرة منذ مطلع القرن الحادي والعشرين، وأن مياهها الجوفية تزداد."

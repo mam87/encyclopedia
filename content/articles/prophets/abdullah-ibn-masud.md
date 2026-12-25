@@ -4,9 +4,9 @@ title: عبد الله بن مسعود — أول من جهر بالقرآن ف�
 category: prophets
 subcategory: companions
 keywords: [عبد الله بن مسعود, استقرئوا القرآن من أربعة, صحيح البخاري 3758, صحيح مسلم 2464, الكوفة, Abdullah ibn Masud, Companions]
-related: [musab-ibn-umayr, bilal-ibn-rabah, abu-ubayda-amin-al-umma, zayd-ibn-thabit]
+related: [musab-ibn-umayr, bilal-ibn-rabah, abu-ubayda-amin-al-umma, zayd-ibn-thabit, abu-hurayrah]
 published: 2026-12-15
-reviewed: 2026-12-19
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "صحابي من السابقين إلى الإسلام، قال عن نفسه إنه كان «سادس ستة»، وقدّمه النبي ﷺ أولَ أربعةٍ يُؤخذ عنهم القرآن في حديث متفق عليه (البخاري 3758، مسلم 2464). وتروي كتب السيرة أنه أول من جهر بالقرآن في مكة، ثم صار معلّم أهل الكوفة وقاضيها، وتوفي بالمدينة سنة 32هـ."

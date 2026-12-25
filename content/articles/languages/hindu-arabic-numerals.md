@@ -4,9 +4,9 @@ title: الأرقام التي نكتبها — رحلة من الهند إلى 
 category: languages
 subcategory: scripts
 keywords: [الأرقام الهندية العربية, الخوارزمي, الكندي, فيبوناتشي, كتاب الحساب, الصفر, الأرقام البراهمية]
-related: [al-jazari-mechanical-devices, al-sufi-fixed-stars, hangul-king-sejong, gutenberg-bible, inca-khipu, al-khwarizmi-algorithm-algebra]
+related: [al-jazari-mechanical-devices, al-sufi-fixed-stars, hangul-king-sejong, gutenberg-bible, inca-khipu, al-khwarizmi-algorithm-algebra, ramanujan-1729]
 published: 2026-12-12
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: mixed
 language: ar
 summary: نشأ نظام الأرقام العشري الذي يستعمله العالم اليوم في الهند، ثم انتقل إلى العلماء العرب فكتبوا عنه، ثم نقله فيبوناتشي إلى أوروبا في كتابه «كتاب الحساب» سنة 1202.

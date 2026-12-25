@@ -4,9 +4,9 @@ title: القضاء على الجدري — من حملة عالمية إلى ط
 category: medicine
 subcategory: diseases
 keywords: [الجدري, استئصال الجدري, علي ماو معلّم, مركة, الصومال, التطعيم الحلقي, منظمة الصحة العالمية, جانيت باركر, Smallpox eradication, Ali Maow Maalin, Merca, ring vaccination, surveillance-containment, variola]
-related: [semmelweis-handwashing, john-snow-broad-street-cholera, penicillin-discovery, abu-al-ala-al-maarri]
+related: [semmelweis-handwashing, john-snow-broad-street-cholera, penicillin-discovery, abu-al-ala-al-maarri, quarantine-ragusa-1377]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "الجدري أول مرض بشري يُستأصل من العالم. أطلقت منظمة الصحة العالمية برنامجها المكثف عام 1967، وكانت آخر إصابة طبيعية لطبّاخ مستشفى صومالي اسمه علي ماو معلّم في أكتوبر 1977، ثم أعلنت جمعية الصحة العالمية خلو العالم من المرض في 8 مايو 1980."

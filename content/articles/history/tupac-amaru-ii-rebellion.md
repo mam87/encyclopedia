@@ -4,9 +4,9 @@ title: ثورة توباك أمارو الثاني — حفيد الإنكا ا�
 category: history
 subcategory: early-modern
 keywords: [توباك أمارو الثاني, خوسيه غابرييل كوندوركانكي, ميكايلا باستيداس, كوسكو, البيرو, الإنكا, الميتا, Túpac Amaru II, Rebellion of Túpac Amaru II, Peru 1780]
-related: [pachacuti-machu-picchu, potosi-cerro-rico, inti-raymi-cusco, inca-khipu]
+related: [pachacuti-machu-picchu, potosi-cerro-rico, inti-raymi-cusco, inca-khipu, paraguayan-war-1864-1870]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "في 4 نوفمبر 1780 أشعل خوسيه غابرييل كوندوركانكي، الذي اتخذ اسم «توباك أمارو الثاني»، أكبر ثورة للسكان الأصليين ضد الحكم الإسباني في جبال الأنديز. أُعدم في ساحة كوسكو في 18 مايو 1781، لكن الثورة استمرت حتى 1783، وصار اسمه رمزاً في البيرو وأمريكا اللاتينية."

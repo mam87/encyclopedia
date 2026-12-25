@@ -4,9 +4,9 @@ title: بحيرة بايكال — أقدم بحيرات الأرض وأعمقه
 category: geography
 subcategory: wonders
 keywords: [بحيرة بايكال, سيبيريا, روسيا, فقمة بايكال, نهر أنغارا, الوادي الصدعي, المياه العذبة, Lake Baikal, Baikal seal, nerpa, Angara]
-related: [dead-sea, lake-nyos-disaster, salar-de-uyuni]
+related: [dead-sea, lake-nyos-disaster, salar-de-uyuni, aral-sea-disaster]
 published: 2026-12-13
-reviewed: 2026-12-13
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: بحيرة بايكال في سيبيريا أقدم بحيرة في العالم بعمر 25 مليون سنة على الأقل، وأعمقها بنحو 1600 متر، وتحوي قرابة خُمس المياه العذبة السطحية غير المتجمدة على الأرض. أُدرجت في التراث العالمي عام 1996، وتواجه اليوم ضغوطاً بيئية متزايدة.

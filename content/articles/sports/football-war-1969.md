@@ -4,9 +4,9 @@ title: "حرب كرة القدم 1969: هل تشعل مباراة حرباً ب�
 category: sports
 subcategory: football-politics
 keywords: [حرب كرة القدم, السلفادور, هندوراس, تصفيات كأس العالم 1970, حرب المئة ساعة, Football War, Soccer War]
-related: [christmas-truce-1914, jordan-world-cup-2026, football-laws-1863]
+related: [christmas-truce-1914, jordan-world-cup-2026, football-laws-1863, paraguayan-war-1864-1870]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 reliability: established
 language: ar
 summary: "في يوليو 1969 خاضت السلفادور وهندوراس حرباً دامت نحو مئة ساعة بعد ثلاث مباريات في تصفيات كأس العالم. كانت المباريات الشرارة، أما الأسباب فهي الأرض والهجرة."
