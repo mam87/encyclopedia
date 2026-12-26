@@ -4,9 +4,9 @@ title: البتراء — عاصمة الأنباط المنحوتة في الص
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [البتراء, الأنباط, الخزنة, السيق, بوركهارت, الرقيم, Petra, Nabataeans, عجائب الدنيا السبع الجديدة]
-related: [jerash-gerasa, wadi-rum, mesha-stele, ain-ghazal-statues, umm-al-jimal, qasr-al-abd-iraq-al-amir, humayma-abbasid-cradle, ayla-early-islamic-aqaba, dana-biosphere-reserve, faynan-ancient-copper, beidha-neolithic-village]
+related: [jerash-gerasa, wadi-rum, mesha-stele, ain-ghazal-statues, umm-al-jimal, qasr-al-abd-iraq-al-amir, humayma-abbasid-cradle, ayla-early-islamic-aqaba, dana-biosphere-reserve, faynan-ancient-copper, beidha-neolithic-village, little-petra-siq-al-barid]
 published: 2026-12-12
-reviewed: 2026-12-20
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: مدينة الأنباط التي نُحتت مبانيها في الصخر الوردي جنوب الأردن. أُدرجت في قائمة التراث العالمي سنة 1985، واختيرت سنة 2007 إحدى عجائب الدنيا السبع الجديدة.

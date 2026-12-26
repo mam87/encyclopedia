@@ -4,9 +4,9 @@ title: يوم الصعوة في أيرلندا — مواكب القش والأ�
 category: traditions
 subcategory: ceremonies
 keywords: [يوم الصعوة, عيد القديس ستيفن, أيرلندا, دينغل, فتيان الصعوة, بدلات القش, Wren Day, Lá an Dreoilín, Wren Boys, St Stephen's Day, Dingle]
-related: [mari-lwyd-wales, hogmanay-first-footing, up-helly-aa, krampus]
+related: [mari-lwyd-wales, hogmanay-first-footing, up-helly-aa, krampus, boxing-day-origins]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-26
 reliability: mixed
 language: ar
 summary: "في 26 ديسمبر، يوم القديس ستيفن، يخرج «فتيان الصعوة» في بعض مناطق أيرلندا بأزياء القش والأقنعة يعزفون ويغنون ويجمعون المال. كان الطقس قديماً يقوم على صيد طائر الصعوة الصغير، أما اليوم فلا يُؤذى الطائر، وتذهب التبرعات غالباً إلى الجمعيات الخيرية. وأصل العادة مجهول، وتحيط بها حكايات شعبية."

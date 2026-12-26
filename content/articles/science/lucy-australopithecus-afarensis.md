@@ -4,9 +4,9 @@ title: «لوسي» أو «دينكنش» — الهيكل العظمي الذي
 category: science
 subcategory: biology
 keywords: [لوسي, دينكنش, أسترالوبيثكس أفارينسيس, هدار, عفر, إثيوبيا, دونالد جوهانسون, المشي على قدمين, Lucy, Dinkinesh, Australopithecus afarensis, AL 288-1, Hadar, Donald Johanson]
-related: [dallol-danakil, ethiopian-calendar, gobekli-tepe, mary-anning-fossils, wadi-al-hitan-whale-valley]
+related: [dallol-danakil, ethiopian-calendar, gobekli-tepe, mary-anning-fossils, wadi-al-hitan-whale-valley, peking-man-zhoukoudian]
 published: 2026-12-18
-reviewed: 2026-12-20
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: في 24 نوفمبر 1974 عُثر في منطقة هدار بإقليم عفر الإثيوبي على نحو 40% من هيكل أنثى عاشت قبل نحو 3.2 مليون سنة، فسُمّيت «لوسي» وصارت أشهر أحفورة لأشباه البشر، ودليلاً على أن المشي على قدمين سبق كبر الدماغ.

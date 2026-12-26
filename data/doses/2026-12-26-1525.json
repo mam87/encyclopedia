@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-26",
+  "time": "15:25",
+  "edition": "طبعة العصر",
+  "number": 44,
+  "title": "شيطان يحترق، وجمجمة تختفي، وصياد يعود بعد ثلاثمئة عام",
+  "intro": "في عصر يوم الصناديق نكشف أصل اسمه الذي لا علاقة له بالملاكمة، ونزور كيلوا المدينة الأفريقية التي سكّت عملتها، ونتأمل حديث «المسلم أخو المسلم»، ونتتبع جمجمة إنسان بكين من ضوء الشمعة إلى الضياع، ونقرأ روميات أبي فراس الحمداني، ونشهد غواتيمالا تحرق الشيطان، ونروي حكاية أوراشيما تارو، ونهبط إلى واحة سيوة تحت سطح البحر، ثم نختبر معرفتنا بسيق البارد، ونختم بسماعة طبية وُلدت من ورقة ملفوفة.",
+  "accessed": "2026-12-26",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "article": "boxing-day-origins",
+      "title": "يوم الصناديق: لا ملاكمة فيه ولا إعادة للهدايا",
+      "status": "ثابت: الاسم من «الصندوق» وعطلة بريطانية منذ 1871؛ مختلف فيه: أي صندوق هو المقصود",
+      "body": [
+        "اليوم 26 ديسمبر هو «Boxing Day» في بريطانيا ودول الكومنولث، والترجمة الحرفية «يوم الملاكمة» مضللة تماماً.",
+        "فالاسم مأخوذ من «الصندوق»: إما صناديق الصدقات التي تُفتح في الكنائس بعد العيد وتوزع على الفقراء، وإما «صناديق الميلاد» التي كان السادة يعطونها للخدم يوم إجازتهم.",
+        "ويوافق اليوم عيد القديس إسطفانوس، وصار عطلة رسمية في بريطانيا منذ 1871، وموعداً ثابتاً لمباريات كرة القدم."
+      ],
+      "surprise": "أقدم ظهور مطبوع للاسم بحسب معجم أكسفورد سنة 1833، قبل أربع سنوات من استعمال ديكنز له في «أوراق بيكويك».",
+      "why": "لأن قصة الاسم درس في خطورة الترجمة الحرفية، وفي كيف تتحول مناسبة خيرية إلى موسم تسوق.",
+      "takeaway": "يوم التخفيضات بدأ يوماً للعطاء.",
+      "sources": [
+        {
+          "title": "National Geographic — Why historians disagree about the origins of Boxing Day",
+          "url": "https://www.nationalgeographic.com/history/article/boxing-day-history-traditions"
+        },
+        {
+          "title": "History.com — Why Is the Day After Christmas Called Boxing Day?",
+          "url": "https://www.history.com/news/why-is-the-day-after-christmas-called-boxing-day"
+        },
+        {
+          "title": "Snopes — Boxing Day",
+          "url": "https://www.snopes.com/fact-check/boxing-day/"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "article": "kilwa-kisiwani",
+      "title": "كيلوا: مدينة أفريقية سكّت عملتها وتحكمت في الذهب",
+      "status": "ثابت: الآثار وزيارة ابن بطوطة والاحتلال البرتغالي 1505؛ رواية: قصة المؤسس الشيرازي",
+      "body": [
+        "على جزيرة صغيرة جنوب دار السلام قامت كيلوا، المدينة السواحيلية التي سكّت عملتها بين القرنين الحادي عشر والرابع عشر.",
+        "سيطرت على الذهب القادم من سفالة، وبادلته بالخزف الصيني والفارسي، وبنت مسجداً تُعد قبته الكبرى أكبر قبة في شرق أفريقيا حتى القرن التاسع عشر.",
+        "زارها ابن بطوطة سنة 1331–1332 ووصفها بأنها من أحسن المدن، ثم احتلها البرتغاليون سنة 1505 فبدأ أفولها."
+      ],
+      "surprise": "قباب مسجدها الكبير رُصّعت بأوانٍ من الخزف الصيني، وعُثر على عملاتها في عُمان وزيمبابوي العظمى.",
+      "why": "لأنها تصحح الصورة الشائعة عن أفريقيا قبل الاستعمار، وتكشف أن المحيط الهندي كان شبكة تجارة واحدة.",
+      "takeaway": "التاريخ العالمي أوسع كثيراً من المدن التي نعرف أسماءها.",
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+          "url": "https://whc.unesco.org/en/list/144"
+        },
+        {
+          "title": "National Geographic — Ruins on the coast: Kilwa controlled the medieval gold trade",
+          "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/abandoned-east-african-city-kilwa-controlled-medieval-gold-trade"
+        },
+        {
+          "title": "Google Arts & Culture (CyArk) — Traveller Ibn Battuta's Journey to Kilwa Kisiwani",
+          "url": "https://artsandculture.google.com/story/qAXRoQJbh40c2w"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "article": "hadith-al-muslim-akhu-al-muslim",
+      "title": "«المسلم أخو المسلم، لا يظلمه ولا يسلمه»",
+      "status": "ثابت: حديث متفق عليه (البخاري 2442، مسلم 2580 عن ابن عمر)؛ الشروح اجتهاد العلماء",
+      "body": [
+        "روى البخاري ومسلم عن عبد الله بن عمر رضي الله عنهما أن النبي ﷺ قال: «المسلم أخو المسلم، لا يظلمه ولا يسلمه، ومن كان في حاجة أخيه كان الله في حاجته».",
+        "وتمامه: «ومن فرّج عن مسلم كربة فرّج الله عنه كربة من كربات يوم القيامة، ومن ستر مسلماً ستره الله يوم القيامة».",
+        "ويشرح العلماء «لا يسلمه» بأنه لا يتركه لمن يؤذيه دون أن يحميه بقدر استطاعته، وينبهون إلى أن الستر لا يعني السكوت عن الخطأ بل النصح دون فضيحة."
+      ],
+      "quote": "«المسلم أخو المسلم، لا يظلمه ولا يسلمه» — متفق عليه",
+      "surprise": "الحديث يجعل خذلان الأخ أمام الظلم تقصيراً، فالأخوة ليست امتناعاً عن الأذى فقط بل مسؤولية حماية.",
+      "why": "لأنه يحول الأخوة من شعور عام إلى أفعال يومية محددة.",
+      "takeaway": "الجزاء من جنس العمل: حاجة بحاجة، وكربة بكربة، وستر بستر.",
+      "sources": [
+        {
+          "title": "سورة قرآن (الدرر) — حديث المسلم أخو المسلم، صحيح مسلم 2580 مع رواية البخاري 2442",
+          "url": "https://surahquran.com/Hadith-614.html"
+        },
+        {
+          "title": "سورة قرآن (الدرر) — حديث المسلم أخو المسلم، صحيح الترمذي 1426",
+          "url": "https://surahquran.com/Hadith-611.html"
+        },
+        {
+          "title": "سورة قرآن (الدرر) — المسلم أخو المسلم، صحيح الجامع 6704",
+          "url": "https://surahquran.com/Hadith-612.html"
+        },
+        {
+          "title": "سورة قرآن (الدرر) — المسلم أخو المسلم لا يظلمه ولا يسلمه، تخريج مشكلة الفقر 110",
+          "url": "https://surahquran.com/Hadith-43730.html"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي",
+      "article": "peking-man-zhoukoudian",
+      "title": "إنسان بكين: جمجمة على ضوء شمعة، ثم اختفاء في الحرب",
+      "status": "ثابت: الاكتشاف 1929 والفقدان 1941؛ مختلف فيه: العمر الدقيق واستعمال النار",
+      "body": [
+        "في 2 ديسمبر 1929 عثر العالم الصيني الشاب بي وين تشونغ في كهف تشوكوتيان قرب بكين على جمجمة شبه كاملة لإنسان منتصب، وكان يحفر بمطرقة وشمعة.",
+        "يصنف العلماء إنسان بكين اليوم سلالة من الإنسان المنتصب، وظهرت بقاياه في طبقات تمتد من نحو 800 ألف إلى 230 ألف سنة مضت.",
+        "وفي ديسمبر 1941 وُضعت الحفريات، وتمثل نحو 40 فرداً، في صندوقين لنقلها بعيداً عن الحرب، فاختفت ولم يُعثر عليها حتى اليوم."
+      ],
+      "surprise": "يدرس العلماء إنسان بكين اليوم من قوالب جصية صنعها فرانز فايدنرايخ قبل ضياع الأصل.",
+      "why": "لأنه فصل أساسي في قصة البشر الأوائل في آسيا، ودرس في هشاشة التراث العلمي أمام الحروب.",
+      "takeaway": "التوثيق قد ينقذ ما تعجز الخزائن عن حمايته.",
+      "sources": [
+        {
+          "title": "Wikipedia — Peking Man",
+          "url": "https://en.wikipedia.org/wiki/Peking_Man"
+        },
+        {
+          "title": "Wikipedia — Pei Wenzhong",
+          "url": "https://en.wikipedia.org/wiki/Pei_Wenzhong"
+        },
+        {
+          "title": "Linda Hall Library — Scientist of the Day: Pei Wenzhong",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pei-wenzhong/"
+        },
+        {
+          "title": "Science History Institute — The Disappearing Spoon: Parking Lot or Peking Lot?",
+          "url": "https://sciencehistory.org/stories/disappearing-pod/parking-lot-or-peking-lot/"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية",
+      "article": "abu-firas-al-hamdani",
+      "title": "أبو فراس الحمداني: أجمل الشعر من وراء قضبان الروم",
+      "status": "ثابت: نسبه وأسره سنة 962م والروميات ومقتله 968م؛ مختلف فيه: مكان ولادته والأسر الأول",
+      "body": [
+        "أبو فراس الحارث بن سعيد بن حمدان، ابن عم سيف الدولة، تولى منبج في السادسة عشرة من عمره.",
+        "أسره البيزنطيون ونُقل إلى القسطنطينية، فكتب في الأسر قصائد «الروميات»، ومنها قصيدته الشهيرة «أراك عصي الدمع شيمتك الصبر».",
+        "وبعد خروجه في تبادل للأسرى، قُتل شاباً سنة 357هـ (968م) قرب حمص في صراع مع ابن سيف الدولة."
+      ],
+      "quote": "«سيذكرني قومي إذا جد جدهم *** وفي الليلة الظلماء يُفتقد البدر» — أبو فراس الحمداني",
+      "surprise": "يُنقل عن الصاحب بن عباد: «بدأ الشعر بملك وانتهى بملك»، يعني امرأ القيس وأبا فراس.",
+      "why": "لأن الروميات مثال على أدب يولد من التجربة الشخصية المؤلمة.",
+      "takeaway": "في الليلة الظلماء يُفتقد البدر.",
+      "sources": [
+        {
+          "title": "Wikipedia — Abu Firas al-Hamdani",
+          "url": "https://en.wikipedia.org/wiki/Abu_Firas_al-Hamdani"
+        },
+        {
+          "title": "TDV İslâm Ansiklopedisi — Ebû Firâs el-Hamdânî",
+          "url": "https://islamansiklopedisi.org.tr/ebu-firas-el-hamdani"
+        },
+        {
+          "title": "Encyclopædia Universalis — Abū Firās al-Ḥamdānī (932-968)",
+          "url": "https://www.universalis.fr/encyclopedie/abu-firas-al-hamdani/"
+        },
+        {
+          "title": "الجزيرة نت (الموسوعة) — أبو فراس الحمداني الشاعر الفارس",
+          "url": "https://www.ajnet.me/encyclopedia/2023/3/21/%D8%A3%D8%A8%D9%88-%D9%81%D8%B1%D8%A7%D8%B3-%D8%A7%D9%84%D8%AD%D9%85%D8%AF%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة",
+      "article": "quema-del-diablo-guatemala",
+      "title": "غواتيمالا تحرق الشيطان في السادسة مساء",
+      "status": "ثابت: الموعد والارتباط بعيد 8 ديسمبر والأصل الاستعماري؛ مختلف فيه: قرن البداية",
+      "body": [
+        "في السادسة مساء كل 7 ديسمبر تشتعل آلاف النيران أمام البيوت في غواتيمالا، ويُرمى فيها الشيطان على هيئة دمية حمراء.",
+        "بدأت العادة في العهد الاستعماري بإنارة الشوارع عشية موكب عيد الحبل بلا دنس، ثم صارت طقساً لـ«تطهير البيت» بحرق ما تراكم فيه.",
+        "ومع تلوث الهواء بحرق البلاستيك والإطارات، شاعت دمى الشيطان بديلاً عن النفايات منذ نحو 1990."
+      ],
+      "surprise": "تقدّر ناشيونال جيوغرافيك أن نحو نصف مليون نار تشتعل في العاصمة خلال ساعة واحدة.",
+      "why": "لأنها مثال حي على تطور العادات، وعلى صراع التقاليد مع أسئلة البيئة.",
+      "takeaway": "التقاليد لا تموت بالمنع، لكنها قد تتهذب.",
+      "sources": [
+        {
+          "title": "National Geographic — Burning the Devil in Guatemala (2012)",
+          "url": "https://www.nationalgeographic.com/travel/article/burning-the-devil-in-guatemala"
+        },
+        {
+          "title": "Prensa Libre — Historia de la Quema del Diablo en Guatemala",
+          "url": "https://www.prensalibre.com/hemeroteca/de-luminarias-a-quema-del-diablo/"
+        },
+        {
+          "title": "Agencia Guatemalteca de Noticias — ¿Por qué quemamos al diablo cada 7 de diciembre?",
+          "url": "https://agn.gt/por-que-quemamos-al-diablo-cada-7-de-diciembre/"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "حكاية تراثية",
+      "article": "urashima-taro",
+      "title": "أوراشيما تارو: ثلاثة أيام في قصر البحر تعادل قروناً",
+      "status": "أسطورة شعبية مدونة منذ القرن الثامن؛ تختلف الروايات في التفاصيل وعدد السنين",
+      "body": [
+        "ينقذ الصياد الياباني أوراشيما سلحفاة، فيُكافأ بزيارة قصر في قاع البحر، ويقضي فيه ما يظنه أياماً.",
+        "فلما عاد إلى قريته لم يجد أحداً يعرفه، فقد مرت مئات السنين، وفي يده صندوق نُهي عن فتحه، فلما فتحه خرج دخان أبيض وصار شيخاً هرماً.",
+        "سُجلت أقدم صور الحكاية في نصوص القرن الثامن، ومنها حولية «نيهون شوكي» تحت سنة تقابل 478م."
+      ],
+      "surprise": "صورة أوراشيما راكباً على ظهر السلحفاة لا تعود إلا إلى القرن الثامن عشر، والروايات الأقدم تذكر قارباً.",
+      "why": "لأنها تعبر عن شعور كل من غاب طويلاً ثم عاد فوجد العالم قد تغير.",
+      "takeaway": "العودة لا تعني أن نجد كل شيء كما تركناه.",
+      "sources": [
+        {
+          "title": "Wikipedia — Urashima Tarō",
+          "url": "https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D"
+        },
+        {
+          "title": "Wikipedia — Tamatebako",
+          "url": "https://en.wikipedia.org/wiki/Tamatebako"
+        },
+        {
+          "title": "EBSCO Research Starters — Urashima Taro",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/urashima-taro"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية",
+      "article": "siwa-oasis",
+      "title": "سيوة: واحة تحت سطح البحر قصدها الإسكندر",
+      "status": "ثابت: الجغرافيا والمعبد وزيارة الإسكندر؛ رواية: جيش قمبيز المفقود",
+      "body": [
+        "في أقصى غرب مصر، على بعد نحو 50 كيلومتراً من الحدود الليبية، تقع واحة سيوة في منخفض ينزل إلى نحو 19 متراً تحت سطح البحر، وتغذيها نحو 200 عين.",
+        "وفيها معبد وحي آمون من القرن السادس قبل الميلاد، الذي قصده الإسكندر الأكبر بعد تأسيس الإسكندرية فأكد له أنه الفرعون الشرعي.",
+        "ويتحدث أهلها لغة أمازيغية تسمى السيوية، وهم أقصى مجتمع ناطق بالأمازيغية شرقاً."
+      ],
+      "surprise": "قلعة شالي بُنيت من خليط الملح والطين، فدمرتها أمطار ثلاثة أيام سنة 1926.",
+      "why": "لأن سيوة تجمع الجغرافيا النادرة والتاريخ القديم والتنوع اللغوي في مكان واحد.",
+      "takeaway": "الصحراء لم تكن فراغاً، بل طرقاً ومعابد ومجتمعات حية.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siwa Oasis",
+          "url": "https://en.wikipedia.org/wiki/Siwa_Oasis"
+        },
+        {
+          "title": "History Hit — Temple of Amun (Siwa)",
+          "url": "https://www.historyhit.com/locations/temple-of-amun/"
+        },
+        {
+          "title": "Livius — Oracle of Ammon (Siwa)",
+          "url": "https://www.livius.org/articles/place/ammon-siwa/photos/oracle-of-ammon"
+        },
+        {
+          "title": "Lonely Planet — Temple of the Oracle, Siwa Oasis",
+          "url": "https://www.lonelyplanet.com/egypt/attractions/temple-of-the-oracle/a/poi-sig/495960/355278"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "article": "little-petra-siq-al-barid",
+      "title": "في «سيق البارد» المعروف بالبترا الصغيرة شمال البترا، قاعة نبطية منحوتة رُمم سقفها المرسوم سنة 2010 بعد أن غطاه دخان المواقد قروناً. ماذا تصور هذه الرسوم التي يقارب عمرها ألفي عام؟",
+      "options": [
+        "معركة بين الأنباط والرومان",
+        "كروم عنب وطيوراً وكائنات مجنحة صغيرة",
+        "خريطة لطرق القوافل التجارية",
+        "مشهد صيد للمها العربي"
+      ],
+      "answer": 1,
+      "explanation": "تصور رسوم «البيكلينيوم المرسوم» كروماً من العنب واللبلاب والعليق، المرتبطة بديونيسوس، وطيوراً منها الكركي وطائر الشمس الفلسطيني، وكائنات مجنحة صغيرة أحدها يعزف الناي، مع رقائق ذهب. ويصفها الباحثون بأنها أكمل مشهد مرسوم معروف من الفن النبطي، وقد رممها خبراء معهد كورتولد لصالح صندوق البترا الوطني بين 2006 و2010.",
+      "sources": [
+        {
+          "title": "Ancient History Sites — Little Petra: A Nabataean Caravan Settlement in Jordan",
+          "url": "https://www.ancient-history-sites.com/sites/little-petra/"
+        },
+        {
+          "title": "HeritageDaily — Siq al-Barid, 'Little Petra' (2021)",
+          "url": "https://www.heritagedaily.com/2021/04/siq-al-barid-little-petra/138672"
+        },
+        {
+          "title": "Rough Guides — Little Petra (Siq al-Barid)",
+          "url": "https://www.roughguides.com/jordan/petra/little-petra-siq-al-barid/"
+        },
+        {
+          "title": "Lonely Planet — Little Petra Siq",
+          "url": "https://www.lonelyplanet.com/jordan/little-petra/attractions/little-petra-siq/a/poi-sig/1443190/1314549"
+        },
+        {
+          "title": "ArtDaily — Experts Reveal the Full Beauty of Petra's 2,000 Year-Old Cave Painting (2010)",
+          "url": "https://artdaily.com/news/40469/images/close.gif"
+        },
+        {
+          "title": "NBC News — Petra's ancient paintings emerge from campfire smoke (2010)",
+          "url": "https://www.nbcnews.com/id/wbna39151076"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "article": "laennec-stethoscope",
+      "title": "أول سماعة طبية كانت ورقة ملفوفة",
+      "status": "ثابت: الاختراع 1816 والكتاب 1819؛ غير مؤكد: حكاية أطفال اللوفر",
+      "body": [
+        "في خريف 1816 أراد الطبيب الفرنسي رينيه لاينك فحص قلب امرأة شابة، ولم يكن لائقاً أن يضع أذنه على صدرها.",
+        "فلف كراسة ورق على شكل أسطوانة، ووضع طرفها على صدرها، فسمع القلب أوضح مما يسمعه بأذنه مباشرة.",
+        "ثم صنع أسطوانة خشبية طولها نحو 30 سنتيمتراً، وسماها «ستيثوسكوب» من كلمتين يونانيتين تعنيان «فحص الصدر»."
+      ],
+      "surprise": "مات لاينك سنة 1826 بالسل، المرض نفسه الذي ساعدت سماعته على تشخيصه.",
+      "why": "لأن أهم أدوات الطب وُلدت من حل بسيط لمشكلة إنسانية، لا من مختبر.",
+      "takeaway": "الاحترام قد يقود إلى الاكتشاف.",
+      "sources": [
+        {
+          "title": "PBS NewsHour — A curious inspiration for the first stethoscope (Howard Markel, 2013)",
+          "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
+        },
+        {
+          "title": "Lemelson-MIT — René Laennec",
+          "url": "https://lemelson.mit.edu/resources/rene-laennec"
+        },
+        {
+          "title": "Linda Hall Library — Scientist of the Day: René Théophile Hyacinthe Laennec",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/rene-theophile-hyacinthe-laennec"
+        }
+      ]
+    }
+  ]
+}

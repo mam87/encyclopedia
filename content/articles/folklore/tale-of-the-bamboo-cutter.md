@@ -4,9 +4,9 @@ title: "حكاية قاطع الخيزران: أميرة القمر وأقدم �
 category: folklore
 subcategory: folk-tales
 keywords: [حكاية قاطع الخيزران, كاغويا هيمي, تاكيتوري مونوغاتاري, أميرة القمر, جبل فوجي, عصر هييان, حكاية غينجي, The Tale of the Bamboo Cutter, Taketori Monogatari, Kaguya-hime]
-related: [tale-of-genji, cowherd-weaver-girl-qixi, dangun-founding-myth-korea, basho-oku-no-hosomichi]
+related: [tale-of-genji, cowherd-weaver-girl-qixi, dangun-founding-myth-korea, basho-oku-no-hosomichi, urashima-taro]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-26
 reliability: legend
 language: ar
 summary: "حكاية يابانية مجهولة المؤلف من أواخر القرن التاسع أو أوائل العاشر الميلادي، عن عجوز يجد طفلة صغيرة في ساق خيزران مضيء، فتكبر وترفض خطّابها وإمبراطور اليابان، ثم تعود إلى القمر. ووصفتها «حكاية غينجي» بأنها «جدّة الحكايات كلها»."

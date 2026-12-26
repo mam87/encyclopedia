@@ -4,9 +4,9 @@ title: رونتغن والأشعة السينية — ضوء غامض في مخ�
 category: discoveries
 subcategory: inventions
 keywords: [رونتغن, الأشعة السينية, أشعة إكس, فورتسبورغ, "1895", نوبل للفيزياء 1901, التصوير الطبي, Wilhelm Röntgen, X-rays]
-related: [penicillin-discovery, john-snow-broad-street-cholera, wright-brothers-first-flight, jagadish-chandra-bose, hennig-brand-phosphorus]
+related: [penicillin-discovery, john-snow-broad-street-cholera, wright-brothers-first-flight, jagadish-chandra-bose, hennig-brand-phosphorus, laennec-stethoscope]
 published: 2026-12-14
-reviewed: 2026-12-25
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: في 8 نوفمبر 1895 لاحظ الفيزيائي الألماني فيلهلم رونتغن في فورتسبورغ توهج شاشة بعيدة عن أنبوب مغطى بالورق المقوّى، فاكتشف أشعة جديدة سماها «إكس». ونال بها أول جائزة نوبل في الفيزياء عام 1901، ورفض أن يسجّل لها براءة اختراع.

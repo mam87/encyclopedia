@@ -4,9 +4,9 @@ title: «العام القديم» في الإكوادور — دمى تُحرق
 category: traditions
 subcategory: ceremonies
 keywords: [الإكوادور, رأس السنة, آنيو بييخو, مونيغوتيس, الأرامل, الوصية, غواياكيل, حرق الدمى, Año Viejo, monigotes, viudas, Ecuador New Year]
-related: [up-helly-aa, dia-de-muertos, takanakuy-peru, joya-no-kane, mari-lwyd-wales, twelve-grapes-spain, soup-joumou-haiti]
+related: [up-helly-aa, dia-de-muertos, takanakuy-peru, joya-no-kane, mari-lwyd-wales, twelve-grapes-spain, soup-joumou-haiti, quema-del-diablo-guatemala]
 published: 2026-12-17
-reviewed: 2026-12-20
+reviewed: 2026-12-26
 reliability: mixed
 language: ar
 summary: "في ليلة 31 ديسمبر يصنع الإكوادوريون دمى بالحجم الطبيعي تمثل «العام القديم»، ويحرقونها عند منتصف الليل ليتخلصوا من سوء العام الماضي. وتتعدد النظريات في أصل العادة بين وباء الحمى الصفراء عام 1895 وطقوس أقدم تعود إلى القرنين السابع عشر والثامن عشر."
