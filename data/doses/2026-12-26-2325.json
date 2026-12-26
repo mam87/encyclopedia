@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-26",
+  "time": "23:25",
+  "edition": "طبعة المساء",
+  "number": 45,
+  "title": "سيوف ترقص، وإمبراطور أسير، وكسوف يوقف حرباً",
+  "intro": "في مساء يوم طويل نقف بين صفّي العرضة النجدية، ونشهد أسر إمبراطور بيزنطة في ملاذكرد، ونعرف لماذا سُميت أسماء بنت أبي بكر «ذات النطاقين»، ونتتبع جينر من جدري البقر إلى كلمة «لقاح»، ونصغي إلى ناي الرومي في المثنوي، ونقفز مع الدنماركيين إلى العام الجديد، ونعبر النهر مع الملكة أبلا بوكو، ونقف أمام شلالات إغواسو، ثم نختبر معرفتنا بأقدم مخطط هندسي من البادية الأردنية، ونختم بكسوف أوقف حرباً قبل ستة وعشرين قرناً.",
+  "accessed": "2026-12-26",
+  "sections": [
+    {
+      "type": "culture",
+      "label": "معلومة ثقافية مدهشة",
+      "article": "al-ardah-al-najdiyah",
+      "title": "العرضة النجدية: سيوف وطبول وشعر في صف واحد",
+      "status": "ثابت: الإدراج في قائمة اليونسكو 2015 ووصف الأداء؛ غير مفصّل في المصادر: تاريخ النشأة الدقيق",
+      "body": [
+        "صفان من الرجال متقابلان، كتفاً إلى كتف، يحملون سيوفاً خفيفة، وبينهما قارعو الطبول، وفي الوسط حامل العلم.",
+        "يرفع الشاعر صوته بأبيات خاصة بالمناسبة، فيرددها الصفان بالتناوب، وتتحرك السيوف صعوداً وهبوطاً مع ضربات الطبول الكبيرة ثم الصغيرة.",
+        "كانت العرضة فناً حربياً، ثم صارت تُقام في الأعياد والأعراس والتخرج، وأدرجتها اليونسكو تراثاً غير مادي للبشرية سنة 2015."
+      ],
+      "surprise": "تؤكد اليونسكو أن المشاركة فيها مفتوحة لكل رجل مهما كان عمره أو مكانته أو مهنته، وأن النساء يشاركن بصنع الأزياء.",
+      "why": "لأنها مثال على تراث عربي حي لا يعيش في المتاحف، بل في الناس الذين يؤدونه.",
+      "takeaway": "الشعر في الجزيرة العربية لم يكن يُقرأ فقط، بل يُنشد ويُرقص عليه.",
+      "sources": [
+        {
+          "title": "UNESCO ICH — Alardah Alnajdiyah, dance, drumming and poetry in Saudi Arabia",
+          "url": "https://ich.unesco.org/en/RL/alardah-alnajdiyah-dance-drum-and-poetry-in-saudi-arabia-01196"
+        },
+        {
+          "title": "Saudipedia — UNESCO's List of Saudi Intangible Cultural Heritage",
+          "url": "https://saudipedia.com/en/unesco%22s-list-of-saudi-intangible-cultural-heritage"
+        },
+        {
+          "title": "Ithra — Alardah Alnajdiyah (2021 programme)",
+          "url": "https://www.ithra.com/en/programme/2021/alardah-alnajdiyah"
+        }
+      ]
+    },
+    {
+      "type": "history",
+      "label": "قصة تاريخية حقيقية",
+      "article": "battle-of-manzikert",
+      "title": "ملاذكرد 1071: يوم أُسر إمبراطور بيزنطة",
+      "status": "ثابت: الهزيمة وأسر رومانوس الرابع وخلعه؛ مختلف فيه: أعداد الجيوش وحجم أثر المعركة",
+      "body": [
+        "في أغسطس 1071، قرب ملاذكرد شمال بحيرة وان، التقى السلطان السلجوقي ألب أرسلان بجيش الإمبراطور البيزنطي رومانوس الرابع ديوجينيس.",
+        "فرّ المرتزقة النورمان، وانحاز بعض الأوز إلى السلاجقة، وأشاع أندرونيكوس دوكاس أن الإمبراطور قُتل، فانهار الجيش وأُسر رومانوس.",
+        "أطلقه ألب أرسلان بعد اتفاق، لكنه عاد إلى القسطنطينية فوجد العرش لغيره، فخُلع وسُملت عيناه، ودخلت بيزنطة حرباً أهلية فتحت الأناضول أمام الأتراك."
+      ],
+      "surprise": "ينقل المؤرخ البيزنطي سكيليتزيس أن السلطان سأل أسيره عما كان سيفعل لو انعكس الموقف، فقال: أجلدك حتى الموت. فرد السلطان بأنه لن يقلده.",
+      "why": "لأنها بداية الطريق إلى أناضول تركية، ولأن جزءاً من الحملات الصليبية بدأ باستنجاد بيزنطة بالغرب بعدها.",
+      "takeaway": "الجيوش تُهزم من الداخل قبل أن تُهزم في الميدان.",
+      "sources": [
+        {
+          "title": "World History Encyclopedia — Battle of Manzikert",
+          "url": "https://www.worldhistory.org/article/1189/battle-of-manzikert/"
+        },
+        {
+          "title": "EBSCO Research Starters — Battle of Manzikert",
+          "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-manzikert"
+        },
+        {
+          "title": "Princeton University — The Seljuqs and Byzantium",
+          "url": "https://www.princeton.edu/~humcomp/kemal/malazf.htm"
+        },
+        {
+          "title": "PBS Global Connections — Battle of Manzikert",
+          "url": "https://www.pbs.org/wgbh/globalconnections/mideast/glossary/term/battle_of_manzikert.html"
+        }
+      ]
+    },
+    {
+      "type": "religion",
+      "label": "لمحة دينية موثقة",
+      "article": "asma-bint-abi-bakr",
+      "title": "أسماء بنت أبي بكر: لماذا سُميت «ذات النطاقين»؟",
+      "status": "ثابت: حديث صحيح في البخاري (2979) من رواية أسماء؛ روايات تاريخية: تفاصيل آخر حياتها في كتب التراجم",
+      "body": [
+        "روى البخاري في صحيحه (رقم 2979) عن أسماء بنت أبي بكر رضي الله عنهما أنها صنعت سفرة النبي ﷺ في بيت أبي بكر حين أراد الهجرة إلى المدينة.",
+        "فلم تجد ما تربط به السفرة والسقاء إلا نطاقها، فقال لها أبوها: «فشُقِّيه باثنين، فاربطيه: بواحد السقاء، وبالآخر السفرة». قالت: «ففعلت، فلذلك سُميت ذات النطاقين».",
+        "وتذكر كتب التراجم أنها عُمّرت طويلاً حتى ذهب بصرها، وشهدت مقتل ابنها عبد الله بن الزبير سنة 73هـ، وهذه روايات تاريخية لا تبلغ درجة الحديث الصحيح."
+      ],
+      "surprise": "اللقب الذي خلّدها لم يأتِ من معركة أو قصيدة، بل من قطعة قماش شقتها بيدها في ليلة الهجرة.",
+      "why": "لأن القصة تذكّر بأن أحداث السيرة الكبرى شارك فيها من عملوا في الخفاء، ومنهم النساء.",
+      "takeaway": "فرّق دائماً بين الحديث الصحيح والرواية التاريخية.",
+      "sources": [
+        {
+          "title": "موسوعة الأحاديث النبوية (HadeethEnc) — سبب تسمية أسماء ذات النطاقين (البخاري 2979)",
+          "url": "https://hadeethenc.com/ar/browse/hadith/65859"
+        },
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: حديث أسماء في صنع السفرة",
+          "url": "https://dorar.net/h/AXmh4iTY"
+        },
+        {
+          "title": "الدرر السنية — الموسوعة الحديثية: حديث عائشة في الهجرة",
+          "url": "https://dorar.net/h/rEdnabOy"
+        },
+        {
+          "title": "شبكة الألوكة — ذات النطاقين (محمد بن إبراهيم السبر)",
+          "url": "https://www.alukah.net/sharia/0/32499/%D8%B0%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B7%D8%A7%D9%82%D9%8A%D9%86/"
+        }
+      ]
+    },
+    {
+      "type": "science",
+      "label": "اكتشاف علمي أو حقيقة طبية",
+      "article": "jenner-cowpox-vaccine",
+      "title": "جدري البقر وطفل في الثامنة: ميلاد اللقاح",
+      "status": "ثابت: تجربة 14 مايو 1796 ونشر 1798؛ رواية: اسم البقرة «بلوسوم»",
+      "body": [
+        "في 14 مايو 1796 أخذ الطبيب الإنجليزي إدوارد جينر مادة من بثرة جدري البقر على يد الحالبة سارة نيلمز، ولقّح بها الصبي جيمس فيبس ابن الثامنة.",
+        "وبعد ستة أسابيع عرّضه للجدري الحقيقي، فلم تظهر عليه أعراض المرض.",
+        "رفضت الجمعية الملكية ورقته سنة 1797، فنشر بحثه على نفقته سنة 1798، ومن كلمة «vacca» اللاتينية (البقرة) جاءت كلمة «vaccine»."
+      ],
+      "surprise": "قبل جينر باثنتين وعشرين سنة لقّح المزارع بنجامين جيستي زوجته وابنيه بجدري البقر، لكنه لم يوثق تجربته وينشرها.",
+      "why": "لأن الجدري هو المرض البشري الوحيد الذي قُضي عليه، وبداية الطريق كانت ملاحظة ريفية بسيطة.",
+      "takeaway": "الملاحظة الشعبية قد تكون بذرة علم إذا اختُبرت.",
+      "sources": [
+        {
+          "title": "PBS NewsHour — The day doctors began to conquer smallpox (Howard Markel)",
+          "url": "https://www.pbs.org/newshour/health/the-day-doctors-began-to-conquer-smallpox"
+        },
+        {
+          "title": "U.S. National Library of Medicine — Smallpox: Vaccination",
+          "url": "https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html"
+        },
+        {
+          "title": "Morabia A. — J R Soc Med 2018;111(7):255–257 (PMC6047259)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047259"
+        },
+        {
+          "title": "St George's, University of London — Edward Jenner",
+          "url": "https://sgul.ac.uk/for-alumni/our-alumni/edward-jenner"
+        }
+      ]
+    },
+    {
+      "type": "literature",
+      "label": "شخصية أدبية أو اقتباس موثق",
+      "article": "rumi-masnavi",
+      "title": "المثنوي: كتاب الرومي الذي يبدأ بأنين ناي",
+      "status": "ثابت: التأليف بين 1258 و1273 والأجزاء الستة؛ مختلف فيه: عدد الأبيات (25 أو 26 ألفاً)",
+      "body": [
+        "بدأ جلال الدين الرومي نظم «المثنوي المعنوي» بالفارسية سنة 1258، وأتمه قبل وفاته في قونية سنة 1273 بأشهر.",
+        "يتألف من ستة أجزاء ونحو خمسة وعشرين ألف بيت مزدوج القافية، بلا حبكة واحدة، بل حكايات متداخلة من القرآن والحديث وحكايات الحيوان ونوادر الأسواق.",
+        "يفتتحه «نشيد الناي»: ناي قُطع من منبته في القصباء فصار أنينه حنيناً إلى أصله، وهو رمز الروح التي تحن إلى مصدرها."
+      ],
+      "surprise": "كتاب من أعظم كتب التصوف يستمد بعض حكاياته من النكات الشعبية، فالرومي لم يرَ تعارضاً بين الضحك والمعنى.",
+      "why": "لأن كثيراً من الأقوال المنسوبة إلى الرومي اليوم تحتاج إلى التحقق بالرجوع إلى نصه الأصلي.",
+      "takeaway": "الحكاية البسيطة قد تحمل أعمق المعاني.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com (Gale) — The Spiritual Couplets",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/spiritual-couplets"
+        },
+        {
+          "title": "Penguin Random House — Spiritual Verses (Rumi, trans. Alan Williams)",
+          "url": "https://www.penguinrandomhouse.com/books/301586/spiritual-verses-by-mevlana-jalaluddin-rumi/9780140447910/"
+        },
+        {
+          "title": "PN Review — Eric Ormsby, On Rumi (2006)",
+          "url": "https://www.pnreview.co.uk/archive/on-rumi/2725"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "عادة غريبة أو طريفة لشعب",
+      "article": "denmark-new-year-chair-jump",
+      "title": "الدنمارك: قفزة من الكرسي إلى العام الجديد",
+      "status": "ثابت: العادة وتوقيتها وخطاب السادسة مساءً منذ 1941؛ معتقد شعبي: معنى القفزة",
+      "body": [
+        "مع دقة منتصف ليلة رأس السنة يقف كثير من الدنماركيين على الكراسي والأرائك، ثم يقفزون جميعاً «إلى العام الجديد».",
+        "ويقول المعتقد الشعبي إن من ينسى القفزة يجلب لنفسه سوء الحظ، ويشرح موقع VisitCopenhagen أن القفزة تجنّبك أن تطأ «الفجوة» بين العامين.",
+        "وتسبق القفزة طقوس ثابتة: خطاب العاهل في السادسة مساءً، وكعكة الكرانسكاكه، وعيون كوبنهاغن على ساعة مبنى البلدية، ثم الألعاب النارية."
+      ],
+      "surprise": "عادة يظنها الناس قديمة عمرها نحو ستين عاماً فقط بحسب VisitCopenhagen.",
+      "why": "لأن العادات الصغيرة تكشف كيف يتعامل البشر مع مرور الزمن.",
+      "takeaway": "التقليد قد يكون أحدث مما نظن.",
+      "sources": [
+        {
+          "title": "VisitDenmark — 11 weird Danish cultural traditions that only make sense to Danes",
+          "url": "https://www.visitdenmark.com/denmark/things-do/danish-culture/danish-traditions"
+        },
+        {
+          "title": "VisitDenmark — Spend New Year's Eve in Denmark",
+          "url": "https://www.visitdenmark.com/denmark/things-do/winter/new-years-eve"
+        },
+        {
+          "title": "VisitCopenhagen — New Year's Eve in Copenhagen",
+          "url": "https://www.visitcopenhagen.com/planning/winter/new-years-copenhagen"
+        }
+      ]
+    },
+    {
+      "type": "folk",
+      "label": "قصة إنسانية أو حكاية تراثية",
+      "article": "abla-pokou-baoule-legend",
+      "title": "أبلا بوكو: الملكة التي ضحّت بابنها ليعبر شعبها النهر",
+      "status": "مرجح تاريخياً: الهجرة من الأشانتي نحو 1750 وتأسيس مملكة الباولي؛ أسطورة: التضحية والجسر وأصل الاسم",
+      "body": [
+        "في القرن الثامن عشر رفضت الأميرة الأشانتية بوكو دعم منافس اغتصب الحكم، فغادرت كوماسي غرباً مع الأسر التي تبعتها، والجنود في أثرهم.",
+        "تقول الرواية إن نهر كومويه الفائض سدّ طريقهم، وإن الكاهن طلب التضحية بطفل نبيل، فألقت بوكو ابنها الوحيد في الماء.",
+        "فانحنت شجرة عظيمة جسراً، وفي رواية اصطفت أفراس النهر، فعبر القوم. ويُقال إنها صاحت «با أولي» أي «مات الطفل»، فصار اسم الشعب: الباولي."
+      ],
+      "surprise": "تلاحظ موسوعة Encyclopedia.com الشبه بين قصتها وقصص عبور البحر والتضحية بالابن في التراث الإبراهيمي.",
+      "why": "لأنها تكشف كيف تحفظ الشعوب الأفريقية تاريخها شفاهةً، وكيف يتداخل الحدث الحقيقي بالرمز.",
+      "takeaway": "الأسطورة قد لا تخبرنا بما حدث، لكنها تخبرنا بما يؤمن به الناس عن أنفسهم.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com (Women in World History) — Pokou (c. 1700–c. 1760)",
+          "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/pokou-c-1700-c-1760"
+        },
+        {
+          "title": "Wikipedia — Queen Pokou",
+          "url": "https://en.wikipedia.org/wiki/Queen_Pokou"
+        },
+        {
+          "title": "Wikipedia — Akwa Boni",
+          "url": "https://en.wikipedia.org/wiki/Akwa_Boni"
+        }
+      ]
+    },
+    {
+      "type": "geography",
+      "label": "حقيقة جغرافية أو حضارية",
+      "article": "iguazu-falls",
+      "title": "إغواسو: نحو 275 شلالاً في «الماء العظيم»",
+      "status": "ثابت: الموقع والإدراج في التراث العالمي 1984 و1986؛ متغير: عدد الشلالات بحسب منسوب المياه",
+      "body": [
+        "على نهر إغواسو، عند حدود الأرجنتين والبرازيل، ينحدر الماء من نحو 275 شلالاً على امتداد قرابة 2.7 كيلومتر، بارتفاع يصل إلى نحو 80 متراً.",
+        "أعظمها «حلق الشيطان»، وادٍ على شكل حرف U عرضه نحو 150 متراً، يمر فيه خط الحدود بين البلدين.",
+        "ويعني اسم النهر في لغة الغواراني «الماء العظيم»، وتحيط به غابة فيها أكثر من ألفي نوع من النباتات ونحو 400 نوع من الطيور."
+      ],
+      "surprise": "حافة البازلت التي ينحدر منها الماء تتراجع نحو ثلاثة مليمترات فقط في السنة.",
+      "why": "لأن الشلالات مشتركة بين بلدين، وحمايتها من السدود ومن ضغط السياحة تحتاج إلى تعاونهما.",
+      "takeaway": "الطبيعة لا تعرف الحدود السياسية.",
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — Iguaçu National Park",
+          "url": "https://whc.unesco.org/en/list/355"
+        },
+        {
+          "title": "IUCN World Heritage Outlook — Iguazú National Park",
+          "url": "https://worldheritageoutlook.iucn.org/node/1007"
+        },
+        {
+          "title": "Encyclopedia.com — Iguaçu Falls (Encyclopedia of Latin American History and Culture)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/iguacu-falls"
+        },
+        {
+          "title": "New World Encyclopedia — Iguazu Falls",
+          "url": "https://www.newworldencyclopedia.org/entry/Iguazu_Falls"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "label": "اختبر معرفتك",
+      "article": "desert-kites-oldest-plans",
+      "title": "في 2023 أعلن فريق فرنسي أردني أن حجراً منقوشاً من جبال الخشابية في جنوب شرق الأردن، عمره آلاف السنين، يحمل رسماً دقيقاً بمقياس رسم. ماذا يصوّر هذا النقش؟",
+      "options": [
+        "خريطة لطرق القوافل النبطية",
+        "مصيدة صحراوية ضخمة لاصطياد الحيوانات البرية",
+        "مخطط لمعبد من العصر البرونزي",
+        "مسار نجوم السماء في ليلة شتوية"
+      ],
+      "answer": 1,
+      "explanation": "يصوّر النقش «مصيدة صحراوية» (desert kite): جدراناً حجرية طويلة تتقارب نحو حظيرة محاطة بحفر لاصطياد الغزلان. وأكدت الدراسة المنشورة في PLOS ONE في 17 مايو 2023 أن النقش يطابق مصيدة مجاورة في الشكل والأبعاد، فهو أقدم مخطط معروف بمقياس رسم لمنشأة بشرية، ويقدّر المركز الوطني الفرنسي للبحث العلمي عمره بنحو 9,000 سنة.",
+      "sources": [
+        {
+          "title": "CNRS News — The oldest plans to scale of humanmade mega-structures (2023)",
+          "url": "https://news.cnrs.fr/node/1966"
+        },
+        {
+          "title": "EurekAlert (PLOS) — The oldest known scale plans of human-made structures (2023)",
+          "url": "https://www.eurekalert.org/news-releases/988992"
+        },
+        {
+          "title": "Science News — The oldest scaled-down drawings of actual structures go back 9,000 years",
+          "url": "https://www.sciencenews.org/article/oldest-scaled-drawing-desert-kite"
+        },
+        {
+          "title": "Smithsonian Magazine — Archaeologists Discover the Oldest Known Blueprints",
+          "url": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-the-oldest-known-blueprints-180982207/"
+        }
+      ]
+    },
+    {
+      "type": "impress",
+      "label": "معلومة لإبهار الجلسة",
+      "article": "thales-eclipse-585bc",
+      "title": "كسوف للشمس أوقف حرباً سنة 585 ق.م",
+      "status": "ثابت فلكياً: كسوف 28 مايو 585 ق.م؛ رواية: أنه أوقف المعركة؛ مختلف فيه: هل تنبأ به طاليس حقاً",
+      "body": [
+        "يروي هيرودوت أن الليديين والميديين تحاربوا خمس سنوات، وفي السنة السادسة، وسط المعركة، «تحول النهار فجأة إلى ليل».",
+        "فألقى الطرفان السلاح وسارعا إلى الصلح، وخُتم بمصاهرة بين البيتين الملكيين.",
+        "ويضيف هيرودوت أن الفيلسوف طاليس الملطي كان قد تنبأ بالكسوف وحدد سنته، ويربط الفلكيون الحدث بكسوف 28 مايو 585 ق.م."
+      ],
+      "surprise": "يرى كثير من الباحثين أن التنبؤ الدقيق بكسوف شمسي كان أبعد من قدرة أي راصد في ذلك العصر، ويقول أحدهم إن طاليس ربما أصاب بـ«مصادفة محظوظة».",
+      "why": "لأن القصة تعلّمنا أن نسأل عن المصدر قبل أن نصدق الحكاية المبهرة.",
+      "takeaway": "حتى أشهر قصص العلم تحتاج إلى تدقيق.",
+      "sources": [
+        {
+          "title": "Syracuse University — The First Predicted Eclipse",
+          "url": "https://artsandsciences.syracuse.edu/2024-eclipse/the-first-predicted-eclipse/"
+        },
+        {
+          "title": "Astronomy.com — May 28, 585 B.C.E.: A war-ending eclipse",
+          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/may-28-585-b-c-e-a-war-ending-eclipse/"
+        },
+        {
+          "title": "JSTOR Daily — How Astronomers Write History",
+          "url": "https://daily.jstor.org/how-astronomers-write-history"
+        },
+        {
+          "title": "Electronic Antiquity — Herodotos's Report on Thales' Eclipse (Thomas Worthen, 1997)",
+          "url": "https://scholar.lib.vt.edu/ejournals/ElAnt/V3N7/worthen.html"
+        },
+        {
+          "title": "Atlas Obscura — Thales predicts eclipse: a mystery of ancient Greece",
+          "url": "https://www.atlasobscura.com/articles/thales-predicts-eclipse-mystery-ancient-greece"
+        }
+      ]
+    }
+  ]
+}

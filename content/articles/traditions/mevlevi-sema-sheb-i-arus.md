@@ -4,9 +4,9 @@ title: السماع المولوي وليلة «شب عروس» — الدراو
 category: traditions
 subcategory: ceremonies
 keywords: [المولوية, السماع, الدراويش الدوارون, جلال الدين الرومي, قونية, شب عروس, سلطان ولد, Mevlevi, Sema, Şeb-i Arus, whirling dervishes, Rumi, Konya]
-related: [omar-khayyam-rubaiyat, gamelan-indonesia, joya-no-kane]
+related: [omar-khayyam-rubaiyat, gamelan-indonesia, joya-no-kane, rumi-masnavi]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: "في السابع عشر من ديسمبر 1273 توفي جلال الدين الرومي في قونية، فأسس ابنه سلطان ولد الطريقة المولوية التي اشتهر دراويشها بالدوران في طقس «السماع». وتحيي قونية ذكراه كل عام في أسبوع «شب عروس»، أي «ليلة الوصال»، والطقس مدرج في قائمة اليونسكو للتراث غير المادي منذ 2008."

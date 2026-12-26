@@ -4,9 +4,9 @@ title: الحناء — طقوس وجمال وروابط اجتماعية في �
 category: arab-heritage
 subcategory: arab-folk
 keywords: [الحناء, ليلة الحناء, اليونسكو, التراث الثقافي غير المادي, الأعراس, الأردن, الإمارات, Henna, Lawsonia, UNESCO intangible heritage 2024]
-related: [al-sadu-weaving, arabic-coffee-gahwa, mansaf]
+related: [al-sadu-weaving, arabic-coffee-gahwa, mansaf, al-ardah-al-najdiyah]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: "في ديسمبر 2024 أدرجت اليونسكو «الحناء: الطقوس والممارسات الجمالية والاجتماعية» في قائمة التراث الثقافي غير المادي، بملف مشترك قدمته ست عشرة دولة عربية منها الأردن. والحناء رمز للفرح يرافق الأعراس والولادات والحج، وتتوارثه النساء جيلاً بعد جيل."

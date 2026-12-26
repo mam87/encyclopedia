@@ -4,7 +4,7 @@ title: شلالات فيكتوريا — «الدخان الذي يرعد» عل
 category: geography
 subcategory: wonders
 keywords: [شلالات فيكتوريا, موسي أوا تونيا, نهر زامبيزي, زامبيا, زيمبابوي, ليفنغستون, مسبح الشيطان, قوس قزح القمري, Victoria Falls, Mosi-oa-Tunya, Zambezi]
-related: [angel-falls, okavango-delta, giants-causeway, congo-river-deepest]
+related: [angel-falls, okavango-delta, giants-causeway, congo-river-deepest, iguazu-falls]
 published: 2026-12-21
 reviewed: 2026-12-26
 reliability: established

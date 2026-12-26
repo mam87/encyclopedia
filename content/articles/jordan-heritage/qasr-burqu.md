@@ -4,9 +4,9 @@ title: قصر برقع — نقش الأمير الوليد على باب قصر
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قصر برقع, غدير برقع, الوليد بن عبد الملك, القصور الأموية, البادية الأردنية, نقش كوفي, 81 هـ, وادي السرحان, Qasr Burqu, Ghadir Burqu, Umayyad desert castles, al-Walid I]
-related: [qusayr-amra, qasr-kharana, qasr-al-hallabat, qasr-mshatta-facade, jawa-black-desert-town, azraq-oasis-wetland]
+related: [qusayr-amra, qasr-kharana, qasr-al-hallabat, qasr-mshatta-facade, jawa-black-desert-town, azraq-oasis-wetland, desert-kites-oldest-plans]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: قصر برقع موقع في شمال شرق الأردن على شاطئ غدير برقع، بدأ نقطة مراقبة رومانية بيزنطية، ثم جدده الأمويون. وعلى عتبة بابه نقش كوفي مؤرخ بسنة 81هـ (700م) يذكر أن الأمير الوليد بن أمير المؤمنين بنى هذه البيوت، قبل أن يصبح خليفة بخمس سنوات.

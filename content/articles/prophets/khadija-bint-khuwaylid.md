@@ -4,9 +4,9 @@ title: خديجة بنت خويلد — التاجرة القرشية التي �
 category: prophets
 subcategory: companions
 keywords: [خديجة بنت خويلد, أم المؤمنين, خير نسائها, مريم بنت عمران, عام الحزن, الحجون, قريش, Khadija bint Khuwaylid, first Muslim]
-related: [bilal-ibn-rabah, musab-ibn-umayr, zayd-ibn-thabit, abdullah-ibn-masud]
+related: [bilal-ibn-rabah, musab-ibn-umayr, zayd-ibn-thabit, abdullah-ibn-masud, asma-bint-abi-bakr]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: "خديجة بنت خويلد، أم المؤمنين، تاجرة من أشراف قريش تزوجها النبي ﷺ قبل البعثة، وكانت أول من آمن به، وتوفيت قبل الهجرة بنحو ثلاث سنوات. وفي الصحيحين حديث علي: «خير نسائها مريم بنت عمران، وخير نسائها خديجة». أما عمرها عند الزواج وتفاصيل زيجاتها السابقة ففيها اختلاف."
