@@ -2688,7 +2688,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2708,7 +2708,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2726,7 +2726,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2745,7 +2745,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2763,7 +2763,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2781,7 +2781,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2800,7 +2800,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2820,7 +2820,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2839,7 +2839,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2858,7 +2858,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2877,7 +2877,7 @@
   "specialty_hint": "clinical-chemistry",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2895,7 +2895,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2913,7 +2913,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2931,7 +2931,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2950,7 +2950,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2968,7 +2968,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -2986,7 +2986,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3004,7 +3004,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3022,7 +3022,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3040,7 +3040,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3058,7 +3058,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3076,7 +3076,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3094,7 +3094,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3112,7 +3112,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3131,7 +3131,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3149,7 +3149,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3167,7 +3167,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3186,7 +3186,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3204,7 +3204,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3222,7 +3222,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3240,7 +3240,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3258,7 +3258,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3276,7 +3276,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3294,7 +3294,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3312,7 +3312,7 @@
   "specialty_hint": "histopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3331,7 +3331,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3349,7 +3349,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3368,7 +3368,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3386,7 +3386,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3404,7 +3404,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3422,7 +3422,7 @@
   "specialty_hint": "lab-management",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3440,7 +3440,7 @@
   "specialty_hint": "cytopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3459,7 +3459,7 @@
   "specialty_hint": "cytopathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3477,7 +3477,7 @@
   "specialty_hint": "digital-pathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3495,7 +3495,7 @@
   "specialty_hint": "digital-pathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3513,7 +3513,7 @@
   "specialty_hint": "digital-pathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3531,7 +3531,7 @@
   "specialty_hint": "digital-pathology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3550,7 +3550,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3569,7 +3569,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3587,7 +3587,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3605,7 +3605,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3623,7 +3623,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3641,7 +3641,7 @@
   "specialty_hint": "hematology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3659,7 +3659,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3677,7 +3677,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3695,7 +3695,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3713,7 +3713,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3732,7 +3732,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3750,7 +3750,7 @@
   "specialty_hint": "transfusion-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3769,7 +3769,7 @@
   "specialty_hint": "microbiology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3789,7 +3789,7 @@
   "specialty_hint": "microbiology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3808,7 +3808,7 @@
   "specialty_hint": "microbiology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3827,7 +3827,7 @@
   "specialty_hint": "microbiology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3846,7 +3846,7 @@
   "specialty_hint": "microbiology",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3864,7 +3864,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3882,7 +3882,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3900,7 +3900,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3918,7 +3918,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3936,7 +3936,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3955,7 +3955,7 @@
   "specialty_hint": "molecular-diagnostics",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3973,7 +3973,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -3991,7 +3991,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4009,7 +4009,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4027,7 +4027,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4045,7 +4045,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4063,7 +4063,7 @@
   "specialty_hint": "ai-lab-medicine",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4082,7 +4082,7 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4100,7 +4100,7 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4118,7 +4118,7 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4136,7 +4136,7 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4154,7 +4154,7 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-19",
   "mode": "backfill",
-  "failures": 1
+  "failures": 2
  },
  {
   "kind": "pubmed",
@@ -4993,6 +4993,1346 @@
   "specialty_hint": "iso-15189",
   "queued": "2026-12-23",
   "mode": "latest",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40899684",
+  "doi": "10.1093/clinchem/hvaf099",
+  "title_en": "Modern Low-Density Lipoprotein Cholesterol Formulas Outperform Direct Methods in Patients with Hypertriglyceridemia and Low Levels of Low-Density Lipoprotein Cholesterol.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40899684/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40853012",
+  "doi": "10.1093/clinchem/hvaf087",
+  "title_en": "In Vitro Metabolic Profiling of 18 Semi-Synthetic Cannabinoids-Hexahydrocannabinol (HHC) and Its Analogs-with Identification in an Authentic Hexahydrocannabiphorol (HHCP) Urine Sample.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40853012/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40850932",
+  "doi": "10.1093/clinchem/hvaf094",
+  "title_en": "Post-Translationally Modified Proteoforms as Biomarkers: From Discovery to Clinical Use.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40850932/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40844504",
+  "doi": "10.1093/clinchem/hvaf092",
+  "title_en": "A Parametric Empirical Bayes Approach to Personalized Reference Intervals and Reference Change Values.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40844504/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40839532",
+  "doi": "10.1093/clinchem/hvaf093",
+  "title_en": "Interdisciplinary Collaboration to Develop a Custom Genomic Analysis Pipeline for the Clinical Laboratory: Hepatitis B Virus and Cytomegalovirus Antiviral Resistance Genotyping.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40839532/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40629956",
+  "doi": "10.1093/clinchem/hvaf073",
+  "title_en": "A Modified Sampson-NIH Equation with Improved Accuracy for Estimating Low Levels of Low-Density Lipoprotein-Cholesterol.",
+  "journal": "Clinical chemistry",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chem",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40629956/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41240351",
+  "doi": "10.1515/cclm-2025-0782",
+  "title_en": "Uracil in plasma: comparison of two in-house-developed LC-MS/MS methods.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2025-11-17",
+  "pubtypes": [
+   "Journal Article",
+   "Comparative Study",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41240351/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41231667",
+  "doi": "10.1515/cclm-2025-0888",
+  "title_en": "Capillary blood in core laboratories: current and future challenges.",
+  "journal": "Clinical chemistry and laboratory medicine",
+  "published": "2025-11-14",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Clin Chem Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41231667/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41189111",
+  "doi": "10.1093/jalm/jfaf131",
+  "title_en": "Predicting Urine Culture Outcomes in Adult Patients Using Machine Learning with the Aim of Reducing Unnecessary Urine Cultures.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41189111/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41189107",
+  "doi": "10.1093/jalm/jfaf137",
+  "title_en": "Biomarkers for Detecting Surgical Emergency in Acute Abdomen-A Prospective Observational Study.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Observational Study",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41189107/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41189106",
+  "doi": "10.1093/jalm/jfaf155",
+  "title_en": "ADLM Guidance Document on Coagulation Testing in Patients Using Direct Oral Anticoagulants.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Practice Guideline"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41189106/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41081582",
+  "doi": "10.1093/jalm/jfaf149",
+  "title_en": "Understanding Anti-TNF Treatment Failure: Pre-Existing Antidrug Antibodies Are Common but Do Not Neutralize Drug Activity In Vitro or Influence Clinical Response to Infliximab or Adalimumab in Patients with Crohn Disease.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41081582/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41055924",
+  "doi": "10.1093/jalm/jfaf141",
+  "title_en": "The Preanalytical Process Matters: Impact of Blood Collection Tubes on the Measurement of Vitamin D Using Liquid Chromatography Tandem Mass Spectrometry.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41055924/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41042245",
+  "doi": "10.1093/jalm/jfaf156",
+  "title_en": "Evolving Insights Regarding Biomarkers to Better Manage Older Adults With Cardiovascular Disease.",
+  "journal": "The journal of applied laboratory medicine",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article",
+   "Review",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "source": "J Appl Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41042245/",
+  "specialty_hint": "clinical-chemistry",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41187113",
+  "doi": "10.5858/arpa.2025-0280-OA",
+  "title_en": "A Validation Study of an Expanded Description of Glandular (Acinar)/Tubule Formation for the Use of Nottingham Grading System for Invasive Breast Carcinomas Demonstrates Improvement in Concordance for Breast Pathologists and Trainees in Pathology.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-03",
+  "pubtypes": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41187113/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40401695",
+  "doi": "10.5858/arpa.2024-0276-OA",
+  "title_en": "Peripheral Blood Plasminogen Activator Inhibitor 1 and Tissue-Type Plasminogen Activator-Inhibitor Complex Levels for the Diagnosis and Prediction Value of Venous Thromboembolism in Malignant Tumors.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40401695/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40326314",
+  "doi": "10.5858/arpa.2024-0497-OA",
+  "title_en": "Precision Detection of FGFR2b Protein Expression in Solid Tumors.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40326314/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40289720",
+  "doi": "10.5858/arpa.2023-0262-OA",
+  "title_en": "Machine Learning Classifier Using Blood Count Parameters and Erythropoietin to Predict JAK2 Mutations in Patients With Erythrocytosis.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40289720/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40203438",
+  "doi": "10.5858/arpa.2024-0340-OA",
+  "title_en": "Analysis of Concurrent Intracholecystic Papillary Neoplasms and Biliary Intraepithelial Neoplasia Reveals Distinct Histologic and Molecular Profiles.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40203438/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "40203436",
+  "doi": "10.5858/arpa.2024-0416-OA",
+  "title_en": "Diagnostic Utility of SATB2, CDX2, CD10, and β-Catenin Immunohistochemistry in WNT Pathway-Altered Odontogenic Tumors.",
+  "journal": "Archives of pathology & laboratory medicine",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Arch Pathol Lab Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40203436/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41591951",
+  "doi": "10.1016/j.modpat.2025.100924",
+  "title_en": "Tumor Deposits in Colorectal Cancer: Definitions for Ninth Edition of the Tumor Node Metastasis Staging System.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41591951/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41591950",
+  "doi": "10.1016/j.modpat.2025.100923",
+  "title_en": "Development of an Artificial Intelligence Model to Aid in Measurement of Invasion, Comprehensive Histologic Subtyping, and Grading of Pulmonary Adenocarcinoma.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41591950/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41242614",
+  "doi": "10.1016/j.modpat.2025.100937",
+  "title_en": "Optical Genome Mapping in Pediatric Hematologic Malignancies: High Diagnostic Yield and Unique Insights Across Leukemia Subtypes.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41242614/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41241092",
+  "doi": "10.1016/j.modpat.2025.100936",
+  "title_en": "Lung Carcinoma Metastatic to the Breast: A Comprehensive Analysis of Clinical Presentation, Morphologic, and Molecular Features, With Emphasis on Diagnostic Pitfalls.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41241092/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41223994",
+  "doi": "10.1016/j.modpat.2025.100934",
+  "title_en": "Clinical-Grade Interpretable Artificial Intelligence Tool for Automated Detection of Lymph Node Metastasis in Prostate Cancer.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41223994/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41207630",
+  "doi": "10.1016/j.modpat.2025.100932",
+  "title_en": "MSAI-Path: Predicting Microsatellite Instability From Routine Histology Slides Without Reinventing the Wheel.",
+  "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Mod Pathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41207630/",
+  "specialty_hint": "histopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41159799",
+  "doi": "10.1002/cncy.70058",
+  "title_en": "Diagnostic utility of p53, SMAD4, and the novel biomarker PON2 in FNA of pancreatic ductal adenocarcinoma.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41159799/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41159755",
+  "doi": "10.1002/cncy.70057",
+  "title_en": "Prognostic significance of pelvic washing cytology in early stage endometrial cancer: A 10-year matched cohort analysis from a large single institute.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41159755/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41139993",
+  "doi": "10.1002/cncy.70051",
+  "title_en": "Analyzing the impact of molecular testing on the cytological diagnosis of thyroid nodules: Insights from our institution's experience.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41139993/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41081342",
+  "doi": "10.1002/cncy.70055",
+  "title_en": "Neutrophil-calibrated atypical squamous cells in ThinPrep urine cytology for detecting squamous differentiation in urothelial carcinoma.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41081342/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41066221",
+  "doi": "10.1002/cncy.70052",
+  "title_en": "FNA biopsy of breast specimens effectively harvests cells for patient-derived organoids modeling ductal carcinoma in situ.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41066221/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41066206",
+  "doi": "10.1002/cncy.70056",
+  "title_en": "Assessment of the efficiency and accuracy of an artificial intelligence assistive system in the diagnosis of Pap cervical atypical glandular cell cytology.",
+  "journal": "Cancer cytopathology",
+  "published": "2025-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "Cancer Cytopathol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41066206/",
+  "specialty_hint": "cytopathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41584262",
+  "doi": "10.1016/j.jpi.2025.100530",
+  "title_en": "Iris RESTful Server and IrisTileSource: An Iris implementation for existing OpenSeaDragon viewers.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-17",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41584262/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41476571",
+  "doi": "10.1016/j.jpi.2025.100531",
+  "title_en": "Digital pathology imaging artificial intelligence in cancer research and clinical trials: An NCI workshop report.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-14",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41476571/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41446275",
+  "doi": "10.1016/j.jpi.2025.100529",
+  "title_en": "Contrasting low- and high-resolution features for HER2 scoring using deep learning.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-14",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41446275/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41438589",
+  "doi": "10.1016/j.jpi.2025.100528",
+  "title_en": "Quantifying partial pathological response rate in prostate cancer patients who underwent neoadjuvant chemotherapy using a novel morphometric approach.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41438589/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41459571",
+  "doi": "10.1016/j.jpi.2025.100526",
+  "title_en": "The AI-powered pathologist: A global survey mapping initial trends in AI adoption and outlook.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-10",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41459571/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41657846",
+  "doi": "10.1016/j.jpi.2025.100527",
+  "title_en": "Ki67 in cytological specimens of pancreatic neuroendocrine tumors: A literature review and validation of automated quantification.",
+  "journal": "Journal of pathology informatics",
+  "published": "2025-11-07",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Pathol Inform",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41657846/",
+  "specialty_hint": "digital-pathology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41157957",
+  "doi": "10.1111/ijlh.70010",
+  "title_en": "The ABCs of IGHV Testing in Chronic Lymphocytic Leukaemia: Current Recommendations, Ongoing Challenges, and Future Directions.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-06-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41157957/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41243292",
+  "doi": "10.1111/ijlh.70025",
+  "title_en": "Comparative Evaluation of Four Hematology Analyzers: Siemens Advia 2120i, Sysmex XN-1000, Mindray BC-5310 CRP, and Beckman Coulter DxH 900. Do Similar Performances Equal Same Quality?",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article",
+   "Comparative Study",
+   "Evaluation Study"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41243292/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41239905",
+  "doi": "10.1111/ijlh.70026",
+  "title_en": "Comparison of Blood Cell Count Results Between MgSO(4) and K2EDTA. Stability and Accuracy of Platelet Counting With MgSO(4).",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41239905/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41235688",
+  "doi": "10.1111/ijlh.70024",
+  "title_en": "A Retrospective Study of Adult and Pediatric D-Dimer Tests to Identify Opportunities for Improved Utilization.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41235688/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41213817",
+  "doi": "10.1111/ijlh.70023",
+  "title_en": "Role of Additional Erythrocyte and Reticulocyte Parameters Offered by Sysmex XN-9000 in the Diagnostic Workup of Hereditary Spherocytosis: A New Screening Algorithm According to Age.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41213817/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41213725",
+  "doi": "10.1111/ijlh.70021",
+  "title_en": "Monocyte-To-Lymphocyte Ratio as a Predictor of Thrombosis Progression in Patients With Polycythemia Vera: A Retrospective Study.",
+  "journal": "International journal of laboratory hematology",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Int J Lab Hematol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41213725/",
+  "specialty_hint": "hematology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41246999",
+  "doi": "10.1111/trf.70005",
+  "title_en": "Making cold platelets even cooler: Freezing cold-stored platelets to maximize inventory potential.",
+  "journal": "Transfusion",
+  "published": "2026-05-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41246999/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41241851",
+  "doi": "10.1111/trf.70003",
+  "title_en": "Dried plasma retains hemostatic function and thermal stability during Arctic military operations.",
+  "journal": "Transfusion",
+  "published": "2026-05-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41241851/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41251279",
+  "doi": "10.1111/trf.18481",
+  "title_en": "Feasibility and utility of a rapid ABO genotyping platform in transplantation and transfusion medicine.",
+  "journal": "Transfusion",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41251279/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41235959",
+  "doi": "10.1111/trf.18484",
+  "title_en": "Effects of an amustaline (S-303)/glutathione pathogen reduction system on the in vitro quality of plasma and platelets in treated whole blood.",
+  "journal": "Transfusion",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41235959/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41235940",
+  "doi": "10.1111/trf.18483",
+  "title_en": "A systematic scoping review of published economic analyses of public cord blood banking: Is it time to reassess?",
+  "journal": "Transfusion",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41235940/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41195903",
+  "doi": "10.1111/trf.18486",
+  "title_en": "Impact of repeated centrifugation prior to glycerolization on the quality of cryopreserved red blood cells.",
+  "journal": "Transfusion",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Transfusion",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41195903/",
+  "specialty_hint": "transfusion-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41190925",
+  "doi": "10.1128/jcm.01086-25",
+  "title_en": "Understanding recurrence in Mycobacterium avium complex pulmonary disease: genotypic strategies to support clinical decision-making.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-03-11",
+  "pubtypes": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41190925/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41165435",
+  "doi": "10.1128/jcm.01700-24",
+  "title_en": "Diagnosis of leptospirosis in animals: challenges and perspectives.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-03-11",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41165435/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41165434",
+  "doi": "10.1128/jcm.01236-24",
+  "title_en": "Non-invasive diagnosis of invasive fungal disease with cell-free DNA PCR.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-02-11",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41165434/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41117608",
+  "doi": "10.1128/jcm.00767-24",
+  "title_en": "Self-collection for primary HPV screening using dry swabs: a review of clinical performance, laboratory considerations, and patient preferences.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2026-02-11",
+  "pubtypes": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41117608/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41251360",
+  "doi": "10.1128/jcm.00995-25",
+  "title_en": "Comparison of manual and automated ultrasensitive assays for residual HIV-1 in plasma from individuals on suppressive antiretroviral therapy.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2025-12-17",
+  "pubtypes": [
+   "Journal Article",
+   "Comparative Study",
+   "Evaluation Study",
+   "Research Support, U.S. Gov't, Non-P.H.S.",
+   "Research Support, U.S. Gov't, P.H.S.",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41251360/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41236009",
+  "doi": "10.1128/jcm.01064-25",
+  "title_en": "Genomic surveillance reveals global spread of macrolide-resistant Bordetella pertussis linked to vaccine changes.",
+  "journal": "Journal of clinical microbiology",
+  "published": "2025-12-17",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "source": "J Clin Microbiol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41236009/",
+  "specialty_hint": "microbiology",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41176275",
+  "doi": "10.1016/j.jmoldx.2025.10.006",
+  "title_en": "Enhanced Comprehension of the Pathogenicity of Splicing Variants: Evidence from a Range of in Vitro and in Vivo Functional Assays.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41176275/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41176274",
+  "doi": "10.1016/j.jmoldx.2025.09.010",
+  "title_en": "A Targeted LC-MS/MS-Based Quantitative Assay for Detecting Plasma Factor XIII A/B Subunit Deficiency.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41176274/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41167305",
+  "doi": "10.1016/j.jmoldx.2025.10.002",
+  "title_en": "Comparative Analysis of TP53-Mutated Tumor DNA in Saliva and Plasma of Patients with Head and Neck Squamous Cell Carcinoma.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41167305/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41167304",
+  "doi": "10.1016/j.jmoldx.2025.10.001",
+  "title_en": "Clinical Utility and Performance of Methylation-Specific Triplet-Primed PCR for Fragile X Syndrome Diagnosis.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41167304/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41167303",
+  "doi": "10.1016/j.jmoldx.2025.10.003",
+  "title_en": "Clinical Validation of Duoseq, a Novel Assay for Clinical DNA and RNA Sequencing.",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41167303/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41167302",
+  "doi": "10.1016/j.jmoldx.2025.10.004",
+  "title_en": "Clinical Performance of Tissue- and Plasma-Based Diagnostic Assays in Identifying Homologous Recombination Repair Gene Alterations in Patients with Metastatic Castration-Resistant Prostate Cancer following Treatment with Niraparib with Abiraterone Acetate Plus Prednisone (Niraparib + AAP).",
+  "journal": "The Journal of molecular diagnostics : JMD",
+  "published": "2026-01-01",
+  "pubtypes": [
+   "Clinical Trial, Phase III",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "source": "J Mol Diagn",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41167302/",
+  "specialty_hint": "molecular-diagnostics",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42798859",
+  "doi": "10.1002/wjo2.70067",
+  "title_en": "Identification and Validation of Biomarkers in Chronic Rhinosinusitis With Nasal Polyps and Study of Their Associated Mechanisms.",
+  "journal": "World journal of otorhinolaryngology - head and neck surgery",
+  "published": "2025-11-04",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "World J Otorhinolaryngol Head Neck Surg",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42798859/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "42626759",
+  "doi": "10.1055/a-2719-8970",
+  "title_en": "A Novel BERT-Based Machine Learning Approach for Enhanced CSF Leak Prediction in Endoscopic Endonasal Skull Base Surgery.",
+  "journal": "Journal of neurological surgery. Part B, Skull base",
+  "published": "2025-10-23",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Neurol Surg B Skull Base",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42626759/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41145922",
+  "doi": "10.1007/s00467-025-06995-9",
+  "title_en": "A brief review of some artificial intelligence methods in nephrology.",
+  "journal": "Pediatric nephrology (Berlin, Germany)",
+  "published": "2026-06-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Pediatr Nephrol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41145922/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41222991",
+  "doi": "10.1681/ASN.0000000923",
+  "title_en": "Streamlining the Histopathologic Workflow in Diabetic Kidney Disease with Artificial Intelligence.",
+  "journal": "Journal of the American Society of Nephrology : JASN",
+  "published": "2026-05-01",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "J Am Soc Nephrol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41222991/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41243015",
+  "doi": "10.1007/s00405-025-09810-1",
+  "title_en": "Artificial Intelligence chatbots in oral pathology: a scoping review of applications, accuracy, and limitations.",
+  "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "source": "Eur Arch Otorhinolaryngol",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41243015/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41126480",
+  "doi": "10.1177/00031348251391850",
+  "title_en": "Development of a Machine Learning-Based Predictive Model for Anastomotic Leakage Following Gastric Cancer Surgery.",
+  "journal": "The American surgeon",
+  "published": "2026-04-01",
+  "pubtypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "source": "Am Surg",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41126480/",
+  "specialty_hint": "ai-lab-medicine",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41109209",
+  "doi": "10.1055/a-2723-9166",
+  "title_en": "Measurement Uncertainty in the Hemostasis Laboratory.",
+  "journal": "Seminars in thrombosis and hemostasis",
+  "published": "2026-11-01",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "Semin Thromb Hemost",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41109209/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41176049",
+  "doi": "10.1016/j.cca.2025.120679",
+  "title_en": "Incorporating measurement uncertainty into free valproic acid monitoring: estimation and clinical impact for therapeutic drug monitoring.",
+  "journal": "Clinica chimica acta; international journal of clinical chemistry",
+  "published": "2026-01-15",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "Clin Chim Acta",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41176049/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41229961",
+  "doi": "10.1039/d5ra07443f",
+  "title_en": "Cu-doped In(2)S(3) quantum dot-CeO(2) nanorod hybrid electrodes via 3D nanoprinting-inspired structuring for ultrasensitive heavy metal detection.",
+  "journal": "RSC advances",
+  "published": "2025-11-11",
+  "pubtypes": [
+   "Journal Article"
+  ],
+  "source": "RSC Adv",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41229961/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-26",
+  "mode": "backfill",
+  "failures": 1
+ },
+ {
+  "kind": "pubmed",
+  "pmid": "41295219",
+  "doi": "10.3390/jpm15110517",
+  "title_en": "The Italian Portrait of Laboratory Information Systems in Pathology: The Ones We Have and the Ones We Would Like.",
+  "journal": "Journal of personalized medicine",
+  "published": "2025-10-31",
+  "pubtypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "source": "J Pers Med",
+  "source_type": "journal",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41295219/",
+  "specialty_hint": "iso-15189",
+  "queued": "2026-12-26",
+  "mode": "backfill",
   "failures": 1
  }
 ]
