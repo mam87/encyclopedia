@@ -4,9 +4,9 @@ title: مامي واتا — «أم الماء» روح الماء الأفري�
 category: folklore
 subcategory: mythology
 keywords: [مامي واتا, أم الماء, أرواح الماء, حورية البحر, ساحرة الأفاعي, نيجيريا, غانا, يمانجا, Mami Wata, Mother Water, water spirit, Henry Drewal, Yemanja, Lasirèn]
-related: [anansi-spider-tales, la-llorona, baba-yaga, sundiata-epic, saci-perere-brazil]
+related: [anansi-spider-tales, la-llorona, baba-yaga, sundiata-epic, saci-perere-brazil, reveillon-brazil-white-iemanja]
 published: 2026-12-21
-reviewed: 2026-12-24
+reviewed: 2026-12-26
 reliability: tradition
 language: ar
 summary: "مامي واتا، أي «أم الماء» بالإنجليزية المهجّنة، روح مائية يُحتفى بها في مناطق واسعة من أفريقيا والعالم الأطلسي الأفريقي، وتُصوَّر غالباً حوريةً أو ساحرة أفاعٍ. ويرى مؤرخ الفن هنري درووال أن صورتها الشهيرة مع الأفاعي مأخوذة من ملصق طُبع في هامبورغ في ثمانينيات القرن التاسع عشر."

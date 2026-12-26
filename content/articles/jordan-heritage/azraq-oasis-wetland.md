@@ -4,9 +4,9 @@ title: واحة الأزرق — الأرض الرطبة التي جفّت في 
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [الأزرق, محمية الأزرق المائية, رامسار, الجمعية الملكية لحماية الطبيعة, الطيور المهاجرة, المياه الجوفية, Azraq Wetland Reserve]
-related: [arabian-oryx, dead-sea, qusayr-amra, okavango-delta, wadi-mujib-reserve, dana-biosphere-reserve, qasr-burqu, aral-sea-disaster]
+related: [arabian-oryx, dead-sea, qusayr-amra, okavango-delta, wadi-mujib-reserve, dana-biosphere-reserve, qasr-burqu, aral-sea-disaster, qasr-al-azraq]
 published: 2026-12-12
-reviewed: 2026-12-25
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: كانت واحة الأزرق في شرق الأردن محطة كبرى للطيور المهاجرة بين أفريقيا وأوراسيا، وأُدرجت في اتفاقية رامسار سنة 1977. لكن ضخ مياهها الجوفية جفّف ينابيعها بحلول 1992، ولم يُستعد منها إلا جزء صغير.

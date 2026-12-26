@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-26",
+ "time": "07:40",
+ "edition": "طبعة الصباح",
+ "number": 43,
+ "title": "نقود من ورق، ولحية بضريبة، وملكة أفاعٍ تحت الأرض",
+ "intro": "في صباح هذا اليوم نزور تشنغدو حيث وُلدت أول نقود ورقية رسمية، ونرى قيصراً يفرض ضريبة على اللحى، ونتأمل حديث «اليد العليا خير من اليد السفلى»، ونختبر قوة ضغط الجماعة في تجارب آش، ونلتقي الحطيئة الذي لم يسلم من لسانه أحد، ونقفز فوق سبع موجات في البرازيل، ونروي حكاية شاهماران ملكة الأفاعي، ونغوص في أعمق نهر في العالم، ثم نختبر معرفتنا بقلعة الأزرق، ونختم بجهاز فاكس أقدم من الهاتف.",
+ "accessed": "2026-12-26",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "jiaozi-first-paper-money",
+   "title": "الجياوزي: أول نقود ورقية أصدرتها دولة",
+   "status": "ثابت: ظهوره في سيتشوان واحتكار الدولة لإصداره نحو 1024؛ مختلف فيه: سنة إنشاء المكتب (1023 أو 1024) وبعض الأرقام",
+   "body": [
+    "في إقليم سيتشوان الصيني كانت العملة من الحديد، ثقيلة قليلة القيمة، حتى إن الناس حملوا نقودهم في العربات للتسوق.",
+    "فابتكر تجار تشنغدو إيصالات ورقية تقوم مقام الحديد، ثم اتحد ستة عشر منهم لتوحيدها، لكن بعضهم عجز عن رد قيمتها.",
+    "فتدخلت دولة سونغ وأنشأت مكتباً رسمياً للجياوزي، وأصدرت أول سلسلة رسمية سنة 1024، واحتفلت الصين في يناير 2024 بمرور ألف عام على ذلك."
+   ],
+   "surprise": "وُلد مع النقود الورقية الأولى أول تضخم ورقي: أُفرط في طباعتها فهبطت قيمتها، فاستبدلها الإمبراطور هويزونغ سنة 1105 بورقة جديدة.",
+   "why": "لأن كل ورقة نقدية في جيوبنا اليوم، وكل نقاش عن التضخم والعملات الرقمية، له جذر في تجربة تشنغدو.",
+   "takeaway": "النقود في جوهرها ثقة، والإفراط في طباعتها يهدم هذه الثقة.",
+   "sources": [
+    {
+     "title": "Wikipedia — Jiaozi (currency)",
+     "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+    },
+    {
+     "title": "Wikipedia — Paper money",
+     "url": "https://en.wikipedia.org/wiki/Paper_money"
+    },
+    {
+     "title": "The Standard (Hong Kong) — China celebrates paper currency anniversary (2024)",
+     "url": "https://www.thestandard.com.hk/section-news/section/21/259501/China-celebrates-paper-currency-anniversary"
+    },
+    {
+     "title": "DeepChina — A groundbreaking financial innovation in ancient China (Wang Shen, 2025)",
+     "url": "https://deepchina.substack.com/p/history-a-groundbreaking-financial"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "peter-the-great-beard-tax",
+   "title": "ضريبة اللحية: القيصر الذي حلق وجوه رعيته",
+   "status": "ثابت: الضريبة 1698 ومرسوم 1705 والشارات المحفوظة وإلغاؤها 1772؛ رواية: تفاصيل حفل الحلاقة",
+   "body": [
+    "عاد بطرس الأكبر من رحلته إلى أوروبا الغربية سنة 1698 مصمماً على أن تشبه روسيا أوروبا، حتى في وجوه رجالها.",
+    "ففرض على من يريد الاحتفاظ بلحيته ضريبة تصل إلى 100 روبل سنوياً لكبار التجار، وكوبيكاً واحداً على الفلاح كلما دخل مدينة.",
+    "ومن دفع حمل شارة نحاسية كُتب عليها «أُخذ المال»، وفي المتحف البريطاني واحدة منها مؤرخة بسنة 1705."
+   ],
+   "surprise": "كُتب على حافة شارة صدرت في 1724–1725 عبارة صريحة: «اللحية عبء زائد».",
+   "why": "لأنها مثال واضح على أن المظهر قد يصير ساحة صراع بين حاكم يريد التحديث وتقاليد دينية راسخة.",
+   "takeaway": "التحديث المفروض من أعلى كثيراً ما يصطدم بما يراه الناس جزءاً من هويتهم.",
+   "sources": [
+    {
+     "title": "Wikipedia — Beard tax",
+     "url": "https://en.wikipedia.org/wiki/Beard_tax"
+    },
+    {
+     "title": "Smithsonian Magazine — Why Tsar Peter the Great Established a Beard Tax (2017)",
+     "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/"
+    },
+    {
+     "title": "JSTOR Daily — Peter the Great's Beard Tax",
+     "url": "https://daily.jstor.org/peter-the-greats-beard-tax"
+    },
+    {
+     "title": "British Museum — Copper 'Beard Tax' token, 1705 (C.3701)",
+     "url": "https://www.britishmuseum.org/collection/object/C_C-3701"
+    },
+    {
+     "title": "Atlas Obscura — Found: A Coin That Stopped the Tsar's Police From Shaving You",
+     "url": "https://atlasobscura.com/articles/what-was-the-beard-tax"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-al-yad-al-ulya",
+   "title": "«اليد العليا خير من اليد السفلى»",
+   "status": "ثابت: حديث متفق عليه (البخاري 1429، مسلم 1033 عن ابن عمر؛ البخاري 1427، مسلم 1035 عن حكيم بن حزام)؛ الشروح اجتهاد العلماء",
+   "body": [
+    "روى البخاري ومسلم عن ابن عمر رضي الله عنهما أن النبي ﷺ قال: «اليد العليا خير من اليد السفلى».",
+    "وفي رواية حكيم بن حزام عندهما زيادات عملية: «وابدأ بمن تعول، وخير الصدقة عن ظهر غنى، ومن يستعفف يعفه الله، ومن يستغن يغنه الله».",
+    "ويفسر الشراح اليد العليا بالمنفقة المعطية، والسفلى بالسائلة، وهو ما فهمه ابن عمر نفسه في رواية مطولة عند أحمد."
+   ],
+   "quote": "«اليد العليا خير من اليد السفلى، وابدأ بمن تعول» — متفق عليه",
+   "surprise": "الحديث الذي يحث على العطاء يضع له حداً أيضاً: فخير الصدقة ما بقي بعده لصاحبه ما يكفيه، والنفقة على الأهل مقدمة.",
+   "why": "لأنه يوازن بين الكرم والمسؤولية، ويحفظ كرامة المعطي والآخذ معاً.",
+   "takeaway": "العطاء يرفع صاحبه، والتعفف يحفظ كرامته، والبداية دائماً بالأقربين.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث اليد العليا خير من اليد السفلى",
+     "url": "https://dorar.net/hadith/sharh/80714"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (HadeethEnc) — حديث ابن عمر رقم 3599",
+     "url": "https://hadeethenc.com/ar/browse/hadith/3599"
+    },
+    {
+     "title": "سورة قرآن — حديث اليد العليا خير من اليد السفلى وابدأ بمن تعول",
+     "url": "https://surahquran.com/Hadith-55367.html"
+    },
+    {
+     "title": "سورة قرآن — رواية ابن عمر المطولة وقصة رسالته (التمهيد لابن عبد البر)",
+     "url": "https://surahquran.com/Hadith-62802.html"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "asch-conformity-experiments",
+   "title": "تجارب آش: حين تكذّب عينيك لتوافق الجماعة",
+   "status": "ثابت: النتائج الأساسية للتجربة؛ مختلف فيه: تفسيرها ومدى تعميمها على الثقافات والأزمنة",
+   "body": [
+    "في أوائل الخمسينيات طلب عالم النفس سولومون آش من طلاب في كلية سوارثمور مقارنة أطوال خطوط إجابتها واضحة بالعين.",
+    "لكن سبعة من الحاضرين كانوا متواطئين يعطون إجابة خاطئة بالإجماع في 12 من 18 محاولة.",
+    "فوافق المشاركون الجماعة على الخطأ في نحو ثلث الإجابات، ووافق نحو 75% منهم مرة واحدة على الأقل، بينما لم يخضع نحو الربع قط."
+   ],
+   "surprise": "صوت مخالف واحد يكفي تقريباً لكسر الإجماع: حين وُجد متواطئ يقول الحقيقة، هبطت الموافقة على الخطأ إلى نحو 5%.",
+   "why": "لأننا نعيش وسط جماعات في العمل والمدرسة وعلى الشاشات، وقول الحقيقة أمامها ليس سهلاً دائماً.",
+   "takeaway": "شجاعة شخص واحد قد تحرر الآخرين من ضغط الجماعة.",
+   "sources": [
+    {
+     "title": "Simply Psychology — Asch Conformity Experiment",
+     "url": "https://www.simplypsychology.org/asch-conformity.html"
+    },
+    {
+     "title": "EBSCO Research Starters — Asch conformity experiments",
+     "url": "https://www.ebsco.com/research-starters/history/asch-conformity-experiments"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "al-hutayah-poet",
+   "title": "الحطيئة: الشاعر الذي هجا حتى نفسه",
+   "status": "ثابت: شاعر مخضرم من عبس وخبر حبسه في عهد عمر مشهور في كتب الأدب؛ روايات: نصوص بعض الأبيات وتفاصيل الأخبار",
+   "body": [
+    "جرول بن أوس العبسي، الملقب بالحطيئة، شاعر مخضرم أدرك الجاهلية والإسلام، واشتهر بلسان يخشاه الناس.",
+    "هجا الزبرقان بن بدر ببيت ظاهره هادئ وباطنه لاذع، فشكاه إلى عمر بن الخطاب، فاستشار عمر حسان بن ثابت ثم حبسه.",
+    "فاستعطف الحطيئة الخليفة من سجنه بأبيات عن صغاره «زغب الحواصل لا ماء ولا شجر»، فأطلقه بعد أن تعهد بالكف عن الهجاء."
+   ],
+   "quote": "«دعِ المكارمَ لا ترحلْ لبغيتها ... واقعدْ فإنك أنت الطاعمُ الكاسي» — الحطيئة",
+   "surprise": "تنسب إليه الروايات أنه أراد أن يهجو فلم يجد أحداً، فهجا وجهه: «أرى لي وجهاً قبّح الله خلقه...»، وتنبه المصادر إلى أن بعض ذلك قد يكون منحولاً.",
+   "why": "لأن قصته تطرح سؤالاً قديماً جديداً عن حدود حرية الكلمة وكرامة الناس.",
+   "takeaway": "الكلمة قد تهدم سمعة قوم وتبني مجد قوم آخرين.",
+   "sources": [
+    {
+     "title": "المعرفة — الحطيئة",
+     "url": "https://www.marefa.org/%D8%A7%D9%84%D8%AD%D8%B7%D9%8A%D8%A6%D8%A9"
+    },
+    {
+     "title": "عالم الأدب — الحطيئة",
+     "url": "https://adabworld.com/poets/al-hutayah"
+    },
+    {
+     "title": "صحيفة الجزيرة — الحطيئة (2015)",
+     "url": "https://www.al-jazirah.com/2015/20150507/rj4.htm"
+    },
+    {
+     "title": "المكتبة الشاملة — نضرة الإغريض في نصرة القريض",
+     "url": "https://shamela.ws/book/629/53"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "reveillon-brazil-white-iemanja",
+   "title": "البرازيل: ثياب بيضاء وسبع موجات ليلة رأس السنة",
+   "status": "ثابت: انتشار العادات وارتباطها بإيمانجا؛ مختلف فيه: تاريخ انتقالها إلى كوباكابانا وسر الرقم سبعة",
+   "body": [
+    "في ليلة 31 ديسمبر يتحول شاطئ كوباكابانا إلى بحر أبيض من أكثر من مليوني محتفل.",
+    "يقف كثيرون عند الماء ويقفزون فوق سبع موجات، مع أمنية لكل قفزة، ويرمون الزهور البيضاء في البحر لإيمانجا ملكة البحر.",
+    "وتعود هذه الطقوس إلى ديانتي الكاندومبليه والأومباندا الأفرو-برازيليتين، اللتين حملتا معتقدات اليوروبا من غرب أفريقيا."
+   ],
+   "surprise": "الاعتقاد الشائع أن الهدية التي يحملها الموج إلى عرض البحر قبلتها إيمانجا، والتي تعود إلى الشاطئ رُفضت.",
+   "why": "لأنها تُظهر كيف صارت طقوس أقلية دينية حملها المستعبدون عادةً وطنية يمارسها البرازيليون على اختلافهم.",
+   "takeaway": "الثقافة تعبر المحيطات وتبقى، حتى حين يُحمل أصحابها قسراً.",
+   "sources": [
+    {
+     "title": "Soul Brasil — Why Brazilians wear white on New Year's Eve",
+     "url": "https://soulbrasil.com/brazilians-wear-white-new-year"
+    },
+    {
+     "title": "The Rio Times — A Guide to New Year's Eve Traditions in Rio de Janeiro (2016)",
+     "url": "https://www.riotimesonline.com/a-guide-to-new-years-eve-traditions-in-rio-de-janeiro/"
+    },
+    {
+     "title": "San Juan Daily Star (Jack Nicas) — How to start the new year? Keep the sea goddess happy",
+     "url": "https://www.sanjuandailystar.com/post/how-to-start-the-new-year-keep-the-sea-goddess-happy"
+    },
+    {
+     "title": "Culture Trip — Brazil's Goddess of the Sea: The Festival of Iemanjá",
+     "url": "https://theculturetrip.com/articles/brazils-goddess-of-the-sea-everything-you-need-to-know-about-festival-of-iemanja"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "shahmaran-serpent-queen",
+   "title": "شاهماران: ملكة الأفاعي والسر المفضوح",
+   "status": "أسطورة: حكاية شعبية بلا أساس تاريخي؛ الموثق تصنيفها وانتشارها وحمّام طرسوس بوصفه مبنى",
+   "body": [
+    "تحكي أساطير جنوب الأناضول عن شاب اسمه جاماسب تركه رفاقه في بئر عسل، فوصل إلى حديقة تحت الأرض تحكمها شاهماران، ملكة الحيات.",
+    "أكرمته وعلمته، ثم أذنت له بالعودة بشرط ألا يكشف مكانها، لكن السلطان مرض ولا دواء له إلا لحمها.",
+    "فانكشف أمر جاماسب في الحمّام، فدل عليها، فأوصته الملكة قبل موتها وصية أنقذته وأهلكت الوزير."
+   ],
+   "surprise": "لهذه الحكاية أخت في «ألف ليلة وليلة»: حكاية حاسب كريم الدين وملكة الحيات يمليخا، ويرى باحثون أن «حاسب» صيغة عربية لاسم «جاماسب».",
+   "why": "لأنها تكشف تشابك تراث المنطقة بين الفارسية والعربية والكردية والتركية.",
+   "takeaway": "تتبدل الأسماء من شعب إلى شعب، وتبقى الحكاية.",
+   "sources": [
+    {
+     "title": "Wikipedia — Shahmaran",
+     "url": "https://en.wikipedia.org/wiki/Shahmaran"
+    },
+    {
+     "title": "Wikipedia — Shahmeran Hamam (Tarsus)",
+     "url": "https://en.wikipedia.org/wiki/Shahmeran_Hamam"
+    },
+    {
+     "title": "Turkish Museums — Queen of Serpents Shahmaran and Mardin (2022)",
+     "url": "https://turkishmuseums.com/blog/detail/queen-of-serpents-shahmaran-and-mardin/10072/4"
+    },
+    {
+     "title": "Daily Sabah — Exhibit revives myth of Shahmaran in Türkiye's Mardin",
+     "url": "https://dailysabah.com/arts/events/exhibit-revives-myth-of-shahmaran-in-turkeys-mardin"
+    },
+    {
+     "title": "Türkiye Today — Legends of Anatolia: Shahmaran, serpent queen beneath earth (2025)",
+     "url": "https://www.turkiyetoday.com/culture/legends-of-anatolia-shahmaran-serpent-queen-beneath-earth-3209773"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "congo-river-deepest",
+   "title": "نهر الكونغو: أعمق نهر في العالم",
+   "status": "ثابت: قياسات 2008 وسجل غينيس (220 م على الأقل)",
+   "body": [
+    "في يوليو 2008 سبر علماء من هيئة المسح الجيولوجي الأمريكية والمتحف الأمريكي للتاريخ الطبيعي أعماق نهر الكونغو السفلى بالموجات الصوتية.",
+    "فوجدوا أن القاع يتجاوز 200 متر، وسجلت موسوعة غينيس أقصى عمق بـ220 متراً على الأقل.",
+    "والسبب أن كميات هائلة من الماء تُحشر في وادٍ صخري ضيق بعد بركة ماليبو، فتنحت قاعها عميقاً بسرعة تتجاوز 4 أمتار في الثانية."
+   ],
+   "surprise": "يعيش في هذا الجزء من النهر سمكة بلطي عمياء شاحبة، كأنها من كائنات الكهوف لا الأنهار.",
+   "why": "لأنه يذكّرنا بأن الأرض ما زالت تخفي أسراراً حتى في أنهار نظنها معروفة.",
+   "takeaway": "الاكتشاف الجغرافي لم ينتهِ بعصر الرحالة.",
+   "sources": [
+    {
+     "title": "Guinness World Records — Deepest river",
+     "url": "https://www.guinnessworldrecords.com/world-records/113299-deepest-river"
+    },
+    {
+     "title": "USGS — Discharge and other hydraulic measurements for characterizing the hydraulics of Lower Congo River (2009)",
+     "url": "https://www.usgs.gov/publications/discharge-and-other-hydraulic-measurements-characterizing-hydraulics-lower-congo-river"
+    },
+    {
+     "title": "USGS — Velocity mapping in the Lower Congo River: A first look at the unique bathymetry and hydrodynamics of Bulu Reach (2009)",
+     "url": "https://www.usgs.gov/publications/velocity-mapping-lower-congo-river-a-first-look-unique-bathymetry-and-hydrodynamics"
+    },
+    {
+     "title": "WorldAtlas — Where Is The World's Deepest River?",
+     "url": "https://www.worldatlas.com/rivers/where-is-the-world-s-deepest-river.html"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "qasr-al-azraq",
+   "title": "قلعة الأزرق في الصحراء الشرقية للأردن حصن من البازلت الأسود، أصله روماني، واتخذه لورنس مقراً في شتاء 1917–1918. في أي عصر أخذت القلعة شكلها الحالي بحسب النقش المؤرخ على بوابتها الجنوبية؟",
+   "options": [
+    "العصر الروماني",
+    "العصر الأموي",
+    "العصر الأيوبي",
+    "العصر العثماني"
+   ],
+   "answer": 2,
+   "explanation": "أخذت القلعة شكلها الحالي سنة 1237م (634هـ) حين أعاد الأمير الأيوبي عز الدين أيبك تصميمها وتحصينها، ويؤرخ ذلك نقش أيوبي على البوابة الجنوبية. أما الأصل فروماني، إذ قامت على أساسات من عهد ديوقلطيانوس نحو سنة 300م، واستعملها البيزنطيون والأمويون، ووضع فيها العثمانيون حامية في القرن السادس عشر.",
+   "sources": [
+    {
+     "title": "Wikipedia — Qasr al-Azraq",
+     "url": "https://en.wikipedia.org/wiki/Qasr_al-Azraq"
+    },
+    {
+     "title": "Lonely Planet — Qasr al-Azraq",
+     "url": "https://www.lonelyplanet.com/points-of-interest/qasr-al-azraq/1105682"
+    },
+    {
+     "title": "Archnet — Qasr al-Azraq",
+     "url": "https://www.archnet.org/sites/4231"
+    },
+    {
+     "title": "Livius — Basienis (Qasr el-Azraq)",
+     "url": "https://livius.org/articles/place/basienis-qasr-el-azraq"
+    },
+    {
+     "title": "PBS — Lawrence of Arabia: Locations",
+     "url": "https://www.pbs.org/lawrenceofarabia/resources/locations5.html"
+    },
+    {
+     "title": "Columbia University, Media Center for Art History — Qasr al-Azraq",
+     "url": "https://mcid.mcah.columbia.edu/node/236380"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "fax-before-telephone-alexander-bain",
+   "title": "الفاكس أقدم من الهاتف",
+   "status": "ثابت: براءة بين في 27 مايو 1843؛ مختلف فيه: مدى نجاح جهازه عملياً",
+   "body": [
+    "في 27 مايو 1843 سجل صانع الساعات الإسكتلندي ألكسندر بين براءة لطريقة تنقل صورة سطح ما عبر الأسلاك.",
+    "كان بندولان متزامنان في طرفي الخط يمسحان الصورة سطراً سطراً، ويترك المستقبِل أثراً على ورق مشبع بمحلول كيميائي.",
+    "ثم جاء بانتلغراف الإيطالي كازيلي بخدمة فاكس تجارية بين باريس وليون سبقت الهواتف العملية بأحد عشر عاماً على الأقل."
+   ],
+   "surprise": "مات بين فقيراً سنة 1877، ثم مُنح جائزة «إيمي» للتكنولوجيا والهندسة سنة 2016 تقديراً لريادته في نقل الصور.",
+   "why": "لأنها تصحح تصورنا بأن الاختراعات تأتي بالترتيب الذي نتخيله.",
+   "takeaway": "قد تسبق الفكرة زمنها بعقود قبل أن تصل إلى الناس.",
+   "sources": [
+    {
+     "title": "Wikipedia — Alexander Bain (inventor)",
+     "url": "https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)"
+    },
+    {
+     "title": "Today I Found Out — The Shockingly Old Origin of the Fax Machine (2014)",
+     "url": "https://www.todayifoundout.com/index.php/2014/11/shockingly-old-history-fax-machine/"
+    },
+    {
+     "title": "HowStuffWorks — When Was the Fax Machine Invented?",
+     "url": "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm"
+    },
+    {
+     "title": "University of Houston, The Engines of Our Ingenuity — Episode 2069",
+     "url": "https://engines.egr.uh.edu/episode/2069"
+    }
+   ]
+  }
+ ]
+}

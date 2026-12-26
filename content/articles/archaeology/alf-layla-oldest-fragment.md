@@ -4,9 +4,9 @@ title: قصاصة شيكاغو — أقدم أثر مكتوب لـ«ألف لي�
 category: archaeology
 subcategory: manuscripts
 keywords: [ألف ليلة وليلة, ألف ليلة, نبيهة عبود, قصاصة شيكاغو, دينازاد, شيرازاد, هزار أفسان, المسعودي, ابن النديم, مخطوطة غالان, Nabia Abbott, Thousand Nights, Oriental Institute, ISAC, Hazar Afsan]
-related: [aladdin-hanna-diyab, kalila-wa-dimna, maqamat-al-hamadhani, sirat-sayf-ibn-dhi-yazan, sinbad-the-sailor]
+related: [aladdin-hanna-diyab, kalila-wa-dimna, maqamat-al-hamadhani, sirat-sayf-ibn-dhi-yazan, sinbad-the-sailor, shahmaran-serpent-queen]
 published: 2026-12-20
-reviewed: 2026-12-24
+reviewed: 2026-12-26
 reliability: established
 language: ar
 summary: ورقتان صغيرتان من الورق، كُتبت عليهما سنة 266هـ/879م صيغ شهادات قانونية، لكنهما تحملان قبل ذلك عنوان «ألف ليلة» وسطورها الأولى. هذه القصاصة المحفوظة في شيكاغو أقدم دليل مادي على الكتاب، وتسبق أقدم مخطوطة موسعة له بنحو خمسة قرون.

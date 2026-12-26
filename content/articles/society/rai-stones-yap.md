@@ -4,9 +4,9 @@ title: حجارة «الراي» في جزيرة ياب — نقود لا تتح
 category: society
 subcategory: money
 keywords: [حجارة الراي, نقود حجرية, جزيرة ياب, ميكرونيزيا, بالاو, ديفيد أوكيف, ميلتون فريدمان, Rai stones, Yap, stone money, fei]
-related: [mansa-musa, silk-road, alasita-la-paz-miniatures, lydian-first-coins, cacao-beans-aztec-currency, tulip-mania-1637]
+related: [mansa-musa, silk-road, alasita-la-paz-miniatures, lydian-first-coins, cacao-beans-aztec-currency, tulip-mania-1637, jiaozi-first-paper-money]
 published: 2026-12-13
-reviewed: 2026-12-23
+reviewed: 2026-12-26
 reliability: mixed
 language: ar
 summary: في جزيرة ياب بالمحيط الهادئ استُعملت أقراص حجرية ضخمة نقوداً، تُنقل ملكيتها دون أن يتحرك الحجر من مكانه، لأن الجميع يعرف من يملك كل حجر. القطع نفسها والأرقام موثقة، أما قصة الحجر الغارق الذي ما زال يُعدّ مالاً فرواية شفهية.
