@@ -4,9 +4,9 @@ title: فتيان الميلاد الثلاثة عشر في آيسلندا — �
 category: folklore
 subcategory: mythology
 keywords: [فتيان الميلاد, يولاسفينار, غريلا, ليبالودي, قط الميلاد, آيسلندا, Yule Lads, Jólasveinar, Grýla, Yule Cat]
-related: [krampus, jolabokaflod-iceland, la-befana-italy, gavle-goat-sweden, baba-yaga]
+related: [krampus, jolabokaflod-iceland, la-befana-italy, gavle-goat-sweden, baba-yaga, namahage-oga]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-27
 reliability: legend
 language: ar
 summary: في الفولكلور الآيسلندي ثلاثة عشر أخاً من الغيلان، أبناء الغولة غريلا، يزور كل منهم البيوت ليلة واحدة بين 12 و24 ديسمبر. كانوا قديماً لصوصاً مزعجين يُخوَّف بهم الأطفال، ثم صاروا يتركون الحلوى في الأحذية.

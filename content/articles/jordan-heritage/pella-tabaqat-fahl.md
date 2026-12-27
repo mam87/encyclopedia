@@ -4,9 +4,9 @@ title: طبقة فحل (بيلا) — مدينة عاشت آلاف السنين 
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [طبقة فحل, فحل, بيلا, غور الأردن, الديكابوليس, المدن العشر, معركة فحل, زلزال 749, رسائل العمارنة, جامعة سيدني, Pella, Tabaqat Fahl, Pihilu, Decapolis]
-related: [umm-qais-gadara, jerash-gerasa, battle-of-yarmouk, abu-ubayda-amin-al-umma, umm-al-jimal, ajloun-castle]
+related: [umm-qais-gadara, jerash-gerasa, battle-of-yarmouk, abu-ubayda-amin-al-umma, umm-al-jimal, ajloun-castle, deir-alla-balaam-inscription]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: طبقة فحل في سفوح غور الأردن الشمالي هي موقع مدينة بيلا القديمة، وقد سكنها البشر بلا انقطاع تقريباً من العصر الحجري الحديث إلى العصر المملوكي والعثماني. ذُكرت في نصوص مصرية قديمة، وصارت من مدن الديكابوليس، وشهدت معركة فحل سنة 13هـ/635م، ودمّرها زلزال 749م.

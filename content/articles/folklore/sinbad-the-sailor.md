@@ -4,9 +4,9 @@ title: السندباد البحري — رحلات سبع أُضيفت إلى �
 category: folklore
 subcategory: folk-tales
 keywords: [السندباد البحري, السندباد الحمّال, ألف ليلة وليلة, الرخ, البصرة, هارون الرشيد, أنطوان غالان, Sinbad the Sailor, Arabian Nights, Antoine Galland, roc]
-related: [aladdin-hanna-diyab, alf-layla-oldest-fragment, round-city-of-baghdad, zheng-he-treasure-voyages, ibn-battuta]
+related: [aladdin-hanna-diyab, alf-layla-oldest-fragment, round-city-of-baghdad, zheng-he-treasure-voyages, ibn-battuta, flying-dutchman-legend]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-27
 reliability: legend
 language: ar
 summary: "تاجر بغدادي يروي لحمّال فقير يحمل اسمه نفسه قصة رحلاته البحرية السبع: الحوت الذي ظنّه جزيرة، وطائر الرخ، ووادي الماس. صار السندباد رمزاً لـ«ألف ليلة وليلة»، مع أن رحلاته لا تظهر في أقدم مخطوطاتها، وكانت حلقة مستقلة ضُمّت إليها لاحقاً."

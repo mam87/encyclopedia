@@ -4,9 +4,9 @@ title: كيتيج — المدينة الروسية التي غاصت في ال�
 category: folklore
 subcategory: mythology
 keywords: [كيتيج, بحيرة سفيتلويار, المدينة الخفية, باتو خان, المؤمنون القدامى, ريمسكي كورساكوف, أتلانتس الروسية, Kitezh, Lake Svetloyar, Invisible City, Rimsky-Korsakov]
-related: [baba-yaga, pied-piper-hamelin, el-dorado-muisca, la-llorona]
+related: [baba-yaga, pied-piper-hamelin, el-dorado-muisca, la-llorona, flying-dutchman-legend]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 reliability: legend
 language: ar
 summary: "تروي أسطورة روسية أن مدينة كيتيج غاصت في مياه بحيرة سفيتلويار حين هاجمها جيش باتو خان المغولي في القرن الثالث عشر، وأن أجراس كنائسها ما زالت تُسمع من تحت الماء. أقدم نص مكتوب للأسطورة يعود إلى أواخر القرن الثامن عشر، وقد ألهمت أوبرا ريمسكي كورساكوف سنة 1907."

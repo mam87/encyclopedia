@@ -4,9 +4,9 @@ title: منحنى النسيان — حين جعل إبنغهاوس نفسه ف�
 category: psychology
 subcategory: cognition
 keywords: [منحنى النسيان, هيرمان إبنغهاوس, الذاكرة, المقاطع عديمة المعنى, طريقة التوفير, التكرار المتباعد, Ebbinghaus, forgetting curve, spacing effect, savings method]
-related: [miller-magical-number-seven, stroop-effect, mozart-effect-myth, marshmallow-test]
+related: [miller-magical-number-seven, stroop-effect, mozart-effect-myth, marshmallow-test, zeigarnik-effect]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "في عام 1885 نشر الألماني هيرمان إبنغهاوس كتابه «عن الذاكرة»، بعد أن حفظ بنفسه آلاف المقاطع عديمة المعنى وقاس سرعة نسيانها. رسم بذلك أول «منحنى للنسيان»، واكتشف أن توزيع المراجعة على فترات أنجع من الحشو، وقد أكدت دراسة حديثة عام 2015 نتائجه."

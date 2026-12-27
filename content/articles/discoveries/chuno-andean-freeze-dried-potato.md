@@ -4,9 +4,9 @@ title: التشونيو — بطاطس الأنديز المجففة بالتج�
 category: discoveries
 subcategory: inventions
 keywords: [التشونيو, البطاطس المجففة بالتجميد, الأنديز, الإنكا, تامبو فييخو, وادي أكاري, بيرو, حفظ الطعام, chuño, freeze-drying, Andes, Inca, Tambo Viejo, potato]
-related: [inca-khipu, pachacuti-machu-picchu, inti-raymi-cusco]
+related: [inca-khipu, pachacuti-machu-picchu, inti-raymi-cusco, uros-floating-islands-titicaca]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "طوّر سكان جبال الأنديز طريقة لحفظ البطاطس سنوات طويلة: يعرضونها لصقيع الليل وشمس النهار ويدوسونها بالأقدام حتى تجف، فتصير «تشونيو». وفي 2026 نُشرت دراسة عن حبتين من التشونيو عمرهما نحو 500 عام عُثر عليهما في موقع إنكي على ساحل بيرو."

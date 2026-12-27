@@ -4,9 +4,9 @@ title: التجارة الصامتة — مقايضة بلا كلمة واحدة
 category: society
 subcategory: economy
 keywords: [التجارة الصامتة, المقايضة الصامتة, هيرودوت, قرطاج, الذهب والملح, غانا القديمة, silent trade, dumb barter, depot trade, Herodotus]
-related: [mansa-musa, lydian-first-coins, cacao-beans-aztec-currency, rai-stones-yap, silk-road]
+related: [mansa-musa, lydian-first-coins, cacao-beans-aztec-currency, rai-stones-yap, silk-road, hawala-money-transfer]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 reliability: mixed
 language: ar
 summary: "«التجارة الصامتة» أسلوب مقايضة يتبادل فيه طرفان السلع دون أن يلتقيا أو يتكلما. أشهر وصف لها كتبه هيرودوت في القرن الخامس قبل الميلاد عن تجار قرطاج وسكان ساحل أفريقيا وراء أعمدة هرقل، ثم تكررت أخبارها في تجارة الذهب والملح في غرب أفريقيا، مع أن كثيراً من تفاصيلها وصل إلينا عبر رواة من الخارج."

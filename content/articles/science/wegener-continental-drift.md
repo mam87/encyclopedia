@@ -4,9 +4,9 @@ title: "ألفرد فيغنر: عالم الأرصاد الذي قال إن ال
 category: science
 subcategory: earth
 keywords: [ألفرد فيغنر, انجراف القارات, بانجيا, تكتونية الصفائح, غرينلاند, نشأة القارات والمحيطات, Alfred Wegener, continental drift, Pangaea, plate tectonics]
-related: [mary-anning-fossils, giants-causeway, kola-superdeep-borehole, shackleton-endurance]
+related: [mary-anning-fossils, giants-causeway, kola-superdeep-borehole, shackleton-endurance, barbara-mcclintock-jumping-genes]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "في كتاب نشره عام 1915 قال ألفرد فيغنر إن القارات كانت كتلة واحدة سمّاها «بانجيا» ثم تباعدت. رُفضت نظريته في حياته لأنه لم يقدم آلية مقنعة، ومات في جليد غرينلاند عام 1930، ثم أعادت إليه تكتونية الصفائح الاعتبار في الستينيات."

@@ -4,9 +4,9 @@ title: "حلم الفراشة عند تشوانغ تسي: هل أنا الحال
 category: philosophy
 subcategory: eastern
 keywords: [تشوانغ تسي, حلم الفراشة, الطاوية, تحوّل الأشياء, الفلسفة الصينية, Zhuangzi, Zhuang Zhou, butterfly dream, Qiwulun, wuhua]
-related: [confucius-analects, ship-of-theseus, zeno-achilles-tortoise, ibn-sina-floating-man]
+related: [confucius-analects, ship-of-theseus, zeno-achilles-tortoise, ibn-sina-floating-man, li-bai-tang-poet]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-27
 reliability: mixed
 language: ar
 summary: "حكاية قصيرة في الكتاب الصيني «تشوانغ تسي» يحلم فيها الحكيم بأنه فراشة، ثم يستيقظ متسائلاً: أهو رجل حلم بأنه فراشة، أم فراشة تحلم بأنها رجل؟ صارت الحكاية من أشهر نصوص الفلسفة الصينية، وتعددت تفسيراتها بين الشك وتحوّل الأشياء."

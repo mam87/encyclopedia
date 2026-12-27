@@ -4,9 +4,9 @@ title: "الجياوزي: أول نقود ورقية تصدرها دولة في 
 category: society
 subcategory: money
 keywords: [الجياوزي, النقود الورقية, أسرة سونغ, سيتشوان, تشنغدو, العملات الحديدية, التضخم, Jiaozi, Song dynasty, paper money, Chengdu, Sichuan, Qianyin, Huizi]
-related: [lydian-first-coins, rai-stones-yap, cacao-beans-aztec-currency, tulip-mania-1637, silk-road]
+related: [lydian-first-coins, rai-stones-yap, cacao-beans-aztec-currency, tulip-mania-1637, silk-road, hawala-money-transfer]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "في سيتشوان الصينية كانت العملات الحديدية ثقيلة قليلة القيمة، فابتكر تجار تشنغدو إيصالات ورقية تقوم مقامها. ثم احتكرت دولة سونغ إصدارها سنة 1024، فوُلدت أول نقود ورقية رسمية، ووُلد معها أيضاً أول تضخم ورقي."
