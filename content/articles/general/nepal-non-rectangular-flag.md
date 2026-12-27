@@ -4,9 +4,9 @@ title: علم نيبال — العلم الوطني الوحيد في العا�
 category: general
 subcategory: firsts
 keywords: [علم نيبال, راية مزدوجة, الهلال والشمس, الأحمر القرمزي, دستور نيبال, الملك ماهيندرا, Nepal flag, double pennon, non-rectangular flag, Rana dynasty]
-related: [france-most-time-zones, baarle-enclaves, bir-tawil, bhutan-gross-national-happiness]
+related: [france-most-time-zones, baarle-enclaves, bir-tawil, bhutan-gross-national-happiness, scotland-unicorn]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "علم نيبال هو العلم الوطني الوحيد في العالم الذي لا يتخذ شكل المستطيل أو المربع، فهو رايتان مثلثتان متراكبتان باللون القرمزي وحدود زرقاء، يحمل هلالاً وشمساً. اعتُمد رسمياً في ديسمبر 1962، ويحدد الدستور طريقة رسمه هندسياً خطوة بخطوة."

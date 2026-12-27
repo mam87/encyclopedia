@@ -4,9 +4,9 @@ title: "حساء الجومو: طبق كان محرّماً على العبيد 
 category: cultures
 subcategory: food
 keywords: [حساء الجومو, هايتي, رأس السنة, عيد الاستقلال, 1 يناير 1804, القرع, اليونسكو, Soup joumou, freedom soup, Haiti, giraumon]
-related: [twelve-grapes-spain, ano-viejo-ecuador, hogmanay-first-footing, junkanoo-bahamas, toshikoshi-soba]
+related: [twelve-grapes-spain, ano-viejo-ecuador, hogmanay-first-footing, junkanoo-bahamas, toshikoshi-soba, haitian-revolution-1804]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "في صباح كل أول يناير يأكل الهايتيون حساء القرع «الجومو» احتفالاً باستقلال بلادهم عام 1804. تقول الرواية الشعبية إنه كان طعام السادة المستعبِدين وحدهم، وقد أدرجته اليونسكو عام 2021 في قائمة التراث غير المادي."

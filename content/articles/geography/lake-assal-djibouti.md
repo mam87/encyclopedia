@@ -4,9 +4,9 @@ title: بحيرة عسل في جيبوتي — أخفض نقطة في أفريق
 category: geography
 subcategory: wonders
 keywords: [بحيرة عسل, جيبوتي, أخفض نقطة في أفريقيا, مثلث عفار, غبة الخراب, خليج تاجورة, بركان أردوكوبا, الملح, Lake Assal, Lac Assal, Afar Triangle]
-related: [dallol-danakil, dead-sea, lake-natron]
+related: [dallol-danakil, dead-sea, lake-natron, lake-retba-senegal]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: في قلب جيبوتي تقع بحيرة عسل على نحو 155 متراً تحت مستوى سطح البحر، فهي أخفض نقطة على اليابسة في أفريقيا، ومياهها من أشد مياه الأرض ملوحة، ويغذيها ماء البحر الذي يتسرب إليها عبر شقوق صخرية من خليج غبة الخراب.

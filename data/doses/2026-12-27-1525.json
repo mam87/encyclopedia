@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-27",
+ "time": "15:25",
+ "edition": "طبعة العصر",
+ "number": 47,
+ "title": "كعكة بعملة مخبأة، وثورة تؤسس دولة، وبحيرة استعادت لونها",
+ "intro": "في عصر الأحد ندق الأرز مع الأسر اليابانية استعداداً للعام الجديد، ونشهد ولادة هايتي في الأول من يناير 1804، ونتأمل أحاديث الحياء في السنة النبوية، ونتتبع لوفيرييه وهو يكتشف نبتون بالقلم، ونقف مع البحتري أمام إيوان كسرى، ونقطع كعكة الفاسيلوبيتا بحثاً عن العملة المخبأة، ونسمع حكاية كينتو ونامبي عن دخول الموت إلى العالم، ونزور البحيرة الوردية في السنغال، ثم نختبر معرفتنا بكنيسة العقبة، ونختم بحيوان اسكتلندا الوطني الذي لا وجود له.",
+ "accessed": "2026-12-27",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "mochitsuki-japan",
+   "title": "موتشيتسوكي: مطرقة وهاون لاستقبال العام الياباني الجديد",
+   "status": "ثابت: الطقس ومواعيده ورموزه؛ قول متداول: بدايته في عصر هييان؛ غير صحيح: تفسير أرنب القمر بتشابه الكلمتين",
+   "body": [
+    "في الأيام الأخيرة من ديسمبر، بين 25 و28 تقريباً، تدق أسر يابانية الأرز اللزج المطهو بالبخار في هاون خشبي ضخم اسمه «أوسو» بمطرقة ثقيلة اسمها «كينه»، حتى يصير عجينة «موتشي».",
+    "يرفع واحد المطرقة، ويقلب آخر العجين بيدين مبللتين بين الضربات. وكان الدق يُعد عملاً مقدساً، ويُتجنب في اليوم التاسع والعشرين لأن «كو» (تسعة) تشبه كلمة المعاناة.",
+    "ومن الموتشي تُصنع «كاغامي موتشي»، قرصان مستديران يرمزان إلى المرآة ويُقدمان لإله العام الجديد، ثم يُكسران بمطرقة خشبية في 11 يناير ويؤكلان في الحساء."
+   ],
+   "surprise": "الأرنب الذي يراه اليابانيون في القمر «يدق الموتشي»، لكنه في الأصل الصيني كان يدق إكسير الخلود، وتعود صورته وهو يدق كعك الأرز إلى رسوم القرن الثامن عشر.",
+   "why": "لأنه مثال على طعام يحمل معتقدات شعب عن الحظ والأرقام، ويجمع العائلة على عمل واحد.",
+   "takeaway": "التقاليد الجميلة تحتاج إلى وعي يحميها: فالموتشي اللزج يسبب حالات اختناق كل عام، أكثرها بين كبار السن في أيام رأس السنة.",
+   "sources": [
+    {
+     "title": "Kids Web Japan — Mochitsuki",
+     "url": "https://web-japan.org/kidsweb/explore/calendar/december/mochitsuki.html"
+    },
+    {
+     "title": "Nippon.com — Kagami Mochi: Japan's Traditional New Year Decoration",
+     "url": "https://www.nippon.com/en/japan-data/h02245/"
+    },
+    {
+     "title": "National Diet Library — Shiwasu (December)",
+     "url": "https://www.ndl.go.jp/en/imagebank/column/shiwasu"
+    },
+    {
+     "title": "ISAS/JAXA — When and how did Japanese jade rabbit begin to pound rice cake?",
+     "url": "https://www.isas.jaxa.jp/home/research-portal/en/gateway/2022/0203"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "haitian-revolution-1804",
+   "title": "الثورة الهايتية: حين أسس المستعبَدون دولتهم في 1 يناير 1804",
+   "status": "ثابت: الثورة وفيرتيير وإعلان الاستقلال وتعويض 1825؛ مختلف فيه: تفاصيل احتفال بوا كايمان وأرقام السكان؛ غير مثبت: قول «شجرة الحرية» المنسوب إلى توسان",
+   "body": [
+    "كانت سان دومينغ الفرنسية أغنى مستعمرة في العالم، فيها نحو 8000 مزرعة سكر وبن يعمل فيها نحو 465 ألف مستعبَد، في مقابل نحو 30 ألفاً من البيض.",
+    "اندلعت الثورة في أغسطس 1791، وقادها توسان لوفرتور حتى اعتقله الفرنسيون غدراً سنة 1802 ونفوه إلى حصن جو حيث مات في أبريل 1803.",
+    "فتكت الحمى الصفراء بحملة نابليون، وانتصر ديسالين في فيرتيير في 18 نوفمبر 1803، ثم أعلن في غونايف في الأول من يناير 1804 استقلال «هايتي»، وهو اسم الجزيرة بلغة التاينو."
+   ],
+   "surprise": "في 1825 فرضت فرنسا على هايتي، تحت تهديد سفنها الحربية، 150 مليون فرنك تعويضاً للمستعمرين عن «خسارة» أملاكهم، ومنها البشر المستعبَدون، ثم خُفض المبلغ إلى 90 مليوناً، وظلت القروض المرتبطة به تُسدد حتى القرن العشرين.",
+   "why": "لأنها أول دولة أسسها مستعبَدون سابقون، ولأن الجدل حول دينها لفرنسا ما زال قائماً حتى اليوم.",
+   "takeaway": "الحرية السياسية قد تبقى ناقصة إذا قُيدت بديون تُفرض بالقوة.",
+   "sources": [
+    {
+     "title": "BnF Heritage — Jean-Jacques Dessalines and the Independence of Haiti",
+     "url": "https://heritage.bnf.fr/france-ameriques/en/jean-jacques-dessalines-and-independence-haiti"
+    },
+    {
+     "title": "BnF Heritage — Haiti's independence debt. The slave as a unit of account (1794-1922)",
+     "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922"
+    },
+    {
+     "title": "Brown University, John Carter Brown Library — III. The August 1791 Slave Revolt",
+     "url": "https://www.brown.edu/Facilities/John_Carter_Brown_Library/exhibitions/haitian/pages/part3.html"
+    },
+    {
+     "title": "Duke University — Debates about Bois Caïman",
+     "url": "https://sites.duke.edu/blackatlantic/sample-page/storytelling-and-representation-of-bois-caiman/genealogy-of-bois-caiman-textual-sources/debates-about-bois-caiman"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-al-haya-min-al-iman",
+   "title": "«الحياء لا يأتي إلا بخير»: الحياء في السنة النبوية",
+   "status": "ثابت: الأحاديث صحيحة في الصحيحين أو أحدهما؛ اجتهاد العلماء: تقسيم الحياء إلى فطري ومكتسب، والقولان في معنى «فاصنع ما شئت»",
+   "body": [
+    "روى عمران بن الحصين رضي الله عنه أن النبي صلى الله عليه وسلم قال: «الحياء لا يأتي إلا بخير» (البخاري 6117، ومسلم 37).",
+    "ومر النبي صلى الله عليه وسلم على رجل يعاتب أخاه في الحياء، فقال: «دعه؛ فإن الحياء من الإيمان» (البخاري 24 عن ابن عمر رضي الله عنهما).",
+    "وفرّق ابن رجب الحنبلي بين حياء فطري يمنحه الله، وحياء مكتسب من معرفة الله، ونبه إلى أن الخجل الذي يمنع من أداء الحقوق ليس حياءً بل عجز."
+   ],
+   "quote": "«الحياءُ لا يأتي إلا بخير» — صحيح البخاري 6117، صحيح مسلم 37، عن عمران بن الحصين رضي الله عنه.",
+   "surprise": "حين روى عمران الحديث قال التابعي بُشير بن كعب إنه وجد في كتب الحكمة كلاماً عن الحياء، فغضب عمران وقال: «أحدثك عن رسول الله صلى الله عليه وسلم وتحدثني عن صحيفتك!».",
+   "why": "لأن الحياء في المفهوم النبوي قوة تحرس الإنسان من القبيح، لا خجل يمنعه من التعلم أو قول الحق.",
+   "takeaway": "«نعم النساء نساء الأنصار، لم يمنعهن الحياء أن يتفقهن في الدين»، كما قالت عائشة رضي الله عنها.",
+   "sources": [
+    {
+     "title": "الدرر السنية — شرح حديث: الحياء لا يأتي إلا بخير",
+     "url": "https://dorar.net/hadith/sharh/151155"
+    },
+    {
+     "title": "الدرر السنية — حديث: دعه فإن الحياء من الإيمان",
+     "url": "https://dorar.net/h/9TKrxdvC?sims=1"
+    },
+    {
+     "title": "الدرر السنية — شرح حديث: الإيمان بضع وستون شعبة",
+     "url": "https://dorar.net/hadith/sharh/8228"
+    },
+    {
+     "title": "الدرر السنية — حديث: إذا لم تستح فاصنع ما شئت",
+     "url": "https://dorar.net/h/U91EDbVm?sims=1"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "neptune-discovery-le-verrier",
+   "title": "نبتون: الكوكب الذي اكتُشف بالقلم قبل التلسكوب",
+   "status": "ثابت: حسابات لوفيرييه وليلة 23 سبتمبر 1846؛ مختلف فيه: نصيب آدامز من الفضل؛ فشل لاحق: كوكب «فولكان» المفترض",
+   "body": [
+    "لم يكن أورانوس يسير كما تتوقع الحسابات، فحسب الرياضي الفرنسي أوربان لوفيرييه سنة 1846 موقع كوكب مجهول وراءه يجذبه.",
+    "كتب لوفيرييه إلى يوهان غاله في مرصد برلين، فبحث هو والطالب هاينريش دارست في ليلة 23 سبتمبر 1846، ووجدا الكوكب خلال نصف ساعة على بعد درجة تقريباً من الموقع المحسوب.",
+    "وطالبت بريطانيا بنصيب لجون كوتش آدامز، لكن وثائق «ملف نبتون» التي عُثر عليها سنة 1998 تشير إلى أن الرواية البريطانية بالغت في فضله."
+   ],
+   "surprise": "رأى غاليليو نبتون في 1612 و1613 وسجله على أنه نجم ثابت، قبل اكتشافه بأكثر من قرنين.",
+   "why": "لأن قانوناً واحداً للجاذبية استطاع أن يدل على عالم لم يره أحد، ثم عجز عن تفسير مدار عطارد حتى جاءت النسبية.",
+   "takeaway": "العلم الناجح يتنبأ بما لم نره، لكنه يتقدم أيضاً حين يعترف بحدوده.",
+   "sources": [
+    {
+     "title": "MacTutor, University of St Andrews — Mathematical discovery of planets",
+     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Neptune_and_Pluto.html"
+    },
+    {
+     "title": "NASA Science — Neptune: Facts",
+     "url": "https://science.nasa.gov/neptune/facts"
+    },
+    {
+     "title": "NASA History — 175 Years Ago: Astronomers Discover Neptune, the Eighth Planet",
+     "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet"
+    },
+    {
+     "title": "Sky & Telescope — Secret Documents Rewrite the Discovery of Neptune",
+     "url": "https://skyandtelescope.org/astronomy-news/secret-documents-rewrite-the-discovery-of-neptune/"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "al-buhturi-iwan-kisra",
+   "title": "البحتري وسينيته: شاعر يقف أمام إيوان كسرى",
+   "status": "ثابت: نسبة القصيدة للبحتري ووصفه الإيوان؛ مختلف فيه: مناسبة القصيدة وعدد أبياتها؛ قول متوارث: وصف شعره بـ«سلاسل الذهب»",
+   "body": [
+    "وُلد أبو عبادة الوليد بن عبيد البحتري في منبج سنة 206هـ، وهو من طيئ، وعرض شعره شاباً على أبي تمام فشجعه، ثم اتصل بالمتوكل ووزيره الفتح بن خاقان.",
+    "قيل إن شعره «سلاسل الذهب» لسلاسته وموسيقاه، وسُئل المعري عن أبي تمام والمتنبي والبحتري فقال: «حكيمان، والشاعر البحتري».",
+    "وأشهر قصائده السينية التي وقف فيها أمام أطلال إيوان كسرى في المدائن، فوصفه وصفاً صار من عيون الشعر العربي."
+   ],
+   "quote": "«لَيسَ يُدرى أَصُنعُ إِنسٍ لِجِنٍّ ... سَكَنوهُ أَم صُنعُ جِنٍّ لِإِنسِ» — البحتري، السينية.",
+   "surprise": "الإيوان الذي وصفه البحتري ما زال قائماً قرب بغداد، ويصفه متحف المتروبوليتان بأنه أكبر قبو برميلي بُني دون قوالب خشبية، لكنه تعرض لانهيارات جزئية في 2019 و2020.",
+   "why": "لأن السينية تبين نظرة الشعر العربي إلى حضارات سبقته نظرة تأمل واحترام.",
+   "takeaway": "الأدب يستطيع أن يحفظ ذاكرة أثر مهدد أطول مما تحفظها حجارته.",
+   "sources": [
+    {
+     "title": "الدرر السنية — موسوعة اللغة العربية: البحتري",
+     "url": "https://dorar.net/arabia/6141"
+    },
+    {
+     "title": "عالم الأدب — قصيدة صنت نفسي عما يدنس نفسي",
+     "url": "https://adabworld.com/poems/snt-nfsy-ama-ydns-kdwe8w"
+    },
+    {
+     "title": "المعرفة — البحتري",
+     "url": "https://www.marefa.org/%D8%A8%D8%AD%D8%AA%D8%B1%D9%8A"
+    },
+    {
+     "title": "The Met — Ctesiphon (Heilbrunn Timeline of Art History)",
+     "url": "https://www.metmuseum.org/essays/ctesiphon"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة طريفة",
+   "article": "vasilopita-greece",
+   "title": "فاسيلوبيتا: كعكة رأس السنة اليونانية وعملتها المخبأة",
+   "status": "ثابت: العادة وارتباطها بعيد القديس باسيليوس في 1 يناير؛ رواية تقليدية متعددة الصيغ: قصة الأرغفة والحلي المخبأة",
+   "body": [
+    "في الأول من يناير تقطع الأسر اليونانية والقبرصية كعكة «فاسيلوبيتا» المخبأ فيها قطعة نقود ملفوفة، ومن وجدها في قطعته فهو صاحب الحظ في العام الجديد.",
+    "تُخصص القطع الأولى في العادة الشائعة للمسيح ومريم والقديس باسيليوس والفقراء، ثم يأخذ أفراد البيت نصيبهم، ويختلف الترتيب بين العائلات.",
+    "وترتبط الكعكة بباسيليوس أسقف قيصرية (توفي في 1 يناير 379)، الذي اشتهر بمجمع خيري للفقراء والمرضى، وتروي قصة تقليدية أنه أعاد للناس حليهم مخبوزة في أرغفة."
+   ],
+   "surprise": "تقطع المؤسسات اليونانية كعكتها طوال يناير، فقد أقامت هيئة الضرائب احتفالها في 28 يناير 2025 أمام نحو ألف موظف.",
+   "why": "لأنها تجمع شخصية تاريخية حقيقية وحكاية شعبية ورمزاً للتكافل في طقس عائلي واحد.",
+   "takeaway": "تعدد صيغ القصة علامة على أنها حكاية شعبية، أما القطعة المخصصة للفقراء فهي الدرس الباقي.",
+   "sources": [
+    {
+     "title": "The Orthodox Tradition of the Vasilopita — St. Andrew Greek Orthodox Church",
+     "url": "https://saintandrewgoc.org/blog/2015/1/5/the-orthodox-tradition-of-the-vasilopita.html"
+    },
+    {
+     "title": "Catholic Encyclopedia (New Advent) — St. Basil the Great",
+     "url": "https://www.newadvent.org/advent/cathen/02330b.htm"
+    },
+    {
+     "title": "Cyprus Mail — Vasilopita and the forgotten New Year traditions of Cyprus",
+     "url": "https://cyprus-mail.com/2026/12/22/vasilopita-and-the-forgotten-new-year-traditions-of-cyprus"
+    },
+    {
+     "title": "Protothema — Vasilopita and New Year traditions, from antiquity to the present day",
+     "url": "https://en.protothema.gr/2026/01/05/vasilopita-and-new-year-traditions-from-antiquity-to-the-present-day/"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "kintu-nambi-buganda",
+   "title": "كينتو ونامبي: كيف دخل الموت إلى العالم في حكاية بوغندا",
+   "status": "أسطورة: حكاية كينتو ونامبي ووالومبي؛ مختلف فيه: وجود كينتو التاريخي مؤسساً لمملكة بوغندا؛ ثابت: مملكة بوغندا ومقابر كاسوبي",
+   "body": [
+    "في حكاية شعب الغاندا في أوغندا كان كينتو أول إنسان، يعيش وحده مع بقرته، فأحبته نامبي ابنة غولو إله السماء وتزوجته.",
+    "أوصاهما غولو أن يغادرا السماء سراً حتى لا يتبعهما أخوها والومبي، أي الموت. لكن نامبي عادت لتجلب حبوب الدخن لدجاجتها، فرآها والومبي ونزل معها.",
+    "أرسل غولو ابنه كايكوزي ليعيده، فاختبأ والومبي في باطن الأرض، وطُلب من الناس الصمت يومين، لكن الأطفال صاحوا، فبقي الموت على الأرض."
+   ],
+   "surprise": "في ميتيانا بأوغندا أكثر من 240 حفرة عميقة تُسمى «حفر تاندا»، يعتقد بعض الناس أنها مخبأ والومبي.",
+   "why": "لأنها تُظهر كيف واجه شعب أفريقي سؤال الموت بخيال غني، وكيف تختلط الأسطورة بتاريخ الممالك.",
+   "takeaway": "نقرأ الأسطورة لنفهم ثقافة شعب، ونطلب للتاريخ دليلاً.",
+   "sources": [
+    {
+     "title": "Daily Monitor — Tanda Pits: Holding the legend of death in Buganda",
+     "url": "https://www.monitor.co.ug/uganda/lifestyle/reviews-profiles/tanda-pits-holding-the-legend-of-death-in-buganda-1560846"
+    },
+    {
+     "title": "Encyclopedia.com (Junior Worldmark Encyclopedia of World Cultures) — Baganda",
+     "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/baganda"
+    },
+    {
+     "title": "Mrs. George Baskerville — The King of the Snakes and Other Folk-Lore Stories from Uganda (1922), UPenn Digital Library",
+     "url": "https://digital.library.upenn.edu/women/baskerville/king/king.html"
+    },
+    {
+     "title": "Al Jazeera — A kingdom within a republic: Inside Uganda's Buganda",
+     "url": "https://aljazeera.com/news/2026/9/13/a-kingdom-within-a-republic-inside-ugandas-buganda"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "article": "lake-retba-senegal",
+   "title": "البحيرة الوردية في السنغال: ملح وطحالب ولون كاد يختفي",
+   "status": "ثابت: موقعها وسبب لونها واستخراج الملح وتأثير فيضانات 2022؛ تقديرات متفاوتة: أعداد العمال وكميات الملح",
+   "body": [
+    "على بعد نحو 35 كيلومتراً من داكار تقع بحيرة ريتبا، ومساحتها نحو ثلاثة كيلومترات مربعة، وملوحتها تفوق ملوحة البحر الميت بحسب ناسا.",
+    "يمنحها لونها طحلب مجهري اسمه «دوناليلا سالينا» يفرز صبغة البيتا كاروتين حين تشتد الملوحة والشمس، ولذلك يكون اللون أوضح في موسم الجفاف.",
+    "يستخرج منها آلاف العمال الملح بأيديهم من قوارب خشبية، ويدهنون أجسامهم بزبدة الشيا ليحموا جلودهم من الماء المالح."
+   ],
+   "surprise": "بعد فيضانات 2022 فقدت البحيرة لونها، فجمع السكان نحو 40 ألف دولار لاستئجار مضخات تصرف المياه العذبة إلى البحر، فعاد اللون والملح في 2026.",
+   "why": "لأنها مثال على هشاشة الأماكن الطبيعية الفريدة، وتذكرنا بالبحر الميت عندنا.",
+   "takeaway": "جمال الطبيعة قد يختفي حين يختل توازن مياهها، وقد يعود حين يتعاون أهلها.",
+   "sources": [
+    {
+     "title": "NASA Earth Observatory — Pink Lake Loses Its Rosy Hue",
+     "url": "https://science.nasa.gov/earth/earth-observatory/pink-lake-loses-its-rosy-hue-150419"
+    },
+    {
+     "title": "UNESCO World Heritage Centre — Listes indicatives: Le Lac Rose",
+     "url": "https://whc.unesco.org/fr/listesindicatives/2080/"
+    },
+    {
+     "title": "The Conversation — Senegal's pink lake is on the verge of disappearing: how to protect it",
+     "url": "https://theconversation.com/senegals-pink-lake-is-on-the-verge-of-disappearing-how-to-protect-it-220975"
+    },
+    {
+     "title": "Asharq Al-Awsat — Senegal's 'Pink Lake' Recovers Its Rosy Hue, Reviving Salt Trade",
+     "url": "https://english.aawsat.com/node/5298799"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "aqaba-church",
+   "title": "في سنة 1998 كشف فريق أثري أمريكي في وسط العقبة عن مبنى يُرجَّح أنه من أقدم المباني التي شُيدت لتكون كنيسة، ويُؤرَّخ بنحو سنة 300م. ما المادة التي بُنيت منها جدرانه؟",
+   "options": [
+    "الحجر البازلتي الأسود",
+    "الطوب اللبن على أساسات حجرية",
+    "الحجر الرملي الوردي المنحوت في الصخر",
+    "الرخام المستورد من آسيا الصغرى"
+   ],
+   "answer": 1,
+   "explanation": "بُنيت جدران كنيسة العقبة من الطوب اللبن على أساسات حجرية، في مدينة آيلا الرومانية. واعتمد الفريق بقيادة توماس باركر على الفخار والعملات في تأريخها بنحو سنة 300م، ويرجح أنها دُمرت في زلزال سنة 363م ثم دفنتها الرمال فحفظت جدرانها. ويعدها كثيرون أقدم مبنى بُني ليكون كنيسة، مع أن بيت دورا أوروبوس في سوريا أقدم منها، لكنه بيت حُوِّل إلى كنيسة. وقد افتُتحت بعد ترميمها في 15 ديسمبر 2025.",
+   "sources": [
+    {
+     "title": "Archaeology Magazine — Early Church at Aqaba (1998)",
+     "url": "https://archive.archaeology.org/9811/newsbriefs/aqaba.html"
+    },
+    {
+     "title": "NC State University via Newswise — Case for Oldest Purpose-Built Christian Church Bolstered (2002)",
+     "url": "https://www.newswise.com/articles/case-for-oldest-purpose-built-christian-church-bolstered"
+    },
+    {
+     "title": "Biblical Archaeology Review — Well, Maybe (Strata, 1998)",
+     "url": "https://old.biblicalarchaeology.org/node/121987"
+    },
+    {
+     "title": "Petra News Agency — Minister inaugurates restored Aqaba Church (15 Dec 2025)",
+     "url": "https://pt1.petra.gov.jo/en/news/minister-inaugurates-restored-aqaba-church-highlighting-heritage-religious-coexistence"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "scotland-unicorn",
+   "title": "حيوان اسكتلندا الوطني أسطوري: اليونيكورن",
+   "status": "ثابت: ظهوره على شعارات ملوك اسكتلندا وعملاتهم واقترانه بالأسد بعد 1603؛ مختلف فيه: تاريخ ظهوره الأول ومعنى سلاسله",
+   "body": [
+    "الحيوان الوطني لاسكتلندا هو «اليونيكورن»، الحصان الأسطوري ذو القرن الواحد، ويظهر على شعار ملوكها مقيداً بسلاسل ذهبية.",
+    "تختلف المصادر في بداية استعماله: القرن الثاني عشر أو الخامس عشر أو السادس عشر، ويرى متحف اسكتلندا الوطني أن الملك جيمس الأول هو من اختاره.",
+    "وبعد اتحاد التاجين سنة 1603 حل الأسد الإنجليزي محل أحد اليونيكورنين على الشعار، ومنذ ذلك الحين يقف الحيوانان متقابلين على شعار المملكة."
+   ],
+   "surprise": "«قرون اليونيكورن» التي اشتراها أثرياء أوروبا في العصور الوسطى بأثمان باهظة لتكشف السموم كانت في الغالب أنياب حوت النرول القطبي.",
+   "why": "لأن الرموز الوطنية تُصنع من التاريخ والسياسة والخيال معاً.",
+   "takeaway": "حين تسمع أن حيواناً أسطورياً رمز لدولة حديثة، فتذكر أن وراءه ثمانية قرون من الشعارات والعملات.",
+   "sources": [
+    {
+     "title": "National Museums Scotland — Unicorns",
+     "url": "https://www.nms.ac.uk/unicorns"
+    },
+    {
+     "title": "National Trust for Scotland — The unicorn: Scotland's national animal",
+     "url": "https://nts.org.uk/stories/the-unicorn-scotlands-national-animal"
+    },
+    {
+     "title": "Royal Collection Trust — Unicorns",
+     "url": "https://rct.uk/resources/unicorns"
+    },
+    {
+     "title": "The Metropolitan Museum of Art — The Unicorn and the Narwhal",
+     "url": "https://www.metmuseum.org/perspectives/unicorn-narwhal"
+    }
+   ]
+  }
+ ]
+}

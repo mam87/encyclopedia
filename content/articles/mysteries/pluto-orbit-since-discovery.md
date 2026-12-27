@@ -4,9 +4,9 @@ title: بلوتو لم يُكمل دورة واحدة حول الشمس منذ �
 category: mysteries
 subcategory: time-scales
 keywords: [بلوتو, كوكب قزم, كلايد تومبو, مرصد لويل, فينيشيا بيرني, نيو هورايزنز, مدار, "2178", Pluto, Clyde Tombaugh, New Horizons, orbital period]
-related: [venus-day-longer-than-year, voyager-1, saturn-floats-on-water, halley-comet-bayeux-tapestry]
+related: [venus-day-longer-than-year, voyager-1, saturn-floats-on-water, halley-comet-bayeux-tapestry, neptune-discovery-le-verrier]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "اكتُشف بلوتو يوم 18 فبراير 1930، ويحتاج إلى نحو 248 سنة أرضية ليكمل دورة واحدة حول الشمس، فلن يعود إلى الموضع الذي رُصد فيه أول مرة إلا يوم 23 مارس 2178. أي أن كل تاريخ بلوتو المعروف للبشر يقع في أقل من نصف «سنة» واحدة من سنواته."
