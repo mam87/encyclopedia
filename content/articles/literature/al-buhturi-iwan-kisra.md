@@ -4,7 +4,7 @@ title: "البحتري وسينيته: شاعر يقف أمام إيوان كس�
 category: literature
 subcategory: arabic-poetry
 keywords: [البحتري, السينية, إيوان كسرى, طاق كسرى, المدائن, سلاسل الذهب, أبو تمام, الآمدي, الموازنة, المتوكل, Al-Buhturi, Taq Kasra, Ctesiphon]
-related: [abu-tammam-amorium-ode, mutanabbi-death, abu-al-ala-al-maarri, samarra-abbasid-capital, round-city-of-baghdad]
+related: [abu-tammam-amorium-ode, mutanabbi-death, abu-al-ala-al-maarri, samarra-abbasid-capital, round-city-of-baghdad, abu-nuwas]
 published: 2026-12-27
 reviewed: 2026-12-27
 reliability: mixed

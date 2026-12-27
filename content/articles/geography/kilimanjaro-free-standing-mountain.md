@@ -4,9 +4,9 @@ title: "كليمنجارو: أعلى جبل منفرد في العالم وثل�
 category: geography
 subcategory: wonders
 keywords: [كليمنجارو, قمة أوهورو, تنزانيا, كيبو, ماوينزي, شيرا, أنهار جليدية, اليونسكو, هانز ماير, Kilimanjaro, Uhuru Peak, Kibo, free-standing mountain]
-related: [chimborazo-farthest-summit, mount-roraima-tepui, jabal-umm-ad-dami, lake-natron]
+related: [chimborazo-farthest-summit, mount-roraima-tepui, jabal-umm-ad-dami, lake-natron, ngorongoro-crater]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-27
 reliability: established
 language: ar
 summary: "يرتفع كليمنجارو في تنزانيا إلى 5,895 متراً عند قمة أوهورو، وهو أعلى جبل منفرد فوق سطح البحر في العالم وأعلى قمة في أفريقيا. وقد فقد نحو 85% من غطائه الجليدي بين 1912 و2011، ويُتوقع أن يختفي معظم ما بقي خلال عقود."

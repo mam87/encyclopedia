@@ -4,9 +4,9 @@ title: هانيبال يعبر جبال الألب — جيش وفيلة في و
 category: wars-events
 subcategory: battles
 keywords: [هانيبال, جبال الألب, الحرب البونية الثانية, قرطاج, روما, الفيلة, كاناي, زاما, Hannibal, Alps, Second Punic War, Cannae, Col de la Traversette]
-related: [battle-of-adwa, pushkin-gannibal-african-ancestor, battle-of-yarmouk]
+related: [battle-of-adwa, pushkin-gannibal-african-ancestor, battle-of-yarmouk, destruction-of-carthage-146bc]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 reliability: mixed
 language: ar
 summary: "في سنة 218 ق.م قاد القائد القرطاجي هانيبال جيشاً ومعه فيلة حرب عبر جبال الألب ليفاجئ روما في عقر دارها. العبور نفسه حقيقة تاريخية ثابتة، لكن أعداد الجيش وطريق العبور وبعض حكاياته ما زالت موضع خلاف بين المؤرخين."

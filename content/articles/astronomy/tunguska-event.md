@@ -4,9 +4,9 @@ title: حادثة تونغوسكا — انفجار كوني فوق سيبيري
 category: astronomy
 subcategory: solar-system
 keywords: [تونغوسكا, سيبيريا, انفجار جوي, كويكب, مذنب, ليونيد كوليك, يوم الكويكب, الدفاع الكوكبي, إيفنكي, Tunguska event, airburst, asteroid, comet, Leonid Kulik, Podkamennaya Tunguska, Asteroid Day, planetary defence]
-related: [halley-comet-bayeux-tapestry, tambora-year-without-summer]
+related: [halley-comet-bayeux-tapestry, tambora-year-without-summer, chicxulub-crater-alvarez]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-27
 reliability: mixed
 language: ar
 summary: صباح 30 يونيو 1908 انفجر جسم فضائي في الجو فوق نهر بودكامينايا تونغوسكا في سيبيريا، فأسقط عشرات الملايين من الأشجار على مساحة تقارب ألفي كيلومتر مربع دون أن يترك حفرة. والأرجح عند أغلب العلماء أنه كويكب، وصار تاريخه يوماً عالمياً للكويكبات.

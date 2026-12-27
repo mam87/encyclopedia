@@ -4,7 +4,7 @@ title: التجارة الصامتة — مقايضة بلا كلمة واحدة
 category: society
 subcategory: economy
 keywords: [التجارة الصامتة, المقايضة الصامتة, هيرودوت, قرطاج, الذهب والملح, غانا القديمة, silent trade, dumb barter, depot trade, Herodotus]
-related: [mansa-musa, lydian-first-coins, cacao-beans-aztec-currency, rai-stones-yap, silk-road, hawala-money-transfer]
+related: [mansa-musa, lydian-first-coins, cacao-beans-aztec-currency, rai-stones-yap, silk-road, hawala-money-transfer, destruction-of-carthage-146bc]
 published: 2026-12-22
 reviewed: 2026-12-27
 reliability: mixed
