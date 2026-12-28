@@ -4,9 +4,9 @@ title: موهينجو دارو — مدينة السند التي خطّطت ش�
 category: archaeology
 subcategory: lost-cities
 keywords: [موهينجو دارو, Mohenjo-daro, حضارة وادي السند, هارابا, الحمّام الكبير, Great Bath, خط السند, السند, باكستان, اليونسكو]
-related: [gobekli-tepe, rongorongo-easter-island, linear-b-decipherment, code-of-hammurabi, great-zimbabwe]
+related: [gobekli-tepe, rongorongo-easter-island, linear-b-decipherment, code-of-hammurabi, great-zimbabwe, sigiriya-lion-rock]
 published: 2026-12-18
-reviewed: 2026-12-18
+reviewed: 2026-12-28
 reliability: mixed
 language: ar
 summary: من أكبر مدن حضارة وادي السند في إقليم السند بباكستان. ازدهرت في الألف الثالث قبل الميلاد، وفيها شوارع متعامدة وقنوات صرف مبطّنة بالآجر وحمّام كبير، ولم تُفكّ كتابتها حتى اليوم.

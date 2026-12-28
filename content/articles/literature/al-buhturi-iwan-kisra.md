@@ -4,9 +4,9 @@ title: "البحتري وسينيته: شاعر يقف أمام إيوان كس�
 category: literature
 subcategory: arabic-poetry
 keywords: [البحتري, السينية, إيوان كسرى, طاق كسرى, المدائن, سلاسل الذهب, أبو تمام, الآمدي, الموازنة, المتوكل, Al-Buhturi, Taq Kasra, Ctesiphon]
-related: [abu-tammam-amorium-ode, mutanabbi-death, abu-al-ala-al-maarri, samarra-abbasid-capital, round-city-of-baghdad, abu-nuwas]
+related: [abu-tammam-amorium-ode, mutanabbi-death, abu-al-ala-al-maarri, samarra-abbasid-capital, round-city-of-baghdad, abu-nuwas, ibn-al-rumi]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-28
 reliability: mixed
 language: ar
 summary: "أبو عبادة الوليد بن عبيد البحتري (206–284هـ) شاعر عباسي من طيئ، قيل في شعره إنه «سلاسل الذهب». وأشهر قصائده السينية التي وصف فيها أطلال إيوان كسرى في المدائن، وما زال الدارسون يختلفون في مناسبتها."

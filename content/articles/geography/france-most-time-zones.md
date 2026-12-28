@@ -4,9 +4,9 @@ title: فرنسا صاحبة أكبر عدد من المناطق الزمنية 
 category: geography
 subcategory: countries
 keywords: [فرنسا, المناطق الزمنية, أقاليم ما وراء البحار, بولينيزيا الفرنسية, واليس وفوتونا, سان بيير وميكلون, التوقيت العالمي, موسوعة غينيس, France, time zones, overseas territories, UTC, Guinness World Records]
-related: [baarle-enclaves, bir-tawil, ethiopian-calendar, nepal-non-rectangular-flag]
+related: [baarle-enclaves, bir-tawil, ethiopian-calendar, nepal-non-rectangular-flag, samoa-skips-a-day-2011]
 published: 2026-12-22
-reviewed: 2026-12-23
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: بفضل أقاليمها المنتشرة في المحيطات، تستعمل فرنسا 12 منطقة زمنية، تصير 13 في جزء من السنة، وهو أكبر عدد لأي دولة في العالم بحسب موسوعة غينيس، متقدمة على روسيا والولايات المتحدة اللتين تملك كل منهما 11 منطقة.

@@ -4,9 +4,9 @@ title: "«المسلم أخو المسلم، لا يظلمه ولا يسلمه»
 category: religion
 subcategory: hadith
 keywords: [المسلم أخو المسلم, لا يظلمه ولا يسلمه, من كان في حاجة أخيه, من فرج عن مسلم كربة, من ستر مسلما ستره الله, عبد الله بن عمر, صحيح البخاري 2442, صحيح مسلم 2580, سنن الترمذي 1426, hadith, brotherhood, a Muslim is the brother of a Muslim]
-related: [hadith-al-mumin-kal-bunyan, hadith-man-salaka-tariqan, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum]
+related: [hadith-al-mumin-kal-bunyan, hadith-man-salaka-tariqan, hadith-al-muslim-man-salima, hadith-la-yuminu-ahadukum, hadith-unsur-akhaka]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: "حديث متفق عليه من رواية عبد الله بن عمر (البخاري 2442، مسلم 2580) يجعل الأخوة الإسلامية حقوقاً عملية: لا ظلم ولا خذلان، وقضاء الحاجة وتفريج الكربة والستر. والمقال يفصل بين النص وتخريجه وشروح العلماء."

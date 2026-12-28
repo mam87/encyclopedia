@@ -4,9 +4,9 @@ title: هوة تشالنجر — أعمق نقطة في محيطات الأرض
 category: geography
 subcategory: oceans-rivers
 keywords: [هوة تشالنجر, خندق ماريانا, المحيط الهادئ, غوام, الغواصة تريستي, جاك بيكار, دون والش, جيمس كاميرون, Challenger Deep, Mariana Trench, Trieste, bathyscaphe]
-related: [kola-superdeep-borehole, chimborazo-farthest-summit, lake-baikal, voyager-1]
+related: [kola-superdeep-borehole, chimborazo-farthest-summit, lake-baikal, voyager-1, point-nemo]
 published: 2026-12-19
-reviewed: 2026-12-19
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: في الطرف الجنوبي من خندق ماريانا غرب المحيط الهادئ تقع هوة تشالنجر، أعمق نقطة معروفة في المحيطات، بعمق يقارب 10,900–11,000 متر. نزل إليها بشر لأول مرة في 23 يناير 1960 على متن الغواصة «تريستي»، وبقيا في القاع عشرين دقيقة فقط.
