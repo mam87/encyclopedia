@@ -4,9 +4,9 @@ title: "«دع ما يريبك إلى ما لا يريبك»: حديث الور�
 category: religion
 subcategory: hadith
 keywords: [دع ما يريبك, الورع, الشبهات, الحسن بن علي, سنن الترمذي, الأربعون النووية, ابن رجب, جامع العلوم والحكم, الصدق طمأنينة, hadith, wara]
-related: [hadith-al-halal-bayyin, hadith-ittaqi-allah-haythuma-kunt, hadith-min-husn-islam-al-mar]
+related: [hadith-al-halal-bayyin, hadith-ittaqi-allah-haythuma-kunt, hadith-min-husn-islam-al-mar, hadith-al-birr-husn-al-khuluq]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: "حديث صحيح رواه الحسن بن علي رضي الله عنهما، وأخرجه الترمذي (2518) والنسائي (5711) وأحمد (1723)، وهو الحديث الحادي عشر في الأربعين النووية. معناه عند العلماء الوقوف عند الشبهات وتركها إلى ما لا شك فيه."

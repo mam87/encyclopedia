@@ -4,9 +4,9 @@ title: كاواه إيجين — نار زرقاء وأكبر بحيرة حمض�
 category: geography
 subcategory: wonders
 keywords: [كاواه إيجين, إيجين, النار الزرقاء, بحيرة حمضية, الكبريت, عمال الكبريت, جاوة الشرقية, بانيوانغي, إندونيسيا, Kawah Ijen, Ijen, blue fire, api biru, acid lake, sulfur miners]
-related: [dallol-danakil, lake-natron, lake-nyos-disaster, tambora-year-without-summer, catatumbo-lightning]
+related: [dallol-danakil, lake-natron, lake-nyos-disaster, tambora-year-without-summer, catatumbo-lightning, darvaza-gas-crater]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: في فوهة بركان إيجين بجاوة الشرقية بحيرة فيروزية يقترب حمضها من الصفر على مقياس الحموضة، وتُعد أكبر بحيرة شديدة الحموضة في العالم. وفي الليل تتوهج على جوانبها نار زرقاء من احتراق غازات الكبريت، بينما يحمل عمال المناجم أحمالاً ثقيلة من الكبريت على أكتافهم.

@@ -4,9 +4,9 @@ title: جبران خليل جبران و«النبي» — كتاب باع 1200 
 category: literature
 subcategory: arabic-prose
 keywords: [جبران خليل جبران, النبي, بشري, الرابطة القلمية, أدب المهجر, ميخائيل نعيمة, ماري هاسكل, الأجنحة المتكسرة, Kahlil Gibran, The Prophet, Pen League, Mahjar]
-related: [ahmed-shawqi-prince-of-poets, rabindranath-tagore, naguib-mahfouz-nobel]
+related: [ahmed-shawqi-prince-of-poets, rabindranath-tagore, naguib-mahfouz-nobel, abu-al-qasim-al-shabbi]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: "وُلد جبران في بشري بلبنان سنة 1883 وهاجر طفلاً إلى بوسطن، فصار أحد أعلام أدب المهجر ورئيس الرابطة القلمية. كتابه الإنجليزي «النبي» (1923) بدأ متواضعاً ثم صار من أكثر الكتب مبيعاً في العالم وتُرجم إلى أكثر من مئة لغة."
