@@ -4,9 +4,9 @@ title: حديث «من لا يَرحم لا يُرحم» — قُبلة لطفل
 category: religion
 subcategory: hadith
 keywords: [من لا يرحم لا يرحم, الرحمة, الأقرع بن حابس, الحسن بن علي, تقبيل الأطفال, صحيح البخاري 5997, صحيح مسلم 2318, mercy hadith]
-related: [hadith-inna-allah-rafiq, hadith-kataba-al-ihsan, hadith-al-mumin-kal-bunyan, hadith-la-yuminu-ahadukum, hadith-la-tahqiranna-min-al-maruf]
+related: [hadith-inna-allah-rafiq, hadith-kataba-al-ihsan, hadith-al-mumin-kal-bunyan, hadith-la-yuminu-ahadukum, hadith-la-tahqiranna-min-al-maruf, hadith-kafil-al-yatim]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-28
 reliability: established
 language: ar
 summary: "رأى الأقرع بن حابس النبي ﷺ يقبّل حفيده الحسن بن علي، فتعجّب وقال إن له عشرة من الولد ما قبّل منهم أحداً، فجاء الجواب النبوي: «من لا يَرحم لا يُرحم». الحديث متفق عليه، رواه البخاري (5997) ومسلم (2318) من حديث أبي هريرة رضي الله عنه."

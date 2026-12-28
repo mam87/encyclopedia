@@ -4,9 +4,9 @@ title: "الشنفرى ولامية العرب: الشاعر الصعلوك ال
 category: literature
 subcategory: arabic-poetry
 keywords: [الشنفرى, لامية العرب, الصعاليك, الأزد, خلف الأحمر, أبو علي القالي, الشعر الجاهلي, al-Shanfara, Lamiyyat al-Arab, su'luk, Stetkevych]
-related: [tarafa-ibn-al-abd, imru-al-qais-muallaqa, antarah-ibn-shaddad, zuhayr-ibn-abi-sulma, labid-ibn-rabia]
+related: [tarafa-ibn-al-abd, imru-al-qais-muallaqa, antarah-ibn-shaddad, zuhayr-ibn-abi-sulma, labid-ibn-rabia, urwa-ibn-al-ward]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-28
 reliability: disputed
 language: ar
 summary: "الشنفرى شاعر جاهلي من الأزد، صار رمز «الصعلوك» الخارج على القبيلة. تُنسب إليه «لامية العرب» في 68 بيتاً، لكن نسبتها إليه موضع خلاف منذ العصور الوسطى، إذ روى أبو علي القالي أن خلفاً الأحمر نظمها."

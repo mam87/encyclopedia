@@ -4,9 +4,9 @@ title: نيبي — يوم تصمت فيه جزيرة بالي كلها ويُغ
 category: cultures
 subcategory: festivals
 keywords: [نيبي, يوم الصمت, بالي, إندونيسيا, رأس السنة الساكية, أوغوه أوغوه, ميلاستي, بيتشالانغ, Nyepi, Day of Silence, Bali, Saka, Ogoh-ogoh, Pecalang]
-related: [gamelan-indonesia, songkran-thai-new-year, joya-no-kane]
+related: [gamelan-indonesia, songkran-thai-new-year, joya-no-kane, thaipusam-batu-caves]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-28
 reliability: mixed
 language: ar
 summary: "نيبي هو رأس السنة الساكية عند هندوس بالي، ويُحتفل به بأربع وعشرين ساعة من الصمت التام: لا عمل ولا سفر ولا نار ولا أضواء، ويُغلق مطار الجزيرة الدولي. ويسبقه ليل صاخب تُحرق فيه دمى عملاقة لأرواح شريرة."
