@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-29",
+ "time": "07:39",
+ "edition": "طبعة الصباح",
+ "number": 52,
+ "title": "ثانية يودّعها العالم، وشراب عبر المحيط إلى الشام، وملك بدّل رموز عملته",
+ "intro": "في هذه الجرعة نتتبع رحلة المتة من غابات باراغواي إلى قرى سوريا، ونقف مع عيزانا ملك أكسوم وهو يضع الصليب على عملته، ونتأمل حديث «نعمتان مغبون فيهما» في آخر أيام العام، ونتصفح رسوم الزهراوي الجراحية، ونفتح ديوان حافظ الشيرازي، ونشهد عادة صب الرصاص ليلة رأس السنة وكيف أنهاها قانون أوروبي، ونفحص أسطورة غولم براغ، ونزور مقبرة باب الذراع قرب البحر الميت، ثم نختبر معرفتنا بدير نالاندا، ونختم بالثانية الكبيسة التي قرر العالم الاستغناء عنها.",
+ "accessed": "2026-12-29",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "yerba-mate-gourd-culture",
+   "title": "المتة: شراب الغواراني الذي صار ثاني أكبر مستورديه سوريا",
+   "status": "ثابت: أصل المتة عند الغواراني واستزراع اليسوعيين لها ووصولها إلى الشام مع المهاجرين؛ متفاوت بين المصادر: تاريخ المنع الإسباني ومن أصدره",
+   "body": [
+    "المتة نقيع من أوراق شجرة «إيلكس باراغواينسيس» الدائمة الخضرة، موطنها باراغواي والبرازيل والأوروغواي والأرجنتين. ويُرجّح أن شعب الغواراني كانوا أول من شربها، وكانوا يصفّونها بقصبة من الخيزران هي أصل «البومبيا» المعدنية اليوم.",
+    "حاول الإسبان منعها في مطلع القرن السابع عشر، ثم صار اليسوعيون أول من استزرع الشجرة واحتكروا تقريباً تجارتها حتى سُميت «شاي اليسوعيين»، وكانت عملة في بعثاتهم.",
+    "وفي أواخر القرن التاسع عشر ومطلع العشرين حملها مهاجرون سوريون عائدون من أمريكا الجنوبية إلى بلادهم، فانتشرت خاصة بين الدروز، وصارت سوريا اليوم ثاني أكبر مستورد للمتة في العالم."
+   ],
+   "surprise": "نجح اليسوعيون في إنبات بذورها العنيدة بإطعامها للطيور الداجنة أو بتقليد ما يجري لها في أمعائها.",
+   "why": "لأنها تبين كيف تحمل الهجرة العادات ذهاباً وإياباً بين القارات.",
+   "takeaway": "وراء كوب المتة في قرية شامية قصة شعب أصلي وبعثات تبشير ومهاجرين عائدين.",
+   "sources": [
+    {
+     "title": "JSTOR Daily — Plant of the Month: Yerba Mate",
+     "url": "https://daily.jstor.org/plant-of-the-month-yerba-mate/"
+    },
+    {
+     "title": "National Geographic — What is yerba mate?",
+     "url": "https://www.nationalgeographic.com/science/article/what-is-yerba-mate"
+    },
+    {
+     "title": "Global Voices — Yerba mate: South America's Indigenous tea, from Paraguay to Syria",
+     "url": "https://globalvoices.org/2024/05/20/yerba-mate-south-americas-indigenous-tea-from-paraguay-to-syria/"
+    },
+    {
+     "title": "NPR — Tea Tuesdays: Gift Of The Moon, Bane Of The Spanish",
+     "url": "https://www.npr.org/sections/thesalt/2015/03/17/393355841/tea-tuesdays-south-america-runs-on-yerba-mate"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "ezana-king-of-aksum",
+   "title": "عيزانا: ملك أفريقي استبدل الصليب بالهلال على عملته في القرن الرابع",
+   "status": "ثابت: تحوّل رموز عملات أكسوم ونقوشها في عهد عيزانا؛ رواية كنسية: قصة فرومنتيوس؛ مختلف فيه: تاريخ التنصّر ودوافعه",
+   "body": [
+    "حكم عيزانا مملكة أكسوم في شمال إثيوبيا وإريتريا اليوم من نحو 320 إلى نحو 350م، وكانت من أقوى دول العالم القديم وتسك عملاتها الخاصة.",
+    "يروي المؤرخ الكنسي روفينوس أن فتى مسيحياً من صور اسمه فرومنتيوس حُمل إلى بلاط أكسوم، ثم صار أول أسقف لها بعد لقائه بطريرك الإسكندرية أثناسيوس. وتنصّر عيزانا على الأرجح نحو 333م.",
+    "الدليل الأوضح على التحول ليس الرواية بل العملة: فقد اختفى الهلال والقرص، رمزا ديانات جنوب الجزيرة العربية، وحل محلهما الصليب."
+   ],
+   "surprise": "في نقش انتصاره على النوبة تذكر النسختان الإغريقية والعربية الجنوبية المسيح صراحة، أما الجعزية فتكتفي بـ«رب السماء».",
+   "why": "لأنها تعيد أفريقيا إلى قلب تاريخ العالم القديم وتحوّلاته الدينية.",
+   "takeaway": "العملة الصغيرة قد تحفظ من التاريخ ما تنساه الكتب.",
+   "sources": [
+    {
+     "title": "EBSCO Research Starters — Ezana (Aksum)",
+     "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/ezana-aksum"
+    },
+    {
+     "title": "Smarthistory / British Museum — Aksumite coins",
+     "url": "https://smarthistory.org/aksumite-coins"
+    },
+    {
+     "title": "The Met — African Christianity in Ethiopia",
+     "url": "https://www.metmuseum.org/essays/african-christianity-in-ethiopia"
+    },
+    {
+     "title": "Aethiopica — Butts, Ezana of Aksum: The First Christian African King",
+     "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/view/2433"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-nimatan-maghbun",
+   "title": "«نعمتان مغبون فيهما كثير من الناس»: حديث لمراجعة نهاية العام",
+   "status": "نص ثابت: حديث صحيح رواه البخاري (6412) عن ابن عباس، وهو من أفراده عن مسلم؛ شرح العلماء: معنى الغبن واستثمار الصحة والفراغ",
+   "body": [
+    "عن عبد الله بن عباس رضي الله عنهما قال: قال النبي ﷺ: «نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ». رواه البخاري (6412)، وهو صحيح.",
+    "والغبن في لغة السوق أن يبيع المرء بأقل من ثمن المثل أو يشتري بأضعافه. ويشرح العلماء أن الإنسان لا يتفرغ للعمل الصالح إلا إذا كان صحيح البدن مكفيّاً، فإذا اجتمع له الأمران ثم ضيّعهما فهو «المغبون الخاسر في تجارته».",
+    "وفرّق الشيخ ابن باز بين من يستعملهما في معصية فيضر نفسه، ومن لا يعصي لكنه لا يستكثر من الخير فهو «نوع من الغبن»."
+   ],
+   "surprise": "لم يقل الحديث «كل الناس» بل «كثير من الناس»، فالذين يحسنون استثمار النعمتين قلة.",
+   "why": "لأنه يحوّل مراجعة العام إلى سؤال عملي: ماذا صنعنا بصحتنا وفراغنا؟",
+   "takeaway": "الفراغ يعقبه الشغل، والصحة يعقبها السقم؛ فاغتنمهما.",
+   "sources": [
+    {
+     "title": "الدرر السنية — شرح حديث نعمتان مغبون فيهما كثير من الناس",
+     "url": "https://dorar.net/hadith/sharh/10264"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (هيئة الحديث) — الحديث 5449",
+     "url": "https://hadeethenc.com/ar/browse/hadith/5449"
+    },
+    {
+     "title": "موقع الشيخ ابن باز — معنى قوله: نعمتان مغبون فيهما كثير من الناس",
+     "url": "https://binbaz.org.sa/fatwas/8363/%D9%85%D8%B9%D9%86%D9%89-%D9%82%D9%88%D9%84%D9%87-%D9%86%D8%B9%D9%85%D8%AA%D8%A7%D9%86-%D9%85%D8%BA%D8%A8%D9%88%D9%86-%D9%81%D9%8A%D9%87%D9%85%D8%A7-%D9%83%D8%AB%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%B3"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "al-zahrawi-surgery",
+   "title": "الزهراوي: جرّاح قرطبة الذي رسم أكثر من مئتي أداة لتلاميذه",
+   "status": "ثابت: تأليفه «التصريف» في ثلاثين مقالة ورسوم الأدوات والترجمة اللاتينية؛ مختلف فيه: «أوليات» كثيرة تنسبها إليه المقالات الحديثة؛ رواية بلا سند: قصة القرد وأوتار العود",
+   "body": [
+    "وُلد أبو القاسم الزهراوي نحو 936م قرب قرطبة، وكان طبيباً في بلاط الخليفة الحكم الثاني، وتوفي نحو 1013م.",
+    "ألّف نحو سنة 1000م موسوعة «التصريف لمن عجز عن التأليف» في ثلاثين مقالة، وجعل آخرها في الجراحة بثلاثة أبواب: الكي، والشق والفصد وإخراج السهام، وجبر العظام. وفيها أكثر من مئتي رسم للأدوات، ويرى المؤرخ سامي حمارنة أنها ربما أقدم رسالة معروفة تجمع الرسوم الجراحية التعليمية إلى النص.",
+    "ترجمها جيرارد الكريموني إلى اللاتينية في القرن الثاني عشر، واستشهد بها الجراح الفرنسي غي دي شولياك أكثر من مئتي مرة."
+   ],
+   "surprise": "رفض الزهراوي الاعتقاد الشائع بأن الكي لا يصلح إلا في الربيع، وعدّه خرافة.",
+   "why": "لأنه نموذج لعلم أندلسي عبر إلى أوروبا وأثّر فيها قروناً.",
+   "takeaway": "أنصف علماءنا بالتحقق: لا تهوين ولا تهويل.",
+   "sources": [
+    {
+     "title": "Annals of Saudi Medicine (PMC) — Abu Al Qasim Al Zahrawi (Albucasis): Pioneer of Modern Surgery",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077085"
+    },
+    {
+     "title": "Hamarneh (Smithsonian, 1961) — Drawings and Pharmacy in al-Zahrawi's 10th-Century Surgical Treatise (Project Gutenberg)",
+     "url": "https://gutenberg.org/cache/epub/26038/pg26038-images.html"
+    },
+    {
+     "title": "Frontiers for Young Minds — Al-Zahrawi: the father of modern surgery",
+     "url": "https://frontiersin.org/news/2023/03/28/children-in-science-strongal-zahrawi-the-father-of-modern-surgery-strong"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "hafez-shirazi-divan",
+   "title": "حافظ الشيرازي: شاعر يُفتح ديوانه للتفاؤل بعد ستة قرون",
+   "status": "ثابت: عاش في شيراز نحو 1315–1390م وترك نحو 500 غزلية؛ مختلف فيه: جامع ديوانه وقراءة شعره صوفياً أو حرفياً؛ رواية: لقاؤه بتيمورلنك",
+   "body": [
+    "شمس الدين محمد، المعروف بحافظ، وُلد في شيراز نحو 1315م وتوفي فيها نحو 1390م. ولقب «حافظ» يُفهم عادة على أنه حفظ القرآن، ومن ألقابه «لسان الغيب».",
+    "عاش في عصر مضطرب تتابع فيه على شيراز آل إينجو ثم آل مظفر، وأكثر الحكام ذكراً في شعره شاه شجاع. وترك نحو خمسمئة غزلية جُمعت بعد وفاته، وتحتمل رموزها، من الساقي إلى الخمر، الحب الإلهي والحب الإنساني معاً.",
+    "وتذكر موسوعة EBSCO أن الإيرانيين ما زالوا يتفاءلون بأبيات ديوانه، وهو الكتاب الوحيد الذي يُستعمل لذلك بعد القرآن."
+   ],
+   "surprise": "أحصى الباحث قاسم غني 39 إشارة إلى شاه شجاع وحده في شعر حافظ.",
+   "why": "لأنه مثال على شعر خرج من النخبة إلى طقوس الحياة اليومية.",
+   "takeaway": "الشعر الغامض يعيش طويلاً لأن كل جيل يجد فيه نفسه.",
+   "sources": [
+    {
+     "title": "Encyclopaedia Iranica — Hafez ii. Hafez's Life and Times",
+     "url": "https://iranicaonline.org/articles/hafez-ii"
+    },
+    {
+     "title": "World History Encyclopedia — Hafez Shiraz",
+     "url": "https://www.worldhistory.org/Hafez_Shiraz/"
+    },
+    {
+     "title": "EBSCO Research Starters — Hafiz",
+     "url": "https://ebsco.com/research-starters/biography/hafiz"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة",
+   "article": "new-year-lead-pouring",
+   "title": "صبّ الرصاص ليلة رأس السنة: عرافة عائلية أوقفها قانون أوروبي",
+   "status": "ثابت: العادة في ألمانيا وفنلندا، ومنع بيع الأطقم في الاتحاد الأوروبي منذ مارس 2018؛ لا أساس له: «معاني» الأشكال",
+   "body": [
+    "اعتادت عائلات في ألمانيا وفنلندا ليلة رأس السنة صهر قطعة معدنية صغيرة على ملعقة فوق شمعة، ثم صبها في ماء بارد، وقراءة الشكل المتجمد أو ظله نبوءةً للعام الجديد.",
+    "وجدت مؤسسة «شتيفتونغ فارنتيست» الألمانية سنة 2012 أن الأطقم تحتوي على نحو 71% رصاصاً، وقالت صحيفة «كاليفا» الفنلندية إن القطع التقليدية قد تتجاوز 95%.",
+    "ومنذ مارس 2018 فرض الاتحاد الأوروبي حداً للرصاص في المنتجات الاستهلاكية قدره 0.3%، فصار بيع الأطقم ممنوعاً، وحل محلها الشمع."
+   ],
+   "surprise": "ليس كل قصدير آمناً: «قصدير الصب» يحتوي عادة على الرصاص، والقصدير النقي وحده خالٍ منه.",
+   "why": "لأنها تبين كيف يغيّر العلم والتشريع العادات دون أن يلغيا روحها.",
+   "takeaway": "العائلة ما زالت تجتمع حول الشمعة، لكن بمعدن أقل خطراً.",
+   "sources": [
+    {
+     "title": "Ökotest — Wachsgießen als Silvester-Orakel: So geht's",
+     "url": "https://www.oekotest.de/freizeit-technik/Wachsgiessen-als-Silvester-Orakel-So-gehts_600757_1.html"
+    },
+    {
+     "title": "Stiftung Warentest — Bleigießen: Besser bleifrei ins Neue Jahr",
+     "url": "https://www.test.de/Bleigiessen-Besser-bleifrei-ins-Neue-Jahr-4484000-0/"
+    },
+    {
+     "title": "Berliner Zeitung — Aus diesem Grund gibt es dieses Jahr kein Bleigießen mehr",
+     "url": "https://www.berliner-zeitung.de/aus-fuer-silvesterbrauch-aus-diesem-grund-gibt-es-dieses-jahr-kein-bleigiessen-mehr-li.414274"
+    },
+    {
+     "title": "Kaleva — Uudenvuoden tinat kielletään ensi vuonna",
+     "url": "https://www.kaleva.fi/uudenvuodentinat-kielletaan-ensi-vuonna-kaleva-te/1869244"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "golem-of-prague",
+   "title": "غولم براغ: رجل من طين يحيا بكلمة ويموت بحذف حرف",
+   "status": "أسطورة: صنع الغولم وإخفاؤه في علية الكنيس؛ ثابت: المهارال شخصية تاريخية، والقصة لم تُنسب إليه إلا بعد نحو قرنين من وفاته",
+   "body": [
+    "تحكي أسطورة براغ أن الحاخام يهوذا لوف بن بتسلئيل، المعروف بالمهارال (نحو 1525–1609)، شكّل رجلاً من طين نهر الفلتافا، وكتب على جبينه «إيمت» أي «الحق»، فدبت فيه الحياة وصار حارساً للحي اليهودي.",
+    "ولإبطاله محا الحرف الأول فصارت الكلمة «ميت» أي «الموت»، وخبأ جسده في علية الكنيس القديم الجديد، حيث تقول الأسطورة إنه ما زال يرقد.",
+    "لكن متحف برلين اليهودي يؤكد أن القصة لم تُنسب إلى المهارال إلا بعد مئتي عام من وفاته، وأن نسخة عن حاخام من خِلم في بولندا كانت أشهر منها حتى نحو 1900."
+   ],
+   "surprise": "سمّى المؤرخ غيرشوم شوليم حاسوباً إسرائيلياً مبكراً «غولم ألف».",
+   "why": "لأنها مثال على التصاق الأسطورة بشخصية تاريخية حقيقية.",
+   "takeaway": "قبل الروبوتات بقرون تخيّل الناس مخلوقاً يتمرد على صانعه.",
+   "sources": [
+    {
+     "title": "Jewish Museum in Prague — The Golem of Prague: The Legend of Rabbi Loew's Creation",
+     "url": "https://www.jewishmuseum.cz/novinka/the-golem-of-prague-the-legend-of-rabbi-loew-s-creation"
+    },
+    {
+     "title": "Jewish Museum Berlin — Golem: From Mysticism to Minecraft",
+     "url": "https://www.jmberlin.de/en/node/4164"
+    },
+    {
+     "title": "Jewish Museum Berlin — Legendary Prague",
+     "url": "https://www.jmberlin.de/en/node/4698"
+    },
+    {
+     "title": "JTA — In search of the Golem (2000)",
+     "url": "https://www.jta.org/archive/in-search-of-the-golem"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "article": "bab-edh-dhra",
+   "title": "باب الذراع: مقبرة بنحو عشرين ألف قبر قرب البحر الميت",
+   "status": "ثابت: بلدة مسوّرة ومقبرة ضخمة من العصر البرونزي المبكر؛ تقدير تقريبي: عدد القبور والمدفونين؛ فرضية مختلف فيها: ربطه بسدوم",
+   "body": [
+    "على الضفة الجنوبية لوادي الكرك قرب اللسان يقع باب الذراع، وفيه بلدة من العصر البرونزي المبكر أحاط بها سور من الطوب على أساس حجري بلغ عرضه نحو سبعة أمتار، وانتهى طورها المديني نحو 2350 ق.م.",
+    "وتضم مقبرته نحو عشرين ألف قبر عمودي بحسب التقديرات: بئر عمقها نحو 2.7 متر تتفرع منها حتى خمس غرف، ثم ظهرت «بيوت العظام» المليئة بالجماجم والفخار.",
+    "ربط بعض علماء الكتاب المقدس الموقع بسدوم، ويرفض كثير من الآثاريين ذلك لصغر البلدة واختلاف موقعها عن وصف سفر التكوين وتاريخ خرابها."
+   ],
+   "surprise": "تقدّر بعض الدراسات أن المقبرة ضمت أكثر من نصف مليون جثة.",
+   "why": "لأنه يكشف حياة مدينية منظمة في غور الأردن قبل خمسة آلاف عام.",
+   "takeaway": "افصل دائماً بين ما تقوله الحفريات وما تقوله الفرضيات.",
+   "sources": [
+    {
+     "title": "University of Notre Dame (NSF REU) — Bab edh-Dhra",
+     "url": "https://www3.nd.edu/~nsfbones/nsfbones/Dhra.html"
+    },
+    {
+     "title": "Ancient History Sites — Bab edh-Dhra: An Early Bronze Age Settlement in Jordan",
+     "url": "https://www.ancient-history-sites.com/sites/bab-edh-dhra/"
+    },
+    {
+     "title": "tDAR — Bodies, Bowls, and Burial: New Perspectives on the Bab adh-Dhra' Mortuary Assemblage",
+     "url": "https://core.tdar.org/document/429204/bodies-bowls-and-burial-new-perspectives-on-the-bab-adh-dhra-mortuary-assemblage"
+    },
+    {
+     "title": "Wikipedia — Bab edh-Dhra",
+     "url": "https://en.wikipedia.org/wiki/Bab_edh-Dhra"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "nalanda-mahavihara",
+   "title": "أي مجمع تعليمي في ولاية بيهار الهندية زاره الراهب الصيني شوان تسانغ سنة 637م، وأُدرج في التراث العالمي سنة 2016؟",
+   "options": [
+    "نالاندا",
+    "تاكسيلا",
+    "سارنات",
+    "أجانتا"
+   ],
+   "answer": 0,
+   "explanation": "هو دير نالاندا الكبير (نالاندا مهافيهارا)، الذي يُنسب تأسيسه تقليدياً إلى كوماراغوبتا الأول في أوائل القرن الخامس، وظل مركزاً للعلم نحو ثمانية قرون. أقام فيه شوان تسانغ نحو عامين وعاد إلى الصين بـ657 نصاً سنسكريتياً. وتُنسب نهايته إلى غارة بختيار الخلجي نحو 1200م، مع خلاف في التفاصيل، أما قصة احتراق مكتبته شهوراً فلا سند لها في المصادر التي اطلعنا عليها.",
+   "sources": [
+    {
+     "title": "UNESCO World Heritage — Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+     "url": "https://whc.unesco.org/en/list/1502"
+    },
+    {
+     "title": "Atlas Obscura — Ancient Nalanda University",
+     "url": "https://www.atlasobscura.com/places/ancient-nalanda-university"
+    },
+    {
+     "title": "Wikipedia — Nalanda mahavihara",
+     "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "leap-second-end",
+   "title": "دقائق فيها 61 ثانية: العالم يودّع الثانية الكبيسة",
+   "status": "ثابت: إضافة 27 ثانية كبيسة منذ أوائل السبعينيات، وقرار المؤتمر العام للأوزان والمقاييس في نوفمبر 2022 بتوسيع الفارق في موعد أقصاه 2035",
+   "body": [
+    "منذ أوائل السبعينيات أُضيفت 27 ثانية كبيسة إلى التوقيت العالمي المنسق، فتمر الساعة من 23:59:59 إلى 23:59:60 قبل منتصف الليل، ليبقى التوقيت الذري قريباً من دوران الأرض غير المنتظم.",
+    "لكن الثانية المفاجئة تربك الحواسيب: ففي 2012 تعطلت مواقع مثل ريديت ولينكدإن ونظام حجز شركة كانتاس.",
+    "وفي 18 نوفمبر 2022 قرر المؤتمر العام للأوزان والمقاييس زيادة الفارق المسموح «في سنة 2035 أو قبلها»، بحيث يستمر التوقيت دون انقطاع قرناً على الأقل."
+   ],
+   "surprise": "تسارعت الأرض في السنوات الأخيرة، حتى نبّه قرار 2022 إلى احتمال الحاجة لأول مرة إلى ثانية كبيسة «سالبة».",
+   "why": "لأن الوقت الذي نظنه بديهياً اتفاق علمي دولي يُراجع ويُعدَّل.",
+   "takeaway": "كوكبنا ساعة غير منتظمة، والساعات الذرية أدق منه.",
+   "sources": [
+    {
+     "title": "BIPM — Resolution 4 of the 27th CGPM (2022): On the use and future development of UTC",
+     "url": "https://www.bipm.org/en/cgpm-2022/resolution-4"
+    },
+    {
+     "title": "Scientific American (Nature) — The Leap Second's Time Is Up: World Votes to Stop Pausing Clocks",
+     "url": "https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/"
+    },
+    {
+     "title": "timeanddate.com — Negative Leap Second",
+     "url": "https://www.timeanddate.com/time/negative-leap-second.html"
+    },
+    {
+     "title": "World Economic Forum — What is a leap second and why is it being abandoned?",
+     "url": "https://www.weforum.org/stories/technological-innovation/what-is-a-leap-second-and-why-is-it-being-abandoned/"
+    }
+   ]
+  }
+ ]
+}

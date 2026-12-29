@@ -4,9 +4,9 @@ title: مكتبة الإسكندرية القديمة — لم تحترق في �
 category: ancient-civilizations
 subcategory: egypt
 keywords: [مكتبة الإسكندرية, البطالمة, الموسيون, ديمتريوس الفاليري, كاليماخوس, يوليوس قيصر, السيرابيوم, عمرو بن العاص, Library of Alexandria, Mouseion, Ptolemy, Serapeum, Bibliotheca Alexandrina]
-related: [library-of-ashurbanipal, eratosthenes-earth-circumference, rosetta-stone-champollion]
+related: [library-of-ashurbanipal, eratosthenes-earth-circumference, rosetta-stone-champollion, nalanda-mahavihara]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "كانت مكتبة الإسكندرية أعظم مكتبات العالم القديم، أسسها البطالمة في القرن الثالث قبل الميلاد. والشائع أنها احترقت في حادثة واحدة، لكن المؤرخين اليوم يرون أنها اندثرت تدريجياً على مدى قرون، وأن رواية إحراقها على يد العرب سنة 642م حكاية متأخرة يرفضها الباحثون."

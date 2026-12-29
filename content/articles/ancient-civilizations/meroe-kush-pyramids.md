@@ -4,9 +4,9 @@ title: مروي — أهرامات مملكة كوش في السودان
 category: ancient-civilizations
 subcategory: egypt
 keywords: [مروي, كوش, أهرامات السودان, النوبة, الكنداكة, أماني ريناس, النقعة, المصورات الصفراء, Meroe, Kush, Nubian pyramids, Kandake, Amanirenas]
-related: [hatshepsut, great-zimbabwe, kebra-nagast, mansa-musa]
+related: [hatshepsut, great-zimbabwe, kebra-nagast, mansa-musa, ezana-king-of-aksum]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "قرب ضفة النيل في السودان تقف أكثر من مئتي هرم نوبي صغير شديد الانحدار، هي مقابر ملوك مملكة كوش وملكاتها في مروي. أدرجتها اليونسكو عام 2011 ضمن «المواقع الأثرية لجزيرة مروي»، وهي شاهد على مملكة أفريقية حكمت مصر نفسها قرابة قرن وتفاوضت مع روما ندّاً لندّ."

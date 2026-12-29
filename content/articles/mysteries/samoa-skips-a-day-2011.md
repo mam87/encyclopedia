@@ -4,9 +4,9 @@ title: "ساموا 2011: البلد الذي حذف يوم الجمعة من ت�
 category: mysteries
 subcategory: time-scales
 keywords: [ساموا, خط التاريخ الدولي, 30 ديسمبر 2011, توكيلاو, ساموا الأمريكية, المناطق الزمنية, UTC+13, Samoa, International Date Line, time zone]
-related: [ethiopian-calendar, france-most-time-zones, december-solstice-perihelion, rai-stones-yap]
+related: [ethiopian-calendar, france-most-time-zones, december-solstice-perihelion, rai-stones-yap, leap-second-end]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "في نهاية الخميس 29 ديسمبر 2011 انتقلت ساموا مباشرة إلى السبت 31 ديسمبر، فلم يعش أهلها يوم الجمعة 30 ديسمبر قط. كان الهدف أن تتوافق أيام عملها مع أستراليا ونيوزيلندا، بعد 119 سنة من قرار معاكس اتُّخذ إرضاءً لتجار أمريكيين."

@@ -4,9 +4,9 @@ title: "المثنوي لجلال الدين الرومي: كتاب يبدأ ب�
 category: famous-books
 subcategory: world-classics
 keywords: [المثنوي, المثنوي المعنوي, جلال الدين الرومي, مولانا, قونية, حسام الدين جلبي, نشيد الناي, التصوف, الأدب الفارسي, Masnavi, Mathnawi, Rumi, Song of the Reed]
-related: [mevlevi-sema-sheb-i-arus, omar-khayyam-rubaiyat, ferdowsi-shahnameh, kalila-wa-dimna]
+related: [mevlevi-sema-sheb-i-arus, omar-khayyam-rubaiyat, ferdowsi-shahnameh, kalila-wa-dimna, hafez-shirazi-divan]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "«المثنوي المعنوي» ديوان فارسي ضخم لجلال الدين الرومي، نظمه بين 1258 ووفاته سنة 1273، في ستة أجزاء ونحو خمسة وعشرين ألف بيت مزدوج القافية. يفتتحه «نشيد الناي» الذي يئن لفراقه عن منبته، ويمضي في حكايات وأمثال تنقل معاني التصوف."

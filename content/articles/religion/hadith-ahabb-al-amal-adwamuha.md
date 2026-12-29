@@ -4,9 +4,9 @@ title: «أحب الأعمال إلى الله أدومها وإن قل» — ح
 category: religion
 subcategory: hadith
 keywords: [أحب الأعمال إلى الله أدومها, سددوا وقاربوا, المداومة, الاعتدال في العبادة, عائشة, صحيح البخاري 6464, صحيح مسلم 783, صحيح مسلم 2818, consistency, hadith]
-related: [hadith-inna-al-din-yusr, hadith-al-mumin-al-qawi, hadith-innama-al-amal]
+related: [hadith-inna-al-din-yusr, hadith-al-mumin-al-qawi, hadith-innama-al-amal, hadith-nimatan-maghbun]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "حديث صحيح روته عائشة رضي الله عنها في الصحيحين، يقرر أن العمل القليل الدائم أحب إلى الله من الكثير المنقطع، ويقترن بقوله ﷺ: «سددوا وقاربوا». ويشرحه العلماء بأنه دعوة إلى الرفق في العبادة حتى لا يفضي الإجهاد إلى الملل والترك."

@@ -4,9 +4,9 @@ title: "حرب الباراغواي 1864–1870: البلد الذي حارب ث
 category: wars-events
 subcategory: battles
 keywords: [حرب الباراغواي, حرب التحالف الثلاثي, فرانسيسكو سولانو لوبيث, البرازيل, الأرجنتين, الأوروغواي, رياتشويلو, تويوتي, سيرو كورا, Paraguayan War, War of the Triple Alliance, Solano López]
-related: [tupac-amaru-ii-rebellion, battle-of-adwa, football-war-1969, potosi-cerro-rico]
+related: [tupac-amaru-ii-rebellion, battle-of-adwa, football-war-1969, potosi-cerro-rico, yerba-mate-gourd-culture]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "بين 1864 و1870 خاضت الباراغواي بقيادة فرانسيسكو سولانو لوبيث حرباً ضد تحالف البرازيل والأرجنتين والأوروغواي، تُعدّ أشد الحروب بين الدول فتكاً في تاريخ أمريكا اللاتينية. ويختلف المؤرخون اختلافاً واسعاً في حجم الخسائر السكانية، بين نحو 7% وما يقارب 69%."
