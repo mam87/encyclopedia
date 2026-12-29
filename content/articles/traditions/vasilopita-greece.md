@@ -4,9 +4,9 @@ title: "فاسيلوبيتا: كعكة رأس السنة اليونانية وع
 category: traditions
 subcategory: customs
 keywords: [فاسيلوبيتا, كعكة القديس باسيليوس, اليونان, قبرص, رأس السنة, عملة مخبأة, باسيليوس القيصري, أغيوس فاسيليس, Vasilopita, St Basil, Greece, New Year]
-related: [twelve-grapes-spain, rosca-de-reyes-mexico, hogmanay-first-footing, la-befana-italy, saturnalia-rome]
+related: [twelve-grapes-spain, rosca-de-reyes-mexico, hogmanay-first-footing, la-befana-italy, saturnalia-rome, soviet-yolka-new-year-tree]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: tradition
 language: ar
 summary: "في الأول من يناير تقطع الأسر اليونانية كعكة «فاسيلوبيتا» المخبأ فيها قطعة نقود، ومن وجدها فهو صاحب الحظ في العام الجديد. العادة مرتبطة بالقديس باسيليوس القيصري، وأصلها رواية تتعدد صيغها."

@@ -4,7 +4,7 @@ title: "المتة: شراب الغواراني الذي عبر المحيط إ�
 category: cultures
 subcategory: food
 keywords: [المتة, يربا ماتي, الغواراني, اليسوعيون, باراغواي, الأرجنتين, التيريريه, البومبيا, الدروز, سوريا, yerba mate, Ilex paraguariensis, bombilla, tereré]
-related: [paraguayan-war-1864-1870, chuno-andean-freeze-dried-potato, cacao-beans-aztec-currency, arabic-coffee-gahwa]
+related: [paraguayan-war-1864-1870, chuno-andean-freeze-dried-potato, cacao-beans-aztec-currency, arabic-coffee-gahwa, couscous-unesco-maghreb]
 published: 2026-12-29
 reviewed: 2026-12-29
 reliability: established

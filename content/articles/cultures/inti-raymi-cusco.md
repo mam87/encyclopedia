@@ -4,9 +4,9 @@ title: إنتي رايمي — عيد الشمس الإنكي الذي عاد إ
 category: cultures
 subcategory: festivals
 keywords: [إنتي رايمي, عيد الشمس, الإنكا, كوسكو, ساكسايهوامان, باتشاكوتي, الانقلاب الشتوي, Inti Raymi, Cusco, Sacsayhuaman, Quechua]
-related: [pachacuti-machu-picchu, inca-khipu, takanakuy-peru, december-solstice-perihelion, naadam-mongolia, uros-floating-islands-titicaca]
+related: [pachacuti-machu-picchu, inca-khipu, takanakuy-peru, december-solstice-perihelion, naadam-mongolia, uros-floating-islands-titicaca, manco-capac-inca-origin]
 published: 2026-12-21
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "إنتي رايمي «عيد الشمس» أهم احتفالات إمبراطورية الإنكا، أسسه الإنكا باتشاكوتي في القرن الخامس عشر بحسب الإخباريين، ومنعه نائب الملك الإسباني فرانثيسكو دي توليدو سنة 1572، ثم أُعيد تمثيله في كوسكو منذ 24 يونيو 1944."

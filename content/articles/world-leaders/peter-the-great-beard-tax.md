@@ -4,9 +4,9 @@ title: "ضريبة اللحية: حين جعل بطرس الأكبر الحلا�
 category: world-leaders
 subcategory: kings
 keywords: [بطرس الأكبر, ضريبة اللحية, روسيا القيصرية, السفارة الكبرى, شارة اللحية, الكنيسة الأرثوذكسية, كاترين العظمى, Peter the Great, beard tax, beard token, Grand Embassy, borodovoy znak]
-related: [pushkin-gannibal-african-ancestor, akbar-mughal-emperor, charlemagne-coronation-800]
+related: [pushkin-gannibal-african-ancestor, akbar-mughal-emperor, charlemagne-coronation-800, soviet-yolka-new-year-tree]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "عاد القيصر بطرس الأكبر من رحلته إلى أوروبا الغربية سنة 1698 مصمماً على تغيير مظهر روسيا، فبدأ بلحى النبلاء. ومن أراد الاحتفاظ بلحيته دفع ضريبة وحمل شارة نحاسية كُتب عليها «أُخذ المال»، وبقيت الضريبة حتى ألغتها كاترين العظمى سنة 1772."

@@ -4,9 +4,9 @@ title: "بحيرة تيتيكاكا وجزر الأوروس العائمة: قر
 category: geography
 subcategory: wonders
 keywords: [تيتيكاكا, الأوروس, جزر عائمة, قصب التوتورا, بونو, البيرو, بوليفيا, مانكو كاباك, ضفدع تيتيكاكا, Lake Titicaca, Uros, Uru, floating islands, totora, Schoenoplectus tatora, Puno, Manco Capac, Telmatobius culeus]
-related: [inti-raymi-cusco, pachacuti-machu-picchu, inca-khipu, salar-de-uyuni, chuno-andean-freeze-dried-potato]
+related: [inti-raymi-cusco, pachacuti-machu-picchu, inca-khipu, salar-de-uyuni, chuno-andean-freeze-dried-potato, manco-capac-inca-origin]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "تقع بحيرة تيتيكاكا على ارتفاع نحو 3810 أمتار بين البيرو وبوليفيا، وتطفو قرب شاطئها جزر صنعها شعب الأوروس من قصب التوتورا، ويجددونها باستمرار. أما وصف البحيرة بأنها «أعلى بحيرة صالحة للملاحة» فدقيق بقيد، ونسبة الأوروس إلى الفرار من الإنكا رواية متوارثة."

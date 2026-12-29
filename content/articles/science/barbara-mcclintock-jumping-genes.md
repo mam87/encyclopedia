@@ -4,9 +4,9 @@ title: "باربرا مكلينتوك والجينات القافزة: حبوب 
 category: science
 subcategory: biology
 keywords: [باربرا مكلينتوك, الجينات القافزة, العناصر الوراثية المتنقلة, الترانسبوزونات, الذرة, كولد سبرينغ هاربر, جائزة نوبل 1983, Barbara McClintock, jumping genes, transposable elements, transposons, Ac/Ds, maize, Cold Spring Harbor]
-related: [wegener-continental-drift, cecilia-payne-stars-hydrogen, jocelyn-bell-burnell-pulsars, henrietta-leavitt-cepheids]
+related: [wegener-continental-drift, cecilia-payne-stars-hydrogen, jocelyn-bell-burnell-pulsars, henrietta-leavitt-cepheids, photo-51-rosalind-franklin]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "في أربعينيات القرن العشرين اكتشفت عالمة الوراثة الأمريكية باربرا مكلينتوك في نبات الذرة عناصر وراثية تنتقل من موضع إلى آخر على الكروموسوم، ونالت عنها وحدها جائزة نوبل في الطب سنة 1983. والاكتشاف ثابت، أما الرواية الشائعة بأن العلماء تجاهلوها فيراها مؤرخون مبالغة."

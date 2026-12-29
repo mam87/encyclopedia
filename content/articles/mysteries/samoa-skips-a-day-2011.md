@@ -4,7 +4,7 @@ title: "ساموا 2011: البلد الذي حذف يوم الجمعة من ت�
 category: mysteries
 subcategory: time-scales
 keywords: [ساموا, خط التاريخ الدولي, 30 ديسمبر 2011, توكيلاو, ساموا الأمريكية, المناطق الزمنية, UTC+13, Samoa, International Date Line, time zone]
-related: [ethiopian-calendar, france-most-time-zones, december-solstice-perihelion, rai-stones-yap, leap-second-end]
+related: [ethiopian-calendar, france-most-time-zones, december-solstice-perihelion, rai-stones-yap, leap-second-end, kiribati-dateline-1995]
 published: 2026-12-28
 reviewed: 2026-12-29
 reliability: established
