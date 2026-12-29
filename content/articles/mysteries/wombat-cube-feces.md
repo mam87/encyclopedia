@@ -4,9 +4,9 @@ title: الومبت وفضلاته المكعبة — كيف تصنع الأمع
 category: mysteries
 subcategory: unusual
 keywords: [الومبت, فضلات مكعبة, أستراليا, تسمانيا, الأمعاء, جائزة إيغ نوبل, wombat, cube-shaped feces, Vombatus ursinus, Soft Matter, Ig Nobel]
-related: [octopus-three-hearts, goldfish-memory-myth]
+related: [octopus-three-hearts, goldfish-memory-myth, hippo-red-sweat]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "الومبت الأسترالي الحيوان الوحيد المعروف بإخراج فضلات على شكل مكعبات. وقد بيّنت دراسة نُشرت في مجلة Soft Matter أن السر في جدار أمعائه، الذي تتفاوت صلابته حول محيطه، أما سبب تطور هذه الصفة فما زال فرضية."

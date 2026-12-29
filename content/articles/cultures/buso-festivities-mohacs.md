@@ -4,9 +4,9 @@ title: "البوشو في موهاتش: أقنعة خشبية مرعبة تطر�
 category: cultures
 subcategory: festivals
 keywords: [البوشو, بوشوجاراش, موهاتش, المجر, الشوكتسي, الكرنفال, نهاية الشتاء, الأقنعة الخشبية, اليونسكو 2009, Busójárás, Mohács, Šokci, carnival]
-related: [krampus, gavle-goat-sweden, barranquilla-carnival, el-colacho-baby-jumping]
+related: [krampus, gavle-goat-sweden, barranquilla-carnival, el-colacho-baby-jumping, carnival-of-oruro-diablada]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "في كل فبراير يعبر أكثر من 500 رجل يلبسون أقنعة خشبية مخيفة وعباءات صوفية نهر الدانوب بالقوارب إلى مدينة موهاتش المجرية، ليطردوا الشتاء في كرنفال يدوم ستة أيام. أدرجته اليونسكو في التراث الثقافي غير المادي سنة 2009."

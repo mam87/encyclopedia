@@ -4,9 +4,9 @@ title: "بحر آرال: رابع أكبر بحيرة في العالم التي
 category: geography
 subcategory: oceans-rivers
 keywords: [بحر آرال, آمو داريا, سير داريا, كازاخستان, أوزبكستان, القطن, سد كوك آرال, صحراء آرالكوم, كارثة بيئية, Aral Sea, Amu Darya, Syr Darya, Kok-Aral Dam, Aralkum]
-related: [lake-chad-shrinking, lake-baikal, dead-sea, azraq-oasis-wetland]
+related: [lake-chad-shrinking, lake-baikal, dead-sea, azraq-oasis-wetland, qattara-depression]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "كان بحر آرال بين كازاخستان وأوزبكستان رابع أكبر بحيرة في العالم، ومساحته نحو 67,500 كم² عام 1960. ثم حوّل الاتحاد السوفييتي مياه نهريه لري القطن، فانكمش حتى لم يبق منه إلا نحو عُشر مساحته، وجفّ حوضه الشرقي تماماً عام 2014."

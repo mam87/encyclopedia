@@ -4,7 +4,7 @@ title: "الصورة 51: لقطة بالأشعة السينية كشفت شكل 
 category: science
 subcategory: biology
 keywords: [الصورة 51, روزاليند فرانكلين, ريموند غوسلينغ, الحمض النووي, اللولب المزدوج, حيود الأشعة السينية, واطسون وكريك, موريس ويلكنز, كينغز كوليدج لندن, Photo 51, Rosalind Franklin, DNA double helix, X-ray crystallography]
-related: [barbara-mcclintock-jumping-genes, cecilia-payne-stars-hydrogen, henrietta-leavitt-cepheids, rontgen-x-rays, mary-anning-fossils]
+related: [barbara-mcclintock-jumping-genes, cecilia-payne-stars-hydrogen, henrietta-leavitt-cepheids, rontgen-x-rays, mary-anning-fossils, mendeleev-periodic-table]
 published: 2026-12-29
 reviewed: 2026-12-29
 reliability: mixed

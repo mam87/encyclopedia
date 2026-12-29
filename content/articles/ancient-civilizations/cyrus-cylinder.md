@@ -4,9 +4,9 @@ title: أسطوانة قورش — نقش بابلي من الطين بين ال
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [أسطوانة قورش, قورش الكبير, بابل, الأخمينيون, نبونيد, مردوخ, هرمزد رسام, المتحف البريطاني, الخط المسماري, Cyrus Cylinder, Cyrus the Great, Babylon, Nabonidus, Marduk, Hormuzd Rassam, Achaemenid]
-related: [library-of-ashurbanipal, code-of-hammurabi, gilgamesh-flood-tablet]
+related: [library-of-ashurbanipal, code-of-hammurabi, gilgamesh-flood-tablet, magna-carta-1215]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: أسطوانة من الطين المشوي كُتبت بالمسمارية البابلية بعد أن دخل الملك الفارسي قورش بابل سنة 539 ق.م، تمجّده وتذمّ سلفه نبونيد وتذكر إعادته المعبودات والسكان إلى مواطنهم. عُثر عليها سنة 1879، وهي في المتحف البريطاني، ويختلف الناس حول وصفها بأنها «أول ميثاق لحقوق الإنسان».

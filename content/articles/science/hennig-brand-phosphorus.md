@@ -4,9 +4,9 @@ title: "هينيغ براند والفوسفور: كيمياوي بحث عن ا�
 category: science
 subcategory: chemistry
 keywords: [هينيغ براند, الفوسفور, هامبورغ 1669, حجر الفلاسفة, الخيمياء, روبرت بويل, Hennig Brand, phosphorus, alchemy, The Alchymist]
-related: [rontgen-x-rays, pasteur-swan-neck-flask, penicillin-discovery, ibn-al-haytham-optics]
+related: [rontgen-x-rays, pasteur-swan-neck-flask, penicillin-discovery, ibn-al-haytham-optics, mendeleev-periodic-table]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "في عام 1669 كان الخيميائي هينيغ براند في هامبورغ يبحث عن حجر الفلاسفة، فغلى كميات هائلة من البول حتى حصل على مادة بيضاء تتوهج في الظلام. كانت تلك أول مرة يُحضَّر فيها الفوسفور، وهو اكتشاف وُلد من خطأ علمي."

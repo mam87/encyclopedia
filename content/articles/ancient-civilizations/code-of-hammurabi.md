@@ -4,9 +4,9 @@ title: شريعة حمورابي — 282 حكماً على مسلّة من با�
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [حمورابي, شريعة حمورابي, بابل, شمش, سوسة, اللوفر, العين بالعين, Code of Hammurabi]
-related: [rosetta-stone, mesha-stele, library-of-ashurbanipal, ashoka-kalinga-edicts, mohenjo-daro, hurrian-hymn-ugarit]
+related: [rosetta-stone, mesha-stele, library-of-ashurbanipal, ashoka-kalinga-edicts, mohenjo-daro, hurrian-hymn-ugarit, magna-carta-1215]
 published: 2026-12-12
-reviewed: 2026-12-18
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: مجموعة من 282 حكماً قضائياً أصدرها حمورابي ملك بابل في القرن الثامن عشر قبل الميلاد، ونُقشت على مسلّة من البازلت محفوظة اليوم في متحف اللوفر.

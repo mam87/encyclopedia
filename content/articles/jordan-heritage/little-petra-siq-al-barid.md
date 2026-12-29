@@ -4,9 +4,9 @@ title: "سيق البارد (البترا الصغيرة): محطة القواف
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [سيق البارد, البترا الصغيرة, الأنباط, البيضا, البيت المرسوم, البيكلينيوم المرسوم, رسوم جدارية نبطية, معهد كورتولد, صندوق البترا الوطني, Little Petra, Siq al-Barid, Painted Biclinium, Nabataean painting]
-related: [beidha-neolithic-village, petra-nabataean-capital, qasr-al-abd-iraq-al-amir]
+related: [beidha-neolithic-village, petra-nabataean-capital, qasr-al-abd-iraq-al-amir, jabal-harun-aaron-shrine]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "سيق البارد، المعروف بالبترا الصغيرة، ضاحية نبطية شمال البترا يُرجَّح أنها استقبلت التجار والقوافل، وفيها قاعات طعام منحوتة وصهاريج، وقاعة تضم أكمل مشهد مرسوم معروف من الفن النبطي: كروم عنب وطيور وكائنات مجنحة صغيرة، عمرها نحو ألفي عام، رُممت بين 2006 و2010."

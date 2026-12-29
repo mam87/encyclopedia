@@ -4,9 +4,9 @@ title: سيسيليا باين — الطالبة التي اكتشفت أن ا�
 category: astronomy
 subcategory: stars-galaxies
 keywords: [سيسيليا باين, باين-غابوشكين, تركيب النجوم, الهيدروجين, الهيليوم, أطياف النجوم, نظرية ساها, هنري نوريس راسل, هارفارد, رادكليف, Cecilia Payne-Gaposchkin, Stellar Atmospheres, hydrogen abundance]
-related: [henrietta-leavitt-cepheids, jocelyn-bell-burnell-pulsars, al-sufi-fixed-stars, sunlight-ancient-photons, december-solstice-perihelion, barbara-mcclintock-jumping-genes]
+related: [henrietta-leavitt-cepheids, jocelyn-bell-burnell-pulsars, al-sufi-fixed-stars, sunlight-ancient-photons, december-solstice-perihelion, barbara-mcclintock-jumping-genes, mendeleev-periodic-table]
 published: 2026-12-24
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: في أطروحتها للدكتوراه عام 1925 بيّنت سيسيليا باين أن النجوم مكونة أساساً من الهيدروجين والهيليوم، خلافاً للرأي السائد بأنها تشبه الأرض في تركيبها. أقنعها أحد كبار الفلكيين بوصف نتيجتها بأنها «غير حقيقية على الأرجح»، ثم وصل هو نفسه إلى النتيجة ذاتها بعد أربع سنوات.

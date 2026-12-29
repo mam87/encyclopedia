@@ -4,9 +4,9 @@ title: الأخطبوط — ثلاثة قلوب ودم أزرق
 category: nature
 subcategory: animals
 keywords: [الأخطبوط, ثلاثة قلوب, الدم الأزرق, الهيموسيانين, الهيموغلوبين, النحاس, رأسيات الأرجل, octopus, three hearts, hemocyanin]
-related: [immortal-jellyfish, goldfish-memory-myth, tardigrades-in-space, wombat-cube-feces]
+related: [immortal-jellyfish, goldfish-memory-myth, tardigrades-in-space, wombat-cube-feces, hippo-red-sweat]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "للأخطبوط ثلاثة قلوب: قلبان يدفعان الدم عبر الخياشيم وقلب ثالث يوزعه على الجسم ويتوقف أثناء السباحة، ودمه أزرق لأنه يحمل الأكسجين ببروتين قائم على النحاس هو الهيموسيانين."

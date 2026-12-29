@@ -4,9 +4,9 @@ title: ضريح إيسه الكبير — معبد ياباني يُعاد بن�
 category: arts
 subcategory: architecture
 keywords: [إيسه جينغو, شيكينن سينغو, الشنتو, أماتيراسو, خشب الهينوكي, اليابان, Ise Jingu, Shikinen Sengu, Shinmei-zukuri, Amaterasu, hinoki]
-related: [kintsugi-golden-repair, ship-of-theseus, joya-no-kane, toshikoshi-soba]
+related: [kintsugi-golden-repair, ship-of-theseus, joya-no-kane, toshikoshi-soba, hatsumode-japan]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "في ضريح إيسه الكبير، أقدس مزارات الشنتو في اليابان، تُبنى المباني الرئيسية من جديد كل عشرين عاماً في طقس يسمى «شيكينن سينغو». جرى ذلك للمرة الثانية والستين سنة 2013، وبدأت تحضيرات الدورة التالية سنة 2025 لتبلغ ذروتها في خريف 2033."

@@ -4,9 +4,9 @@ title: "كرنفال بارانكيا: أربعة أيام تجمع أفريقي
 category: cultures
 subcategory: festivals
 keywords: [كرنفال بارانكيا, كولومبيا, الكاريبي الكولومبي, اليونسكو, الكومبيا, الكونغو الكبير, التراث غير المادي, Carnaval de Barranquilla, Barranquilla Carnival, cumbia, Congo Grande, UNESCO intangible heritage]
-related: [ano-viejo-ecuador, quema-del-diablo-guatemala, junkanoo-bahamas, giant-lantern-festival-san-fernando]
+related: [ano-viejo-ecuador, quema-del-diablo-guatemala, junkanoo-bahamas, giant-lantern-festival-san-fernando, carnival-of-oruro-diablada]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "يُقام كرنفال مدينة بارانكيا على ساحل الكاريبي في كولومبيا كل عام في الأيام الأربعة التي تسبق الصوم الكبير، ويمزج رقصات وموسيقى من أصول أوروبية وأفريقية ومن السكان الأصليين. أعلنته اليونسكو تحفة من التراث الشفهي وغير المادي سنة 2003، ثم أدرجته في قائمتها التمثيلية سنة 2008."

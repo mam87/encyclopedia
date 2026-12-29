@@ -4,7 +4,7 @@ title: البحر الميت — أخفض نقطة على اليابسة في ا
 category: jordan-heritage
 subcategory: jordan-nature
 keywords: [البحر الميت, أخفض نقطة, الملوحة, نهر الأردن, الحفر الانهدامية, Dead Sea]
-related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster, salar-de-uyuni, madaba-mosaic-map, dallol-danakil, wadi-mujib-reserve, al-maghtas-baptism-site, lake-assal-djibouti, hammamat-main-hot-springs, aral-sea-disaster, deir-ain-abata-lots-cave, bab-edh-dhra]
+related: [wadi-rum, bir-tawil, azraq-oasis-wetland, lake-nyos-disaster, salar-de-uyuni, madaba-mosaic-map, dallol-danakil, wadi-mujib-reserve, al-maghtas-baptism-site, lake-assal-djibouti, hammamat-main-hot-springs, aral-sea-disaster, deir-ain-abata-lots-cave, bab-edh-dhra, qattara-depression]
 published: 2026-12-12
 reviewed: 2026-12-29
 reliability: established

@@ -4,9 +4,9 @@ title: "واحة سيوة: معبد الوحي الذي قصده الإسكند�
 category: geography
 subcategory: countries
 keywords: [سيوة, واحة سيوة, معبد الوحي, آمون, الإسكندر الأكبر, قلعة شالي, الكرشيف, جبل الموتى, اللغة السيوية, الأمازيغية, حمام كليوباترا, Siwa Oasis, Oracle of Amun, Shali, kershef]
-related: [tifinagh-amazigh-script, ghadames-old-town, rub-al-khali-empty-quarter, dead-sea]
+related: [tifinagh-amazigh-script, ghadames-old-town, rub-al-khali-empty-quarter, dead-sea, qattara-depression]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2026-12-29
 reliability: mixed
 language: ar
 summary: "في منخفض ينزل إلى 19 متراً تحت سطح البحر، على بعد نحو 50 كيلومتراً من الحدود الليبية، تقع واحة سيوة بنحو 200 عين ماء ونخيلها وزيتونها، وفيها معبد وحي آمون الذي قصده الإسكندر الأكبر، وأقصى مجتمع ناطق بالأمازيغية شرقاً."

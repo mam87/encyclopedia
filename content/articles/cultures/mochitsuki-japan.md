@@ -4,9 +4,9 @@ title: "موتشيتسوكي: مطرقة وهاون لاستقبال العام 
 category: cultures
 subcategory: food
 keywords: [موتشيتسوكي, موتشي, كعك الأرز, كاغامي موتشي, كاغامي بيراكي, زوني, أرنب القمر, اليابان, رأس السنة, Mochitsuki, Mochi, Kagami mochi, Zoni]
-related: [toshikoshi-soba, joya-no-kane, namahage-oga, kimjang-korea, dongzhi-winter-solstice]
+related: [toshikoshi-soba, joya-no-kane, namahage-oga, kimjang-korea, dongzhi-winter-solstice, hatsumode-japan]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-29
 reliability: established
 language: ar
 summary: "في الأيام الأخيرة من ديسمبر تجتمع أسر يابانية حول هاون خشبي ضخم لتدق الأرز اللزج حتى يصير عجينة «موتشي» تُقدَّم قرباناً وتؤكل في رأس السنة. طقس عائلي قديم له مواعيد يُتجنَّب فيها، ودرس في السلامة أيضاً."
