@@ -4,9 +4,9 @@ title: "الثانية الكبيسة: الثانية التي قرر العال
 category: mysteries
 subcategory: time-scales
 keywords: [الثانية الكبيسة, الثانية الإضافية, التوقيت العالمي المنسق, دوران الأرض, الساعات الذرية, المؤتمر العام للأوزان والمقاييس, الثانية الكبيسة السالبة, leap second, UTC, UT1, CGPM, IERS, negative leap second]
-related: [samoa-skips-a-day-2011, devonian-day-coral-rings, france-most-time-zones, december-solstice-perihelion]
+related: [samoa-skips-a-day-2011, devonian-day-coral-rings, france-most-time-zones, december-solstice-perihelion, gregorian-calendar-reform-1582]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "منذ أوائل السبعينيات أُضيفت 27 ثانية كبيسة إلى ساعات العالم لتبقى متوافقة مع دوران الأرض. وفي نوفمبر 2022 قرر المؤتمر العام للأوزان والمقاييس توسيع الفارق المسموح به في موعد أقصاه 2035، أي التوقف عملياً عن إضافتها."

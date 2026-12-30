@@ -4,9 +4,9 @@ title: "أبو نواس: شاعر بغداد الذي سخر من الأطلال
 category: literature
 subcategory: arabic-poetry
 keywords: [أبو نواس, الحسن بن هانئ, الخمريات, الأطلال, العصر العباسي, هارون الرشيد, الأمين, والبة بن الحباب, ألف ليلة وليلة, أبونواسي, Abu Nuwas, Abbasid poetry]
-related: [abu-tammam-amorium-ode, al-buhturi-iwan-kisra, round-city-of-baghdad, juha-and-nasreddin, sinbad-the-sailor]
+related: [abu-tammam-amorium-ode, al-buhturi-iwan-kisra, round-city-of-baghdad, juha-and-nasreddin, sinbad-the-sailor, abu-al-atahiya]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-30
 reliability: mixed
 language: ar
 summary: "الحسن بن هانئ، المعروف بأبي نواس، من أكبر شعراء العصر العباسي. اشتهر بالخمريات وبالسخرية من الوقوف على الأطلال، ونُسبت إليه أبيات في التوبة، ثم صار شخصية في حكايات ألف ليلة وليلة والحكايات السواحيلية. وتختلف المصادر في تاريخَي مولده ووفاته."

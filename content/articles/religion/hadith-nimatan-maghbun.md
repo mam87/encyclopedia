@@ -4,9 +4,9 @@ title: "حديث «نعمتان مغبون فيهما كثير من الناس: 
 category: religion
 subcategory: hadith
 keywords: [نعمتان مغبون فيهما, الصحة والفراغ, الغبن, ابن عباس, صحيح البخاري, الوقت, الرقائق, hadith, health and free time]
-related: [hadith-ahabb-al-amal-adwamuha, hadith-al-mumin-al-qawi, hadith-inna-al-din-yusr, hadith-min-husn-islam-al-mar]
+related: [hadith-ahabb-al-amal-adwamuha, hadith-al-mumin-al-qawi, hadith-inna-al-din-yusr, hadith-min-husn-islam-al-mar, hadith-kun-fi-al-dunya-gharib]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "حديث صحيح رواه البخاري (6412) عن ابن عباس رضي الله عنهما، يشبّه فيه النبي ﷺ من لا يستثمر صحته وفراغه بالتاجر المغبون الذي يبيع رأس ماله بأقل من ثمنه."

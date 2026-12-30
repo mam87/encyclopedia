@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-30",
+ "time": "07:42",
+ "edition": "طبعة الصباح",
+ "number": 55,
+ "title": "عشرة أيام ضائعة، ونهر نتن، وملك لم يوجد",
+ "intro": "في طبعة الصباح، ونحن نودّع العام، نعود إلى أكتوبر 1582 حين اختفت عشرة أيام من التقويم، ونشم رائحة صيف لندن 1858 التي أجبرت البرلمان على بناء المجاري، ونتأمل وصية «كن في الدنيا كأنك غريب»، ونفحص تجربة بيغماليون الشهيرة، ونرافق أبا العتاهية من سوق الفخار إلى شعر الزهد، ونقرع الأجراس مع قرية سويسرية تحتفل برأس السنة مرتين، ونبحث مع أوروبا عن ملك لم يوجد، ونبحر إلى غالاباغوس، ونسير على الطريق الملوكي، ثم نسأل: هل روسيا أكبر من بلوتو؟",
+ "accessed": "2026-12-30",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "gregorian-calendar-reform-1582",
+   "title": "1582: السنة التي اختفت منها عشرة أيام",
+   "status": "ثابت: تاريخ المرسوم والأيام المحذوفة وقاعدة الكبيسة؛ حجم احتجاجات 1752 غير محدد بدقة",
+   "body": [
+    "في 24 فبراير 1582 أصدر البابا غريغوري الثالث عشر مرسوم «إنتر غرافيسيماس» لإصلاح التقويم اليولياني، الذي كانت سنته أطول من السنة الشمسية بنحو 11 دقيقة، فانزاح الاعتدال الربيعي نحو عشرة أيام.",
+    "فجاء يوم الجمعة 15 أكتوبر 1582 بعد الخميس 4 أكتوبر مباشرة في إسبانيا والبرتغال ومعظم الدول الإيطالية، وتغيرت القاعدة: سنوات القرون لا تكون كبيسة إلا إذا قبلت القسمة على 400.",
+    "وتأخرت الدول البروتستانتية: فبريطانيا حذفت 11 يوماً سنة 1752، فجاء 14 سبتمبر بعد 2 سبتمبر، ولم تأخذ به روسيا إلا سنة 1918."
+   ],
+   "surprise": "كانت 2000 سنة كبيسة، أما 2100 فلن تكون، بسبب قاعدة وُضعت قبل أكثر من أربعة قرون.",
+   "why": "لأن التاريخ الذي نكتبه كل يوم نتيجة حساب فلكي وقرار ديني وسياسي.",
+   "takeaway": "الخطأ الصغير المتراكم يحتاج في النهاية إلى قرار جريء.",
+   "sources": [
+    {
+     "title": "Linda Hall Library — Scientist of the Day: Pope Gregory XIII",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pope-gregory-xiii/"
+    },
+    {
+     "title": "OUPblog — This Day in World History: The Gregorian calendar",
+     "url": "https://blog.oup.com/2011/10/gregorian-calendar/"
+    },
+    {
+     "title": "EBSCO Research Starters — Britain Employs the Gregorian Calendar",
+     "url": "https://www.ebsco.com/research-starters/history/britain-employs-gregorian-calendar"
+    },
+    {
+     "title": "MacTutor (University of St Andrews) — Errors in the Julian Calendar",
+     "url": "https://mathshistory.st-andrews.ac.uk/Extras/JulianErrors/"
+    },
+    {
+     "title": "Wikipedia — Old Style 1752",
+     "url": "https://en.wikipedia.org/wiki/Old_Style_1752"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "great-stink-london-1858",
+   "title": "النتن العظيم: رائحة أجبرت البرلمان البريطاني على التحرك",
+   "status": "ثابت: أزمة صيف 1858 وأرقام شبكة بازالجيت؛ تختلف المصادر في مدة إقرار القانون ودرجات الحرارة",
+   "body": [
+    "في صيف 1858 الحار انخفض منسوب التايمز وظهرت على ضفتيه الفضلات التي كانت لندن تلقيها فيه، وبلغت الرائحة مبنى البرلمان على ضفة النهر، فنُقعت ستائره في كلوريد الجير دون فائدة.",
+    "وصف دزرائيلي النهر بأنه «بركة ستيجية»، وأُقر بسرعة قانون يمول نظام صرف جديد صممه المهندس جوزيف بازالجيت.",
+    "وتصب في الشبكة نحو 1,800 كم من مجاري الشوارع، عبر 132 كم من المجاري الرئيسية بُنيت بنحو 318 مليون طوبة، وما زال كثير منها يعمل."
+   ],
+   "surprise": "بُني المشروع خوفاً من «الهواء الفاسد»، لكنه نجح لأنه أبعد الفضلات عن ماء الشرب، وهو السبب الحقيقي للكوليرا.",
+   "why": "لأنه يبين كيف تصنع الأزمات إصلاحات تدوم أكثر من قرن.",
+   "takeaway": "البنية التحتية الجيدة لا تُرى، لكنها تحمي الأرواح.",
+   "sources": [
+    {
+     "title": "London Museum — A very smelly summer in the city: the Great Stink of 1858",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858"
+    },
+    {
+     "title": "London Museum — How Bazalgette built London's first super-sewer",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+    },
+    {
+     "title": "Science Museum Group — Sir Joseph William Bazalgette 1819–1891",
+     "url": "https://collection.sciencemuseumgroup.org.uk/people/cp110961"
+    },
+    {
+     "title": "Wikipedia — Great Stink",
+     "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-kun-fi-al-dunya-gharib",
+   "title": "«كن في الدنيا كأنك غريب أو عابر سبيل»",
+   "status": "حديث صحيح: رواه البخاري (6416) عن ابن عمر؛ والزيادة «إذا أمسيت...» من كلام ابن عمر",
+   "body": [
+    "قال عبد الله بن عمر رضي الله عنهما: أخذ رسول الله ﷺ بمنكبي فقال: «كن في الدنيا كأنك غريب، أو عابر سبيل». رواه البخاري في كتاب الرقاق برقم 6416، وهو الحديث الأربعون في الأربعين النووية.",
+    "وكان ابن عمر يقول: «إذا أمسيت فلا تنتظر الصباح، وإذا أصبحت فلا تنتظر المساء، وخذ من صحتك لمرضك، ومن حياتك لموتك»، وهذا من كلامه هو لا من كلام النبي ﷺ.",
+    "ويفرق الشراح بين الغريب الذي قد يقيم في غير وطنه، وعابر السبيل الذي يمضي في طريقه بأخف زاد، ويؤكدون أن الحديث لا يمنع طلب الرزق، وإنما يعالج تعلق القلب بالدنيا."
+   ],
+   "quote": "«كن في الدنيا كأنك غريب، أو عابر سبيل» — صحيح البخاري 6416",
+   "surprise": "الحديث من أفراد البخاري، أي مما رواه البخاري ولم يروه مسلم.",
+   "why": "لأنه وصية مناسبة لكل نهاية عام: أن نعمل دون أن ننسى أننا عابرون.",
+   "takeaway": "اغتنم صحتك وحياتك قبل أن يفوت الأوان.",
+   "sources": [
+    {
+     "title": "Sunnah.com — Sahih al-Bukhari 6416: كتاب الرقاق",
+     "url": "https://sunnah.com/bukhari:6416"
+    },
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث كن في الدنيا كأنك غريب",
+     "url": "https://dorar.net/hadith/sharh/7728"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية — شرح حديث: كن في الدنيا كأنك غريب أو عابر سبيل",
+     "url": "https://hadeethenc.com/ar/browse/hadith/4704"
+    },
+    {
+     "title": "IslamicFinder — 40th Hadith: Be in This World As a Traveler (Bukhari 6416)",
+     "url": "https://www.islamicfinder.org/knowledge/40-hadith/40th-hadith-be-in-this-world-as-a-traveler"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "pygmalion-effect-rosenthal",
+   "title": "تأثير بيغماليون: تجربة مشهورة أكبر من نتائجها",
+   "status": "مختلف فيه: التجربة ثابتة، لكن حجم الأثر ضعيف ومتنازع عليه في التحليلات اللاحقة",
+   "body": [
+    "سنة 1964 أخبر روبرت روزنتال ولينور جاكوبسون معلمين في مدرسة ابتدائية بجنوب سان فرانسيسكو أن اختباراً كشف تلاميذ «سيتفتحون» فكرياً، مع أن الأسماء اختيرت عشوائياً.",
+    "وأعلنا في كتاب «بيغماليون في الفصل» (1968) أن ذكاء هؤلاء ارتفع، وذكرت مجلة Discover أن تلاميذ الصف الأول منهم زادت درجاتهم بأكثر من 27 نقطة في المتوسط.",
+    "لكن ثورندايك ونقاداً آخرين شككوا في البيانات، ووجد تحليل لراودنبوش (1984) شمل 18 تجربة أن الأثر يقترب من الصفر إذا كان المعلم يعرف تلاميذه أكثر من أسبوعين."
+   ],
+   "surprise": "بدأت الفكرة من تجربة على فئران قيل للطلاب إن بعضها «ذكي في المتاهة».",
+   "why": "لأن نظرتنا إلى الآخرين تؤثر في تعاملنا معهم، ولأن النتائج المبهرة تحتاج إلى تكرار قبل تصديقها.",
+   "takeaway": "التوقعات تؤثر، لكن ليس بالقوة التي تروّج لها العناوين.",
+   "sources": [
+    {
+     "title": "Wikipedia — Pygmalion in the Classroom",
+     "url": "https://en.wikipedia.org/wiki/Pygmalion_in_the_Classroom"
+    },
+    {
+     "title": "Discover Magazine — Being Honest About the Pygmalion Effect",
+     "url": "https://www.discovermagazine.com/being-honest-about-the-pygmalion-effect-1660"
+    },
+    {
+     "title": "Lee Jussim (Rutgers University) — Chapter 3: The Once Raging and Still Smoldering Pygmalion Controversy",
+     "url": "https://sites.rutgers.edu/lee-jussim/?p=599"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "abu-al-atahiya",
+   "title": "أبو العتاهية: بائع الفخار الذي صار شاعر الزهد",
+   "status": "ثابت: اسمه وعصره ومهنته وتحوله إلى الزهد؛ مختلف فيه: مكان ولادته وصاحبة الجارية عتبة وسنة وفاته",
+   "body": [
+    "أبو إسحاق إسماعيل بن القاسم بن سويد العنزي، وُلد نحو 748م، ونشأ فقيراً في الكوفة يبيع الفخار، ثم انتقل إلى بغداد.",
+    "دخل بلاط المهدي واشتهر بغزله في جارية تدعى عتبة لم تبادله الحب، ثم ترك الشعر مدة لأسباب دينية وعاد إليه بشعر الزهد والتأمل في الموت.",
+    "تميز بلغة سهلة وأوزان متنوعة، وعُد من أوائل من تخلوا عن البناء التقليدي للقصيدة، وتوفي نحو 828م."
+   ],
+   "quote": "«إِنَّ الزَمانَ لِأَهلِهِ لَمُؤَدِّبٌ ... لَو كانَ يَنفَعُ فيهِمُ التَأديبُ» — أبو العتاهية (كما في عالم الأدب)",
+   "surprise": "الشاعر الذي يُذكر اليوم بالزهد اشتهر في شبابه بالغزل في قصر الخليفة.",
+   "why": "لأنه قرّب الشعر من لغة الناس اليومية.",
+   "takeaway": "البساطة قد تكون أقصر طريق إلى القلب.",
+   "sources": [
+    {
+     "title": "Wikipedia — Abu al-Atahiya",
+     "url": "https://en.wikipedia.org/wiki/Abu_al-Atahiya"
+    },
+    {
+     "title": "Encyclopaedia Britannica (1911), via StudyLight — Abu-l-'Atahiya",
+     "url": "https://www.studylight.org/encyclopedias/eng/bri/a/abu-l-atahiya.html"
+    },
+    {
+     "title": "عالم الأدب — أبو العتاهية: سيرته وقصائده",
+     "url": "https://adabworld.com/poets/abu-al-atahiyah"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة",
+   "article": "silvesterchlausen-urnasch",
+   "title": "قرية سويسرية تحتفل برأس السنة مرتين",
+   "status": "ثابت: الموعدان وأنواع الشلاوز ومرسوم 1663؛ غير مثبت: الأصول الأقدم المنسوبة إلى طقوس وثنية",
+   "body": [
+    "في قرية أورنيش بكانتون أبنزل الخارجية يطوف رجال بأزياء تزن 20 إلى 30 كيلوغراماً وأجراس ضخمة على المزارع يوم 31 ديسمبر، ثم مرة أخرى يوم 13 يناير.",
+    "والسبب أن هذه المنطقة البروتستانتية رفضت تقويم البابا غريغوري، ولم تتخلّ عن التقويم اليولياني إلا سنة 1798، فبقي «رأس السنة القديم» في 13 يناير.",
+    "ويتوزع المشاركون على ثلاثة أنواع: الجميلون بقبعات منحوتة مزينة بآلاف الخرزات، والقبيحون بأقنعة من القش والفرو، ومزيج بينهما، ويغنون عند كل بيت يودلاً بلا كلمات اسمه «تسويرلي»."
+   ],
+   "surprise": "يشرب المشارك النبيذ المتبل أو الشاي بقشة من تحت قناعه.",
+   "why": "لأنها أثر حي لنزاع ديني وعلمي عمره أكثر من أربعة قرون.",
+   "takeaway": "العادات تحفظ أحياناً تاريخاً نسيه الناس.",
+   "sources": [
+    {
+     "title": "Swiss National Museum Blog — Silvesterkläuse: both beautiful and ugly",
+     "url": "https://blog.nationalmuseum.ch/en/2021/12/silvesterklaeuse-both-beautiful-and-ugly/"
+    },
+    {
+     "title": "House of Switzerland — Urnäsch's magical 'double New Year's Eve'",
+     "url": "https://houseofswitzerland.org/swissstories/society/urnaschs-magical-double-new-years-eve"
+    },
+    {
+     "title": "MySwitzerland — Old New Year's Eve",
+     "url": "https://www.myswitzerland.com/en/experiences/events/old-new-years-eve"
+    },
+    {
+     "title": "SWI swissinfo.ch — In Appenzell, a New Year like no other",
+     "url": "https://www.swissinfo.ch/eng/swiss-oddities/in-appenzell-a-new-year-like-no-other/92566330"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "prester-john-legend",
+   "title": "القس يوحنا: ملك راسلته أوروبا قروناً ولم يوجد",
+   "status": "أسطورة: الملك ورسالته العجيبة؛ ثابت: حولية أوتو فون فرايزنغ ومعركة 1141 ورسالة البابا 1177",
+   "body": [
+    "في منتصف أربعينيات القرن الثاني عشر روى الأسقف هيو من جبلة للبابا خبر ملك كاهن مسيحي في الشرق هزم ملوك الفرس، وأراد نصرة القدس فعجز عن عبور دجلة. ويرجح المؤرخون أن وراء الخبر هزيمة السلطان سنجر أمام القراخطاي سنة 1141.",
+    "ونحو 1165 انتشرت رسالة منسوبة إلى «القس يوحنا» تصف مملكة فيها نبع الشباب وأنهار الجواهر واثنان وسبعون ملكاً تابعاً، وبقي منها أكثر من مئة مخطوطة لاتينية.",
+    "وكتب إليه البابا ألكسندر الثالث سنة 1177، ثم انتقلت الأسطورة إلى الحبشة في القرن الرابع عشر، وأسهم البحث عنه في تحفيز رحلات البرتغاليين."
+   ],
+   "surprise": "اختفى الطبيب فيليب، رسول البابا إلى الملك المتخيل، من سجلات التاريخ.",
+   "why": "لأنها تبين كيف يصنع الأمل والخوف ملكاً من الشائعات.",
+   "takeaway": "الشائعة قد تحرك التاريخ وإن كانت كاذبة.",
+   "sources": [
+    {
+     "title": "History Today — Prester John: The King Who Wasn't There",
+     "url": "https://www.historytoday.com/archive/feature/prester-john-king-who-wasnt-there"
+    },
+    {
+     "title": "Catholic Encyclopedia (New Advent) — Prester John",
+     "url": "https://www.newadvent.org/cathen/12400b.htm"
+    },
+    {
+     "title": "The International Prester John Project (USC Scalar) — The Letter of Prester John (c. 1165)",
+     "url": "https://scalar.usc.edu/works/prester-john/the-letter-of-prester-john-c-1165"
+    },
+    {
+     "title": "EBSCO Research Starters — Prester John (Myth)",
+     "url": "https://www.ebsco.com/research-starters/literature-and-writing/prester-john-myth"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "galapagos-islands",
+   "title": "غالاباغوس: جزر فيها بطاريق قرب خط الاستواء",
+   "status": "ثابت: الموقع والاكتشاف وزيارة داروين والتصنيف في التراث العالمي",
+   "body": [
+    "أرخبيل بركاني يبعد نحو 1,000 كم عن ساحل الإكوادور، فيه نحو 19 جزيرة كبيرة وأكثر من مئة جزيرة صغيرة، ويقع عند ملتقى ثلاثة تيارات بحرية.",
+    "اكتُشف مصادفة سنة 1535 حين انحرفت سفينة توماس دي برلانغا أسقف بنما، وضمته الإكوادور سنة 1832، وزاره داروين على متن «البيغل» سنة 1835.",
+    "فيه الإغوانا البحرية الوحيدة في العالم، والبطريق الوحيد في نصف الكرة الشمالي، وأُدرج في التراث العالمي سنة 1978، ثم في قائمة التراث المهدد بين 2007 و2010."
+   ],
+   "surprise": "نحو 18% من الأنواع البحرية المسجلة في غالاباغوس لا توجد في أي مكان آخر.",
+   "why": "لأنها مختبر طبيعي ساعد على فهم تنوع الحياة.",
+   "takeaway": "الأماكن الفريدة هشة، وحمايتها مسؤولية عالمية.",
+   "sources": [
+    {
+     "title": "IUCN World Heritage Outlook — Galápagos Islands",
+     "url": "https://worldheritageoutlook.iucn.org/node/957"
+    },
+    {
+     "title": "National Geographic Education — Galápagos Islands",
+     "url": "https://education.nationalgeographic.org/resource/galapagos-islands/"
+    },
+    {
+     "title": "EBSCO Research Starters — Galápagos Islands, Ecuador",
+     "url": "https://www.ebsco.com/research-starters/environmental-sciences/galapagos-islands-ecuador"
+    },
+    {
+     "title": "Environment & Society Portal (Arcadia) — Evolution World Heritage: Galápagos Islands National Park",
+     "url": "https://www.environmentandsociety.org/arcadia/evolution-world-heritage-galapagos-islands-national-park"
+    },
+    {
+     "title": "Encyclopaedia Britannica (1911), via StudyLight — Galapagos Islands",
+     "url": "https://www.studylight.org/encyclopedias/eng/bri/g/galapagos-islands.html"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "kings-highway-jordan",
+   "title": "أعاد الإمبراطور الروماني تراجان بناء الطريق الملوكي في الأردن طريقاً مرصوفاً يربط أيلة (العقبة) ببصرى. ما الاسم الذي عُرف به هذا الطريق؟",
+   "options": [
+    "فيا أبيا (Via Appia)",
+    "فيا نوفا ترايانا (Via Nova Traiana)",
+    "فيا إغناتيا (Via Egnatia)",
+    "فيا ماريس (Via Maris)"
+   ],
+   "answer": 1,
+   "explanation": "«فيا نوفا ترايانا» أي «طريق تراجان الجديد»: بُني بعد ضم بلاد الأنباط باسم ولاية العربية، وأشرف عليه الحاكم غايوس كلاوديوس سيفيروس، واكتمل في عهد هادريان. وهو امتداد للطريق الملوكي القديم الذي تمر به البترا والشوبك والكرك ومادبا وعمّان، ويرد ذكر «طريق الملك» في سفر العدد. وصار لاحقاً درباً للحج، ويتبع الطريق 35 الحديث جزءاً من مساره.",
+   "sources": [
+    {
+     "title": "Wikipedia — King's Highway (ancient)",
+     "url": "https://en.wikipedia.org/wiki/King%27s_Highway_(ancient)"
+    },
+    {
+     "title": "Wikipedia — Via Traiana Nova",
+     "url": "https://en.wikipedia.org/wiki/Via_Traiana_Nova"
+    },
+    {
+     "title": "Karak Resources Project — Earlier roads and routes in Jordan",
+     "url": "https://www.karakresourcesproject.org/earlier-roads"
+    },
+    {
+     "title": "Encyclopedia of the Bible (Bible Gateway) — King's Highway",
+     "url": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Kings-Highway"
+    },
+    {
+     "title": "Wikipedia — Highway 35 (Jordan)",
+     "url": "https://en.wikipedia.org/wiki/Highway_35_(Jordan)"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "pluto-vs-russia-surface-area",
+   "title": "«روسيا أكبر من بلوتو»؟ كانت صحيحة حتى 2015",
+   "status": "ثابت: قطر بلوتو من ناسا؛ المعلومة الشائعة مبنية على تقديرات قديمة تجاوزها القياس",
+   "body": [
+    "تقول معلومة شهيرة إن مساحة روسيا (نحو 17.1 مليون كم²) أكبر من سطح بلوتو كله، وكانت صحيحة وفق التقديرات القديمة التي جعلت سطحه نحو 16.6 مليون كم².",
+    "لكن مركبة نيو هورايزنز حلقت قرب بلوتو في 14 يوليو 2015، وتذكر ناسا اليوم أن قطره نحو 2,377 كم.",
+    "وبهذا القطر يصبح سطحه نحو 17.6 إلى 17.8 مليون كم²، أي أكبر قليلاً من روسيا، بفارق 3% تقريباً."
+   ],
+   "surprise": "عرض بلوتو يقارب نصف عرض الولايات المتحدة، وقطره نحو ثلثي قطر قمرنا.",
+   "why": "لأنها تعلمنا أن نسأل: متى قيس هذا الرقم؟",
+   "takeaway": "حتى «الحقائق الطريفة» تتقادم مع تقدم العلم.",
+   "sources": [
+    {
+     "title": "NASA Science — Pluto: Facts",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+    },
+    {
+     "title": "NASA Space Place — All About Pluto",
+     "url": "https://spaceplace.nasa.gov/ice-dwarf/en/"
+    },
+    {
+     "title": "Russia Beyond — Is Pluto smaller than Russia? 5 amazing facts linking Russia & space",
+     "url": "https://www.rbth.com/science-and-tech/330704-is-pluto-smaller-than-russia"
+    }
+   ]
+  }
+ ]
+}
