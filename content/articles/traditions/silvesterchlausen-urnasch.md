@@ -4,7 +4,7 @@ title: "سيلفسترشلاوزن: قرية سويسرية تحتفل برأس 
 category: traditions
 subcategory: ceremonies
 keywords: [سيلفسترشلاوزن, أورنيش, أبنزل الخارجية, سويسرا, رأس السنة القديم, 13 يناير, التقويم اليولياني, شوبل, تسويرلي, اليودل, الأجراس, Silvesterchlausen, Silvesterklaus, Urnäsch, Appenzell Ausserrhoden, Zäuerli]
-related: [gregorian-calendar-reform-1582, krampus, mari-lwyd-wales, hogmanay-first-footing, new-year-lead-pouring, namahage-oga]
+related: [gregorian-calendar-reform-1582, krampus, mari-lwyd-wales, hogmanay-first-footing, new-year-lead-pouring, namahage-oga, dinner-for-one-new-year]
 published: 2026-12-30
 reviewed: 2026-12-30
 reliability: established

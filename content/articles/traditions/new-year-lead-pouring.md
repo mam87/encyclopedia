@@ -4,9 +4,9 @@ title: "صبّ الرصاص ليلة رأس السنة: عرافة شعبية أ
 category: traditions
 subcategory: customs
 keywords: [صب الرصاص, عرافة رأس السنة, ألمانيا, فنلندا, الشمع, القصدير, الاتحاد الأوروبي, Bleigießen, uudenvuoden tinat, Wachsgießen, lead pouring, New Year's Eve]
-related: [twelve-grapes-spain, denmark-new-year-chair-jump, hogmanay-first-footing, vasilopita-greece, gavle-goat-sweden]
+related: [twelve-grapes-spain, denmark-new-year-chair-jump, hogmanay-first-footing, vasilopita-greece, gavle-goat-sweden, dinner-for-one-new-year]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "اعتاد الألمان والفنلنديون ليلة رأس السنة صهر قطع صغيرة من الرصاص على ملعقة وصبها في الماء البارد، ثم تفسير الأشكال الناتجة نبوءةً للعام الجديد. ومنذ مارس 2018 لم تعد هذه الأطقم تُباع في الاتحاد الأوروبي لأنها تتجاوز حد الرصاص المسموح، فحل الشمع محلها."

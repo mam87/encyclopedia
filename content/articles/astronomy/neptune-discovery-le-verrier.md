@@ -4,9 +4,9 @@ title: "نبتون: الكوكب الذي اكتُشف بالقلم قبل ال�
 category: astronomy
 subcategory: solar-system
 keywords: [نبتون, لوفيرييه, جون كوتش آدامز, يوهان غاله, دارست, أورانوس, فولكان, ترايتون, فوييجر 2, Neptune, Le Verrier, John Couch Adams, Galle]
-related: [voyager-1, pluto-orbit-since-discovery, halley-comet-bayeux-tapestry, saturn-floats-on-water, cecilia-payne-stars-hydrogen]
+related: [voyager-1, pluto-orbit-since-discovery, halley-comet-bayeux-tapestry, saturn-floats-on-water, cecilia-payne-stars-hydrogen, ceres-piazzi-1801]
 published: 2026-12-27
-reviewed: 2026-12-27
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "في 23 سبتمبر 1846 وجّه فلكيان في مرصد برلين تلسكوبهما إلى نقطة حسبها الرياضي الفرنسي أوربان لوفيرييه، فوجدا نبتون على بعد درجة واحدة تقريباً منها. كان أول كوكب يُكتشف بالتنبؤ الرياضي، وأثار خلافاً على الأسبقية ما زالت وثائقه تُكتشف."

@@ -4,7 +4,7 @@ title: "إصلاح التقويم الغريغوري: عشرة أيام اختف
 category: cultures
 subcategory: calendars
 keywords: [التقويم الغريغوري, التقويم اليولياني, غريغوري الثالث عشر, Inter gravissimas, الاعتدال الربيعي, عيد الفصح, السنة الكبيسة, ألويسيوس ليليوس, كلافيوس, "1582", "1752", Gregorian calendar, Julian calendar, calendar reform]
-related: [ethiopian-calendar, leap-second-end, silvesterchlausen-urnasch, soviet-yolka-new-year-tree, genna-ethiopian-christmas, samoa-skips-a-day-2011]
+related: [ethiopian-calendar, leap-second-end, silvesterchlausen-urnasch, soviet-yolka-new-year-tree, genna-ethiopian-christmas, samoa-skips-a-day-2011, hijri-calendar-umar]
 published: 2026-12-30
 reviewed: 2026-12-30
 reliability: established

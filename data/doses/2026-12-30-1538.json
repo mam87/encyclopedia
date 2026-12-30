@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-30",
+ "time": "15:38",
+ "edition": "طبعة العصر",
+ "number": 56,
+ "title": "رسالة بلا تاريخ، ومائدة بلا أفارقة، وكوكب ضاع ثم عاد",
+ "intro": "في طبعة العصر، في آخر أيام العام، نعود إلى رسالة بلا تاريخ صنعت التقويم الهجري، ونجلس حول مائدة برلين التي غاب عنها أهل أفريقيا، ونتأمل حديث «إن الله لا يقبض العلم انتزاعاً»، ونبحث مع بياتسي عن جرم ضاع خلف الشمس، ونقرأ شعر ابن الخطيب على جدران الحمراء، ونضحك مع الألمان على «الإجراء نفسه كل سنة»، ونرافق الأميرة ذات الهمة إلى الثغور، ونشهد نهراً جليدياً يبني سده ويهدمه، ونصعد تل مار إلياس قرب عجلون، ثم نتعرف إلى شركة عمرها أكثر من أربعة عشر قرناً.",
+ "accessed": "2026-12-30",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "hijri-calendar-umar",
+   "title": "التقويم الهجري: رسالة بلا تاريخ صنعت تقويم أمة",
+   "status": "ثابت: اعتماده في خلافة عمر ومبدؤه الهجرة وأوله المحرم؛ مختلف فيه: السنة الميلادية للقرار (638 أو 639م) ونسبة الاقتراحات",
+   "body": [
+    "عاش المسلمون نحو سبع عشرة سنة بعد الهجرة دون تقويم يعدّون به السنين، حتى شكا أبو موسى الأشعري، والي البصرة، من رسائل تصله بلا تاريخ.",
+    "جمع عمر بن الخطاب الصحابة للمشورة، فاقتُرح التأريخ بالمولد أو بالوفاة، ثم استقر الرأي على الهجرة، وتنسب بعض الروايات الاقتراح إلى علي بن أبي طالب.",
+    "وجُعل المحرم أول الشهور مع أن الهجرة كانت في ربيع الأول، والسنة الهجرية نحو 354 يوماً، أي أقصر من الشمسية بنحو 11 يوماً."
+   ],
+   "surprise": "يبدأ التقويم الهجري قبل الحدث الذي سُمي به بنحو شهرين، لأن بدايته أُرجعت إلى أول المحرم.",
+   "why": "لأن أحد أعمق رموز الهوية الإسلامية وُلد من حاجة إدارية بسيطة.",
+   "takeaway": "القرارات العملية الجيدة قد تعيش قروناً.",
+   "sources": [
+    {
+     "title": "Alim — Umar: Islamic Actions and Social Mandates (The Hijri calendar)",
+     "url": "https://www.alim.org/history/khalifa-umar/islamic-actions-and-social-mandates/4/"
+    },
+    {
+     "title": "Sound Vision (Paul Lunde, Saudi Aramco World) — The Beginning of Hijri Calendar",
+     "url": "https://www.soundvision.com/article/the-beginning-of-hijri-calendar"
+    },
+    {
+     "title": "Al Ain University — How and why did the Hijri calendar begin?",
+     "url": "https://aau.ac.ae/en/blog/how-and-why-did-the-hijiri-calendar-begin"
+    },
+    {
+     "title": "Al-Habib blog — How Did the Hijra Become the Starting Point of the Islamic Calendar?",
+     "url": "https://blog.al-habib.info/2023/08/how-did-the-hijra-become-the-starting-point-of-the-islamic-calendar"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "berlin-conference-1884",
+   "title": "مؤتمر برلين: مائدة أوروبية تقرر قواعد تقاسم أفريقيا",
+   "status": "ثابت: التواريخ وعدد الدول وغياب الأفارقة وبنود القانون العام؛ مختلف فيه: هل «قسّم» المؤتمر أفريقيا فعلاً",
+   "body": [
+    "بين 15 نوفمبر 1884 و26 فبراير 1885 اجتمع في برلين ممثلو 14 دولة بدعوة من بسمارك وباقتراح برتغالي، ولم يُدعَ أي ممثل أفريقي.",
+    "أقر «القانون العام» حرية التجارة في حوض الكونغو، وحرية الملاحة في نهري الكونغو والنيجر، ومبدأ «الاحتلال الفعلي»: فرفع العلم وحده لم يعد كافياً لادعاء أرض.",
+    "وفي ترتيبات جانبية اعتُرف بدولة الكونغو الحرة ملكاً خاصاً للملك البلجيكي ليوبولد الثاني، الذي لم يحضر المؤتمر بنفسه."
+   ],
+   "surprise": "يقول الأرشيف السياسي الألماني إن المؤتمر لم يرسم حدوداً محددة، بل وضع الإطار الذي رُسمت به الحدود لاحقاً.",
+   "why": "لأن كثيراً من حدود أفريقيا اليوم نتاج قرارات اتُّخذت بعيداً عن أهلها.",
+   "takeaway": "من يضع القواعد يصنع النتيجة، حتى لو لم يرسم الخريطة بيده.",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — Berlin Conference 1884-5",
+     "url": "https://www.worldhistory.org/Berlin_Conference_1884-5/"
+    },
+    {
+     "title": "EBSCO Research Starters — Berlin Conference and the Partition of Africa",
+     "url": "https://www.ebsco.com/research-starters/history/berlin-conference-and-partition-africa"
+    },
+    {
+     "title": "Federal Foreign Office, Political Archive — The General Act of the Berlin Conference",
+     "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+    },
+    {
+     "title": "Adam Matthew Digital — The Berlin Conference and the New Imperialism in Africa",
+     "url": "https://www.amdigital.co.uk/insights/blog/the-berlin-conference-and-the-new-imperialism-in-africa"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-inna-allah-la-yaqbid-al-ilm",
+   "title": "«إن الله لا يقبض العلم انتزاعاً ينتزعه من العباد»",
+   "status": "حديث صحيح: رواه البخاري (100) ومسلم (2673) والترمذي (2652) عن عبد الله بن عمرو بن العاص",
+   "body": [
+    "عن عبد الله بن عمرو بن العاص رضي الله عنهما أن رسول الله ﷺ قال: «إن الله لا يقبض العلم انتزاعاً ينتزعه من العباد، ولكن يقبض العلم بقبض العلماء...».",
+    "وتمامه: «حتى إذا لم يبق عالماً اتخذ الناس رؤوساً جهالاً، فسُئلوا فأفتوا بغير علم، فضلّوا وأضلّوا». رواه البخاري (100) ومسلم (2673)، وقال الترمذي (2652): حسن صحيح.",
+    "ومن فهم الشراح: أن العلم يذهب بموت حَمَلته لا بمحوه من الصدور، وأن الكتب وحدها لا تغني عن العلماء، وأن الفتوى بغير علم ضلال مضاعف."
+   ],
+   "quote": "«فسُئلوا فأفتوا بغير علم، فضلّوا وأضلّوا» — صحيح البخاري (100)",
+   "surprise": "الحديث لا يصف زمناً تقل فيه الأسئلة، بل زمناً يكثر فيه المفتون ويقل العلم.",
+   "why": "لأن عصرنا يسمح لأي شخص بالكلام في كل شيء أمام الملايين.",
+   "takeaway": "قيمة الجواب في علم من يجيب.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: إن الله لا يقبض العلم انتزاعاً",
+     "url": "https://dorar.net/h/2GyGtmFu?osoul=1"
+    },
+    {
+     "title": "موقع سورة قرآن — حديث إن الله لا يقبض العلم انتزاعاً (صحيح البخاري)",
+     "url": "https://surahquran.com/Hadith-6771.html"
+    },
+    {
+     "title": "موقع سورة قرآن — حديث إن الله تعالى لا يقبض العلم انتزاعاً (صحيح الجامع)",
+     "url": "https://surahquran.com/Hadith-44420.html"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "ceres-piazzi-1801",
+   "title": "سيريس: جرم اكتُشف في أول يوم من 1801 ثم ضاع",
+   "status": "ثابت: تاريخ الاكتشاف وحسابات غاوس وإعادة الرصد في 7 ديسمبر 1801 وتصنيف 2006",
+   "body": [
+    "في 1 يناير 1801 كان الكاهن والفلكي جوزيبي بياتسي في مرصد باليرمو بصقلية يقيس مواقع النجوم، فلاحظ نقطة تتحرك ظنها مذنباً، ثم كتب أنها قد تكون «شيئاً أفضل من مذنب».",
+    "رصدها 19 مرة في 42 يوماً، ثم اختفت في وهج الشمس. فحسب الرياضي غاوس مدارها من ثلاثة أرصاد فقط، ورآها فون زاخ مجدداً في 7 ديسمبر 1801.",
+    "سماها بياتسي «سيريس» باسم إلهة الزراعة حامية صقلية، وصارت أول جرم معروف في حزام الكويكبات، ثم صُنفت كوكباً قزماً سنة 2006، ودخلت مركبة «داون» مدارها في 6 مارس 2015."
+   ],
+   "surprise": "كان الفلكيون قد أسسوا «الشرطة السماوية» للبحث عن الكوكب المفقود، لكن بياتسي سبقهم قبل أن تصله دعوتهم.",
+   "why": "لأن الاكتشاف احتاج إلى صبر الراصد وقوة الحساب معاً.",
+   "takeaway": "ما يضيع بالعين قد تجده الرياضيات.",
+   "sources": [
+    {
+     "title": "NASA JPL — Ceres: Keeping Well-Guarded Secrets for 215 Years",
+     "url": "https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/"
+    },
+    {
+     "title": "MacTutor (University of St Andrews) — Giuseppe Piazzi biography",
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Piazzi/"
+    },
+    {
+     "title": "MacTutor — The Missing Planet",
+     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Missing_Planet/"
+    },
+    {
+     "title": "Linda Hall Library — Scientist of the Day: Giuseppe Piazzi",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/giuseppe-piazzi/"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "lisan-al-din-ibn-al-khatib",
+   "title": "لسان الدين ابن الخطيب: شعر على جدران الحمراء ونهاية في سجن فاس",
+   "status": "ثابت: مولده 1313 ووزارته لبني نصر وموشح «جادك الغيث» ورسالة الطاعون؛ مختلف فيه: سنة وفاته (1374 أو 1375) وتفاصيل مقتله",
+   "body": [
+    "وُلد في لوشة قرب غرناطة سنة 1313، وصار وزيراً للسلطانين يوسف الأول ومحمد الخامس من بني نصر، ولُقب «ذا الوزارتين».",
+    "نُقشت قصيدة له في بهو الريحان بقصر الحمراء، وكتب نحو 1362 رسالة «مقنعة السائل عن المرض الهائل» قال فيها إن العدوى بالطاعون ثابتة بالتجربة.",
+    "اتهمه خصومه، ومنهم تلميذه ابن زمرك، بالزندقة، فسُجن في فاس سنة 1374، وتذكر الروايات أنه خُنق ليلة محاكمته."
+   ],
+   "quote": "«جادَكَ الغيثُ إذا الغيثُ هَمى ... يا زمانَ الوصلِ بالأندلسِ» — لسان الدين ابن الخطيب",
+   "surprise": "موشحه في مدح محمد الخامس ما زال يُغنّى حتى اليوم، ومن أشهر من أدته فيروز.",
+   "why": "لأنه يمثل آخر ذروة للثقافة الأندلسية قبل سقوط غرناطة.",
+   "takeaway": "القرب من السلطة يرفع صاحبه، وقد يسقطه.",
+   "sources": [
+    {
+     "title": "Wikipedia — Ibn al-Khatib",
+     "url": "https://en.wikipedia.org/wiki/Ibn_al-Khatib"
+    },
+    {
+     "title": "Patronato de la Alhambra y Generalife — Biography of Ibn al-Khatib",
+     "url": "https://www.alhambra-patronato.es/en?p=27749"
+    },
+    {
+     "title": "Muslim Heritage — Ibn al-Khatib",
+     "url": "https://muslimheritage.com/people/scholars/ibn-al-khatib/"
+    },
+    {
+     "title": "Wikipedia — Jadaka al-Ghaithu",
+     "url": "https://en.wikipedia.org/wiki/Jadaka_al-Ghaithu"
+    },
+    {
+     "title": "AramcoWorld — Travelers of Al-Andalus Part VI: The Double Lives of Ibn al-Khatib",
+     "url": "https://www.aramcoworld.com/Articles/November-2015/Travelers-of-Al-Andalus-Part-VI-The-Double-Lives"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة",
+   "article": "dinner-for-one-new-year",
+   "title": "«الإجراء نفسه كل سنة»: مشهد إنجليزي يشاهده الألمان كل رأس سنة",
+   "status": "ثابت: تسجيل 1963 والعرض السنوي منذ 1972 وذكر غينيس؛ تقديرات المشاهدة تختلف بين المصادر",
+   "body": [
+    "«دينر فور وان» مشهد كوميدي إنجليزي كتبه لوري وايلي، ومثّله فريدي فرينتون وماي واردن، وسجله التلفزيون الألماني في هامبورغ سنة 1963.",
+    "تحتفل الآنسة صوفي بعيد ميلادها التسعين مع أربعة أصدقاء ماتوا، فيقوم خادمها جيمس بدورهم ويشرب عن كل واحد، ويتعثر في كل جولة برأس جلد نمر.",
+    "يُعرض ليلة رأس السنة منذ 1972 في ألمانيا ودول أوروبية عدة، وذكرته غينيس برنامجاً أكثر تكراراً، وصارت عبارة «The same procedure as every year» مثلاً شعبياً."
+   ],
+   "surprise": "المشهد الأشهر في ألمانيا كان شبه مجهول في بريطانيا، ولم تبثه قناة بريطانية وطنية إلا سنة 2018.",
+   "why": "لأنه يبين كيف يصنع التلفزيون عادات جديدة تعيش عقوداً.",
+   "takeaway": "التكرار في المناسبات قد يكون مصدر دفء لا ملل.",
+   "sources": [
+    {
+     "title": "Wikipedia — Dinner for One",
+     "url": "https://en.wikipedia.org/wiki/Dinner_for_One"
+    },
+    {
+     "title": "Goethe-Institut — Dinner for One",
+     "url": "https://www.goethe.de/ins/ca/en/kul/loe/mag/21453028.html"
+    },
+    {
+     "title": "deutschland.de — German holidays explained: Silvester",
+     "url": "https://www.deutschland.de/en/topic/life/german-holidays-explained-silvester"
+    },
+    {
+     "title": "The Local — The weirdest German New Year's Eve habit you've never heard of",
+     "url": "https://www.thelocal.com/20161230/the-weirdest-german-new-years-eve-habit-youve-never-heard-of"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "sirat-dhat-al-himma",
+   "title": "الأميرة ذات الهمة: فارسة تقود الجيوش في سيرة شعبية عربية",
+   "status": "رواية شعبية: البطلة وأحداثها من نسج الرواة؛ ثابت: الإطار التاريخي للحروب العربية البيزنطية وشيوع السيرة منذ القرن الرابع عشر",
+   "body": [
+    "بطلة السيرة فاطمة بنت مظلوم من بني كلاب، تخلى عنها أبوها رضيعة، فكبرت فارسة لُقبت «ذات الهمة»، وقادت جيوش المسلمين في حروب الثغور مع البيزنطيين.",
+    "من شخصياتها ابنها البطل عبد الوهاب، والفارس البطال، وأعداء بيزنطيون منهم الإمبراطور «لاون» والأميرة المحاربة «ملطية».",
+    "انتقد الفقيه ابن الحاج العبدري في القرن الرابع عشر رواية «سيرة عنترة وذات الهمة» في المقاهي، ودرستها الباحثة ريمكه كروك في كتاب عن المحاربات في الأدب الشعبي العربي (2014)."
+   ],
+   "surprise": "توصف بأنها من أطول السير العربية، إذ تمتد في آلاف الصفحات.",
+   "why": "لأنها تكسر الصورة الشائعة عن غياب البطلة في الأدب الشعبي العربي.",
+   "takeaway": "الخيال الشعبي يكشف ما تحلم به المجتمعات.",
+   "sources": [
+    {
+     "title": "New Lines Magazine (Kevin Blankinship) — Women Warriors of the Early Muslim World",
+     "url": "https://newlinesmag.com/essays/women-warriors-of-the-early-muslim-world/"
+    },
+    {
+     "title": "المجلة — ابحث عن المرأة... لماذا ننبهر بالملاحم العالمية ونهمل إرثنا العربي؟",
+     "url": "https://www.majalla.com/node/333099"
+    },
+    {
+     "title": "مؤسسة هنداوي (صفحات) — الأميرة ذات الهمة: أطول سيرة عربية في التاريخ، شوقي عبد الحكيم",
+     "url": "https://www.safahat.org/books/59495261/"
+    },
+    {
+     "title": "MIT Press Bookstore — Remke Kruk, The Warrior Women of Islam (I.B. Tauris, 2014)",
+     "url": "https://mitpressbookstore.mit.edu/book/9781848859272"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "perito-moreno-glacier",
+   "title": "بيريتو مورينو: نهر جليدي يبني سداً ثم يهدمه",
+   "status": "ثابت: الأبعاد ودورة السد والانهيارات المسجلة؛ مختلف فيه: أسباب التراجع الذي بدأ نحو 2020",
+   "body": [
+    "في متنزه لوس غلاسياريس بجنوب الأرجنتين نهر جليدي طوله نحو 30 كم ومساحته 250 كم²، وواجهته بعرض 5 كم وارتفاع نحو 74 متراً فوق الماء.",
+    "يتقدم أحياناً حتى يلامس الضفة المقابلة فيقطع بحيرة الأرجنتين، ويرتفع الماء في ذراع «براثو ريكو» حتى 30 متراً، ثم يحفر نفقاً تحت الجليد فينهار القوس.",
+    "سُجلت الظاهرة أول مرة سنة 1917، ومن انهياراتها الشهيرة 2004 و2016 و2018. وظل النهر متوازناً عقوداً، لكنه يتراجع عند واجهته الشمالية منذ نحو 2020."
+   ],
+   "surprise": "قد يبلغ تدفق الماء عند الانهيار نحو 8,000 م³ في الثانية.",
+   "why": "لأنه يعلّمنا التمييز بين دورة طبيعية وتغير مناخي دائم.",
+   "takeaway": "ليس كل انهيار كارثة، وليس كل توازن دائماً.",
+   "sources": [
+    {
+     "title": "Wikipedia — Perito Moreno Glacier",
+     "url": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier"
+    },
+    {
+     "title": "ESA — Perito Moreno glacier, Patagonia (2007)",
+     "url": "https://esa.int/ESA_Multimedia/Images/2007/03/Perito_Moreno_glacier_Patagonia"
+    },
+    {
+     "title": "ScienceDaily (ESA) — Patagonian ice dam studied from space as cracks open (2004)",
+     "url": "https://www.sciencedaily.com/releases/2004/03/040322080132.htm"
+    },
+    {
+     "title": "Phys.org (AFP) — Ice arch collapse caught on camera in Patagonia (2016)",
+     "url": "https://phys.org/news/2016-03-ice-arch-collapse-caught-patagonia.pdf"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "tell-mar-elias-ajloun",
+   "title": "في تل مار إلياس قرب عجلون كنيسة بيزنطية كبيرة على مخطط صليبي، يذكر نقش فسيفسائي فيها أنها دُشنت تكريماً للنبي إلياس. في أي سنة دُشنت بحسب النقش؟",
+   "options": [
+    "325م",
+    "527م",
+    "622م",
+    "749م"
+   ],
+   "answer": 2,
+   "explanation": "يذكر نقش يوناني في الفسيفساء أن الكاهن سابا دشّن الكنيسة الكبرى سنة 622م، وهي السنة نفسها التي هاجر فيها النبي ﷺ إلى المدينة. وقد كشفت دائرة الآثار العامة عن الكنيسة منذ 1999، ويطل التل على بلدة لستب التي يربطها التقليد ببلدة «تشبي» موطن النبي إيليا، وهذا الربط تقليد ديني لا دليل أثرياً قاطعاً عليه.",
+   "sources": [
+    {
+     "title": "Creighton University (MOSES) — Tell Mar Elias: Introduction",
+     "url": "https://moses.creighton.edu/vr/MarElias/txt/intro.html"
+    },
+    {
+     "title": "Jordan Times — Prophet Elias' remembrance brings together Greek Orthodox pilgrims to ancient site in Ajloun",
+     "url": "https://jordantimes.com/news/local/prophet-elias’-remembrance-brings-together-greek-orthodox-pilgrims-ancient-site-ajloun"
+    },
+    {
+     "title": "Ammon News (Jordan Times) — Tell Mar Elias (2010)",
+     "url": "https://en.ammonnews.net/article/5743"
+    },
+    {
+     "title": "Ancient History Sites — Tell Mar Elias: A Byzantine Monastery and Pilgrimage Site in Jordan",
+     "url": "https://www.ancient-history-sites.com/sites/tell-mar-elias/"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "kongo-gumi-oldest-company",
+   "title": "شركة تأسست سنة 578، قبل الإسلام بعقود، وما زالت تعمل",
+   "status": "ثابت: سنة التأسيس والأجيال الأربعون وبيع الأصول لتاكاماتسو 2006؛ لقب «أقدم شركة» وصف شائع لا لقب رسمي",
+   "body": [
+    "تأسست كونغو غومي في اليابان سنة 578م، حين استُقدم حرفيون من مملكة بيكجي الكورية لبناء معبد شيتينو-جي في أوساكا.",
+    "توارثتها أسرة كونغو أربعين جيلاً، وكان زوج البنت يحمل اسم الأسرة إن لم يوجد ابن مناسب، وشاركت في بناء معابد وأبنية منها قلعة أوساكا.",
+    "وفي يناير 2006 اشترت مجموعة تاكاماتسو أصولها بعد أزمة ديون، وما زالت تعمل شركة تابعة باسم كونغو."
+   ],
+   "surprise": "كانت هذه الشركة تعمل منذ أكثر من أربعين سنة حين وقعت الهجرة النبوية سنة 622م.",
+   "why": "لأنها تبين أن البقاء الطويل يقوم على حفظ الحرفة ونقلها.",
+   "takeaway": "النجاح الحقيقي قد يُقاس بالقرون لا بالأرباح.",
+   "sources": [
+    {
+     "title": "Wikipedia — Kongō Gumi",
+     "url": "https://en.wikipedia.org/wiki/Kong%C5%8D_Gumi"
+    },
+    {
+     "title": "Al Jazeera (2003) — Japan firm is world's oldest",
+     "url": "https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
+    },
+    {
+     "title": "Works That Work — Kongō Gumi",
+     "url": "https://worksthatwork.com/3/kongo-gumi"
+    },
+    {
+     "title": "TheCollector — The Unbroken 1,400-Year-Long History of Kongo Gumi",
+     "url": "https://www.thecollector.com/kongo-gumi/"
+    }
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@ title: التقويم الإثيوبي — سنة من ثلاثة عشر شهر�
 category: cultures
 subcategory: calendars
 keywords: [التقويم الإثيوبي, إنكوتاتاش, باغومي, إثيوبيا, Ethiopian calendar, Enkutatash, Pagume]
-related: [cleopatra-pyramid-moon, bir-tawil, dia-de-muertos, songkran-thai-new-year, kebra-nagast, battle-of-adwa, timkat-ethiopia, genna-ethiopian-christmas, samoa-skips-a-day-2011, gregorian-calendar-reform-1582]
+related: [cleopatra-pyramid-moon, bir-tawil, dia-de-muertos, songkran-thai-new-year, kebra-nagast, battle-of-adwa, timkat-ethiopia, genna-ethiopian-christmas, samoa-skips-a-day-2011, gregorian-calendar-reform-1582, hijri-calendar-umar]
 published: 2026-12-11
 reviewed: 2026-12-30
 reliability: established

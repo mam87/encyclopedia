@@ -4,9 +4,9 @@ title: "نينتندو: شركة ألعاب الفيديو التي بدأت ب�
 category: general
 subcategory: firsts
 keywords: [نينتندو, هانافودا, فوساجيرو ياماأوتشي, كيوتو, أوراق اللعب, غونبي يوكوي, فاميكوم, Nintendo, hanafuda, Fusajiro Yamauchi, Kyoto, Famicom, Game & Watch]
-related: [oxford-older-than-aztecs, kfc-christmas-japan, shannon-number-chess, cleopatra-pyramid-moon]
+related: [oxford-older-than-aztecs, kfc-christmas-japan, shannon-number-chess, cleopatra-pyramid-moon, kongo-gumi-oldest-company]
 published: 2026-12-25
-reviewed: 2026-12-25
+reviewed: 2026-12-30
 reliability: mixed
 language: ar
 summary: "تقول نينتندو إن فوساجيرو ياماأوتشي أسسها في كيوتو في 23 سبتمبر 1889 لصنع أوراق اللعب اليابانية «هانافودا». وظلت الأوراق عملها الرئيسي عقوداً قبل أن تتحول إلى الألعاب ثم إلى أجهزة الفيديو في الثمانينيات، مع شكوك حديثة في دقة تاريخ التأسيس."
