@@ -4,9 +4,9 @@ title: ولويتشيا العجيبة — نبات بورقتين فقط يعي
 category: nature
 subcategory: plants
 keywords: [ولويتشيا, صحراء ناميب, أنغولا, ناميبيا, فريدريش ولويتش, جوزف هوكر, جينوم, نبات معمر, Welwitschia mirabilis, Namib Desert, genome, longevity]
-related: [namib-sand-sea, trees-outnumber-stars, atacama-desert]
+related: [namib-sand-sea, trees-outnumber-stars, atacama-desert, avenue-of-the-baobabs]
 published: 2026-12-21
-reviewed: 2026-12-21
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "ولويتشيا العجيبة نبات لا ينبت في العالم إلا في الشريط الصحراوي الساحلي بين جنوب أنغولا وشمال ناميبيا، لا يصنع طوال حياته إلا ورقتين تنموان بلا توقف، وقد يعيش أكثر من 1500 عام. وكشفت دراسة لجينومه سنة 2021 بعض أسرار هذا العمر الطويل."

@@ -4,9 +4,9 @@ title: الأوغام — أبجدية من الخدوش على حواف الح�
 category: languages
 subcategory: scripts
 keywords: [الأوغام, أوغام, الكتابة الأيرلندية, الأيرلندية البدائية, أبجدية الأشجار, أوغما, مونستر, كيري, Ogham, Ogam, Primitive Irish, Auraicept na nÉces, MAQI]
-related: [ugarit-cuneiform-alphabet, tifinagh-amazigh-script, nushu-womens-script, rongorongo-easter-island, linear-b-decipherment, hangul-king-sejong]
+related: [ugarit-cuneiform-alphabet, tifinagh-amazigh-script, nushu-womens-script, rongorongo-easter-island, linear-b-decipherment, hangul-king-sejong, glagolitic-cyril-methodius]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-30
 reliability: mixed
 language: ar
 summary: الأوغام أقدم كتابة عُرفت في أيرلندا، حروفها خطوط وخدوش تُنقر على حافة الحجر وتُقرأ من الأسفل إلى الأعلى. بقي منها نحو 400 نقش حجري من القرن الرابع الميلادي وما بعده، أما تسميتها «أبجدية الأشجار» فتفسير جاء في العصور الوسطى المتأخرة.

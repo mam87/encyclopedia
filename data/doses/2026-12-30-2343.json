@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-30",
+ "time": "23:43",
+ "edition": "طبعة المساء",
+ "number": 57,
+ "title": "أبجدية لشعب، وجرة تسمع الأرض، وزهرة سوداء في تلال الكرك",
+ "intro": "في طبعة المساء، عشية العام الجديد، نرافق كيرلس وميثوديوس إلى مورافيا حيث وُلدت أبجدية، ونعبر الأنديز مع بوليفار، ونتأمل حديث «كل معروف صدقة»، ونقف أمام جرة تشانغ هنغ وتنانينها الثمانية، ونقرأ مسرحية الخاتم المنسي لكاليداسا، ونجلس إلى مائدة الفواكه المستديرة في الفلبين، ونتعلم من معلم أصم حلم بالفضاء، ونسير بين «أمهات الغابة» في مدغشقر، ونبحث عن الزهرة الوطنية للأردن، ثم نلتقي هيباتيا السكندرية بين الحقيقة والأسطورة.",
+ "accessed": "2026-12-30",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "glagolitic-cyril-methodius",
+   "title": "كيرلس وميثوديوس: أبجدية صُنعت لشعب كي يصلّي بلغته",
+   "status": "ثابت: بعثة الأخوين إلى مورافيا نحو 863 وابتكار أول كتابة للسلافية؛ مختلف فيه: أي الأبجديتين وضعها كيرلس، ومن وضع الكيريلية",
+   "body": [
+    "في سنة 862 تقريباً طلب راستيسلاف، حاكم مورافيا العظمى، من الإمبراطور البيزنطي ميخائيل الثالث مبشرين يعلّمون شعبه بلغته، بعيداً عن نفوذ رجال الدين الفرنجة.",
+    "فوصل الأخوان قسطنطين وميثوديوس من سالونيك سنة 863، ووضع قسطنطين أبجدية جديدة غريبة الأشكال هي الغلاغوليتية، وترجما بها المزامير والأناجيل والقداس.",
+    "وبعد وفاة الأخوين طُرد تلاميذهما إلى بلغاريا، وهناك ظهرت أبجدية جديدة أساسها اليونانية سُميت «الكيريلية» تكريماً لكيرلس، مع أنه لم يضعها على الأرجح."
+   ],
+   "surprise": "الحروف التي يكتب بها الروس والصرب والبلغار اليوم تحمل اسم رجل لم يخترعها، أما الأبجدية التي اخترعها فعلاً فلا يكاد يعرفها أحد.",
+   "why": "لأن الأبجديات اختراعات بشرية لها دوافع سياسية ودينية، وقد تصنع بعد قرون أدباً وهويات كاملة.",
+   "takeaway": "أن تكتب لشعب بلغته قد يكون أبقى من أي فتح.",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — Saint Cyril",
+     "url": "https://www.worldhistory.org/Saint_Cyril"
+    },
+    {
+     "title": "EBSCO Research Starters — Saint Cyril and Saint Methodius",
+     "url": "https://www.ebsco.com/research-starters/biography/saint-cyril-and-saint-methodius"
+    },
+    {
+     "title": "EBSCO Research Starters — Slavic alphabet",
+     "url": "https://www.ebsco.com/research-starters/language-and-linguistics/slavic-alphabet"
+    },
+    {
+     "title": "Wikipedia — Great Moravia",
+     "url": "https://en.wikipedia.org/wiki/Great_Moravia"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "simon-bolivar-liberator",
+   "title": "سيمون بوليفار: المحرِّر الذي قال إنه «حرث البحر»",
+   "status": "ثابت: دوره في استقلال شمال أمريكا الجنوبية وتأسيس كولومبيا الكبرى؛ مختلف في تقييمه: حكمه الدكتاتوري وقسوة حروبه",
+   "body": [
+    "وُلد بوليفار في كاراكاس في 24 يوليو 1783 لأسرة كريولية شديدة الثراء، وفقد والديه قبل التاسعة، وتوفيت زوجته بعد أشهر من زواجهما.",
+    "في 1819 عبر الأنديز بجيش من نحو 2,100 رجل على الأقل، وانتصر في بوياكا في 7 أغسطس، ثم أُعلنت كولومبيا الكبرى، وفي 1825 سُميت بوليفيا باسمه.",
+    "لكنه أعلن نفسه دكتاتوراً سنة 1828، ونجا من محاولة اغتيال بمساعدة مانويلا ساينث، ثم تفكك اتحاده، ومات في سانتا مارتا في 17 ديسمبر 1830."
+   ],
+   "quote": "«من يخدم ثورة إنما يحرث البحر» — من كلمات بوليفار قبل وفاته بأسابيع، كما ينقلها موقع History.com",
+   "surprise": "اشترط عليه رئيس هايتي أن يحرر المستعبَدين مقابل السلاح والرجال، فجعل إلغاء العبودية هدفاً لحربه سنة 1816.",
+   "why": "لأن قصته تكشف أن كسب الحرب أسهل أحياناً من بناء الدولة.",
+   "takeaway": "البطل التاريخي يُفهم بإنجازه وأخطائه معاً.",
+   "sources": [
+    {
+     "title": "EBSCO Research Starters — Simón Bolívar",
+     "url": "https://www.ebsco.com/research-starters/history/simon-bolivar"
+    },
+    {
+     "title": "History.com — Simón Bolívar: The Liberator of South America",
+     "url": "https://www.history.com/articles/simon-bolivar-liberator-south-america-venezuela"
+    },
+    {
+     "title": "Biography.com — Simón Bolívar",
+     "url": "https://www.biography.com/political-figure/simon-bolivar"
+    },
+    {
+     "title": "Encyclopedia.com (David Bushnell) — Bolívar, Simón (1783–1830)",
+     "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bolivar-simon-1783-1830"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-kull-maruf-sadaqa",
+   "title": "«كلُّ معروفٍ صدقةٌ»",
+   "status": "حديث صحيح: البخاري (6021) عن جابر بن عبد الله، ومسلم (1005) عن حذيفة بن اليمان؛ والرواية المطولة «كل معروف تصنعه إلى غني أو فقير» ضعيفة",
+   "body": [
+    "عن جابر بن عبد الله رضي الله عنهما، عن النبي ﷺ قال: «كلُّ معروفٍ صدقةٌ» (صحيح البخاري 6021). ورواه مسلم (1005) من حديث حذيفة بن اليمان في كتاب الزكاة.",
+    "وعنوَن مسلم للباب بقوله: «باب بيان أن اسم الصدقة يقع على كل نوع من المعروف». وتعرّف موسوعة الأحاديث النبوية المعروف بأنه اسم جامع لكل ما فيه نفع للآخرين من قول أو فعل.",
+    "أما الرواية المطولة المتداولة فأوردها الهيثمي في مجمع الزوائد وقال إن في إسنادها مسور بن الصلت وهو ضعيف، فلا تُنسب زياداتها إلى النبي ﷺ."
+   ],
+   "surprise": "وضع الإمام مسلم هذا الحديث في كتاب الزكاة نفسه، كأن الصدقة أوسع من المال حتى وهي تُذكر بجانبه.",
+   "why": "لأنه يفتح لكل إنسان، غنياً كان أو فقيراً، باباً يومياً إلى الخير.",
+   "takeaway": "لا تستصغر نفعاً تقدمه لغيرك، فهو صدقة.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شرح حديث كل معروف صدقة (البخاري 6021)",
+     "url": "https://dorar.net/hadith/sharh/151119"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (HadeethEnc) — كل معروف صدقة",
+     "url": "https://hadeethenc.com/ar/browse/hadith/5346"
+    },
+    {
+     "title": "Sunnah.com — Sahih Muslim 1005",
+     "url": "https://sunnah.com/muslim:1005"
+    },
+    {
+     "title": "الدرر السنية — رواية مطولة: كل معروف تصنعه إلى غني أو فقير (مجمع الزوائد)",
+     "url": "https://dorar.net/h/1O9MxwqD"
+    },
+    {
+     "title": "موقع سورة القرآن — حديث كل معروف صدقة (البخاري 6021)",
+     "url": "https://surahquran.com/Hadith-2952.html"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "zhang-heng-seismoscope",
+   "title": "جرة التنانين الثمانية: جهاز تشانغ هنغ الذي «أحسّ» بزلزال بعيد",
+   "status": "ثابت: وصف الجهاز في المصادر الصينية ونسبته إلى تشانغ هنغ نحو 132م؛ مختلف فيه: آلية عمله ودقة قصة زلزال لونغشي",
+   "body": [
+    "عاش العالم الصيني تشانغ هنغ بين 78 و139م في عهد أسرة هان الشرقية، وصار كبير الفلكيين في البلاط الإمبراطوري.",
+    "يُنسب إليه نحو سنة 132 جرة برونزية قطرها نحو مترين، عليها ثمانية تنانين في أفواهها كرات، وتحتها ثمانية ضفادع. فإذا وقع زلزال سقطت كرة فدلّت على اتجاهه.",
+    "وتروي المصادر أن كرة سقطت دون أن يشعر أحد بهزة، ثم وصل رسول بعد أيام بخبر زلزال في لونغشي على بعد نحو 400 ميل. لكن الأصل ضاع، وبعض الباحثين يشكّون في القصة."
+   ],
+   "surprise": "الجهاز لم يكن يتنبأ بالزلازل، بل يرصد زلزالاً وقع فعلاً ويحدد اتجاهه فقط، على الأرجح بمبدأ البندول المقلوب.",
+   "why": "لأنه يجمع بين عبقرية الإنسان القديم وحدود ما نعرفه عنه.",
+   "takeaway": "احترم إنجازات الماضي، واسأل دائماً: ما الدليل؟",
+   "sources": [
+    {
+     "title": "EBSCO Research Starters — Zhang Heng",
+     "url": "https://www.ebsco.com/research-starters/biography/zhang-heng"
+    },
+    {
+     "title": "Encyclopedia.com (P. Andrew Karam) — Seismology in Ancient China",
+     "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/seismology-ancient-china"
+    },
+    {
+     "title": "Te Papa (Museum of New Zealand) — Zhang Heng's seismoscope",
+     "url": "https://collections.tepapa.govt.nz/topic/1350"
+    },
+    {
+     "title": "South China Morning Post — Chinese scientists seek to recreate lost wonder of antiquity: Zhang Heng's quake sensor",
+     "url": "https://www.scmp.com/news/china/science/article/3318318/chinese-scientists-seek-recreate-lost-wonder-antiquity-zhang-hengs-quake-sensor"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "kalidasa-shakuntala",
+   "title": "كاليداسا وشاكونتالا: مسرحية الخاتم المنسي التي أدهشت غوته",
+   "status": "ثابت: نص المسرحية وترجمة جونز سنة 1789؛ مختلف فيه: تاريخ حياة كاليداسا وصلته ببلاط غوبتا",
+   "body": [
+    "كاليداسا أشهر شعراء السنسكريتية، ويرجح بعضهم أنه عاش في إمبراطورية غوبتا قرب نهاية القرن الرابع الميلادي، لكن تاريخه مختلف فيه كثيراً.",
+    "في مسرحيته «شاكونتالا» ذات الفصول السبعة يتزوج الملك دوشيانتا من شاكونتالا ويترك لها خاتمه، ثم تجعله لعنة الناسك دورفاسا ينساها، حتى يجد صياد الخاتم في بطن سمكة.",
+    "ترجمها وليام جونز إلى الإنجليزية سنة 1789، فكانت أول مسرحية هندية تُترجم إلى لغة غربية، ثم أُعجب بها هردر وغوته، ويقال إنها ألهمت مقدمة «فاوست»."
+   ],
+   "surprise": "أصل القصة في ملحمة المهابهاراتا، لكن اللعنة والخاتم الضائع من إضافات كاليداسا.",
+   "why": "لأنها دليل على أن الأدب العالمي شبكة واحدة تعبر الحضارات.",
+   "takeaway": "الترجمة الجيدة جسر قد يغيّر نظرة حضارة إلى أخرى.",
+   "sources": [
+    {
+     "title": "Paul Brians (Washington State University) — Kalidasa: The Recognition of Sakuntala (study guide)",
+     "url": "https://brians.wsu.edu/2016/10/17/kalidasa-the-recognition-of-sakuntala/"
+    },
+    {
+     "title": "INFLIBNET e-PG Pathshala — Kalidasa: Abhignana Shakuntalam",
+     "url": "https://ebooks.inflibnet.ac.in/engp09/chapter/kalidasa-abhignana-shakuntalam/"
+    },
+    {
+     "title": "Hansraj College (Arise Bharat) — Impact of Kalidasa on the West",
+     "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/elearning/elearning_document/Impact_of_Kalidasa_on_the_West___Arise_Bharat.pdf"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة",
+   "article": "philippines-round-fruits-new-year",
+   "title": "اثنتا عشرة فاكهة مستديرة على مائدة رأس السنة في الفلبين",
+   "status": "عادة شعبية حقيقية منتشرة؛ تفسيرات الرموز معتقدات شعبية، ونسبتها إلى أصل صيني غير مثبتة",
+   "body": [
+    "في ليلة رأس السنة تضع أسر فلبينية كثيرة على مائدة منتصف الليل «ميديا نوتشي» اثنتي عشرة فاكهة مستديرة، وبعضها يجعلها ثلاث عشرة لحظ إضافي.",
+    "التفسير الشائع أن الشكل المستدير يشبه العملات فيرمز إلى الرزق، وأن العدد يقابل أشهر السنة. ويتجنب بعضهم الفواكه الشائكة كالدوريان والأناناس.",
+    "وترافقها عادات أخرى: ملابس منقطة بالدوائر، وعملات في الجيوب، وقفز الأطفال عند منتصف الليل ليطولوا، وضجيج لطرد الحظ السيئ."
+   ],
+   "surprise": "يعترف أب فلبيني في أرشيف للتراث الشعبي بأنه لا يعرف لماذا تكون الفاكهة مستديرة، ويخمّن أنها تمثل دورة العام.",
+   "why": "لأن العادات الصغيرة تكشف آمال الشعوب الكبيرة في الرزق واجتماع الأسرة.",
+   "takeaway": "جمال الرمز شيء، وحقيقة السبب شيء آخر.",
+   "sources": [
+    {
+     "title": "Arab News (Pakistan) — From round fruits to lucky charms: How Filipinos invite prosperous New Year",
+     "url": "https://www.arabnews.pk/node/2627931"
+    },
+    {
+     "title": "Philstar — LIST: 12 lucky round fruits for New Year",
+     "url": "https://philstar.com/lifestyle/food-and-leisure/2023/12/31/2322596/list-12-lucky-round-fruits-new-year"
+    },
+    {
+     "title": "INQUIRER.net USA — 10 Filipino New Year traditions for luck and prosperity",
+     "url": "https://usa.inquirer.net/162935/10-filipino-traditions-to-bring-luck-and-prosperity-for-the-new-year"
+    },
+    {
+     "title": "USC Digital Folklore Archives — 12 Round Fruits on New Year's Eve",
+     "url": "https://folklore.usc.edu/12-round-fruits-on-new-years-eve/"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية",
+   "article": "tsiolkovsky-deaf-dreamer",
+   "title": "تسيولكوفسكي: معلّم أصمّ في بلدة روسية رسم الطريق إلى الفضاء",
+   "status": "ثابت: حياته (1857–1935) وبحثه سنة 1903؛ مختلف فيه بين المصادر: سنّه عند المرض ومدى فقدان سمعه",
+   "body": [
+    "أصيب كونستانتين تسيولكوفسكي بالحمى القرمزية في التاسعة أو العاشرة، ففقد معظم سمعه، وماتت أمه في الثالثة عشرة، فترك المدرسة.",
+    "في السادسة عشرة سافر إلى موسكو وجعل المكتبات جامعته، ثم صار معلماً للحساب والهندسة، واستقر في بلدة كالوغا منذ 1892.",
+    "وفي 1903 نشر بحثاً عن استكشاف الفضاء بالأجهزة النفاثة تضمن المعادلة التي تحمل اسمه، واقترح لاحقاً الصواريخ متعددة المراحل، ومات في كالوغا في 19 سبتمبر 1935."
+   ],
+   "quote": "«الأرض مهد البشرية، لكن البشرية لا يمكن أن تبقى في المهد إلى الأبد» — عبارة منسوبة إلى تسيولكوفسكي كما ينقلها موقع Space.com",
+   "surprise": "كان سيرغي كوروليوف، قائد البرنامج الفضائي السوفيتي لاحقاً، يعدّ هذا المعلم أستاذه العلمي.",
+   "why": "لأن قصته تذكّرنا بأن الأفكار الكبيرة قد تولد في أماكن صغيرة.",
+   "takeaway": "المكتبة قد تصنع ما تعجز عنه المدرسة.",
+   "sources": [
+    {
+     "title": "RIT Libraries — Deaf People in Astronomy and Rocket Science: Konstantin Tsiolkovsky",
+     "url": "https://infoguides.rit.edu/deafstars/Tsiolkovsky"
+    },
+    {
+     "title": "Space.com — Konstantin Tsiolkovsky: Russian Father of Rocketry",
+     "url": "https://www.space.com/19994-konstantin-tsiolkovsky.html"
+    },
+    {
+     "title": "EBSCO Research Starters — Konstantin Tsiolkovsky",
+     "url": "https://www.ebsco.com/research-starters/history/konstantin-tsiolkovsky"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "article": "avenue-of-the-baobabs",
+   "title": "جادة الباوباب في مدغشقر: «أمهات الغابة» الواقفات وحدهن",
+   "status": "ثابت: موقع الجادة ونوع الأشجار وحمايتها منذ 2007؛ النوع مهدد بالانقراض",
+   "body": [
+    "على الطريق الترابي بين مورونداڤا وبيلون تسيريبيهينا غرب مدغشقر يقف بين 20 و25 شجرة من باوباب غرانديديه، يقارب طول بعضها 30 متراً.",
+    "يسميها أهل البلاد «رينالا» أي «أم الغابة»، وهي بقايا غابة كثيفة قُطعت للزراعة، فبقيت الأشجار وحدها وسط الحقول.",
+    "حصلت الجادة على حماية مؤقتة في يوليو 2007، والنوع مصنف مهدداً بالانقراض، وفي مدغشقر ستة من أنواع الباوباب الثمانية في العالم."
+   ],
+   "surprise": "ثقب جذع الباوباب لا يُخرج ماءً متدفقاً، لأن الشجرة تختزن الماء داخل الخلايا والخشب لا في تجويف.",
+   "why": "لأن المنظر الجميل قد يكون أثراً لخسارة بيئية.",
+   "takeaway": "اقرأ الطبيعة كما تقرأ وثيقة تاريخية.",
+   "sources": [
+    {
+     "title": "Live Science — Avenue of the Baobabs: Madagascar's natural monument with dozens of 'mother of the forest' trees",
+     "url": "https://www.livescience.com/planet-earth/plants/avenue-of-the-baobabs-madagascars-natural-monument-with-dozens-of-mother-of-the-forest-trees"
+    },
+    {
+     "title": "Wikipedia — Avenue of the Baobabs",
+     "url": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs"
+    },
+    {
+     "title": "Wikipedia — Adansonia grandidieri",
+     "url": "https://en.wikipedia.org/wiki/Adansonia_grandidieri"
+    },
+    {
+     "title": "Matador Network — Avenue of the Baobabs conservation",
+     "url": "https://matadornetwork.com/read/avenue-of-the-baobabs-conservation/"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "black-iris-jordan",
+   "title": "ما الزهرة الوطنية للأردن، التي تتفتح في الربيع لأسابيع قليلة في تلال الكرك ومادبا وتبدو بتلاتها كأنها سوداء؟",
+   "options": [
+    "شقائق النعمان",
+    "السوسنة السوداء",
+    "زهرة النرجس",
+    "الأقحوان"
+   ],
+   "answer": 1,
+   "explanation": "الزهرة الوطنية للأردن هي السوسنة السوداء (Iris nigricans)، ولونها أرجواني داكن جداً يبدو أسود. يصل قطر زهرتها إلى 12–15 سم، ونُشر وصفها العلمي سنة 1934. وتصفها المصادر بأنها مهددة بسبب تدمير موائلها وقطفها، وجذورها قريبة من السطح فقطف الزهرة قد يقتلع النبتة.",
+   "sources": [
+    {
+     "title": "Wikipedia — Iris nigricans",
+     "url": "https://en.wikipedia.org/wiki/Iris_nigricans"
+    },
+    {
+     "title": "EcoPeace Middle East — The Iris of Jordan",
+     "url": "https://ecopeaceme.org/2012/08/05/the-iris-of-jordan/"
+    },
+    {
+     "title": "Plants of the World Online (Kew) — Iris nigricans Dinsm.",
+     "url": "https://powo.science.kew.org/taxon/438911-1"
+    },
+    {
+     "title": "Rove.me — Black Iris in Jordan",
+     "url": "https://www.rove.me/to/jordan/black-iris"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "hypatia-of-alexandria",
+   "title": "هيباتيا: فيلسوفة سكندرية كان من تلاميذها أسقف",
+   "status": "ثابت: مكانتها العلمية ومقتلها سنة 415؛ مختلف فيه: تاريخ ميلادها ومسؤولية الأسقف كيرلس؛ أسطورة: صلة موتها باحتراق مكتبة الإسكندرية",
+   "body": [
+    "كانت هيباتيا، ابنة الرياضي ثيون السكندري، تدرّس الرياضيات والفلسفة الأفلاطونية المحدثة علناً في الإسكندرية، ويأتيها طلاب وثنيون ومسيحيون.",
+    "ومن تلاميذها سينيسيوس القوريني الذي صار أسقفاً لبطلمية، ووصلتنا رسائله يسألها فيها عن جهاز لقياس كثافة السوائل وعن الأسطرلاب.",
+    "وفي مارس 415 قتلها حشد في ظل صراع سياسي بين الوالي أوريستيس والأسقف كيرلس، ولم يصلنا أي من مؤلفاتها."
+   ],
+   "surprise": "حتى المؤرخ يوحنا النقيوسي، الذي كتب عنها بعدائية واتهمها بالسحر، لم ينكر مكانتها الفكرية.",
+   "why": "لأن التمييز بين الحقيقة والأسطورة أول ما ندين به لضحايا التاريخ.",
+   "takeaway": "الرموز التاريخية تستحق أن نعرفها كما كانت، لا كما نريدها.",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — Hypatia of Alexandria",
+     "url": "https://www.worldhistory.org/Hypatia_of_Alexandria/"
+    },
+    {
+     "title": "World History Encyclopedia (Michael Lambrou) — Theon of Alexandria and Hypatia",
+     "url": "https://www.worldhistory.org/article/309/theon-of-alexandria-and-hypatia/"
+    },
+    {
+     "title": "EBSCO Research Starters — Hypatia",
+     "url": "https://ebsco.com/research-starters/biography/hypatia"
+    },
+    {
+     "title": "EBSCO Research Starters — Mathematician and Philosopher Hypatia Is Killed in Alexandria",
+     "url": "https://www.ebsco.com/research-starters/history/mathematician-and-philosopher-hypatia-killed-alexandria"
+    }
+   ]
+  }
+ ]
+}

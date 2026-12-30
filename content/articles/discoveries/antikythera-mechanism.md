@@ -4,9 +4,9 @@ title: آلة أنتيكيثيرا — حاسوب فلكي إغريقي من ق�
 category: discoveries
 subcategory: inventions
 keywords: [آلة أنتيكيثيرا, أنتيكيثيرا, حاسوب تناظري, التروس, الكسوف, دورة ساروس, دورة ميتون, Antikythera mechanism, analogue computer]
-related: [eratosthenes-earth-circumference, al-jazari-mechanical-devices, shackleton-endurance]
+related: [eratosthenes-earth-circumference, al-jazari-mechanical-devices, shackleton-endurance, zhang-heng-seismoscope]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "صندوق برونزي من التروس انتُشل من حطام سفينة غارقة قرب جزيرة أنتيكيثيرا اليونانية عام 1901، كان يحسب مواقع الشمس والقمر ويتنبأ بالكسوف، ويوصف بأنه أقدم حاسوب تناظري معروف."

@@ -4,9 +4,9 @@ title: "«تبسُّمُك في وجه أخيك لك صدقة»: الصدقة ا
 category: religion
 subcategory: hadith
 keywords: [تبسمك في وجه أخيك, الابتسامة, الصدقة, أبو ذر الغفاري, سنن الترمذي, طلاقة الوجه, المعروف, smile charity hadith, Tirmidhi 1956]
-related: [hadith-la-tahqiranna-min-al-maruf, hadith-kull-sulama-sadaqa, abu-dharr-al-ghifari, hadith-ma-naqasat-sadaqa, hadith-min-husn-islam-al-mar, hadith-al-rahimun-yarhamuhum-al-rahman]
+related: [hadith-la-tahqiranna-min-al-maruf, hadith-kull-sulama-sadaqa, abu-dharr-al-ghifari, hadith-ma-naqasat-sadaqa, hadith-min-husn-islam-al-mar, hadith-al-rahimun-yarhamuhum-al-rahman, hadith-kull-maruf-sadaqa]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2026-12-30
 reliability: established
 language: ar
 summary: "حديث رواه أبو ذر الغفاري رضي الله عنه، أخرجه الترمذي (1956) وقال: حسن غريب، وصححه الألباني. يعدّ الابتسامة في وجه الأخ وإرشاد الضال وإماطة الأذى عن الطريق صدقات، فيبيّن أن الصدقة لا تقتصر على المال."
