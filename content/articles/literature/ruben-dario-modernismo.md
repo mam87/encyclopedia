@@ -4,9 +4,9 @@ title: روبين داريو — شاعر نيكاراغوا الذي جدّد �
 category: literature
 subcategory: world-literature
 keywords: [روبين داريو, نيكاراغوا, الحداثة الإسبانية الأمريكية, أزرق, نثر دنيوي, أناشيد الحياة والأمل, تشيلي, لا ناسيون, Rubén Darío, Modernismo, Azul, Prosas profanas, Cantos de vida y esperanza]
-related: [sor-juana-ines-de-la-cruz, rabindranath-tagore, ahmed-shawqi-prince-of-poets, gabriela-mistral]
+related: [sor-juana-ines-de-la-cruz, rabindranath-tagore, ahmed-shawqi-prince-of-poets, gabriela-mistral, machado-de-assis]
 published: 2026-12-22
-reviewed: 2026-12-24
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: روبين داريو (1867–1916) شاعر من نيكاراغوا يُلقَّب بأبي «المودرنيسمو»، حركة التجديد في الأدب المكتوب بالإسبانية. نشر كتابه «أزرق» في تشيلي سنة 1888، فكان بداية تحول في الشعر الإسباني على ضفتي الأطلسي.

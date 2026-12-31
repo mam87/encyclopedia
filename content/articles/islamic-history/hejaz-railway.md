@@ -4,9 +4,9 @@ title: سكة حديد الحجاز — قطار الحجيج من دمشق إل
 category: islamic-history
 subcategory: ottoman
 keywords: [سكة حديد الحجاز, عبد الحميد الثاني, المدينة المنورة, دمشق, معان, الثورة العربية الكبرى, Hejaz Railway, Hijaz Railroad, Meissner]
-related: [wadi-rum, silk-road, ibn-battuta, fall-of-constantinople-1453, yarmouk-river]
+related: [wadi-rum, silk-road, ibn-battuta, fall-of-constantinople-1453, yarmouk-river, qasr-al-qatraneh]
 published: 2026-12-15
-reviewed: 2026-12-28
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "سكة حديد عثمانية بُنيت بين 1900 و1908 في عهد السلطان عبد الحميد الثاني، وامتدت نحو 1300 كم من دمشق إلى المدينة المنورة عبر شرق الأردن. موّلها جزئياً تبرعات المسلمين حول العالم، واختصرت رحلة الحج من أسابيع إلى أيام، ثم صارت هدفاً لهجمات الثورة العربية الكبرى."

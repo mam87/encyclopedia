@@ -4,9 +4,9 @@ title: معركة الزلاقة 1086 — يوم عبر المرابطون ال�
 category: islamic-history
 subcategory: andalus
 keywords: [الزلاقة, معركة الزلاقة, يوسف بن تاشفين, المرابطون, المعتمد بن عباد, ألفونسو السادس, سقوط طليطلة, ملوك الطوائف, بطليوس, أغمات, Battle of Sagrajas, Zallaqa, Almoravids, Alfonso VI]
-related: [madinat-al-zahra, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm, battle-of-hattin, battle-of-ain-jalut, ziryab-andalus-music]
+related: [madinat-al-zahra, ibn-zaydun-wallada, tawq-al-hamama-ibn-hazm, battle-of-hattin, battle-of-ain-jalut, ziryab-andalus-music, battle-of-tours-732]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-31
 reliability: mixed
 language: ar
 summary: في 23 أكتوبر 1086 هزم جيش المرابطين بقيادة يوسف بن تاشفين ومعه ملوك الطوائف جيشَ ألفونسو السادس قرب بطليوس، بعد عام من سقوط طليطلة. أوقفت المعركة الزحف القشتالي مؤقتاً، لكنها مهّدت أيضاً لنهاية ملوك الطوائف أنفسهم.

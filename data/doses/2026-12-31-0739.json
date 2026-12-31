@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-31",
+ "time": "07:39",
+ "edition": "طبعة الصباح",
+ "number": 58,
+ "title": "برونز بنين، وبلاط الشهداء، وجزيرة في آخر الدنيا",
+ "intro": "في طبعة الصباح من آخر يوم في السنة، نقف أمام برونزيات بنين وسؤال ملكيتها، ونعود إلى بلاط الشهداء بين تور وبواتييه، ونتأمل حديث «خيركم خيركم لأهله»، ونحسب باي مع آريابهاتا، ونقرأ سيرة ماشادو دي أسيس، ونقفز فوق نار نوروز، ونفرّق بين غوديفا الحقيقية وأسطورتها، ونبحر إلى تريستان دا كونيا، ونتوقف في قلعة على طريق الحج الشامي، ثم نسمع طقطقة الروبيان المسدس.",
+ "accessed": "2026-12-31",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "benin-bronzes",
+   "title": "برونزيات بنين: فن ملكي أفريقي نُهب في حملة 1897",
+   "status": "ثابت: صنعها نقابات بلاط بنين ونهبها البريطانيون سنة 1897؛ مختلف فيه: عدد القطع المنهوبة",
+   "body": [
+    "في مدينة بنين، جنوب نيجيريا الحالية، رعى ملوك يحملون لقب «الأوبا» نقابات حرفية صبّت آلاف الألواح والرؤوس من النحاس الأصفر والبرونز بطريقة الشمع المفقود.",
+    "كانت الألواح تزين أعمدة القصر وتسجل حياة البلاط وحملاته، ويرجح المتحف البريطاني أن معظم الألواح المنهوبة تعود إلى ما بين 1500 ومنتصف القرن السابع عشر.",
+    "وفي فبراير 1897 اقتحمت قوة بريطانية المدينة ونفت الأوبا أوفونرامون، وأخذت آلاف القطع. ويرعى المتحف البريطاني اليوم أكثر من 900 قطعة منها، بينما بدأت دول ومتاحف منذ 2021 إعادة بعضها إلى نيجيريا."
+   ],
+   "surprise": "بعض النحاس الذي صُبّت منه هذه التحف جاء من أساور «المانيلا» التي كانت تُستعمل عملة في التجارة مع البرتغاليين.",
+   "why": "لأن قصة البرونزيات تطرح سؤالاً يخصنا أيضاً: لمن يعود التراث المنقول من بلاده؟",
+   "takeaway": "الفن ذاكرة شعب، واسترجاعه جزء من استرجاع الكرامة.",
+   "sources": [
+    {
+     "title": "British Museum — Benin Bronzes (Contested objects from the collection)",
+     "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    },
+    {
+     "title": "Smithsonian National Museum of African Art — Benin Bronzes: Ambassadors of the Oba",
+     "url": "https://africa.si.edu/exhibitions/benin-bronzes-ambassadors-oba"
+    },
+    {
+     "title": "Al Jazeera — What are the Benin Bronzes, and why are they so controversial?",
+     "url": "https://www.aljazeera.com/news/2021/4/16/what-are-the-benin-bronzes"
+    },
+    {
+     "title": "Wikipedia — Benin Bronzes",
+     "url": "https://en.wikipedia.org/wiki/Benin_Bronzes"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "battle-of-tours-732",
+   "title": "بلاط الشهداء 732: المعركة التي يختلف المؤرخون في معناها",
+   "status": "ثابت: وقوع المعركة في أكتوبر 732 ومقتل الغافقي؛ مختلف فيه: أعداد الجيشين وأهمية المعركة",
+   "body": [
+    "في سنة 732 قاد والي الأندلس عبد الرحمن الغافقي حملة عبر البرانس، فهزم أودو دوق آكيتين عند بوردو، ففرّ أودو يستنجد بشارل مارتل زعيم الفرنجة.",
+    "تواجه الجيشان بين تور وبواتييه ستة أيام أو سبعة، ثم اشتبكا. وانتشرت إشاعة بأن الفرنجة ينهبون معسكر المسلمين، فاختل الصف وقُتل الغافقي وهو يحاول جمع جنوده.",
+    "وفي الليل انسحب الجيش الأموي. ورأى المؤرخ غيبون أن المعركة أنقذت أوروبا، بينما يرى مؤرخون لاحقون أن الصراعات الداخلية وثورة البربر أهم في وقف الزحف."
+   ],
+   "surprise": "تخيّل غيبون أن هزيمة شارل لو وقعت لربما دُرّس الإسلام في أكسفورد، وهذه الجملة الخيالية هي التي صنعت شهرة المعركة في الغرب.",
+   "why": "لأن الحدث الواحد قد يُروى بمعانٍ متناقضة بحسب من يرويه.",
+   "takeaway": "اسأل دائماً: ماذا حدث فعلاً؟ وماذا أضاف الرواة؟",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — The Legacy of Charles Martel & the Battle of Tours",
+     "url": "https://www.worldhistory.org/article/1809/the-legacy-of-charles-martel--the-battle-of-tours/"
+    },
+    {
+     "title": "EBSCO Research Starters — Battle of Tours",
+     "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-tours"
+    },
+    {
+     "title": "Wikipedia — Abd al-Rahman ibn Abd Allah al-Ghafiqi",
+     "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_ibn_Abd_Allah_al-Ghafiqi"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "hadith-khayrukum-li-ahlihi",
+   "title": "«خيركم خيركم لأهله، وأنا خيركم لأهلي»",
+   "status": "حديث صحيح: رواه الترمذي (3895) وقال: حسن صحيح، والدارمي (2260) وابن حبان (4177)",
+   "body": [
+    "روت عائشة رضي الله عنها أن النبي ﷺ قال: «خيركم خيركم لأهله، وأنا خيركم لأهلي، وإذا مات صاحبكم فدعوه».",
+    "صححه شعيب الأرناؤوط، وقال الألباني: إسناده صحيح، وقال الوادعي: صحيح على شرط الشيخين، كما تنقل الدرر السنية.",
+    "وفي الشرح أن الأهل هم العيال وذوو الرحم، وأنهم أحق الناس بحسن خلق الإنسان لقربهم منه. وفسّر أبو حاتم «فدعوه» بأن معناها: لا تذكروه إلا بخير."
+   ],
+   "quote": "«خيركم خيركم لأهله، وأنا خيركم لأهلي» — رواه الترمذي (3895)",
+   "surprise": "الحديث يجعل البيت، حيث لا جمهور ولا مجاملة، هو الميزان الحقيقي للأخلاق.",
+   "why": "لأن أخلاق الإنسان مع أقرب الناس إليه أصدق شاهد عليه.",
+   "takeaway": "ابدأ الإحسان من بيتك.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: خيركم خيركم لأهله (تخريج المسند لشعيب الأرناؤوط)",
+     "url": "https://dorar.net/h/OsKIPOmL?osoul=1"
+    },
+    {
+     "title": "الدرر السنية — شرح حديث خيركم خيركم لأهله",
+     "url": "https://dorar.net/hadith/sharh/215298"
+    },
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: هداية الرواة للألباني",
+     "url": "https://dorar.net/h/jqLKPODr"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي",
+   "article": "aryabhata",
+   "title": "آريابهاتا: الأرض تدور، وباي = 3.1416، قبل 15 قرناً",
+   "status": "ثابت: كتاب آريابهاتيا وقيمة باي والقول بدوران الأرض؛ مختلف فيه: مسقط رأسه",
+   "body": [
+    "ذكر آريابهاتا في كتابه أنه كان في الثالثة والعشرين حين مضت 3600 سنة من عصر كالي يوغا، أي سنة 499م، فيكون مولده نحو 476م.",
+    "في كتابه «آريابهاتيا» (121 بيتاً) قرّب قيمة باي إلى 62832 ÷ 20000 = 3.1416، وقال إن الأرض تدور حول محورها، وشبّه حركة النجوم الظاهرة بالشاطئ الذي يراه راكب القارب يتحرك إلى الوراء.",
+    "وفسّر الخسوف بدخول القمر في ظل الأرض، وتُرجم عمله إلى العربية نحو سنة 800 باسم «زيج الأرجبهر»."
+   ],
+   "surprise": "كلمته «جيا» صارت عند العرب «جيب»، ثم ترجمها جيرارد الكريموني إلى «sinus» اللاتينية، ومنها جاءت كلمة sine.",
+   "why": "لأن العلم سلسلة متصلة بين الهند وبغداد وأوروبا.",
+   "takeaway": "الفكرة الصحيحة قد تسبق عصرها بقرون.",
+   "sources": [
+    {
+     "title": "Wikipedia — Aryabhata",
+     "url": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+     "title": "Wikipedia — Aryabhatiya",
+     "url": "https://en.wikipedia.org/wiki/Aryabhatiya"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية",
+   "article": "machado-de-assis",
+   "title": "ماشادو دي أسيس: حفيد معتوقين صار أعظم كتّاب البرازيل",
+   "status": "ثابت: نسبه ومؤلفاته ورئاسته للأكاديمية البرازيلية للآداب",
+   "body": [
+    "وُلد ماشادو دي أسيس في 21 يونيو 1839 في ريو دي جانيرو لأب دهّان خلاسي جدّاه من المعتوقين، وأم برتغالية من جزر الأزور، وفقد أمه في العاشرة.",
+    "لم يدخل مدرسة ثانوية، وعلّم نفسه بالقراءة، وعمل في المطابع ثم في الصحافة، ثم موظفاً حكومياً أكثر من ثلاثين عاماً.",
+    "كتب «مذكرات براس كوباس بعد الموت» (1881) و«دوم كاسمورو» (1899)، وصار سنة 1897 أول رئيس للأكاديمية البرازيلية للآداب، وتوفي سنة 1908."
+   ],
+   "surprise": "ما زال القراء منذ أكثر من قرن يتجادلون: هل خانت كابيتو زوجها في «دوم كاسمورو»، أم أن الراوي الغيور لا يُوثق به؟",
+   "why": "لأن سيرته دليل على أن الموهبة مع الإصرار تتجاوز الفقر واللون والمرض.",
+   "takeaway": "اقرأ بحذر، واسأل دائماً: من يروي القصة؟",
+   "sources": [
+    {
+     "title": "Brown University Library (Brasiliana) — More on Machado de Assis",
+     "url": "https://library.brown.edu/create/brasiliana/more-machado/"
+    },
+    {
+     "title": "EBSCO Research Starters — Joaquim Maria Machado de Assis",
+     "url": "https://www.ebsco.com/research-starters/history/joaquim-maria-machado-de-assis"
+    },
+    {
+     "title": "BlackPast — Machado de Assis, Joaquim Maria (1839-1908)",
+     "url": "https://blackpast.org/gah/machado-de-assis-joaquim-maria-1839-1908"
+    },
+    {
+     "title": "Literary Hub — On Joaquim Maria Machado de Assis's Rise to the Top of Brazilian Literature",
+     "url": "https://lithub.com/on-joaquim-maria-machado-de-assiss-rise-to-the-top-of-brazilian-literature"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة طريفة لشعب",
+   "article": "nowruz-persian-new-year",
+   "title": "نوروز: قفز فوق النار ومائدة من سبع سينات",
+   "status": "ثابت: عيد عمره أكثر من ثلاثة آلاف عام، أدرجته اليونسكو سنة 2009",
+   "body": [
+    "نوروز، أي «اليوم الجديد»، رأس السنة عند أكثر من 300 مليون إنسان في إيران وآسيا الوسطى والقوقاز وغيرها، ويقع في يوم الاعتدال الربيعي نحو 21 مارس.",
+    "في ليلة آخر أربعاء من السنة يقفز الإيرانيون فوق النار مرددين أهزوجة معناها: أعطني لونك الأحمر وخذ مني صفرتي العليلة.",
+    "وفي البيت توضع مائدة «هفت سين» بسبعة أشياء تبدأ بحرف السين، مثل براعم القمح والثوم والتفاح والسماق والخل، ومعها سمكة ذهبية رمزاً للحياة الجديدة."
+   ],
+   "surprise": "تقليد مائدة هفت سين بشكله المعروف لم يترسخ إلا في القرن الماضي، مع أن العيد نفسه أقدم بآلاف السنين.",
+   "why": "لأن الزمن نفسه تقسيم ثقافي، ولكل شعب لحظة يبدأ فيها من جديد.",
+   "takeaway": "البدايات الجديدة لا تنتظر الأول من يناير.",
+   "sources": [
+    {
+     "title": "United Nations — International Day of Nowruz",
+     "url": "https://www.un.org/en/observances/international-nowruz-day"
+    },
+    {
+     "title": "National Geographic — Nowruz: the ancient festival celebrating springtime and the new year",
+     "url": "https://www.nationalgeographic.com/history/article/nowruz-ancient-festival-celebration-springtime-new-year"
+    },
+    {
+     "title": "USIP Iran Primer — Nowruz: Traditions for Persian New Year",
+     "url": "https://iranprimer.usip.org/node/1376"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "حكاية تراثية",
+   "article": "lady-godiva-legend",
+   "title": "الليدي غوديفا: نبيلة حقيقية وركوب أسطوري",
+   "status": "ثابت: وجود غوديفا زوجة ليوفريك؛ أسطورة: ركوبها عارية في كوفنتري",
+   "body": [
+    "تقول الحكاية إن غوديفا طلبت من زوجها ليوفريك تخفيف الضرائب عن أهل كوفنتري، فاشترط أن تركب حصانها عارية في السوق، فركبت يسترها شعرها الطويل.",
+    "غوديفا امرأة حقيقية من القرن الحادي عشر، كانت من كبار ملاك الأراضي وراعية للأديرة، وتوفيت بين 1066 و1086.",
+    "لكن أقدم رواية للحكاية جاءت عند الراهب روجر أوف وندوفر الذي توفي سنة 1237، ولم يظهر اسم «بيبينغ توم» المتلصص إلا سنة 1773."
+   ],
+   "surprise": "عبارة «Peeping Tom» التي تعني المتلصص في الإنجليزية خرجت من إضافة متأخرة إلى هذه الأسطورة.",
+   "why": "لأن الحكاية الجميلة لا تساوي شهادة معاصرة.",
+   "takeaway": "اسأل عن تاريخ المصدر قبل تصديق الخبر.",
+   "sources": [
+    {
+     "title": "British History Online (Victoria County History, Warwickshire vol. 8) — The City of Coventry: The legend of Lady Godiva",
+     "url": "https://www.british-history.ac.uk/vch/warks/vol8/pp242-247"
+    },
+    {
+     "title": "History.com — Who Was Lady Godiva?",
+     "url": "https://www.history.com/articles/who-was-lady-godiva"
+    },
+    {
+     "title": "Harvard Magazine — Lady Godiva: The Naked Truth",
+     "url": "https://www.harvardmagazine.com/2003/07/lady-godiva-the-naked-tr-html?page=all"
+    },
+    {
+     "title": "Wikipedia — Lady Godiva",
+     "url": "https://en.wikipedia.org/wiki/Lady_Godiva"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية",
+   "article": "tristan-da-cunha",
+   "title": "تريستان دا كونيا: الجزيرة المأهولة الأبعد في العالم",
+   "status": "ثابت: موقعها وإجلاء سكانها سنة 1961",
+   "body": [
+    "تقع تريستان دا كونيا في جنوب الأطلسي، على بعد نحو 2816 كيلومتراً من جنوب أفريقيا، ويسكنها نحو 250 شخصاً في قرية واحدة اسمها «إدنبرة البحار السبعة».",
+    "رآها البحار البرتغالي تريستاو دا كونيا سنة 1506، وضمتها بريطانيا سنة 1816، وبقي فيها العريف ويليام غلاس ورفاقه فصاروا أسلاف كثير من سكانها.",
+    "وفي أكتوبر 1961 ثار بركانها، فأُجلي 264 من السكان إلى بريطانيا، وعاد معظمهم سنة 1963."
+   ],
+   "surprise": "رغم حياة المدينة المريحة في بريطانيا، اختار معظم السكان العودة إلى جزيرتهم النائية.",
+   "why": "لأن علاقة الإنسان بأرضه أعمق من حساب المصالح.",
+   "takeaway": "الوطن قد يكون صخرة في وسط المحيط.",
+   "sources": [
+    {
+     "title": "NASA Earth Observatory — Remote Tristan da Cunha",
+     "url": "https://science.nasa.gov/earth/earth-observatory/remote-tristan-da-cunha-152936/"
+    },
+    {
+     "title": "Library of Congress (Worlds Revealed blog) — Extremities of the Earth: The Most Remote Inhabited Island",
+     "url": "https://blogs.loc.gov/maps/2017/12/extremities-of-the-earth-the-most-remote-inhabited-island/"
+    },
+    {
+     "title": "British Geological Survey — Volcanism on Tristan da Cunha",
+     "url": "https://www.bgs.ac.uk/geology-projects/volcanoes/volcanism-on-tristan-da-cunha/"
+    },
+    {
+     "title": "History Today — The Evacuation of Tristan da Cunha",
+     "url": "https://www.historytoday.com/archive/evacuation-tristan-da-cunha"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "اختبر معرفتك",
+   "article": "qasr-al-qatraneh",
+   "title": "على الطريق الصحراوي جنوب عمّان تقف قلعة كانت محطة ماء وحماية لقوافل الحج الشامي، ويُنسب بناؤها عادة إلى عهد السلطان سليمان القانوني سنة 1531. ما اسمها؟",
+   "options": [
+    "قلعة الشوبك",
+    "قلعة القطرانة",
+    "قصير عمرة",
+    "قلعة عجلون"
+   ],
+   "answer": 1,
+   "explanation": "هي قلعة القطرانة في محافظة الكرك، على بعد نحو 90 كيلومتراً جنوب عمّان. يُنسب بناؤها عادة إلى سنة 1531، مع أدلة على منشأة أقدم ربما مملوكية. وكانت ملحقة ببركة مساحتها نحو 70 × 70 متراً، أكبر بكثير من القلعة نفسها، ورممتها دائرة الآثار العامة في سبعينيات القرن العشرين.",
+   "sources": [
+    {
+     "title": "Wikipedia — Qasr al-Qatraneh",
+     "url": "https://en.wikipedia.org/wiki/Qasr_al-Qatraneh"
+    },
+    {
+     "title": "Ancient History Sites — Qatrana Castle: A Pilgrims' Khan on Jordan's Syrian Route",
+     "url": "https://www.ancient-history-sites.com/sites/qatrana-castle/"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "snapping-shrimp-cavitation",
+   "title": "الروبيان المسدس: يصطاد بفقاعة تومض ضوءاً",
+   "status": "ثابت: الصوت والضوء من انهيار فقاعة التكهف؛ تقديري: حرارة الفقاعة",
+   "body": [
+    "يغلق الروبيان الطقطاق مخلبه بسرعة كبيرة فتندفع نفثة ماء تتكون فيها فقاعة تكهف.",
+    "وبيّن فيزيائيون من هولندا وألمانيا أن الطقطقة القوية تأتي من انهيار الفقاعة لا من اصطدام شقي المخلب، ويستعملها الروبيان لصعق فرائسه وقتال منافسيه.",
+    "وفي سنة 2001 نشر الفريق في مجلة Nature قياسات لومضة ضوء خافتة تصدر عند الانهيار، وسموا الظاهرة مازحين «تلألؤ الروبيان»."
+   ],
+   "surprise": "عنونت مجلة Science News خبرها بأن الروبيان «ينفث فقاعات بحرارة الشمس»، والمقصود حرارة تقديرية في حيز صغير ولزمن قصير جداً.",
+   "why": "لأن الطبيعة سبقت البشر إلى استغلال قوانين فيزيائية معقدة.",
+   "takeaway": "ما يبدو بديهياً قد يصححه تجربة واحدة.",
+   "sources": [
+    {
+     "title": "Science News — Shrimps spew bubbles as hot as the sun (Peter Weiss, 2001)",
+     "url": "https://www.sciencenews.org/article/shrimps-spew-bubbles-hot-sun"
+    },
+    {
+     "title": "arXiv — On the sound of snapping shrimp (Versluis, Schmitz, von der Heydt, Lohse, 2007)",
+     "url": "https://arxiv.org/pdf/0712.2257"
+    }
+   ]
+  }
+ ]
+}

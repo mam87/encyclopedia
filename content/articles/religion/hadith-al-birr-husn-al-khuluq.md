@@ -4,9 +4,9 @@ title: "«البر حسن الخلق»: حديث النواس بن سمعان ع
 category: religion
 subcategory: hadith
 keywords: [البر حسن الخلق, الإثم ما حاك في صدرك, النواس بن سمعان, صحيح مسلم 2553, حسن الخلق, البر والإثم, hadith, righteousness, good character]
-related: [hadith-da-ma-yaribuk, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab, hadith-al-halal-bayyin]
+related: [hadith-da-ma-yaribuk, hadith-ittaqi-allah-haythuma-kunt, hadith-la-taghdab, hadith-al-halal-bayyin, hadith-khayrukum-li-ahlihi]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "حديث صحيح أخرجه مسلم في صحيحه (2553) عن النواس بن سمعان رضي الله عنه، سأل فيه النبي ﷺ عن البر والإثم، فجعل البر حسن الخلق، والإثم ما تردد في الصدر وكره صاحبه أن يطلع عليه الناس. ويقيّد الشرّاح معياره القلبي بأصحاب الفطرة السليمة وبالأمور المشتبهة."

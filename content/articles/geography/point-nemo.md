@@ -4,9 +4,9 @@ title: "نقطة نيمو: أبعد بقعة عن اليابسة ومقبرة ا
 category: geography
 subcategory: oceans-rivers
 keywords: [نقطة نيمو, قطب المحيط الذي يتعذر بلوغه, المحيط الهادئ, مقبرة المركبات الفضائية, محطة مير, محطة الفضاء الدولية, هرفوي لوكاتيلا, Point Nemo, oceanic pole of inaccessibility, spacecraft cemetery]
-related: [challenger-deep-mariana-trench, voyager-1, rongorongo-easter-island, samoa-skips-a-day-2011, kessler-syndrome-space-debris]
+related: [challenger-deep-mariana-trench, voyager-1, rongorongo-easter-island, samoa-skips-a-day-2011, kessler-syndrome-space-debris, tristan-da-cunha]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "في جنوب المحيط الهادئ نقطة تبعد نحو 2,688 كيلومتراً عن أقرب يابسة، حسبها المهندس هرفوي لوكاتيلا سنة 1992 وسماها باسم القبطان نيمو. وحولها تُسقط وكالات الفضاء مركباتها المنتهية، وقد يكون رواد محطة الفضاء أقرب البشر إليها."
