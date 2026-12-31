@@ -4,9 +4,9 @@ title: "سيدات برشلونة: ستة نهائيات أوروبية متتا
 category: sports
 subcategory: barcelona
 keywords: [برشلونة للسيدات, أليكسيا بوتياس, أيتانا بونماتي, إيفا بايور, دوري أبطال أوروبا للسيدات, Barça Femení, Alexia Putellas]
-related: [dick-kerr-ladies-fa-ban-1921, barcelona-titles-and-legends, barcelona-mes-que-un-club]
+related: [dick-kerr-ladies-fa-ban-1921, barcelona-titles-and-legends, barcelona-mes-que-un-club, globe-soccer-awards-2026-barcelona]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "خسر فريق سيدات برشلونة نهائيه الأوروبي الأول 4–1 سنة 2019، ثم بلغ ستة نهائيات متتالية وفاز بأربعة، آخرها 4–0 في مايو 2026."

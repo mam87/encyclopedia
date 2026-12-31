@@ -4,9 +4,9 @@ title: وادي فينان — مناجم النحاس الأقدم في الأ�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [وادي فينان, فينان, خربة النحاس, خربة فينان, فينون, النحاس, الخبث, أدوم, مناجم الملك سليمان, نلسون غلوك, توماس ليفي, محمد النجار, يوسابيوس القيصري, سلوانس أسقف غزة, WF16, Wadi Faynan, Feinan, Khirbat en-Nahas, Phaeno, Punon, Edom, Thomas Levy, Nelson Glueck]
-related: [dana-biosphere-reserve, petra-nabataean-capital, mesha-stele, beidha-neolithic-village]
+related: [dana-biosphere-reserve, petra-nabataean-capital, mesha-stele, beidha-neolithic-village, teleilat-ghassul]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2026-12-31
 reliability: mixed
 language: ar
 summary: في وادي فينان جنوب الأردن تراكمت آلاف السنين من تعدين النحاس وصهره، من العصر الحجري الحديث إلى العصر الروماني. وتشير تأريخات الكربون المشع في «خربة النحاس» إلى إنتاج واسع في القرنين العاشر والتاسع قبل الميلاد، أما ربطه بمملكة أدوم أو «مناجم سليمان» فما زال محل خلاف بين العلماء.

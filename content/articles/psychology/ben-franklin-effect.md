@@ -4,7 +4,7 @@ title: "تأثير بنجامين فرانكلين: لماذا نحب من أس�
 category: psychology
 subcategory: biases
 keywords: [تأثير بنجامين فرانكلين, طلب المعروف, التنافر المعرفي, تبرير الذات, جيكر ولاندي 1969, علم النفس الاجتماعي, Ben Franklin effect, favor request, cognitive dissonance, Jecker and Landy]
-related: [pygmalion-effect-rosenthal, hawthorne-effect, asch-conformity-experiments, dunning-kruger-effect, zeigarnik-effect]
+related: [pygmalion-effect-rosenthal, hawthorne-effect, asch-conformity-experiments, dunning-kruger-effect, zeigarnik-effect, ikea-effect]
 published: 2026-12-31
 reviewed: 2026-12-31
 reliability: mixed

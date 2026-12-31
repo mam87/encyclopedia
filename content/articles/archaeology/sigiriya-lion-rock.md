@@ -4,9 +4,9 @@ title: "سيغيريا: صخرة الأسد التي بنى عليها ملك ق
 category: archaeology
 subcategory: sites
 keywords: [سيغيريا, صخرة الأسد, كاشيابا الأول, داتوسينا, سريلانكا, جولافامسا, لوحات سيغيريا, كتابات سيغيريا, Sigiriya, Kassapa I, Lion Rock, Culavamsa]
-related: [mohenjo-daro, derinkuyu-underground-city, gobekli-tepe, petra-nabataean-capital]
+related: [mohenjo-daro, derinkuyu-underground-city, gobekli-tepe, petra-nabataean-capital, angkor-wat]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2026-12-31
 reliability: mixed
 language: ar
 summary: "على قمة صخرة من الغرانيت ترتفع نحو 180 متراً في وسط سريلانكا بنى الملك كاشيابا الأول عاصمته في القرن الخامس الميلادي، بعد أن قتل أباه بحسب حوليات الجولافامسا. أدرجتها اليونسكو في التراث العالمي سنة 1982."

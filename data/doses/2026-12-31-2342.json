@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-31",
+ "time": "23:42",
+ "edition": "طبعة المساء",
+ "number": 60,
+ "title": "معبد فيشنو، وملكة تدمر، وبرتقال بانش",
+ "intro": "في طبعة المساء الأخيرة من 2026، نزور أنغكور وات، ونتتبع زنوبيا من تدمر إلى الفرات، ونجلس مع خباب بن الأرت في ظل الكعبة، ونزن الهواء مع لافوازييه، ونقرأ «الأبيات البسيطة» لخوسيه مارتي، ونلتقط برتقال كرنفال بانش، ونغرس الأشجار مع وانغاري ماثاي، ونبحر إلى «جزر الخراب»، ونختبر معرفتنا بتليلات الغسول، ثم نكتشف لماذا نحب ما صنعناه بأيدينا.",
+ "accessed": "2026-12-31",
+ "sections": [
+  {
+   "type": "culture",
+   "label": "معلومة ثقافية مدهشة",
+   "article": "angkor-wat",
+   "title": "أنغكور وات: معبد فيشنو الذي صار بوذياً ولم يضِع قط",
+   "status": "ثابت: البناء في عهد سورياورمان الثاني (1113–نحو 1150م) والتكريس لفيشنو؛ مختلف فيه: وظيفته الجنائزية واسمه الأصلي",
+   "body": [
+    "بنى ملك الخمير سورياورمان الثاني أنغكور وات في القرن الثاني عشر معبداً للإله فيشنو، على مساحة نحو 162 هكتاراً يحيط بها خندق عرضه نحو 200 متر.",
+    "أبراجه الخمسة تمثل قمم جبل ميرو، وتمتد نقوشه أكثر من 600 متر، وأشهرها مشهد خض بحر اللبن.",
+    "وفي القرن الرابع عشر صار معبداً بوذياً دون أن تُزال تماثيله الهندوسية، وهو اليوم مرسوم على علم كمبوديا."
+   ],
+   "surprise": "لم يكتشفه هنري موهو: زاره راهب برتغالي سنة 1586، وترك فيه زوار يابانيون كتابات مؤرخة بين 1612 و1632.",
+   "why": "لأنه يبيّن كيف يحمل المكان الواحد طبقات من الإيمان دون أن تمحو إحداها الأخرى.",
+   "takeaway": "«الاكتشاف» أحياناً اكتشاف لعين الغريب فقط.",
+   "sources": [
+    {
+     "title": "World History Encyclopedia — Angkor Wat",
+     "url": "https://www.worldhistory.org/Angkor_Wat/"
+    },
+    {
+     "title": "National Geographic — Angkor Wat, the world's biggest religious complex, is sacred to two faiths",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths"
+    },
+    {
+     "title": "Smarthistory — A temple with a lost name",
+     "url": "https://smarthistory.org/?p=19622"
+    }
+   ]
+  },
+  {
+   "type": "history",
+   "label": "قصة تاريخية حقيقية",
+   "article": "zenobia-queen-of-palmyra",
+   "title": "زنوبيا ملكة تدمر: الوصية التي تحدّت روما",
+   "status": "ثابت: الوصاية بعد 267م والسيطرة على مصر 270م والهزيمة 272م؛ روايات متعارضة: مصيرها بعد الأسر ونسبها إلى كليوباترا",
+   "body": [
+    "بعد اغتيال أذينة سنة 267م حكمت زنوبيا تدمر باسم ابنها الطفل وهب اللات.",
+    "وبحلول مارس 270م صارت تدمر تحكم مصر كلها ومعظم الأناضول، ثم ظهر ابنها على العملات بلقب «أغسطس»، إعلاناً للقطيعة مع روما.",
+    "هزمها أورليان سنة 272م في إيماي وأنطاكية وحمص، فخرجت على جمل تطلب عون الفرس، فأُسرت عند الفرات."
+   ],
+   "surprise": "تكاد معرفتنا بها تعتمد على كتاب روماني واحد هو «تاريخ الأباطرة»، وهو مصدر يصفه المؤرخون بأنه غير موثوق.",
+   "why": "لأنها جزء من تاريخ بلاد الشام، ودرس في قراءة روايات المنتصرين.",
+   "takeaway": "اسأل دائماً: من كتب القصة؟",
+   "sources": [
+    {
+     "title": "National Geographic — Zenobia, the Rebel Queen Who Took On Rome",
+     "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/history-queen-zenobia-defied-rome"
+    },
+    {
+     "title": "Getty News — Zenobia, Visionary Queen of Ancient Palmyra",
+     "url": "https://www.getty.edu/news/zenobia-visionary-queen-of-ancient-palmyra/"
+    },
+    {
+     "title": "Ministère de la Culture (France) — Palmyra: The conflict with Aurelian",
+     "url": "https://archeologie.culture.gouv.fr/palmyre/en/conflict-aurelian"
+    },
+    {
+     "title": "De Imperatoribus Romanis (Loyola University Chicago) — Vaballathus and Zenobia",
+     "url": "https://roman-emperors.sites.luc.edu/zenobia.htm"
+    }
+   ]
+  },
+  {
+   "type": "religion",
+   "label": "لمحة دينية موثقة",
+   "article": "khabbab-ibn-al-aratt",
+   "title": "خباب بن الأرت: «ولكنكم تستعجلون»",
+   "status": "النص: حديث صحيح في صحيح البخاري (3612)؛ التاريخ: تفاصيل التعذيب ونسبه وسنة وفاته من كتب التراجم وفيها خلاف",
+   "body": [
+    "خباب بن الأرت صحابي من السابقين الأولين، سُبي وبيع في مكة، وكان صانع سيوف، وعُذّب بالسلاسل المحمّاة والجمر بحسب كتب التراجم.",
+    "روى أن الصحابة شكوا إلى النبي ﷺ وهو متوسد بردة في ظل الكعبة وطلبوا منه أن يدعو لهم بالنصر، فذكّرهم بصبر المؤمنين قبلهم، وأقسم أن الله سيُتم هذا الأمر، وقال: «ولكنكم تستعجلون» (البخاري 3612، صحيح).",
+    "ويرى الشراح أن الغرض تثبيتهم لا التقليل من ألمهم، وأن تحقق الأمن الذي بشّر به من علامات النبوة."
+   ],
+   "quote": "«ولَكِنَّكُم تَستَعجِلونَ» — صحيح البخاري 3612",
+   "surprise": "شهد بدراً والمشاهد كلها، وتوفي في الكوفة سنة 37هـ على المشهور، وصلّى عليه علي بن أبي طالب بحسب الذهبي.",
+   "why": "لأن الأمة الأولى لم يبنِها الأشراف وحدهم، بل حداد غريب بلا نصير أيضاً.",
+   "takeaway": "للثمرة أوانها، والصبر جزء من العمل.",
+   "sources": [
+    {
+     "title": "الدرر السنية — الموسوعة الحديثية: شروح الأحاديث (شكونا إلى رسول الله وهو متوسد بردة)",
+     "url": "https://dorar.net/hadith/sharh/150745"
+    },
+    {
+     "title": "موسوعة الأحاديث النبوية (HadeethEnc) — شرح وترجمة حديث: قد كان من قبلكم يؤخذ الرجل",
+     "url": "https://hadeethenc.com/ar/browse/hadith/4246"
+    },
+    {
+     "title": "إسلام أون لاين — خباب بن الأرت .. سدس الإسلام",
+     "url": "https://islamonline.net/%D8%AE%D8%A8%D8%A7%D8%A8-%D8%A8%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%AA/"
+    },
+    {
+     "title": "Wikipedia — Khabbab ibn al-Aratt",
+     "url": "https://en.wikipedia.org/wiki/Khabbab_ibn_al-Aratt"
+    }
+   ]
+  },
+  {
+   "type": "science",
+   "label": "اكتشاف علمي أو حقيقة طبية",
+   "article": "lavoisier-oxygen-conservation-of-mass",
+   "title": "لافوازييه: سمّى الأكسجين وقطعت المقصلة رأسه",
+   "status": "ثابت: تسمية الأكسجين والهيدروجين وكتاب 1789 والإعدام في 8 مايو 1794؛ غير مثبت: قصة الرمش بعد قطع الرأس",
+   "body": [
+    "كان العلماء يفسرون الاحتراق بمادة خفية تخرج من الأجسام تسمى الفلوجستون.",
+    "أعاد لافوازييه تجربة بريستلي وفسّرها تفسيراً جديداً: الغاز عنصر مستقل سماه الأكسجين، والمعادن تزداد وزناً حين تحترق لأنها تتحد به.",
+    "وبيّن مع لابلاس أن الماء مركب لا عنصر، وأشاع مبدأ حفظ الكتلة، ونشر سنة 1789 ما يُعد أول كتاب حديث في الكيمياء."
+   ],
+   "surprise": "أُعدم لأنه كان جابي ضرائب في «الفيرمة العامة» المكروهة، لا بسبب علمه. وكانت زوجته ماري آن شريكته العلمية ورسّامة لوحات كتابه.",
+   "why": "لأن الميزان الدقيق علّمنا أن نقيس قبل أن نفسّر.",
+   "takeaway": "التفسير الصحيح للتجربة قد يكون أهم من إجرائها أولاً.",
+   "sources": [
+    {
+     "title": "Science History Institute — Antoine-Laurent Lavoisier",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier"
+    },
+    {
+     "title": "Science History Institute — Antoine-Laurent Lavoisier (historical profile)",
+     "url": "https://www.sciencehistory.org/historical-profile/antoine-laurent-lavoisier"
+    },
+    {
+     "title": "Physics Today — Antoine Lavoisier guillotined",
+     "url": "https://physicstoday.aip.org/news/antoine-lavoisier-guillotined"
+    }
+   ]
+  },
+  {
+   "type": "literature",
+   "label": "شخصية أدبية أو اقتباس موثق",
+   "article": "jose-marti-versos-sencillos",
+   "title": "خوسيه مارتي: شاعر «الأبيات البسيطة» وكلمات «غوانتاناميرا»",
+   "status": "ثابت: الميلاد 1853 والاعتقال في السادسة عشرة والوفاة في دوس ريوس 1895؛ رواية: آخر كلماته في المعركة",
+   "body": [
+    "وُلد مارتي في هافانا سنة 1853، واعتُقل في السادسة عشرة بتهمة الخيانة بسبب رسالة، ثم نُفي إلى إسبانيا.",
+    "عاش سنوات طويلة في نيويورك صحفياً، ونشر سنة 1891 مقالة «أمريكتنا» وديوان «الأبيات البسيطة» بقصائده الست والأربعين.",
+    "أسس الحزب الثوري الكوبي سنة 1892، ثم عاد ليحارب، فقُتل في معركة دوس ريوس في 19 مايو 1895."
+   ],
+   "surprise": "أغنية «غوانتاناميرا» لحن شعبي رُكّبت عليه أبيات مقتطعة من «الأبيات البسيطة» بعد وفاته، ثم نشرها بيت سيغر عالمياً.",
+   "why": "لأنه يبيّن كيف تصير الكلمة البسيطة ذاكرة شعب.",
+   "takeaway": "قد يعيش البيت الشعري أطول من صاحبه بقرون.",
+   "sources": [
+    {
+     "title": "Wikipedia — José Martí",
+     "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%AD"
+    },
+    {
+     "title": "Wikipedia — Simple Verses",
+     "url": "https://en.wikipedia.org/wiki/Simple_Verses"
+    },
+    {
+     "title": "Library of America — Poet and Revolutionary José Martí on Walt Whitman, the United States, and the Universal \"I\"",
+     "url": "https://www.loa.org/?p=11340"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "label": "عادة غريبة أو طريفة لشعب",
+   "article": "carnival-of-binche-gilles",
+   "title": "كرنفال بانش: «الجيل» يرمون البرتقال على الجمهور",
+   "status": "ثابت: سجلات منذ 1394 واعتراف اليونسكو 2003؛ رواية غير موثقة: أصل الأزياء في وليمة 1549",
+   "body": [
+    "في بلدة بانش البلجيكية يخرج مئات «الجيل» يوم الثلاثاء البدين بأقنعة الشمع وأحذية خشبية وأجراس، ثم بقبعات ريش النعام.",
+    "يحملون سلال البرتقال ويرمونه على الجمهور، والبرتقالة فأل حسن، وإعادتها إليهم إهانة.",
+    "ويُختتم اليوم برقصهم في الساحة الكبرى تحت الألعاب النارية، والدورة القادمة بين 7 و9 فبراير 2027."
+   ],
+   "surprise": "يبدأ يوم الذروة بإفطار من المحار والشمبانيا، ويغطي بعض السكان نوافذهم خوفاً من البرتقال الطائر.",
+   "why": "لأن بلدة صغيرة حفظت هويتها عبر ستة قرون.",
+   "takeaway": "ميّز بين الوثيقة والحكاية الجميلة حولها.",
+   "sources": [
+    {
+     "title": "UNESCO — Le carnaval de Binche (Patrimoine culturel immatériel)",
+     "url": "https://ich.unesco.org/fr/RL/carnaval-de-binche-00033"
+    },
+    {
+     "title": "Wikipedia — Carnival of Binche",
+     "url": "https://en.wikipedia.org/wiki/Carnival_of_Binche"
+    },
+    {
+     "title": "Belga News Agency — Carnival celebrations in Binche mark 20 years of UNESCO recognition",
+     "url": "https://belganewsagency.eu/carnival-celebrations-in-binche-mark-20-years-of-unesco-recognition"
+    },
+    {
+     "title": "VISITWallonia — Binche Carnival and its folkloric Gilles",
+     "url": "https://visitwallonia.com/en-gb/content/carnival-binche-les-gilles-de-binche"
+    }
+   ]
+  },
+  {
+   "type": "folk",
+   "label": "قصة إنسانية أو حكاية تراثية",
+   "article": "wangari-maathai-green-belt",
+   "title": "وانغاري ماثاي: سبع شجيرات صارت ملايين الأشجار",
+   "status": "ثابت: تأسيس حركة الحزام الأخضر 1977 ونوبل للسلام 2004؛ متفاوت: عدد الأشجار المغروسة",
+   "body": [
+    "في 5 يونيو 1977 غرست نساء كينيات سبع شجيرات في حديقة كاموكونجي، فكانت تلك بداية حركة الحزام الأخضر التي أسستها وانغاري ماثاي.",
+    "كانت ماثاي أول امرأة في شرق أفريقيا ووسطها تنال الدكتوراه، وجعلت الشجرة وسيلة دخل للنساء الريفيات وحماية للتربة والماء.",
+    "وقادت حملات أنقذت حديقة أوهورو من مجمّع من 60 طابقاً، وأُصيبت في غابة كارورا، ثم صارت سنة 2004 أول امرأة أفريقية تنال نوبل للسلام."
+   ],
+   "surprise": "لخصت لجنة نوبل فلسفتها بعبارة: «تفكر عالمياً وتعمل محلياً».",
+   "why": "لأن غرس شجرة قد يكون فعلاً سياسياً واقتصادياً واجتماعياً في آن واحد.",
+   "takeaway": "التغيير الكبير يبدأ بخطوة صغيرة يكررها كثيرون.",
+   "sources": [
+    {
+     "title": "NobelPrize.org — Wangari Maathai: Biographical",
+     "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/"
+    },
+    {
+     "title": "NobelPrize.org — Wangari Maathai: Facts",
+     "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/"
+    },
+    {
+     "title": "Wikipedia — Wangarĩ Maathai",
+     "url": "https://en.wikipedia.org/wiki/Wangar%C4%A9_Maathai"
+    }
+   ]
+  },
+  {
+   "type": "geography",
+   "label": "حقيقة جغرافية أو حضارية",
+   "article": "kerguelen-desolation-islands",
+   "title": "جزر كيرغولين: «جزر الخراب» في جنوب المحيط الهندي",
+   "status": "ثابت: الاكتشاف 1772 والمساحة نحو 7215 كم² وتبعيتها لفرنسا؛ متفاوت: عدد المقيمين وأعلى قمة",
+   "body": [
+    "أرخبيل فرنسي معزول يبعد أكثر من 3300 كيلومتر عن مدغشقر، فيه جزيرة كبرى ونحو 300 جزيرة صغيرة، وأعلى قمة جبل روس بارتفاع 1850 متراً.",
+    "اكتشفه كيرغولين في 12 فبراير 1772، وسماه جيمس كوك سنة 1776 «جزر الخراب» لقحولة مشهده.",
+    "لا مطار فيه ولا سكان دائمين، بل 45 إلى 100 من العلماء في قاعدة بور أو فرانسيه، والرياح بسرعة 150 كيلومتراً في الساعة شائعة."
+   ],
+   "surprise": "ينبت فيه «ملفوف كيرغولين»، وكان مصدراً لفيتامين C للبحارة.",
+   "why": "لأنه مختبر طبيعي لفهم المناخ والمحيطات.",
+   "takeaway": "العزلة لا تحمي الطبيعة من أثر الإنسان: القطط والأرانب الدخيلة وصلت إلى هناك.",
+   "sources": [
+    {
+     "title": "Wikipedia — Kerguelen Islands",
+     "url": "https://en.wikipedia.org/wiki/Kerguelen_Islands"
+    },
+    {
+     "title": "Encyclopædia Universalis — Kerguelen (îles)",
+     "url": "https://www.universalis.fr/encyclopedie/iles-kerguelen/"
+    },
+    {
+     "title": "Geography Realm — Where are the Desolation Islands?",
+     "url": "https://www.geographyrealm.com/where-are-the-desolation-islands/"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "label": "سؤال اختبار",
+   "article": "teleilat-ghassul",
+   "title": "ثقافة من العصر الحجري النحاسي اشتهرت بجدرانها المطلية، ومنها نجمة بثمانية أشعة قطرها 1.84 متر، سُمّيت باسم موقع أردني على بعد نحو 5 كيلومترات شمال شرق البحر الميت. ما اسم هذا الموقع؟",
+   "options": [
+    "تليلات الغسول",
+    "عين غزال",
+    "الجاوة",
+    "تل حسبان"
+   ],
+   "answer": 0,
+   "explanation": "تليلات الغسول في غور الأردن هي الموقع النموذجي لـ«الثقافة الغسولية». سُكنت من نحو 5000 قبل الميلاد، ونقّب فيها المعهد البابوي للكتاب المقدس منذ 1929 ثم جامعة سيدني، وكُشفت فيها «نجمة الغسول» سنة 1932.",
+   "sources": [
+    {
+     "title": "Wikipedia — Teleilat el-Ghassul",
+     "url": "https://en.wikipedia.org/wiki/Teleilat_el-Ghassul"
+    },
+    {
+     "title": "Wikipedia — Ghassulian",
+     "url": "https://en.wikipedia.org/wiki/Ghassulian"
+    },
+    {
+     "title": "Near Eastern Archaeology Foundation (University of Sydney) — Teleilat Ghassul",
+     "url": "https://neaf.sydney.edu.au/our-projects/teleilat-ghassul/"
+    }
+   ]
+  },
+  {
+   "type": "impress",
+   "label": "معلومة لإبهار الجلسة",
+   "article": "ikea-effect",
+   "title": "تأثير إيكيا: لماذا نحب ما صنعناه بأيدينا؟",
+   "status": "ثابت: نتائج دراسة نورتون وموشون وأرييلي (2012)؛ مختلف فيه: مدى عمومية التأثير خارج المختبر",
+   "body": [
+    "في دراسة نُشرت سنة 2012 عرض من جمّعوا صندوق إيكيا بأنفسهم مبلغاً أعلى بنحو 63% ممن تسلموه جاهزاً.",
+    "وقدّر صانعو طيور الأوريغامي أعمالهم المتواضعة بنحو خمسة أضعاف تقدير غيرهم، وبما يقارب أعمال الخبراء.",
+    "لكن التأثير يتلاشى إذا لم يكتمل العمل أو هُدم فور إنجازه."
+   ],
+   "surprise": "يروي الباحثون أن خلطات الكعك الجاهزة زاد الإقبال عليها حين صارت تتطلب إضافة بيضة، مع إقرارهم بأن لذلك أسباباً محتملة أخرى.",
+   "why": "لأنه يفسر تعلقنا بأفكارنا ومشروعاتنا، ويعلّمنا إشراك الآخرين حين نريد أن يتبنوا فكرة.",
+   "takeaway": "قيّم عملك بعين غيرك قبل أن تحكم عليه.",
+   "sources": [
+    {
+     "title": "Norton, Mochon & Ariely — The IKEA effect: When labor leads to love (Harvard DASH, PDF)",
+     "url": "https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf"
+    },
+    {
+     "title": "Wikipedia — IKEA effect",
+     "url": "https://en.wikipedia.org/wiki/IKEA_effect"
+    }
+   ]
+  }
+ ]
+}

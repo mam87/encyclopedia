@@ -4,7 +4,7 @@ title: روبين داريو — شاعر نيكاراغوا الذي جدّد �
 category: literature
 subcategory: world-literature
 keywords: [روبين داريو, نيكاراغوا, الحداثة الإسبانية الأمريكية, أزرق, نثر دنيوي, أناشيد الحياة والأمل, تشيلي, لا ناسيون, Rubén Darío, Modernismo, Azul, Prosas profanas, Cantos de vida y esperanza]
-related: [sor-juana-ines-de-la-cruz, rabindranath-tagore, ahmed-shawqi-prince-of-poets, gabriela-mistral, machado-de-assis]
+related: [sor-juana-ines-de-la-cruz, rabindranath-tagore, ahmed-shawqi-prince-of-poets, gabriela-mistral, machado-de-assis, jose-marti-versos-sencillos]
 published: 2026-12-22
 reviewed: 2026-12-31
 reliability: established

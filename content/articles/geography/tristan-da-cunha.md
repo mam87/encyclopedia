@@ -4,7 +4,7 @@ title: "تريستان دا كونيا: الجزيرة المأهولة الأب
 category: geography
 subcategory: countries
 keywords: [تريستان دا كونيا, أبعد جزيرة مأهولة, جنوب الأطلسي, إدنبرة البحار السبعة, بركان 1961, سانت هيلانة, ويليام غلاس, Tristan da Cunha, Edinburgh of the Seven Seas, remote island]
-related: [point-nemo, socotra-archipelago, galapagos-islands]
+related: [point-nemo, socotra-archipelago, galapagos-islands, kerguelen-desolation-islands]
 published: 2026-12-31
 reviewed: 2026-12-31
 reliability: established

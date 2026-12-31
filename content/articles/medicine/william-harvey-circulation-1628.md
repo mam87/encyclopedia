@@ -4,7 +4,7 @@ title: "وليام هارفي وكتاب «حركة القلب» 1628: حين ح
 category: medicine
 subcategory: history-of-medicine
 keywords: [وليام هارفي, الدورة الدموية, حركة القلب والدم, جالينوس, فابريشيوس, صمامات الأوردة, مالبيغي, الشعيرات الدموية, ابن النفيس, William Harvey, De Motu Cordis, circulation of the blood, Galen]
-related: [ibn-al-nafis-pulmonary-circulation, landsteiner-blood-groups, laennec-stethoscope, al-zahrawi-surgery, jenner-cowpox-vaccine]
+related: [ibn-al-nafis-pulmonary-circulation, landsteiner-blood-groups, laennec-stethoscope, al-zahrawi-surgery, jenner-cowpox-vaccine, lavoisier-oxygen-conservation-of-mass]
 published: 2026-12-31
 reviewed: 2026-12-31
 reliability: established
