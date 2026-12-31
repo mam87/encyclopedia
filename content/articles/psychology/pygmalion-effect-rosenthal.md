@@ -4,9 +4,9 @@ title: "تأثير بيغماليون: هل ترفع توقعات المعلم �
 category: psychology
 subcategory: biases
 keywords: [تأثير بيغماليون, روبرت روزنتال, لينور جاكوبسون, توقعات المعلم, النبوءة ذاتية التحقق, مدرسة أوك, اختبار الذكاء, روبرت ثورندايك, راودنبوش, لي جوسيم, Pygmalion effect, Rosenthal, self-fulfilling prophecy, teacher expectations]
-related: [hawthorne-effect, marshmallow-test, mozart-effect-myth, asch-conformity-experiments, dunning-kruger-effect]
+related: [hawthorne-effect, marshmallow-test, mozart-effect-myth, asch-conformity-experiments, dunning-kruger-effect, ben-franklin-effect]
 published: 2026-12-30
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 reliability: mixed
 language: ar
 summary: "في ستينيات القرن العشرين أخبر الباحثان روزنتال وجاكوبسون معلمين بأن بعض تلاميذهم «سيتفتحون» قريباً، مع أن الأسماء اختيرت عشوائياً، ثم أعلنا أن ذكاء هؤلاء ارتفع. صار «تأثير بيغماليون» من أشهر نتائج علم النفس، لكن النقد والتحليلات اللاحقة أظهرت أن أثر التوقعات حقيقي لكنه أصغر وأضعف بكثير مما شاع."

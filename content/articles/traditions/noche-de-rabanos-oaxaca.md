@@ -4,9 +4,9 @@ title: ليلة الفجل في أواخاكا — منحوتات من خضار 
 category: traditions
 subcategory: customs
 keywords: [ليلة الفجل, أواخاكا, المكسيك, نحت الفجل, 23 ديسمبر, توتوموشتلي, Noche de Rábanos, Night of the Radishes, Oaxaca]
-related: [las-posadas-mexico, dia-de-muertos]
+related: [las-posadas-mexico, dia-de-muertos, guelaguetza-oaxaca]
 published: 2026-12-16
-reviewed: 2026-12-16
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "كل 23 ديسمبر تمتلئ الساحة الرئيسية في مدينة أواخاكا المكسيكية بمنحوتات من فجل عملاق، في مسابقة بدأت رسمياً عام 1897 من سوق ليلة الميلاد، ثم صارت من أغرب احتفالات الميلاد في العالم."

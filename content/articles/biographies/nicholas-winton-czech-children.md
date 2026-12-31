@@ -4,9 +4,9 @@ title: نيكولاس وينتون — سمسار البورصة الذي أنق
 category: biographies
 subcategory: true-stories
 keywords: [نيكولاس وينتون, أطفال وينتون, براغ, تشيكوسلوفاكيا, "1939", نقل الأطفال, دورين وورينر, تريفور تشادويك, That's Life, Nicholas Winton, Kindertransport, Czechoslovakia, Doreen Warriner, Trevor Chadwick]
-related: [chiune-sugihara-visas, sadako-sasaki-paper-cranes, timbuktu-manuscripts-rescue]
+related: [chiune-sugihara-visas, sadako-sasaki-paper-cranes, timbuktu-manuscripts-rescue, irena-sendler]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: في ديسمبر 1938 ألغى سمسار بورصة لندني شاب عطلة تزلج وسافر إلى براغ، فشارك في تنظيم نقل نحو 669 طفلاً، أغلبهم يهود، من تشيكوسلوفاكيا إلى بريطانيا قبيل الحرب العالمية الثانية. ولم يعرف العالم قصته إلا سنة 1988، حين عثرت زوجته على دفتر قصاصات قديم في العلية.

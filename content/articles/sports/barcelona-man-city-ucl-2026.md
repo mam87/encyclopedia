@@ -4,7 +4,7 @@ title: "برشلونة 2-1 مانشستر سيتي: رافينيا يقود ال
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, مانشستر سيتي, دوري أبطال أوروبا 2026-2027, رافينيا, فيرمين لوبيز, هالاند, هانزي فليك, إنزو ماريسكا, كامب نو, ديربي إسبانيول, Barcelona, Manchester City, Champions League, Raphinha]
-related: [barcelona-titles-and-legends, messi-barcelona-records, guardiola-barcelona-2008-2012, cruyff-barcelona-dream-team]
+related: [barcelona-titles-and-legends, messi-barcelona-records, guardiola-barcelona-2008-2012, cruyff-barcelona-dream-team, barcelona-real-sociedad-3-0-dec-2026]
 published: 2026-12-31
 reviewed: 2026-12-31
 reliability: established
