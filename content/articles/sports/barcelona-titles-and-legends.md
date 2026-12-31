@@ -4,9 +4,9 @@ title: "سجل برشلونة: الألقاب والهدافون وأكثر ال
 category: sports
 subcategory: barcelona
 keywords: [ألقاب برشلونة, هدافو برشلونة, أساطير برشلونة, تشافي, إنييستا, بوسكيتس, كوبالا, سيزار, ساميتيير, Barcelona honours, Barcelona legends]
-related: [messi-barcelona-records, cruyff-barcelona-dream-team, guardiola-barcelona-2008-2012, barcelona-foundation-gamper-1899, barcelona-femeni]
+related: [messi-barcelona-records, cruyff-barcelona-dream-team, guardiola-barcelona-2008-2012, barcelona-foundation-gamper-1899, barcelona-femeni, barcelona-man-city-ucl-2026]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2026-12-31
 reliability: established
 language: ar
 summary: "مرجع سريع بأرقام برشلونة حتى نهاية موسم 2025–2026: 29 لقب دوري و32 كأس ملك و5 ألقاب دوري أبطال، مع قائمتي الهدافين والأكثر مشاركة."
