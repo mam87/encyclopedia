@@ -4,7 +4,7 @@ title: "الثورة العربية الكبرى 1916: من الطلقة الأ�
 category: jordan-heritage
 subcategory: jordan-history
 keywords: [الثورة العربية الكبرى, الشريف الحسين بن علي, الأمير فيصل, الأمير عبد الله, العقبة 1917, سكة حديد الحجاز, مراسلات الحسين مكماهون, سايكس بيكو, لورنس, راية الثورة, العلم الأردني, يوم الجيش, Great Arab Revolt, Sharif Hussein, Aqaba 1917, Hejaz Railway]
-related: [hejaz-railway, qasr-al-azraq, wadi-rum, ayla-early-islamic-aqaba, jordanian-dinar-1950]
+related: [hejaz-railway, qasr-al-azraq, wadi-rum, ayla-early-islamic-aqaba, jordanian-dinar-1950, battle-of-karameh-1968]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: established

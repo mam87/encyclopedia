@@ -4,7 +4,7 @@ title: "برشلونة يعبر سرقسطة بثلاثية في كأس المل
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, ريال سرقسطة, كأس ملك إسبانيا, غابرييل جيسوس, كريم أديمي, جواو كانسيلو, هانزي فليك, دور الاثنين والثلاثين, FC Barcelona, Real Zaragoza, Copa del Rey, Gabriel Jesus, Adeyemi, Cancelo, Flick]
-related: [barcelona-real-sociedad-3-0-dec-2026, marc-bernal-contract-2031, barcelona-man-city-ucl-2026, barcelona-titles-and-legends]
+related: [barcelona-real-sociedad-3-0-dec-2026, marc-bernal-contract-2031, barcelona-man-city-ucl-2026, barcelona-titles-and-legends, barcelona-january-2027-brugts-2030]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: established

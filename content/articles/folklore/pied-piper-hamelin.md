@@ -4,9 +4,9 @@ title: زمّار هاملن — حكاية خيالية تخفي اختفاءً
 category: folklore
 subcategory: folk-tales
 keywords: [زمار هاملن, صائد الفئران, هاملن, ألمانيا, "1284", الأخوان غريم, روبرت براوننغ, الاستيطان شرقاً, Pied Piper of Hamelin, Rattenfänger]
-related: [dancing-plague-1518, juha-and-nasreddin, childrens-crusade-1212, lady-godiva-legend]
+related: [dancing-plague-1518, juha-and-nasreddin, childrens-crusade-1212, lady-godiva-legend, andersen-ugly-duckling]
 published: 2026-12-12
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: legend
 language: ar
 summary: يعرف العالم حكاية الزمّار الذي خلّص مدينة هاملن الألمانية من الفئران ثم أخذ أطفالها حين رفض أهلها دفع أجره. لكن أقدم الوثائق لا تذكر الفئران أصلاً، بل تسجّل خروج 130 طفلاً من المدينة سنة 1284، ولا يزال سبب ذلك لغزاً.

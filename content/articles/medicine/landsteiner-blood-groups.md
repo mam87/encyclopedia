@@ -4,9 +4,9 @@ title: كارل لاندشتاينر وفصائل الدم — اكتشاف جع
 category: medicine
 subcategory: lab
 keywords: [كارل لاندشتاينر, فصائل الدم, ABO, نقل الدم, التراص, نوبل 1930, اليوم العالمي للمتبرعين بالدم, Karl Landsteiner, blood groups, agglutination, transfusion medicine, Rh factor]
-related: [semmelweis-handwashing, insulin-discovery-banting-best, penicillin-discovery]
+related: [semmelweis-handwashing, insulin-discovery-banting-best, penicillin-discovery, papanicolaou-pap-test]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "في سنة 1901 بيّن الطبيب النمساوي كارل لاندشتاينر أن دماء البشر ليست واحدة، وأنها تنقسم إلى فصائل، فوضع أساس نقل الدم الآمن. ونال على ذلك جائزة نوبل في الطب سنة 1930، ويُحتفل بيوم ميلاده 14 يونيو يوماً عالمياً للمتبرعين بالدم."

@@ -4,9 +4,9 @@ title: الطبل المتكلم — كيف ينطق الدُّندُن لغة �
 category: arts
 subcategory: music
 keywords: [الطبل المتكلم, دندن, غانغان, اليوروبا, نيجيريا, لغة نغمية, بديل الكلام, إيا ألو, talking drum, dùndún, gángan, Yoruba, speech surrogate, tone language]
-related: [silbo-gomero-whistled-language, kente-cloth-asante, gamelan-indonesia]
+related: [silbo-gomero-whistled-language, kente-cloth-asante, gamelan-indonesia, mbira-sansi-malawi-zimbabwe]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: طبل الدّندن عند شعب اليوروبا في نيجيريا طبل على شكل ساعة رملية، يغيّر عازفه طبقة صوته بالضغط على حبال جلدية تحت إبطه، فيحاكي النغمات الثلاث للغة اليوروبا حتى يفهم السامعون منه أمثالاً وأشعاراً. وقد قاست دراسات علمية سنة 2021 مدى دقة هذه المحاكاة.

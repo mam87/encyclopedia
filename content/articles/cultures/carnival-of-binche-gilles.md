@@ -4,9 +4,9 @@ title: "كرنفال بانش: «الجيل» يرمون البرتقال على
 category: cultures
 subcategory: festivals
 keywords: [كرنفال بانش, الجيل, بلجيكا, والونيا, الثلاثاء البدين, البرتقال, ريش النعام, اليونسكو, Carnival of Binche, Gilles, Mardi Gras, Wallonia]
-related: [barranquilla-carnival, buso-festivities-mohacs, carnival-of-oruro-diablada, saturnalia-rome]
+related: [barranquilla-carnival, buso-festivities-mohacs, carnival-of-oruro-diablada, saturnalia-rome, la-tomatina-bunol]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "في بلدة بانش البلجيكية يرقص مئات من «الجيل» بأقنعة الشمع وقبعات ريش النعام يوم الثلاثاء الذي يسبق الصوم الكبير، ويرمون البرتقال على الجمهور. والكرنفال من روائع التراث غير المادي التي أعلنتها اليونسكو سنة 2003."

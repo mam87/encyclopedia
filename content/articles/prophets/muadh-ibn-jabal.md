@@ -4,9 +4,9 @@ title: معاذ بن جبل — فقيه الصحابة الشاب الذي دُ
 category: prophets
 subcategory: companions
 keywords: [معاذ بن جبل, الصحابة, الأنصار, الخزرج, طاعون عمواس, غور الأردن, اللهم أعني على ذكرك, Muadh ibn Jabal, Plague of Amwas]
-related: [abu-ubayda-amin-al-umma, hadith-ittaqi-allah-haythuma-kunt, battle-of-yarmouk]
+related: [abu-ubayda-amin-al-umma, hadith-ittaqi-allah-haythuma-kunt, battle-of-yarmouk, abdullah-ibn-abbas]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "معاذ بن جبل صحابي أنصاري من الخزرج، شهد بيعة العقبة، وعُرف بالعلم بالحلال والحرام، وأوصاه النبي ﷺ بدعاء «اللهم أعني على ذكرك وشكرك وحسن عبادتك». توفي شاباً في طاعون عمواس سنة 18هـ، ودُفن في غور الأردن."

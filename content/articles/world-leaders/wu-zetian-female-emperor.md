@@ -4,9 +4,9 @@ title: وو زيتيان — المرأة الوحيدة التي حملت لق�
 category: world-leaders
 subcategory: kings
 keywords: [وو زيتيان, وو تشاو, الإمبراطورة وو, سلالة تانغ, سلالة تشو, غاوتسونغ, تايتسونغ, مغارات لونغمن, قبر تشيانلينغ, الشاهد الأبيض, Wu Zetian, Wu Zhao, huangdi, Tang dynasty, Zhou dynasty 690]
-related: [hatshepsut, queen-nzinga-ndongo, rani-lakshmibai-jhansi, akbar-mughal-emperor, tale-of-genji]
+related: [hatshepsut, queen-nzinga-ndongo, rani-lakshmibai-jhansi, akbar-mughal-emperor, tale-of-genji, razia-sultan-delhi]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: وو زيتيان (624–705م) بدأت محظية في قصر سلالة تانغ، ثم صارت إمبراطورة، ثم أعلنت عام 690 سلالة جديدة باسم «تشو» وحكمت باسمها خمسة عشر عاماً. هي المرأة الوحيدة في تاريخ الصين التي حملت لقب «هوانغدي» أي الإمبراطور، وقد كتب سيرتها مؤرخون معادون لها.

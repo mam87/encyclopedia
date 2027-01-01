@@ -4,9 +4,9 @@ title: "باري مارشال شرب البكتيريا: كيف تغيّر فه�
 category: medicine
 subcategory: diseases
 keywords: [باري مارشال, روبن وارن, الملوية البوابية, هيليكوباكتر بيلوري, قرحة المعدة, التهاب المعدة, نوبل 2005, Helicobacter pylori, Barry Marshall, Robin Warren, peptic ulcer]
-related: [penicillin-discovery, semmelweis-handwashing, john-snow-broad-street-cholera, pasteur-swan-neck-flask]
+related: [penicillin-discovery, semmelweis-handwashing, john-snow-broad-street-cholera, pasteur-swan-neck-flask, papanicolaou-pap-test]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "ظل الأطباء عقوداً يرون أن قرحة المعدة سببها الحمض والتوتر. ثم أثبت الأستراليان روبن وارن وباري مارشال دور بكتيريا الملوية البوابية، حتى إن مارشال شرب مزرعة منها ليثبت أنها تسبب التهاب المعدة. ونالا جائزة نوبل للطب سنة 2005."

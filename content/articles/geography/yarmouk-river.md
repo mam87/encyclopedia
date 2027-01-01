@@ -4,9 +4,9 @@ title: "نهر اليرموك: أكبر روافد نهر الأردن وحدٌ�
 category: geography
 subcategory: oceans-rivers
 keywords: [نهر اليرموك, نهر الأردن, حوران, جبل العرب, الحدود الأردنية السورية, سد الوحدة, الحمة, ليلة الجسور, Yarmouk River, Yarmuk, Jordan River, Al-Wehda Dam]
-related: [battle-of-yarmouk, hejaz-railway, umm-qais-gadara, pella-tabaqat-fahl, azraq-oasis-wetland]
+related: [battle-of-yarmouk, hejaz-railway, umm-qais-gadara, pella-tabaqat-fahl, azraq-oasis-wetland, battle-of-karameh-1968]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "نهر اليرموك أكبر روافد نهر الأردن، ينبع من سوريا ويشكل جزءاً من الحدود بين الأردن وسوريا قبل أن يصب في نهر الأردن. شهد معركة اليرموك سنة 636م، وتعتمد عليه حياة نحو مليوني إنسان. ويختلف الباحثون في طوله اختلافاً كبيراً."

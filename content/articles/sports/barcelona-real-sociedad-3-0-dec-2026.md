@@ -4,7 +4,7 @@ title: "برشلونة 3-0 ريال سوسيداد: ثنائية رافينيا 
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, ريال سوسيداد, الدوري الإسباني 2026-2027, رافينيا, جواو كانسيلو, جيرارد مارتين, هانزي فليك, خوان غارسيا, ليفاكوفيتش, كامب نو, Barcelona, Real Sociedad, LaLiga, Raphinha, Cancelo]
-related: [barcelona-man-city-ucl-2026, barcelona-titles-and-legends, messi-barcelona-records, cruyff-barcelona-dream-team, zaragoza-barcelona-copa-0-3-dec-2026]
+related: [barcelona-man-city-ucl-2026, barcelona-titles-and-legends, messi-barcelona-records, cruyff-barcelona-dream-team, zaragoza-barcelona-copa-0-3-dec-2026, barcelona-january-2027-brugts-2030]
 published: 2026-12-31
 reviewed: 2027-01-01
 reliability: established

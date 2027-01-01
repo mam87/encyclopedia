@@ -4,9 +4,9 @@ title: التاغلموست — لثام الطوارق الذي يلبسه ال
 category: traditions
 subcategory: clothing
 keywords: [الطوارق, التاغلموست, اللثام, الرجال الزرق, النيلة, كل تاغلموست, المرابطون, الملثمون, Tuareg, tagelmust, litham, blue men of the desert, indigo]
-related: [tifinagh-amazigh-script, ghadames-old-town, gerewol-wodaabe]
+related: [tifinagh-amazigh-script, ghadames-old-town, gerewol-wodaabe, tassili-najjer]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "عند الطوارق في الصحراء الكبرى يغطي الرجال وجوههم بلثام طويل يسمى «التاغلموست»، في حين تكشف النساء وجوههن. يبدأ الشاب لبسه عند بلوغ الرجولة، ويحمل معاني الحياء والوقار والانتماء، وقد أكسبت صبغته النيلية الطوارق لقب «الرجال الزرق»."

@@ -4,7 +4,7 @@ title: ابن رشد — القاضي القرطبي الذي سمّته أور�
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [ابن رشد, Averroes, أرسطو, تهافت التهافت, فصل المقال, قرطبة, الموحدون, الرشدية]
-related: [muqaddimah-ibn-khaldun, ibn-al-nafis-pulmonary-circulation, hayy-ibn-yaqzan-ibn-tufayl, al-farabi-second-teacher, ibn-sina-floating-man, al-ghazali-tahafut-al-falasifa, dante-divine-comedy]
+related: [muqaddimah-ibn-khaldun, ibn-al-nafis-pulmonary-circulation, hayy-ibn-yaqzan-ibn-tufayl, al-farabi-second-teacher, ibn-sina-floating-man, al-ghazali-tahafut-al-falasifa, dante-divine-comedy, ockhams-razor]
 published: 2026-12-12
 reviewed: 2027-01-01
 reliability: established

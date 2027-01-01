@@ -4,9 +4,9 @@ title: ساسي بيريري — الصبي ذو الساق الواحدة ال�
 category: folklore
 subcategory: folk-tales
 keywords: [ساسي بيريري, الساسي, الفولكلور البرازيلي, القبعة الحمراء, الزوبعة, مونتيرو لوباتو, يوم الساسي, 31 أكتوبر, التوبي غواراني, إنترناسيونال, Saci-Pererê, Saci, Monteiro Lobato, Dia do Saci, Brazilian folklore]
-related: [la-llorona, chupacabra-legend, el-dorado-muisca, anansi-spider-tales, mami-wata-water-spirit, juha-and-nasreddin]
+related: [la-llorona, chupacabra-legend, el-dorado-muisca, anansi-spider-tales, mami-wata-water-spirit, juha-and-nasreddin, curupira-brazil]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2027-01-01
 reliability: legend
 language: ar
 summary: الساسي شخصية من الفولكلور البرازيلي، صبي أسود بساق واحدة يدخّن الغليون ويلبس قبعة حمراء سحرية ويتنقل في الزوابع. اجتمعت في حكايته عناصر من السكان الأصليين والأفارقة والبرتغاليين، وجمع الكاتب مونتيرو لوباتو رواياتها عام 1917، وصار له يوم في 31 أكتوبر.

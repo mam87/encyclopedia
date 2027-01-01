@@ -4,7 +4,7 @@ title: حمار بوريدان — مفارقة الاختيار بين متسا
 category: philosophy
 subcategory: modern-thought
 keywords: [حمار بوريدان, جان بوريدان, الإرادة الحرة, الاختيار بين متساويين, أرسطو, في السماء, الغزالي, تهافت الفلاسفة, التمرتان, سبينوزا, الأخلاق, ليزلي لامبورت, مبدأ بوريدان, مشكلة الحَكَم, Buridan's ass, Jean Buridan, free will, Buridan's principle, Leslie Lamport, arbiter problem]
-related: [al-ghazali-tahafut-al-falasifa, zeno-achilles-tortoise, ship-of-theseus]
+related: [al-ghazali-tahafut-al-falasifa, zeno-achilles-tortoise, ship-of-theseus, ockhams-razor]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: mixed

@@ -4,9 +4,9 @@ title: «ترنيمة عيد الميلاد» لديكنز — كتاب كتبه
 category: famous-books
 subcategory: world-classics
 keywords: [ترنيمة عيد الميلاد, تشارلز ديكنز, سكروج, جون ليتش, تشابمان وهول, A Christmas Carol, Charles Dickens, "1843"]
-related: [gutenberg-bible, jolabokaflod-iceland, christmas-truce-1914, achebe-things-fall-apart, silent-night-stille-nacht]
+related: [gutenberg-bible, jolabokaflod-iceland, christmas-truce-1914, achebe-things-fall-apart, silent-night-stille-nacht, andersen-ugly-duckling]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: نُشرت رواية ديكنز القصيرة «ترنيمة عيد الميلاد» في 19 ديسمبر 1843، ونفدت طبعتها الأولى البالغة ستة آلاف نسخة قبل عشية الميلاد. لكن تكاليف طباعتها الفاخرة التي تحملها ديكنز نفسه التهمت كثيراً من أرباحه.

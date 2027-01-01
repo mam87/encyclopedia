@@ -4,9 +4,9 @@ title: "شجرة الدر: الجارية التي حكمت مصر ثمانين 
 category: islamic-history
 subcategory: mamluk
 keywords: [شجرة الدر, الصالح أيوب, توران شاه, عز الدين أيبك, المماليك, الأيوبيون, لويس التاسع, المنصورة, الحملة الصليبية السابعة, Shajar al-Durr, Shajarat al-Durr, Aybak, Mamluk]
-related: [battle-of-ain-jalut, round-city-of-baghdad, wu-zetian-female-emperor, queen-nzinga-ndongo]
+related: [battle-of-ain-jalut, round-city-of-baghdad, wu-zetian-female-emperor, queen-nzinga-ndongo, razia-sultan-delhi]
 published: 2026-12-28
-reviewed: 2026-12-28
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "كانت شجرة الدر جارية ثم زوجة للسلطان الأيوبي الصالح أيوب، وأخفت خبر موته أثناء الحملة الصليبية السابعة. وبعد مقتل توران شاه سنة 1250 نودي بها سلطانة على مصر، فحكمت نحو ثمانين يوماً، ثم تزوجت عز الدين أيبك وتنازلت له. وانتهت حياتها مقتولة بعد مقتل أيبك."

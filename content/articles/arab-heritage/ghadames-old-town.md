@@ -4,9 +4,9 @@ title: غدامس القديمة — «لؤلؤة الصحراء» التي تم
 category: arab-heritage
 subcategory: arab-cities
 keywords: [غدامس, لؤلؤة الصحراء, ليبيا, عين الفرس, القادوس, تراث عالمي, اليونسكو, سيداموس, واحة, عمارة صحراوية, Ghadames, Ghadamès, Cydamus, Ain al-Faras]
-related: [shibam-hadramawt, great-mosque-djenne, azraq-oasis-wetland]
+related: [shibam-hadramawt, great-mosque-djenne, azraq-oasis-wetland, tassili-najjer]
 published: 2026-12-20
-reviewed: 2026-12-20
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: في واحة على حدود ليبيا مع تونس والجزائر تقوم مدينة غدامس القديمة، إحدى أقدم مدن ما قبل الصحراء. أُدرجت في قائمة التراث العالمي سنة 1986، وتشتهر ببيوتها المقسّمة طبقات، وأزقّتها المسقوفة، وسطوحها المتصلة التي كانت طرقاً للنساء، وبنظام دقيق لتوزيع ماء عين الفرس.

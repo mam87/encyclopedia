@@ -4,7 +4,7 @@ title: «لا يورونا» — المرأة الباكية التي تجوب �
 category: folklore
 subcategory: folk-tales
 keywords: [لا يورونا, المرأة الباكية, المكسيك, سيواكواتل, ساهاغون, المخطوطة الفلورنسية, مالينتشي, شوتشيميلكو, يوم الموتى, La Llorona, Weeping Woman, Cihuacoatl, Florentine Codex, La Malinche, Xochimilco]
-related: [dia-de-muertos, axolotl-xochimilco, baba-yaga, las-posadas-mexico, chupacabra-legend, saci-perere-brazil, popocatepetl-iztaccihuatl-legend, fall-of-tenochtitlan-1521]
+related: [dia-de-muertos, axolotl-xochimilco, baba-yaga, las-posadas-mexico, chupacabra-legend, saci-perere-brazil, popocatepetl-iztaccihuatl-legend, fall-of-tenochtitlan-1521, curupira-brazil]
 published: 2026-12-18
 reviewed: 2027-01-01
 reliability: legend
