@@ -4,9 +4,9 @@ title: "إيفرست 8848.86 متراً: كيف اتفقت نيبال والصي
 category: geography
 subcategory: wonders
 keywords: [إيفرست, ساغارماثا, تشومولونغما, نيبال, الصين, الذروة الخامسة عشرة, جورج إيفرست, المسح المثلثي العظيم, نهر آرون, ماونا كيا, Mount Everest, "8848.86", Sagarmatha, Chomolungma, Peak XV]
-related: [chimborazo-farthest-summit, challenger-deep-mariana-trench, kilimanjaro-free-standing-mountain, mount-roraima-tepui, eratosthenes-earth-circumference]
+related: [chimborazo-farthest-summit, challenger-deep-mariana-trench, kilimanjaro-free-standing-mountain, mount-roraima-tepui, eratosthenes-earth-circumference, al-biruni-earth-radius]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "في 8 ديسمبر 2020 أعلنت نيبال والصين معاً أن ارتفاع إيفرست 8848.86 متراً، منهيتين خلافاً قديماً سببه أن الصين كانت تقيس الصخر ونيبال تقيس الثلج. وقد حُسب ارتفاع القمة أول مرة من سهول الهند في القرن التاسع عشر، وما زالت ترتفع ببطء."

@@ -4,9 +4,9 @@ title: "قلعة الأزرق: حصن البازلت الأسود الذي سك�
 category: jordan-heritage
 subcategory: jordan-sites
 keywords: [قلعة الأزرق, قصر الأزرق, واحة الأزرق, البازلت, عز الدين أيبك, الأيوبيون, لورنس العرب, الثورة العربية الكبرى, أعمدة الحكمة السبعة, Qasr al-Azraq, Azraq Castle, Basienis, T. E. Lawrence, Seven Pillars of Wisdom]
-related: [azraq-oasis-wetland, qusayr-amra, qasr-kharana, qasr-al-hallabat, ajloun-castle]
+related: [azraq-oasis-wetland, qusayr-amra, qasr-kharana, qasr-al-hallabat, ajloun-castle, great-arab-revolt-1916]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "حصن مربع من البازلت الأسود قرب واحة الأزرق شرق عمّان، تعاقب عليه الرومان والبيزنطيون والأمويون، وأعاد الأيوبيون بناءه سنة 1237م، ثم اتخذه لورنس مقراً له في شتاء 1917–1918 في أثناء الثورة العربية الكبرى."

@@ -4,9 +4,9 @@ title: "برشلونة 3-0 ريال سوسيداد: ثنائية رافينيا 
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, ريال سوسيداد, الدوري الإسباني 2026-2027, رافينيا, جواو كانسيلو, جيرارد مارتين, هانزي فليك, خوان غارسيا, ليفاكوفيتش, كامب نو, Barcelona, Real Sociedad, LaLiga, Raphinha, Cancelo]
-related: [barcelona-man-city-ucl-2026, barcelona-titles-and-legends, messi-barcelona-records, cruyff-barcelona-dream-team]
+related: [barcelona-man-city-ucl-2026, barcelona-titles-and-legends, messi-barcelona-records, cruyff-barcelona-dream-team, zaragoza-barcelona-copa-0-3-dec-2026]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "في 19 ديسمبر 2026 فاز برشلونة على ريال سوسيداد 3-0 في ملعب سبوتيفاي كامب نو، بهدفين لرافينيا في الدقائق الخمس الأولى وهدف لجواو كانسيلو، رغم لعبه نحو ساعة بعشرة لاعبين بعد طرد جيرارد مارتين. وأنهى الفريق عام 2026 متصدراً الدوري بـ51 نقطة من 18 مباراة."

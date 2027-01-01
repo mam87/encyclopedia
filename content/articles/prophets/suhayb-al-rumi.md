@@ -4,7 +4,7 @@ title: "صهيب الرومي: العربي الذي سُمّي روميّاً �
 category: prophets
 subcategory: companions
 keywords: [صهيب بن سنان, صهيب الرومي, أبو يحيى, ربح البيع, النمر بن قاسط, عبد الله بن جدعان, صحيح مسلم 2999, عجبا لأمر المؤمن, الشورى, Suhayb ibn Sinan, Suhayb al-Rumi]
-related: [khabbab-ibn-al-aratt, bilal-ibn-rabah, salman-al-farisi, abd-al-rahman-ibn-awf, musab-ibn-umayr]
+related: [khabbab-ibn-al-aratt, bilal-ibn-rabah, salman-al-farisi, abd-al-rahman-ibn-awf, musab-ibn-umayr, ammar-ibn-yasir]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: mixed

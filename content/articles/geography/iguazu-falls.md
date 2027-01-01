@@ -4,9 +4,9 @@ title: "شلالات إغواسو: «الماء العظيم» على حدود �
 category: geography
 subcategory: wonders
 keywords: [شلالات إغواسو, إيغوازو, إيغواسو, حلق الشيطان, الأرجنتين, البرازيل, الغواراني, الغابة الأطلسية, اليونسكو, Iguazu Falls, Iguaçu, Garganta del Diablo, Devil's Throat]
-related: [victoria-falls-mosi-oa-tunya, angel-falls, cano-cristales, okavango-delta, perito-moreno-glacier]
+related: [victoria-falls-mosi-oa-tunya, angel-falls, cano-cristales, okavango-delta, perito-moreno-glacier, amazon-river-no-bridges]
 published: 2026-12-26
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "على نهر إغواسو، عند حدود الأرجنتين والبرازيل، تنحدر نحو 275 شلالاً على امتداد قرابة 2.7 كيلومتر، بارتفاع يبلغ نحو 80 متراً. والمنطقة محمية في متنزهين وطنيين أدرجتهما اليونسكو في التراث العالمي سنتي 1984 و1986."

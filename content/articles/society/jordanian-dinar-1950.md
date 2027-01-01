@@ -4,7 +4,7 @@ title: "الدينار الأردني: من الجنيه الفلسطيني إل
 category: society
 subcategory: money
 keywords: [الدينار الأردني, مجلس النقد الأردني, البنك المركزي الأردني, الجنيه الفلسطيني, الفلس, القرش, ربط الدينار بالدولار, Jordanian dinar, Jordan Currency Board, Central Bank of Jordan, Palestine pound, JOD, dollar peg]
-related: [lydian-first-coins, jiaozi-first-paper-money, jerash-gerasa, euro-banknotes-2002]
+related: [lydian-first-coins, jiaozi-first-paper-money, jerash-gerasa, euro-banknotes-2002, great-arab-revolt-1916]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: established

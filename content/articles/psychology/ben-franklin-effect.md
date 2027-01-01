@@ -4,9 +4,9 @@ title: "تأثير بنجامين فرانكلين: لماذا نحب من أس�
 category: psychology
 subcategory: biases
 keywords: [تأثير بنجامين فرانكلين, طلب المعروف, التنافر المعرفي, تبرير الذات, جيكر ولاندي 1969, علم النفس الاجتماعي, Ben Franklin effect, favor request, cognitive dissonance, Jecker and Landy]
-related: [pygmalion-effect-rosenthal, hawthorne-effect, asch-conformity-experiments, dunning-kruger-effect, zeigarnik-effect, ikea-effect]
+related: [pygmalion-effect-rosenthal, hawthorne-effect, asch-conformity-experiments, dunning-kruger-effect, zeigarnik-effect, ikea-effect, spotlight-effect]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "روى بنجامين فرانكلين أنه كسب خصماً سياسياً حين طلب أن يستعير منه كتاباً نادراً. واختبرت دراسة جيكر ولاندي سنة 1969 الفكرة فوجدت أن من يُطلب منهم معروف شخصياً يزداد حبهم لطالبه. لكن الأدلة تقوم على دراسات قليلة وصغيرة، فالتأثير موحٍ لا مؤكد."

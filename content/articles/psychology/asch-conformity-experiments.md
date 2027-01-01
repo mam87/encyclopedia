@@ -4,9 +4,9 @@ title: "تجارب آش: هل تكذّب عينيك لتوافق الجماعة�
 category: psychology
 subcategory: mass-behavior
 keywords: [تجارب آش, الامتثال, ضغط الجماعة, سولومون آش, كلية سوارثمور, أطوال الخطوط, علم النفس الاجتماعي, Asch conformity experiments, Solomon Asch, conformity, Swarthmore, social pressure]
-related: [bystander-effect-kitty-genovese, hawthorne-effect, dunning-kruger-effect, frequency-illusion-baader-meinhof]
+related: [bystander-effect-kitty-genovese, hawthorne-effect, dunning-kruger-effect, frequency-illusion-baader-meinhof, spotlight-effect]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "في خمسينيات القرن العشرين طلب عالم النفس سولومون آش من طلاب أن يقارنوا أطوال خطوط بسيطة، بعد أن يسمعوا إجابات خاطئة متعمدة من مجموعة متواطئة. فوافق كثيرون الجماعة على خطأ واضح، لكن أغلب الإجابات بقيت مستقلة، والتفسير ما زال موضع نقاش."

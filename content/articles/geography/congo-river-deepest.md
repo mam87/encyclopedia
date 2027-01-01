@@ -4,9 +4,9 @@ title: "نهر الكونغو: أعمق نهر في العالم"
 category: geography
 subcategory: oceans-rivers
 keywords: [نهر الكونغو, أعمق نهر, الكونغو السفلى, بركة ماليبو, شلالات ليفنغستون, خط الاستواء, هيئة المسح الجيولوجي الأمريكية, سمكة البلطي العمياء, Congo River, deepest river, Lower Congo, Malebo Pool, Livingstone Falls, USGS, ADCP, Lamprologus lethops]
-related: [victoria-falls-mosi-oa-tunya, okavango-delta, lake-chad-shrinking, lake-baikal, berlin-conference-1884]
+related: [victoria-falls-mosi-oa-tunya, okavango-delta, lake-chad-shrinking, lake-baikal, berlin-conference-1884, amazon-river-no-bridges]
 published: 2026-12-26
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "في يوليو 2008 قاس علماء من هيئة المسح الجيولوجي الأمريكية والمتحف الأمريكي للتاريخ الطبيعي أعماق نهر الكونغو السفلى بالموجات الصوتية، فوجدوا أن قاعه يبلغ في بعض المواضع 220 متراً على الأقل، فسجلته موسوعة غينيس أعمق نهر في العالم."

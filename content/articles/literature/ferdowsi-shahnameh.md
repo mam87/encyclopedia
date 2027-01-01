@@ -4,9 +4,9 @@ title: الفردوسي والشاهنامه — ملحمة الملوك الت�
 category: literature
 subcategory: world-literature
 keywords: [الفردوسي, الشاهنامه, كتاب الملوك, طوس, محمود الغزنوي, رستم, سهراب, الدقيقي, نظامي عروضي, Ferdowsi, Shahnameh, Book of Kings]
-related: [omar-khayyam-rubaiyat, kalila-wa-dimna]
+related: [omar-khayyam-rubaiyat, kalila-wa-dimna, dante-divine-comedy]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: أمضى الشاعر الفردوسي أكثر من ثلاثين عاماً في نظم الشاهنامه، ملحمة الملوك الفارسية في نحو خمسين ألف بيت، وأتمها سنة 1010، وتحيط بنهايته رواية مشهورة عن هدية السلطان محمود الغزنوي التي وصلت متأخرة، وفيها كثير من الأسطورة.

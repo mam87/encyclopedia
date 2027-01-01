@@ -4,7 +4,7 @@ title: "مارك برنال يمدد عقده مع برشلونة حتى 2031: �
 category: sports
 subcategory: barcelona
 keywords: [مارك برنال, برشلونة, لا ماسيا, تجديد العقد, الرباط الصليبي الأمامي, هانزي فليك, بيرغا, Marc Bernal, FC Barcelona, La Masia, contract extension, ACL]
-related: [cruyff-barcelona-dream-team, barcelona-real-sociedad-3-0-dec-2026, barcelona-mes-que-un-club, barcelona-titles-and-legends]
+related: [cruyff-barcelona-dream-team, barcelona-real-sociedad-3-0-dec-2026, barcelona-mes-que-un-club, barcelona-titles-and-legends, zaragoza-barcelona-copa-0-3-dec-2026]
 published: 2027-01-01
 reviewed: 2027-01-01
 reliability: established

@@ -4,9 +4,9 @@ title: المها العربي — حيوان عاد من الانقراض في 
 category: nature
 subcategory: animals
 keywords: [المها العربي, الوضيحي, Oryx leucoryx, الانقراض, الاتحاد الدولي لصون الطبيعة, القائمة الحمراء, إعادة التوطين]
-related: [wadi-rum, dead-sea, azraq-oasis-wetland, rub-al-khali-empty-quarter, dana-biosphere-reserve, shaumari-wildlife-reserve]
+related: [wadi-rum, dead-sea, azraq-oasis-wetland, rub-al-khali-empty-quarter, dana-biosphere-reserve, shaumari-wildlife-reserve, falconry-living-heritage]
 published: 2026-12-12
-reviewed: 2026-12-29
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: انقرض المها العربي في البرية سنة 1972 بسبب الصيد، ثم أعادته برامج الإكثار إلى صحارى الجزيرة العربية. وفي سنة 2011 أصبح أول نوع يُرفع تصنيفه من «منقرض في البرية» إلى «معرّض للخطر».

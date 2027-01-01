@@ -4,7 +4,7 @@ title: بلال بن رباح — المؤذن الأول الذي سُمع وق
 category: prophets
 subcategory: companions
 keywords: [بلال بن رباح, مؤذن الرسول, الأذان, أمية بن خلف, أبو بكر, صحيح البخاري 1149, دف النعلين, Bilal ibn Rabah, first muezzin]
-related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, musab-ibn-umayr, abdullah-ibn-masud, salman-al-farisi, khadija-bint-khuwaylid, khabbab-ibn-al-aratt, suhayb-al-rumi]
+related: [hadith-innama-al-amal, ayat-al-kursi-greatest-verse, musab-ibn-umayr, abdullah-ibn-masud, salman-al-farisi, khadija-bint-khuwaylid, khabbab-ibn-al-aratt, suhayb-al-rumi, ammar-ibn-yasir]
 published: 2026-12-12
 reviewed: 2027-01-01
 reliability: mixed

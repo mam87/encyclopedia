@@ -4,7 +4,7 @@ title: "خباب بن الأرت: الحدّاد الذي سأل عن النصر
 category: prophets
 subcategory: companions
 keywords: [خباب بن الأرت, السابقون الأولون, صحيح البخاري 3612, متوسد بردة, العاص بن وائل, الكوفة, Khabbab ibn al-Aratt, companions]
-related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-dharr-al-ghifari, suhayb-al-rumi]
+related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-dharr-al-ghifari, suhayb-al-rumi, ammar-ibn-yasir]
 published: 2026-12-31
 reviewed: 2027-01-01
 reliability: established

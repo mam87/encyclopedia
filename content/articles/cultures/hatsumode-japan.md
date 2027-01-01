@@ -4,9 +4,9 @@ title: "هاتسومودي: أول زيارة للمعبد في العام ال�
 category: cultures
 subcategory: festivals
 keywords: [هاتسومودي, رأس السنة اليابانية, ميجي جينغو, أوميكوجي, أوماموري, هامايا, إيما, توشيغوموري, إيهو ماييري, Hatsumode, Meiji Jingu, omikuji]
-related: [joya-no-kane, toshikoshi-soba, mochitsuki-japan, ise-jingu-shikinen-sengu]
+related: [joya-no-kane, toshikoshi-soba, mochitsuki-japan, ise-jingu-shikinen-sengu, hatsuyume-first-dream]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "هاتسومودي هي أول زيارة يقوم بها اليابانيون لمعبد شنتوي أو بوذي في العام الجديد، وتكون عادة في الأيام الثلاثة الأولى من يناير. يستقبل مزار ميجي جينغو في طوكيو وحده نحو ثلاثة ملايين زائر، وقد ساعدت السكك الحديدية في عصر ميجي على تحويل العادة إلى ظاهرة جماهيرية."

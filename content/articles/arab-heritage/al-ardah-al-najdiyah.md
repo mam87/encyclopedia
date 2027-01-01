@@ -4,9 +4,9 @@ title: "العرضة النجدية: رقصة الحرب التي صارت لغ�
 category: arab-heritage
 subcategory: arab-folk
 keywords: [العرضة النجدية, العرضة السعودية, نجد, رقصة السيوف, الطبول, الشعر النبطي, اليونسكو, التراث غير المادي, Alardah Alnajdiyah, Saudi Ardah, sword dance]
-related: [al-sadu-weaving, henna-rituals-unesco, arabic-coffee-gahwa, souq-ukaz]
+related: [al-sadu-weaving, henna-rituals-unesco, arabic-coffee-gahwa, souq-ukaz, falconry-living-heritage]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "العرضة النجدية أداء جماعي يجمع الرقص بالسيوف وقرع الطبول وإنشاد الشعر، ويُقدَّم في الأعياد والأعراس والمناسبات الوطنية في السعودية. أدرجتها اليونسكو سنة 2015 في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية."

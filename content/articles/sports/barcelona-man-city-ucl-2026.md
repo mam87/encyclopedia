@@ -4,9 +4,9 @@ title: "برشلونة 2-1 مانشستر سيتي: رافينيا يقود ال
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, مانشستر سيتي, دوري أبطال أوروبا 2026-2027, رافينيا, فيرمين لوبيز, هالاند, هانزي فليك, إنزو ماريسكا, كامب نو, ديربي إسبانيول, Barcelona, Manchester City, Champions League, Raphinha]
-related: [barcelona-titles-and-legends, messi-barcelona-records, guardiola-barcelona-2008-2012, cruyff-barcelona-dream-team, barcelona-real-sociedad-3-0-dec-2026]
+related: [barcelona-titles-and-legends, messi-barcelona-records, guardiola-barcelona-2008-2012, cruyff-barcelona-dream-team, barcelona-real-sociedad-3-0-dec-2026, zaragoza-barcelona-copa-0-3-dec-2026]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "في 8 ديسمبر 2026 فاز برشلونة على مانشستر سيتي 2-1 في ملعب سبوتيفاي كامب نو في الجولة السادسة من دوري أبطال أوروبا، بهدفي فيرمين لوبيز ورافينيا مقابل هدف لهالاند، فتصدر جدول مرحلة الدوري مؤقتاً رغم غياب لامين يامال وبيدري."

@@ -4,9 +4,9 @@ title: إل دورادو — الرجل المذهّب الذي صار مدين�
 category: folklore
 subcategory: mythology
 keywords: [إل دورادو, الموسكا, بحيرة غواتافيتا, طوف الموسكا, متحف الذهب, بوغوتا, كولومبيا, والتر رالي, El Dorado, Muisca, Lake Guatavita, Muisca raft]
-related: [inca-khipu, mansa-musa, popol-vuh, potosi-cerro-rico, nazca-lines, saci-perere-brazil, prester-john-legend]
+related: [inca-khipu, mansa-musa, popol-vuh, potosi-cerro-rico, nazca-lines, saci-perere-brazil, prester-john-legend, amazon-river-no-bridges]
 published: 2026-12-14
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 reliability: legend
 language: ar
 summary: «إل دورادو» لم تكن في الأصل مدينة، بل لقباً معناه «المذهّب»، يشير إلى طقس لشعب الموسكا في كولومبيا كان الحاكم الجديد فيه يُغطّى بغبار الذهب ويلقي القرابين في بحيرة غواتافيتا. ثم تضخّمت الحكاية في خيال الأوروبيين حتى صارت مدينة ذهبية أُرسلت للبحث عنها حملات كثيرة دون جدوى.
