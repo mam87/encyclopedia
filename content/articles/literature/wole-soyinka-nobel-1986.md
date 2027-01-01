@@ -4,9 +4,9 @@ title: "وول سوينكا: المسرحي النيجيري الذي كتب م�
 category: literature
 subcategory: world-literature
 keywords: [وول سوينكا, نوبل للآداب 1986, نيجيريا, اليوروبا, أبيوكوتا, الموت وفارس الملك, الرجل مات, أكي, المسرح الأفريقي, Wole Soyinka, Nobel 1986, Death and the King's Horseman]
-related: [achebe-things-fall-apart, naguib-mahfouz-nobel, rabindranath-tagore, gabriela-mistral]
+related: [achebe-things-fall-apart, naguib-mahfouz-nobel, rabindranath-tagore, gabriela-mistral, leopold-sedar-senghor-negritude]
 published: 2026-12-29
-reviewed: 2026-12-29
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "وُلد وول سوينكا في أبيوكوتا بنيجيريا يوم 13 يوليو 1934، وصار من أبرز كتّاب المسرح في أفريقيا. سُجن 22 شهراً خلال الحرب الأهلية النيجيرية، ونال جائزة نوبل للآداب سنة 1986 لأنه «يصوغ دراما الوجود من منظور ثقافي واسع وبلمسات شعرية»."

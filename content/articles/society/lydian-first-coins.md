@@ -4,9 +4,9 @@ title: ليديا وأول عملة معدنية — حين صار المال ق
 category: society
 subcategory: money
 keywords: [ليديا, أول عملة, الإلكتروم, قارون, كرويسوس, ستاتير, سارديس, Lydia, electrum, Croesus, stater]
-related: [rai-stones-yap, mansa-musa, code-of-hammurabi, potosi-cerro-rico, cacao-beans-aztec-currency, tulip-mania-1637, jiaozi-first-paper-money]
+related: [rai-stones-yap, mansa-musa, code-of-hammurabi, potosi-cerro-rico, cacao-beans-aztec-currency, tulip-mania-1637, jiaozi-first-paper-money, jordanian-dinar-1950]
 published: 2026-12-15
-reviewed: 2026-12-26
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: في مملكة ليديا غرب الأناضول ظهرت نحو 630–600 ق.م أقدم العملات المعروفة، مصنوعة من الإلكتروم، وهو خليط طبيعي من الذهب والفضة. ثم سكّ الملك كرويسوس في منتصف القرن السادس ق.م أول عملات من الذهب الخالص.

@@ -4,9 +4,9 @@ title: أخيل والسلحفاة — مفارقة زينون التي احتا
 category: philosophy
 subcategory: greek
 keywords: [زينون الإيلي, مفارقات زينون, أخيل والسلحفاة, التقسيم الثنائي, السهم, بارمنيدس, أرسطو, الفيزياء, اللانهاية, المتسلسلات المتقاربة, كوشي, فايرشتراس, Zeno of Elea, Achilles and the tortoise, paradox]
-related: [ship-of-theseus, shannon-number-chess, eratosthenes-earth-circumference, confucius-analects, thales-eclipse-585bc]
+related: [ship-of-theseus, shannon-number-chess, eratosthenes-earth-circumference, confucius-analects, thales-eclipse-585bc, buridans-ass-paradox]
 published: 2026-12-19
-reviewed: 2026-12-26
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: في القرن الخامس قبل الميلاد صاغ الفيلسوف اليوناني زينون الإيلي حجة تبدو منطقية تماماً، تقول إن العدّاء الأسرع لن يلحق أبداً بالأبطأ إذا بدأ متأخراً. ولم تجد المفارقة حلاً مقبولاً على نطاق واسع إلا مع رياضيات النهايات في القرن التاسع عشر، وما زال بعض الفلاسفة يناقشونها.

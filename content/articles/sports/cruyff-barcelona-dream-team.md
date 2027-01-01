@@ -4,9 +4,9 @@ title: "كرويف وفريق الأحلام: الرجل الذي غيّر بر�
 category: sports
 subcategory: barcelona
 keywords: [يوهان كرويف, فريق الأحلام, دريم تيم, لا ماسيا, ويمبلي 1992, رونالد كومان, Johan Cruyff, Dream Team]
-related: [guardiola-barcelona-2008-2012, barcelona-titles-and-legends, messi-barcelona-records]
+related: [guardiola-barcelona-2008-2012, barcelona-titles-and-legends, messi-barcelona-records, marc-bernal-contract-2031]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "جاء كرويف لاعباً فأنهى 14 سنة بلا لقب دوري، ثم عاد مدرباً فأهدى برشلونة أول كأس أوروبية سنة 1992 وغيّر طريقة تعليم الناشئين."

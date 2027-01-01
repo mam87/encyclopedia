@@ -4,9 +4,9 @@ title: الغزالي و«تهافت الفلاسفة» — الكتاب الذ�
 category: philosophy
 subcategory: islamic-philosophy
 keywords: [الغزالي, تهافت الفلاسفة, حجة الإسلام, المدرسة النظامية, ابن سينا, ابن رشد, تهافت التهافت, السببية, إحياء علوم الدين, al-Ghazali, Tahafut al-Falasifa, Incoherence of the Philosophers, causality]
-related: [ibn-rushd-averroes, ibn-sina-floating-man, al-farabi-second-teacher]
+related: [ibn-rushd-averroes, ibn-sina-floating-man, al-farabi-second-teacher, buridans-ass-paradox]
 published: 2026-12-22
-reviewed: 2026-12-22
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "أبو حامد الغزالي (نحو 1056–1111م) من أشهر علماء الإسلام، ألّف «تهافت الفلاسفة» فانتقد فيه عشرين مسألة من آراء الفلاسفة المسلمين، وكفّرهم في ثلاث منها. ردّ عليه ابن رشد بـ«تهافت التهافت»، وما زال أثر الكتاب في تاريخ العلم موضع نقاش."

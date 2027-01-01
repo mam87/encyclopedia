@@ -4,9 +4,9 @@ title: "خباب بن الأرت: الحدّاد الذي سأل عن النصر
 category: prophets
 subcategory: companions
 keywords: [خباب بن الأرت, السابقون الأولون, صحيح البخاري 3612, متوسد بردة, العاص بن وائل, الكوفة, Khabbab ibn al-Aratt, companions]
-related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-dharr-al-ghifari]
+related: [bilal-ibn-rabah, abdullah-ibn-masud, musab-ibn-umayr, abu-dharr-al-ghifari, suhayb-al-rumi]
 published: 2026-12-31
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 reliability: established
 language: ar
 summary: "خباب بن الأرت صحابي من السابقين إلى الإسلام، كان صانع سيوف في مكة، وعُذّب عذاباً شديداً. ويروي في صحيح البخاري (3612) أن الصحابة طلبوا من النبي ﷺ أن يدعو لهم بالنصر، فذكّرهم بصبر المؤمنين قبلهم وقال: «ولكنكم تستعجلون»."

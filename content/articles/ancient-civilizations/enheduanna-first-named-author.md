@@ -4,9 +4,9 @@ title: إنخيدوانا — كاهنة أور وابنة سرجون، أول �
 category: ancient-civilizations
 subcategory: mesopotamia
 keywords: [إنخيدوانا, سرجون الأكدي, أور, نانا, إنانا, الأدب السومري, ترانيم المعابد, ليونارد وولي, Enheduanna, Sargon of Akkad, Ur, Inanna, Exaltation of Inanna, first named author]
-related: [gilgamesh-flood-tablet, library-of-ashurbanipal, code-of-hammurabi, hurrian-hymn-ugarit]
+related: [gilgamesh-flood-tablet, library-of-ashurbanipal, code-of-hammurabi, hurrian-hymn-ugarit, story-of-sinuhe]
 published: 2026-12-23
-reviewed: 2026-12-23
+reviewed: 2027-01-01
 reliability: mixed
 language: ar
 summary: "عاشت إنخيدوانا نحو 2300 ق.م، ابنةً للملك سرجون الأكدي وكاهنةً عليا لإله القمر نانا في أور. وتُنسب إليها ترانيم سومرية ذكرت فيها اسمها، فعُدّت أول مؤلف معروف بالاسم في التاريخ، مع خلاف علمي حول نسبة النصوص إليها."
