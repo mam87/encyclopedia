@@ -4,9 +4,9 @@ title: غابرييلا ميسترال — معلمة القرية التي صا
 category: literature
 subcategory: world-literature
 keywords: [غابرييلا ميسترال, لوسيلا غودوي ألكاياغا, تشيلي, جائزة نوبل للآداب 1945, قصائد الموت, Desolación, Gabriela Mistral, Lucila Godoy Alcayaga, Nobel Prize 1945]
-related: [ruben-dario-modernismo, sor-juana-ines-de-la-cruz, naguib-mahfouz-nobel, rabindranath-tagore, wole-soyinka-nobel-1986]
+related: [ruben-dario-modernismo, sor-juana-ines-de-la-cruz, naguib-mahfouz-nobel, rabindranath-tagore, wole-soyinka-nobel-1986, pablo-neruda]
 published: 2026-12-24
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: "وُلدت لوسيلا غودوي ألكاياغا عام 1889 في بلدة فيكونيا التشيلية، وبدأت التدريس في الخامسة عشرة، ثم عرفها العالم باسم غابرييلا ميسترال. في عام 1945 صارت أول أديب من أمريكا اللاتينية ينال جائزة نوبل للآداب، تقديراً لشعر غنائي جعل اسمها رمزاً لتطلعات القارة."

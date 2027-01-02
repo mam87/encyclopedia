@@ -4,9 +4,9 @@ title: وهم التكرار — لماذا ترى الشيء في كل مكان
 category: psychology
 subcategory: biases
 keywords: [وهم التكرار, ظاهرة بادر-ماينهوف, الانتباه الانتقائي, الانحياز التأكيدي, أرنولد زويكي, وهم الحداثة, frequency illusion, Baader-Meinhof phenomenon, selective attention, confirmation bias, Arnold Zwicky, recency illusion]
-related: [stroop-effect, miller-magical-number-seven, goldfish-memory-myth, bystander-effect-kitty-genovese]
+related: [stroop-effect, miller-magical-number-seven, goldfish-memory-myth, bystander-effect-kitty-genovese, benfords-law]
 published: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: "تتعلم كلمة جديدة أو تشتري سيارة من طراز معين، فإذا بها تظهر لك في كل مكان. هذا «وهم التكرار»، الذي سماه اللغوي أرنولد زويكي عام 2005، ويُعرف أيضاً بظاهرة «بادر-ماينهوف». والتكرار الحقيقي لم يتغير، بل تغير انتباهك."

@@ -4,9 +4,9 @@ title: "عيزانا ملك أكسوم: الملك الذي بدّل الهلا�
 category: world-leaders
 subcategory: kings
 keywords: [عيزانا, أكسوم, الحبشة, إثيوبيا, فرومنتيوس, روفينوس, أثناسيوس, مروي, النوبة, الجعزية, Ezana, Aksum, Axum, Frumentius, Aksumite coins]
-related: [kebra-nagast, meroe-kush-pyramids, timkat-ethiopia, genna-ethiopian-christmas, ethiopian-calendar, geez-script-fidel]
+related: [kebra-nagast, meroe-kush-pyramids, timkat-ethiopia, genna-ethiopian-christmas, ethiopian-calendar, geez-script-fidel, lalibela-rock-hewn-churches]
 published: 2026-12-29
-reviewed: 2026-12-31
+reviewed: 2027-01-02
 reliability: mixed
 language: ar
 summary: "عيزانا ملك أكسوم في القرن الرابع الميلادي، اعتنق المسيحية وأظهر ذلك على عملاته ونقوشه بإحلال الصليب محل الهلال والقرص. وتعتمد قصة تنصّره على رواية مؤرخي الكنيسة عن فرومنتيوس، ويراجعها بعض الباحثين اليوم."

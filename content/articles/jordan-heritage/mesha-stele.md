@@ -4,9 +4,9 @@ title: مسلّة ميشع — حجر مؤابي من ذيبان في متحف �
 category: jordan-heritage
 subcategory: jordan-history
 keywords: [مسلة ميشع, الحجر المؤابي, مؤاب, ذيبان, اللوفر, Mesha Stele, Moabite Stone, كموش]
-related: [petra-nabataean-capital, rosetta-stone, ain-ghazal-statues, madaba-mosaic-map, ugarit-cuneiform-alphabet, faynan-ancient-copper, deir-alla-balaam-inscription]
+related: [petra-nabataean-capital, rosetta-stone, ain-ghazal-statues, madaba-mosaic-map, ugarit-cuneiform-alphabet, faynan-ancient-copper, deir-alla-balaam-inscription, copper-scroll-3q15]
 published: 2026-12-12
-reviewed: 2026-12-27
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: مسلّة من البازلت الأسود نقش عليها الملك ميشع ملك مؤاب نحو سنة 840 ق.م نصاً يروي انتصاراته. عُثر عليها في ذيبان سنة 1868، وهي اليوم في متحف اللوفر، ويطالب الأردن باستعادتها.

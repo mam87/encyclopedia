@@ -4,9 +4,9 @@ title: الجنّا (غينا) — ميلاد إثيوبي في السابع م�
 category: traditions
 subcategory: ceremonies
 keywords: [غينا, الجنا, ليديت, عيد الميلاد الإثيوبي, 7 يناير, 29 تاهساس, صوم الأنبياء, الكنيسة الأرثوذكسية التوحيدية, لاليبيلا, النيتيلا, دورو وات, لعبة الجنا, Genna, Ganna, Ledet, Ethiopian Christmas, Tsome Nebiyat]
-related: [ethiopian-calendar, timkat-ethiopia, kebra-nagast, las-posadas-mexico, wigilia-empty-place-poland, simbang-gabi-philippines]
+related: [ethiopian-calendar, timkat-ethiopia, kebra-nagast, las-posadas-mexico, wigilia-empty-place-poland, simbang-gabi-philippines, russian-epiphany-ice-plunge, lalibela-rock-hewn-churches]
 published: 2026-12-24
-reviewed: 2026-12-24
+reviewed: 2027-01-02
 reliability: mixed
 language: ar
 summary: يحتفل المسيحيون الإثيوبيون بالميلاد في 7 يناير، الموافق 29 تاهساس في التقويم الإثيوبي، ويسمونه «غينا» أو «ليديت». يسبقه صوم يمتد 43 يوماً، وسهرة صلاة طوال الليل بثياب بيضاء، وتصاحبه لعبة تشبه الهوكي ترتبط برواية عن الرعاة.

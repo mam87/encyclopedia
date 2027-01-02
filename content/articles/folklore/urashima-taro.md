@@ -4,9 +4,9 @@ title: "أوراشيما تارو: الصياد الذي غاب ثلاثة أي�
 category: folklore
 subcategory: folk-tales
 keywords: [أوراشيما تارو, أوراشيماكو, السلحفاة, قصر التنين, ريوغو-جو, أوتوهيمه, تاماتيباكو, صندوق الكنز, نيهون شوكي, مانيوشو, ريب فان وينكل, Urashima Taro, Ryugu-jo, Otohime, tamatebako]
-related: [tale-of-the-bamboo-cutter, cowherd-weaver-girl-qixi, sinbad-the-sailor, kitezh-invisible-city]
+related: [tale-of-the-bamboo-cutter, cowherd-weaver-girl-qixi, sinbad-the-sailor, kitezh-invisible-city, momotaro-peach-boy]
 published: 2026-12-26
-reviewed: 2026-12-26
+reviewed: 2027-01-02
 reliability: legend
 language: ar
 summary: "حكاية يابانية عن صياد ينقذ سلحفاة فيُدعى إلى قصر في أعماق البحر، ويعود بعد ما ظنه أياماً قليلة ليجد أن قروناً مضت، ثم يفتح صندوقاً نُهي عن فتحه فيشيخ فجأة. سُجّلت أقدم صورها في كتب القرن الثامن، ومنها حولية «نيهون شوكي» تحت سنة تقابل 478م."

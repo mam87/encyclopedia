@@ -4,9 +4,9 @@ title: "برشلونة يعبر سرقسطة بثلاثية في كأس المل
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, ريال سرقسطة, كأس ملك إسبانيا, غابرييل جيسوس, كريم أديمي, جواو كانسيلو, هانزي فليك, دور الاثنين والثلاثين, FC Barcelona, Real Zaragoza, Copa del Rey, Gabriel Jesus, Adeyemi, Cancelo, Flick]
-related: [barcelona-real-sociedad-3-0-dec-2026, marc-bernal-contract-2031, barcelona-man-city-ucl-2026, barcelona-titles-and-legends, barcelona-january-2027-brugts-2030]
+related: [barcelona-real-sociedad-3-0-dec-2026, marc-bernal-contract-2031, barcelona-man-city-ucl-2026, barcelona-titles-and-legends, barcelona-january-2027-brugts-2030, espanyol-barcelona-derby-jan-2027-yamal-return]
 published: 2027-01-01
-reviewed: 2027-01-01
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: "فاز برشلونة على ريال سرقسطة 3-0 في 15 ديسمبر 2026 على ملعب إيبركاخا، في دور الاثنين والثلاثين من كأس ملك إسبانيا. سجل غابرييل جيسوس هدفين وكريم أديمي هدفاً قبل الاستراحة، وصنع جواو كانسيلو الأهداف الثلاثة قبل أن يُطرد في الدقيقة 66."

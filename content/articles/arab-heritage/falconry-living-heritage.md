@@ -4,9 +4,9 @@ title: "الصقارة: تراث إنساني حي من البادية العر�
 category: arab-heritage
 subcategory: bedouin
 keywords: [الصقارة, الصقر الحر, الشاهين, البرقع, الحبارى, التلواح, اليونسكو, مستشفى أبوظبي للصقور, الغطريف بن قدامة, falconry, saker falcon, peregrine, houbara, UNESCO intangible heritage]
-related: [al-ardah-al-najdiyah, al-sadu-weaving, arabic-coffee-gahwa, arabian-oryx]
+related: [al-ardah-al-najdiyah, al-sadu-weaving, arabic-coffee-gahwa, arabian-oryx, tbourida-morocco]
 published: 2027-01-01
-reviewed: 2027-01-01
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: "أدرجت اليونسكو الصقارة في قائمة التراث الثقافي غير المادي عام 2010 بملف قدمته إحدى عشرة دولة، ثم توسّع الملف حتى صار يضم 24 دولة في 2021. وللعرب في هذا الفن أدوات ومصطلحات وكتب قديمة، وكان لهم فضل نقل غطاء رأس الصقر إلى أوروبا باعتراف الإمبراطور فريدريك الثاني نفسه."

@@ -4,9 +4,9 @@ title: "برشلونة يدخل 2027: تمديد عقد إسمي بروغتس ح
 category: sports
 subcategory: barcelona
 keywords: [برشلونة, إسمي بروغتس, برشلونة للسيدات, ديربي كتالونيا, إسبانيول, كأس الملك, سبورتينغ خيخون, دوري أبطال أوروبا, كأس السوبر الإسباني, Barcelona, Esmee Brugts, Barça Femení, Espanyol derby, January 2027 fixtures]
-related: [barcelona-femeni, marc-bernal-contract-2031, barcelona-real-sociedad-3-0-dec-2026, zaragoza-barcelona-copa-0-3-dec-2026]
+related: [barcelona-femeni, marc-bernal-contract-2031, barcelona-real-sociedad-3-0-dec-2026, zaragoza-barcelona-copa-0-3-dec-2026, espanyol-barcelona-derby-jan-2027-yamal-return]
 published: 2027-01-01
-reviewed: 2027-01-01
+reviewed: 2027-01-02
 reliability: established
 language: ar
 summary: "أعلن برشلونة في 28 ديسمبر 2026 الاتفاق على تمديد عقد الهولندية إسمي بروغتس حتى 2030. ويبدأ الفريق الأول عام 2027 بجدول مزدحم: ثماني مباريات في يناير في ثلاث مسابقات، أولاها ديربي إسبانيول في 2 يناير."
